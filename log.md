@@ -766,3 +766,20 @@
 - Pages touched: none (no cross-references warranted; two weak adjacencies noted inside the tweet page)
 - Workflow note: first tweet ingested via the Apify `apidojo/twitter-scraper-lite` actor instead of WebFetch — CLAUDE.md updated in the same session to make Apify the default fetch path (with WebFetch as fallback). Token wired into Claude Code user settings as `$APIFY_API_TOKEN`. Cost: ~$0.05 per single-tweet URL query.
 - Total wiki pages: 86 (+11 raw docs)
+
+## [2026-12-17] docs | Recruiter Training Manual brought up to date with the app code
+- Source of truth: the production app repo `Sebenza_Hub_Claude_V2` at commit `61e1e5f8c` (default branch `claude/build-sebenza-hub-website-559Nz`), read screen by screen. Main files: `client/src/pages/dashboard/recruiter/RecruiterDashboard.tsx` (side menu and old-route redirects), `client/src/data/plans.ts` (plans and prices), and each recruiter page component.
+- Scope agreed with Wes: the Recruiter book first. The Individual and Corporate books come later.
+- What changed across the book:
+  - The side menu is now 5 top items plus 9 groups. Most old single-purpose pages are tabs on a "book" page, and old routes redirect there. Every chapter now names the page and tab.
+  - Plans are Free, Starter (R999), Growth (R2 499), Pro (R6 999) and Enterprise (R14 999). The old Standard/Premium tier labels and the `#NNN Tier` feature tables were replaced with "Where" tables.
+  - Removed claims for features the app does not have: DNA Card, Reputation Score, Profile Coach, recruiter benchmark, Client NPS, AI lead score, AI conversational interview, Search Health / Market Pulse, LinkedIn Sync, Social Proof Summary, the recruiter Transformation Statement, the 7-day erasure cooling-off, and the "immutable" audit-trail claim.
+  - Trust badges and tiers now follow the code: badges come from records, Bronze 0 to 2, Silver 3 to 4, Gold 5, Platinum 6 to 7. Response Champion has no earning rule yet.
+  - Honest gaps are stated where the app shows them: screening questions recorded but not asked at apply time, WhatsApp drips / posters / CV attach not connected, referral links and rewards not connected, Rapid Workflow never rejects on its own.
+- Pages touched:
+  - [[01 How-To Documents/recruiter/index]] and all chapters 01 to 34 plus 03.5 and 04.5, `updated: 2026-12-17`
+  - [[03-workflows/recruiter-journey]] — rewritten around the current menu, with Steps 1 to 10 and the four tracks as "Where" tables
+  - [[15-dashboards/recruiter-dashboard]] — rewritten: current menu plus an "Where the old pages went" redirect table
+- Screenshot placeholders: old embed names kept. 5 new placeholders in Ch 4 to 6 (`r-ch04-home-live-desk`, `r-ch05-agency-settings`, `r-ch05-profile-overview`, `r-ch05-your-card`, `r-ch06-trust-badges`) replace shots of removed features. No screenshots are captured yet.
+- Cross-site lint: clean on both layers. Layer 2 had 5 pre-existing links to `09-sources/repo-sync-2026-05-06` in [[02-concepts/ai-features]], [[02-concepts/billing-system]] and [[02-concepts/compliance]] (added 2026-05-06). They are now plain text.
+- New pages: none

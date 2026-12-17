@@ -2,278 +2,181 @@
 title: "Chapter 19 — Video interviews and AI video analysis"
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
-tags: [how-to, recruiter, video, interviews, ai-analysis, sentiment, behavioral, conversational-ai, authenticity]
+updated: 2026-12-17
+tags: [how-to, recruiter, video, interviews, async, live-rooms, ai-analysis, sentiment, behavioral, authenticity]
 status: draft
 user-types: [recruiter]
 ---
 
 # Chapter 19 — Video interviews and AI video analysis
 
-Video interviews used to mean "Zoom call instead of in-person". On Sebenza Hub, video interviews are a structured product with two distinct modes — async and live — wrapped in an AI analysis layer that turns watched footage into searchable, comparable data. This chapter walks through the platform itself, the conversational AI that can run a first-round interview without a human, and the eight analysis features that read the resulting recordings.
+Sebenza Hub has its own video interview platform, with two modes, **on-demand (async)** and **live**, plus an AI analysis layer that reads interview transcripts. This chapter covers both modes, how to read the analysis, and when to skip video.
 
 ## Where it lives
 
-| Page | What it does |
+Open **Video Interviews** in the side menu (Interview): [https://www.sebenzahub.co.za/dashboard/recruiter/video-interviews](https://www.sebenzahub.co.za/dashboard/recruiter/video-interviews).
+
+| Tab | What it's for |
 |---|---|
-| [https://www.sebenzahub.co.za/dashboard/recruiter/video-interviews](https://www.sebenzahub.co.za/dashboard/recruiter/video-interviews) | Set up, manage, and review video interviews |
-| [https://www.sebenzahub.co.za/dashboard/recruiter/video-analysis](https://www.sebenzahub.co.za/dashboard/recruiter/video-analysis) | View AI analysis results for completed videos |
+| **Dashboard** | What's waiting and how interviews are going |
+| **Interviews** | Every video interview, with its status |
+| **Live Rooms** | Rooms for live video interviews |
+| **Templates** | Reusable question sets |
+| **Scorecards** | Evaluations of each interview |
+| **Analytics** | How your video interviews perform |
+| **Intelligence** | Patterns across interviews |
+| **Rankings** | Candidates ranked by their evaluations |
+| **Settings** | Branding, reminders and what happens at the deadline |
+| **Video Analysis** | AI analysis of interview transcripts |
 
-## The platform itself
+The old Video Analysis page now opens on the **Video Analysis** tab.
 
-### Video Interviews — _Tier: Standard_
+### Your plan
 
-**What this feature is.** A built-in video interview platform with recording, transcripts, and shareable links — async and live both.
-
-**Why it matters.** Recruiters currently juggle Zoom + Calendly + Loom + a folder of recordings somewhere. One built-in platform cuts tool sprawl and keeps every video artefact tied to the candidate record where you (and the hiring manager) can find it later.
-
-**How to use it.** Open [https://www.sebenzahub.co.za/dashboard/recruiter/video-interviews](https://www.sebenzahub.co.za/dashboard/recruiter/video-interviews) to set up either mode. The rest of this chapter walks through the modes, the conversational AI option, and the analysis features.
+| Plan | Video interviews |
+|---|---|
+| Free | Not included |
+| Starter | 10 a month, with AI analysis |
+| Growth and above | Unlimited, with AI analysis |
 
 ![[r-ch19-video-interview-session.png]]
 
 ## The two modes
 
-### Async (one-way) video interviews
+### On-demand (async) interviews
 
-The candidate records themselves answering preset questions on their own time. No interviewer present. Use cases:
+The candidate records answers to your questions in their own time. No interviewer is present. Use it for:
 
-- **High-volume early screening** — 50 candidates can each do a 15-minute async video and you can watch them at 2x speed in your own time
-- **Time zone problems** — candidate in a different time zone than your interviewers
-- **Initial screening before committing interviewer time** — async video as a "show me you can talk about your work" filter
+- **High-volume early screening** — watch 50 short interviews in your own time.
+- **Hard-to-match diaries** — no need to find a time that suits everyone.
+- **A first filter** before you commit interviewer time.
 
-### Live video interviews
+### Live interviews
 
-A real-time video call with one or more interviewers. The same Zoom / Teams / Meet integration from Chapter 18, but recorded and stored on the platform with the rest of the candidate's record.
+A real-time video call with one or more interviewers, in a **Live Room**. Create a room and send the candidate their **Candidate link** and your panel the **Panel link**. Rooms have in-room chat, and **Auto Record** if you want the session recorded.
 
-Use for: standard interview rounds where back-and-forth conversation matters.
+## Setting up an on-demand interview
 
-### AI Conversational Interview — _Tier: Premium_
+1. On **Interviews**, create a new interview. Choose **On-Demand (Async)**.
+2. Pick the job.
+3. Add 3 to 5 questions, or start from a **Template**. AI can suggest questions.
+4. For each question, set the **Time per answer** and the **re-records allowed** (**Max Retakes**).
+5. Set the deadline, and what happens when an interview passes it.
+6. Invite the candidates.
 
-**What this feature is.** A fully AI-conducted conversational interview — no human interviewer required. The AI talks to the candidate, asks role-relevant questions, adapts to answers, and produces a transcript, scores, and a hiring recommendation.
+The candidate gets a unique link. Before the camera starts, they're told what's being recorded and why, and must agree. Their agreement is recorded under POPIA. Each answer is recorded separately, so you can jump straight to a specific answer.
 
-**Why it matters.** First-round interviews are high-volume and low-signal — most of them just confirm what the CV already said. The AI can run them 24/7 without burning recruiter time, freeing your senior staff for the final-round human judgement where it actually matters.
+### Questions that work
 
-**How to use it.** From the candidate's record, click **Schedule** → **AI Conversational Interview**. Pick the question pack (auto-generated from the JD or one of yours). The candidate gets a link, talks to the AI in their browser, and you get the transcript and scores within minutes of completion. Use it for high-volume entry-level and mid-level roles; use a human for senior and above.
+- **Brief intro** (90 seconds): "Tell me about yourself, focusing on what makes you a fit for this role."
+- **Recent project** (3 minutes): "Walk me through a project from the last 12 months you're proud of. What was your part?"
+- **Explain it simply** (3 minutes): "Explain [a key concept for the role] as if I'm not technical."
+- **Motivation** (90 seconds): "Why this role, and why now?"
 
-![[r-ch19-ai-conversational-interview-chat.png]]
+Avoid yes/no questions, questions that need back-and-forth, and more than 5 questions. Three or four is best.
 
-## Setting up an async interview
+## Recording consent
 
-1. Open [https://www.sebenzahub.co.za/dashboard/recruiter/video-interviews](https://www.sebenzahub.co.za/dashboard/recruiter/video-interviews) and click **+ New async interview**.
-2. Pick the job you're hiring for.
-3. Add 3–5 questions. Each question gets:
-   - A prompt (the question text the candidate sees)
-   - A response time limit (typical: 90 seconds to 3 minutes per question)
-   - A retake limit (allow the candidate 1–2 retakes, then the recording is final)
-4. Set the deadline by which the candidate must record.
-5. Pick the candidates to send it to (single or bulk).
-6. Customise the invitation email (or use a default template).
-7. Send.
+Recording someone needs their consent under POPIA. For on-demand interviews, the platform asks and records consent before the camera starts. For live rooms, tell the candidate before you record and make sure they agree. If they don't, run the interview without recording.
 
-The candidate receives an email with a unique link. They click, allow camera access, and record their responses. Each question is recorded separately, so you can jump straight to a specific answer when reviewing.
+## Evaluating an interview
 
-### Async question patterns that work
+Each interview has **Overview**, **AI Analysis**, evaluations, notes and **Collaboration** views. Invite team members to evaluate. Each evaluator gives a recommendation, such as **Strong Hire** or **Lean Hire**, and you can highlight key moments in the recording.
 
-- **Brief intro** (90s): "Tell me about yourself in under 90 seconds — focus on what makes you a fit for this role specifically."
-- **Recent project** (3 min): "Walk me through a project from the last 12 months that you're proud of. What was your role and what did you contribute?"
-- **Technical depth** (3 min): "Explain [specific technical concept relevant to the role] as if I'm a non-technical hiring manager."
-- **Motivation** (90s): "Why this role? Why now? Why us specifically — what made you apply?"
+**Rankings** are worked out from your evaluators' scores, how quickly the candidate finished and how closely evaluators agreed. They are plain arithmetic, not AI. A candidate with no evaluator scores has no ranking.
 
-Avoid:
-- Yes/no questions (waste of video format)
-- Questions that need a back-and-forth (those go in live interviews)
-- More than 5 questions total (candidate fatigue, drop-off)
+## AI video analysis
 
-## Live video interviews
+Open **Video Interviews → Video Analysis**. The AI reads the **interview transcript** and reports on it. Its tabs:
 
-Live video interviews are scheduled the same way as any other interview (Chapter 18). The difference: the platform records the call automatically (with consent) and stores it on the candidate's record.
+| Tab | What it covers |
+|---|---|
+| **Overview** | The overall picture |
+| **Behavioral** | Behavioural examples, such as STAR-format answers |
+| **Communication** | Clarity and structure of answers |
+| **Sentiment** | How the tone changes through the interview |
+| **Follow-Up** | Suggested follow-up questions for the next round |
+| **Recommend** | A hiring recommendation |
+| **Compare** | Candidates side by side |
+| **DEI Audit** | Checks the interview for fairness |
+| **Interviewer** | How effective the interviewer was |
+| **Outlook** | A view on likely performance |
+| **Authenticity** | Signs an answer may be rehearsed or not the candidate's own |
+| **Team Fit** | How the candidate may fit the team |
+| **Coaching** | Feedback you can share with the candidate |
 
-### Recording consent
-
-Recording requires the candidate's explicit consent under POPIA. The platform handles this:
-
-1. The candidate sees a consent prompt before the call starts.
-2. They click "I consent to recording" or "I do not consent."
-3. If they don't consent, the call still happens but isn't recorded.
-
-Don't try to record without consent. It's both illegal and the kind of trust violation that ends an agency's reputation overnight.
-
-### What you can do with a recording
-
-Once a live interview is recorded, you can:
-
-- **Re-watch** specific moments
-- **Share with the hiring manager** (via the Hiring Manager Portal — Chapter 18) so they can see the candidate without you having to summarise
-- **Transcribe** automatically (the platform generates a searchable transcript)
-- **Run AI analysis** on the recording
-
-## AI video analysis — [https://www.sebenzahub.co.za/dashboard/recruiter/video-analysis](https://www.sebenzahub.co.za/dashboard/recruiter/video-analysis)
-
-This is where it gets interesting. The platform layers eight distinct AI analyses over recorded interviews — each one optimised for a specific question you'd otherwise ask yourself by re-watching the video. They split into three tiers of work: the headline analysis, the deep-dive analyses, and the post-interview tools.
-
-### AI Video Interview Analysis — _Tier: Premium_
-
-**What this feature is.** The headline analysis: AI evaluates a recorded video interview for communication clarity, presentation quality, content coverage, and overall response quality, with timestamped moments.
-
-**Why it matters.** Video debrief between panel members is subjective; AI analysis adds an objective reference that anchors the discussion. Especially useful for distributed panels who can't all attend live.
-
-**How to use it.** Runs automatically on every recorded interview (with consent). Open the **Analysis** tab on the recording. Use the timestamped clarity and content-coverage signals to jump to the parts of the video worth re-watching.
-
-### Scorecard Analysis — _Tier: Premium_
-
-**What this feature is.** AI analysis of completed interview scorecards across many interviews — pattern detection, bias signals, scoring consistency between interviewers.
-
-**Why it matters.** Over 100 interviews, patterns emerge — one interviewer always scores women 0.5 points lower; another inflates scores for alma mater matches. Analysis surfaces these systematic distortions so you can coach the outliers and recalibrate the panel.
-
-**How to use it.** Open [https://www.sebenzahub.co.za/dashboard/recruiter/disagreements](https://www.sebenzahub.co.za/dashboard/recruiter/disagreements) for panel-level pattern detection across interviews, or [https://www.sebenzahub.co.za/dashboard/recruiter/scorecards](https://www.sebenzahub.co.za/dashboard/recruiter/scorecards) to drill into a specific scorecard. Filter by role family or by interviewer. The report flags consistent distortions with confidence scores. Take it into your monthly panel calibration session.
-
-### Video Sentiment Timeline — _Tier: Premium_
-
-**What this feature is.** A chronological sentiment and engagement map throughout the video — energy, confidence, mood shifts plotted minute by minute.
-
-**Why it matters.** Minute 18 of an interview often reveals something minute 2 didn't. Timeline analysis surfaces the moment the candidate's energy dropped (or spiked) — a signal panels rarely catch live because they're focused on what's being said.
-
-**How to use it.** Open the **Sentiment** tab on any recorded interview. Hover the timeline to see the spoken context at each inflection point. Re-watch the dips before deciding.
+AI analysis uses your AI consent and credits.
 
 ![[r-ch19-sentiment-timeline-chart.png]]
 
-### Video Behavioral Analysis — _Tier: Premium_
-
-**What this feature is.** Behavioural competency mapping from the video — STAR (Situation, Task, Action, Result) response detection, emotional intelligence signals, specific-example rate.
-
-**Why it matters.** Behavioural evidence is what separates "I could do that" from "I have done that". Automated mapping forces the evidence question that interviewers often forget to push on under time pressure.
-
-**How to use it.** Open the **Behavioural** tab. The AI marks each behavioural question with whether the candidate gave a STAR-format answer or vagued out. Targets coaching feedback for the candidate (Chapter 28 covers shareable feedback).
-
-![[r-ch19-behavioral-star-detection.png]]
-
-### Video Communication Deep Dive — _Tier: Premium_
-
-**What this feature is.** Exhaustive analysis of speech patterns, vocabulary range, filler-word rate, and overall communication style.
-
-**Why it matters.** Communication quality predicts on-the-job performance in most roles. The deep dive gives a defensible, quantified view rather than "he came across well" — useful when the hiring manager wants justification for ranking one strong candidate over another.
-
-**How to use it.** Open the **Communication** tab. Use it as supporting evidence in panel debriefs, not as a primary criterion. **Bias warning** — non-native English speakers, candidates with strong regional accents, and candidates with speech-affecting disabilities consistently score lower on this metric. Read the substance, not the score.
-
-![[r-ch19-communication-deep-dive-metrics.png]]
-
-### Video Follow-Up Questions — _Tier: Premium_
-
-**What this feature is.** AI generates targeted follow-up questions and coaching notes for the interviewer after they've reviewed the video.
-
-**Why it matters.** Most interviewers can't remember what they should have asked. Follow-ups close the loops the first interview left open — critical for making confident hire / no-hire decisions on borderline candidates.
-
-**How to use it.** After watching a recording, open **Follow-ups**. The AI proposes 3–5 questions to ask in the next round (or as a quick async video). Send the candidate the questions or use them as the spine of round two.
-
-### Video Hiring Recommendation — _Tier: Premium_
-
-**What this feature is.** A comprehensive AI hiring recommendation combining the scorecard, behavioural analysis, communication scores, and risk assessment into a suggested decision.
-
-**Why it matters.** Recommendation isn't replacement — it's a defensible baseline the panel argues with. Often surfaces risks a human panel overlooks in the positivity bias of a good conversation.
-
-**How to use it.** Appears at the top of the candidate's video record. Read the recommendation, read the reasoning, then form your own view. **Never** submit the recommendation directly to the client — it's an internal tool.
-
-![[r-ch19-hiring-recommendation-card.png]]
-
-### Answer Authenticity Detection — _Tier: Premium_
-
-**What this feature is.** Detects rehearsed vs genuine responses, contradictions across the interview, and consistency patterns.
-
-**Why it matters.** Coached candidates can perform an interview; authentic candidates live it. Authenticity signals separate the two — especially useful for trust-sensitive roles (finance, compliance, leadership) where pattern-matched answers are red flags.
-
-**How to use it.** Open the **Authenticity** tab. The AI flags responses that pattern-match to common rehearsed templates and surfaces internal contradictions. Treat flags as conversation prompts for the next interview, not as auto-rejects — well-prepared candidates aren't dishonest candidates.
-
-### How to read AI video analysis (general principles)
+### How to read it
 
 The AI is **good at**:
 
-- Spotting candidates who didn't actually answer the question
-- Identifying communication clarity differences across a large pool
-- Generating searchable transcripts
-- Time-stamping the moments where specific topics were discussed
+- Spotting answers that didn't answer the question.
+- Comparing clarity across a large group.
+- Suggesting follow-up questions.
 
 The AI is **bad at**:
 
-- Judging the *quality* of technical answers (it doesn't understand what's correct)
-- Assessing intelligence or capability
-- Cultural and contextual fit
-- Candidates whose first language isn't English (real bias, well-documented across all video AI systems)
+- Judging whether a technical answer is correct.
+- Judging intelligence or capability.
+- Candidates whose first language isn't English.
 
 ### The bias warning
 
-Video AI analysis is the most demographically biased AI in the recruitment stack. Studies repeatedly show:
+Video and speech analysis is one of the most biased areas of recruitment AI. It tends to score lower for:
 
-- Lower scores for non-native English speakers
-- Lower scores for candidates with strong regional accents
-- Lower scores for candidates with visible disabilities affecting speech or facial expression
-- Lower scores for older candidates
-- Lower scores for women on certain "confidence" metrics
+- People speaking in their second or third language.
+- Strong regional accents.
+- Disabilities that affect speech.
+- Older candidates.
 
-**Use AI video analysis only as a sorting aid, never as a decision criterion.** The platform's Bias Auditing dashboard (managed by Sebenza Hub admins) tracks systemic bias in AI tools, but you are responsible for catching it on your individual roles.
+**Use AI video analysis only to sort, never to decide.** If you're about to reject someone mainly because of a low AI score, **stop and watch the video yourself**. Under POPIA (section 71), a decision about a person can't rest on an automated result alone.
 
 ![[r-ch19-bias-audit-overlay.png]]
 
-A good rule: if you find yourself rejecting a candidate primarily because their AI video score was low, **stop and watch the video yourself**. Don't let the AI make the decision.
-
-## Video as a metered feature
-
-Video interview hours are metered against your plan (Chapter 4.5). The metering:
-
-- **Async video storage** — capped per plan (older recordings auto-archive)
-- **Live video recording hours** — capped per plan
-- **AI video analysis runs** — each analysis consumes credits
-
-If you're a high-volume video user, the Premium plan is significantly more cost-effective than topping up with credits. Watch the usage page weekly during high-activity months.
-
-## When to use video, when to skip
+## When to use video, and when to skip it
 
 ### Use video when:
 
-- You're screening at high volume and need a faster filter than CV-only
-- The role requires strong communication (sales, customer-facing, leadership)
-- The candidate is geographically distant and an in-person meeting is months away
-- The hiring manager wants to "meet" candidates without scheduling 10 calls
+- You're screening at high volume and need more than a CV.
+- The role needs strong communication (sales, customer-facing, leadership).
+- The candidate is far away and an in-person meeting is weeks off.
+- The client wants to "meet" candidates without ten calls.
 
 ### Skip video when:
 
-- The role is technical and the AI analysis would only inject bias
-- The candidate has stated accessibility needs that make video uncomfortable
-- The role is sensitive (executive search, confidential moves) and recordings could leak
-- You can do a 20-minute live call instead and learn more
+- The candidate has accessibility needs that make video hard.
+- The role is confidential and a recording could leak.
+- A 20-minute live call would tell you more.
 
 ## Pro tips
 
-- **Watch the videos at 1.5x speed.** It's the right speed for review without losing nuance. 2x is too fast for content; 1x is wasted time.
-- **Read the transcript first, watch the video second.** The transcript is searchable; the video gives you tone. Use both.
-- **Don't share unanalysed raw videos with clients.** Edit highlights or share via the Hiring Manager Portal which controls access. Forwarding raw video files is a privacy and brand risk.
-- **Always re-watch a low AI score before rejecting.** This is the most important habit in this chapter. If you reject 100 candidates based on AI scores without ever watching a low-score recording, you're flying blind on bias.
-- **Async video questions should be 4 max.** 3 is better. 5 hits drop-off.
+- **Watch at 1.5x speed.** Fast enough to save time, slow enough to catch tone.
+- **Read the analysis, then watch.** The analysis points you to moments; the video gives you tone.
+- **Don't forward raw recordings to clients.** Share evaluations instead. Raw files are a privacy risk.
+- **Always watch a low-scoring video before rejecting.** This is the most important habit in this chapter.
+- **Three or four questions.** Five or more and candidates drop off.
 
 ## Checklist
 
-- [ ] You understand the difference between async and live video
-- [ ] You've set up at least one async interview template (or know how to)
-- [ ] You know that recording consent is mandatory under POPIA
-- [ ] You understand the bias risks in AI video analysis
-- [ ] You have a habit of watching videos personally before rejecting on AI score
-- [ ] You're aware of your plan's video hour limits
-- [ ] You've used AI Conversational Interview at least once on a high-volume role
-- [ ] You read the Sentiment Timeline and Behavioural tabs before relying on the headline recommendation
+- [ ] You've set up an on-demand interview with 3 to 4 questions
+- [ ] You've run a live room
+- [ ] You know that consent comes before any recording
+- [ ] You've asked a colleague to evaluate an interview
+- [ ] You treat AI analysis as a sorting aid only
+- [ ] You've watched at least one low-scoring video yourself
 
 ## Features covered in this chapter
 
-| # | Feature | Tier |
-|---|---------|------|
-| 147 | AI Conversational Interview | Premium |
-| 148 | AI Video Interview Analysis | Premium |
-| 151 | Scorecard Analysis | Premium |
-| 153 | Video Sentiment Timeline | Premium |
-| 154 | Video Behavioral Analysis | Premium |
-| 155 | Video Communication Deep Dive | Premium |
-| 156 | Video Follow-Up Questions | Premium |
-| 157 | Video Hiring Recommendation | Premium |
-| 161 | Answer Authenticity Detection | Premium |
-| 213 | Video Interviews | Standard |
+| # | Feature | Where |
+|---|---------|-------|
+| 1 | On-demand (async) interviews | Video Interviews → Interviews |
+| 2 | Live rooms | Video Interviews → Live Rooms |
+| 3 | Templates and AI questions | Video Interviews → Templates |
+| 4 | Evaluations and rankings | Video Interviews → Scorecards, Rankings |
+| 5 | AI video analysis | Video Interviews → Video Analysis |
 
 ## Next chapter
 

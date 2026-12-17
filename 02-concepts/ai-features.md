@@ -194,7 +194,7 @@ Audit findings show **83% of pages don't use AI** despite 42 backend functions b
 
 ## 2026-05-06 — Cost Governance & Telemetry Maturity
 
-A heavy build-out across the AI cost / governance / observability surfaces during the 2026-04-21 → 2026-05-06 window. See [[09-sources/repo-sync-2026-05-06]] for full commit-level detail. Highlights:
+A heavy build-out across the AI cost / governance / observability surfaces during the 2026-04-21 → 2026-05-06 window. See the internal 2026-05-06 repo-sync source note for full commit-level detail. Highlights:
 
 - **Default model gpt-4o** (was `gpt-5.4`) — class-based defaults via migrations `0079`/`0080`.
 - **Spend Explorer** (per-feature × per-model breakdown) for admin observability.
@@ -225,4 +225,4 @@ A heavy build-out across the AI cost / governance / observability surfaces durin
 - [[03-workflows/individual-journey]] — AI tools in the Individual journey (Step 8)
 - [[03-workflows/recruiter-journey]] — AI tools across the recruiter workflow
 - Internal source: repo sync 2026-04-20 — WhatsApp AI Phase 0–6, smart match, role-gated AI endpoints, Opus 4.7
-- Internal source: [[09-sources/repo-sync-2026-05-06]] — gpt-4o default, isAgentic flag, daily spend circuit breaker, runtime budget kill switch, Spend Explorer, ZAR display, AI migration generation, tool_calls audit
+- Internal source: the internal 2026-05-06 repo-sync source note — gpt-4o default, isAgentic flag, daily spend circuit breaker, runtime budget kill switch, Spend Explorer, ZAR display, AI migration generation, tool_calls audit

@@ -2,7 +2,7 @@
 title: "Chapter 10 — Managing client relationships"
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
+updated: 2026-12-17
 tags: [how-to, recruiter, clients, crm, relationships]
 status: draft
 user-types: [recruiter]
@@ -10,139 +10,134 @@ user-types: [recruiter]
 
 # Chapter 10 — Managing client relationships
 
-Adding a client (Chapter 8) and setting up an engagement (Chapter 9) are one-time events. **Managing the relationship** is the work that happens every week, every month, every year you keep the client. This chapter covers the tools Sebenza Hub gives you to keep relationships healthy and the cadence you should aim for.
+Adding a client (Chapter 8) and recording terms (Chapter 9) happen once. **Managing the relationship** is the work you do every week you keep the client. This chapter covers the tools Sebenza Hub gives you and a routine that keeps it from becoming admin.
 
-The agencies that fail aren't the ones that can't source candidates — it's the ones that lose clients faster than they win them. The cost of acquiring a new client is roughly 5–10× the cost of keeping an existing one. The platform has a CRM-grade set of tools for this; this chapter explains how to use them without it becoming bureaucratic overhead.
+Agencies rarely fail because they can't find candidates. They fail because they lose clients faster than they win them. Keeping a client costs far less than winning a new one.
 
-## The four tools you'll use most
+## The tools you'll use most
 
-| Tool | Page | What you'll use it for |
+All of them live on the **Clients** page ([https://www.sebenzahub.co.za/dashboard/recruiter/clients](https://www.sebenzahub.co.za/dashboard/recruiter/clients)):
+
+| Tool | Where | What you'll use it for |
 |---|---|---|
-| **Client Pipeline** | [https://www.sebenzahub.co.za/dashboard/recruiter/client-pipeline](https://www.sebenzahub.co.za/dashboard/recruiter/client-pipeline) | Tracking opportunities at each client (potential mandates, in-flight roles, deals being negotiated) |
-| **Call Notes** | [https://www.sebenzahub.co.za/dashboard/recruiter/call-notes](https://www.sebenzahub.co.za/dashboard/recruiter/call-notes) | Logging every phone call, email, meeting, or message with a client |
-| **Client Meetings** | (inside each client page) | Scheduling check-ins, QBRs, contract reviews |
-| **Client Satisfaction** | (inside each client page → Feedback) | Sending NPS surveys and reading the responses |
+| **Board** | Clients → **Board** tab | Tracking deals with clients, from first lead to signed |
+| **Calls** | Clients → **Calls** tab | Your call notes, follow-ups and call coaching |
+| **Activity log** | A client → **Activity** | Logging calls, emails, meetings and notes on one client |
+| **Next action** | A client's record | The one thing you'll do next, and by when |
+| **Revenue** | A client → **Revenue** | What the client is worth to you |
 
-There's also Documents (covered in Chapter 8) and Revenue (covered briefly here). Together these are your CRM.
+The old **Client Pipeline** and **Call Notes** pages are now the Board and Calls tabs. Old links open the right tab.
 
 ![[r-ch10-client-crm-view.png]]
 
-## Client Pipeline — opportunities, not jobs
+## Board — deals, not jobs
 
-The Client Pipeline is *not* the same as the candidate Pipeline (Chapter 16). The candidate pipeline tracks individuals moving through hiring stages. The client pipeline tracks **opportunities** moving through deal stages — discussions about future mandates, RFPs, retainer negotiations, expansion conversations.
+The Board is not the candidate Pipeline (Chapter 16). The candidate pipeline tracks people moving through hiring stages. The Board tracks **deals** with clients: future mandates, proposals and retainer talks.
 
-Typical client pipeline stages:
+The stages are:
 
-1. **Discovery** — first conversations about a potential mandate
-2. **Qualified** — they've confirmed budget, timeline, and decision-maker
-3. **Proposing** — you've sent terms / a proposal
-4. **Negotiating** — back-and-forth on commercials
-5. **Won** — engagement signed, ready to start work
-6. **Lost** — deal didn't happen (record the reason)
-7. **Paused** — postponed by the client
+1. **Lead** — first conversations
+2. **Qualified** — they've confirmed budget, timing and who decides
+3. **Proposal** — you've sent terms
+4. **Signed** — the deal is signed
+5. **Active** — work is under way
+6. **Churned** — the client has gone
 
-Each opportunity has an estimated value, an expected close date, and a probability. The sum of (value × probability) across all opportunities is your **forecasted pipeline** — what you expect to win in the coming weeks. Watch this number weekly. If it's flat or declining for a month, you have a business development problem before you have a recruitment problem.
+Click **Add to Pipeline** to add a deal. Each deal has an **Expected Revenue (ZAR)**, a **Next Action** and a **Next Action Date**. If you lose one, record the **Lost Reason**.
 
-## Call Notes — write everything down
+The Board has more tabs:
 
-Call Notes is a free-form activity log. Every interaction with a client should be logged here:
+- **Insights** — risks and opportunities it has spotted, and deals going stale.
+- **Forecast** — **Committed**, **Expected** and **Best Case** revenue.
+- **Analytics** — deals, revenue and time per stage, and how won deals differ from lost ones.
+- **Tasks** — next actions across all your deals, with overdue ones first.
 
-- Phone calls (with date, duration, and summary)
-- Emails (the important ones — not every back-and-forth, but every substantive exchange)
-- Meetings (with attendees and outcomes)
-- Follow-ups (what you committed to do, by when)
-- Status changes (if a client tells you they're moving from active to paused, log it)
+Watch the forecast weekly. If it's flat or falling for a month, you have a business development problem before you have a recruitment problem.
 
-The note types available: `note`, `call`, `email`, `meeting`, `follow_up`, `status_change`. Pick the right type — it makes the timeline filterable later.
+## Calls — write everything down
 
-Each note has:
+The **Calls** tab is your call log. Its tabs are **Notes**, **Follow-ups**, **Going Cold**, **Objections**, **Playbooks**, **Sentiment**, **Analytics** and **AI Coach**.
 
-- **Subject** — a short summary line
-- **Content** — the full notes
-- **Pinned** — flip on for notes you want to keep at the top of the client's timeline
-- **Author** — auto-recorded from your account
+When you log a call, you record:
+
+- **Call type** and **Duration (minutes)**.
+- **Outcome** and **What came of it**.
+- **How did it feel?** — a quick rating of the call.
+- **Set a follow-up** — what has to happen, and **Follow up on** a date.
+- **Read it with AI after saving** — optional, for an AI read of the call.
+
+Use **Follow-ups** to see what you promised, **Going Cold** to find contacts you're losing touch with, and **Log Objection** to record objections you hear so you can build **Playbooks** that answer them.
 
 ### The 30-second rule
 
-The hardest part of using Call Notes well is that nobody wants to type up a long memo after a 5-minute call. So don't. **Use the 30-second rule:** every call gets a note within 30 seconds of hanging up, even if the note is just three lines:
+Nobody wants to write a long memo after a five-minute call. So don't. **Log every call within 30 seconds of hanging up**, even if it's three lines:
 
-> Subject: Q4 hiring plan check-in
-> Sarah confirmed they're opening 4 senior dev roles in October. Wants 2 in Cape Town, 2 remote. I committed to send a sourcing approach by Friday. She mentioned the previous agency was too slow on shortlists.
+> Q4 hiring plan check-in. Sarah confirmed 4 senior dev roles opening in October, 2 in Cape Town and 2 remote. I'll send a sourcing approach by Friday. She said the last agency was too slow on shortlists.
 
-That note is 30 seconds of typing. It captures the commitment, the context, the implicit warning ("too slow"), and the date. In three months when you're trying to remember why you took on those roles, this note is gold.
+That note captures the commitment, the context, the warning and the date. In three months, it's gold.
 
 ![[r-ch10-activity-timeline.png]]
 
-## Client Meetings — schedule the rhythm
+## The client's activity log and next action
 
-Sporadic relationship management is worse than no relationship management. Schedule the cadence and stick to it:
+On any client's record you can **Log call**, **Log email**, **Log meeting** or **Add note**. Each one goes on the client's timeline and resets its "last activity" date. Nothing is sent to the client.
 
-| Client tier | Recommended cadence | Meeting type |
-|---|---|---|
-| **Tier A (top 5–10)** | Monthly check-in + Quarterly Business Review | 30 min check-in, 60 min QBR |
-| **Tier B (working clients)** | Quarterly check-in | 30 min |
-| **Tier C (transactional)** | Twice-yearly catch-up | 30 min |
-| **Dormant (re-engagement)** | Six-monthly outreach | Email + optional call |
+Then set a **Next action**: what you'll do and **When**. It shows as **Overdue** once the day passes. Every client should have a next action.
 
-Schedule these in advance — book a year of QBRs in January for all your Tier A clients. The platform's Client Meetings feature integrates with your calendar (Chapter 18 has the full calendar integration story) and sends reminders.
+## Keep a rhythm
 
-QBR agenda (steal this):
+Sporadic relationship management is worse than none. Set a rhythm and stick to it:
 
-1. What we delivered last quarter (placements, time-to-fill, quality scores)
-2. What's open right now (live mandates, status of each)
+| Client | Suggested rhythm |
+|---|---|
+| **Enterprise tier** (your top clients) | Monthly check-in, plus a quarterly business review |
+| **Premium tier** | Quarterly check-in |
+| **Standard tier** | Twice a year |
+| **Dormant** | Every six months, by email and an optional call |
+
+Book the meetings in your calendar ahead of time, and log each one with **Log meeting**. Chapter 18 covers connecting your calendar.
+
+A quarterly business review agenda:
+
+1. What we delivered last quarter (placements, time to fill, quality)
+2. What's open now
 3. Their hiring plans for next quarter
-4. Any feedback (good or bad) on the relationship
-5. Any expansion opportunities (other teams, other locations, new sectors)
+4. Feedback on how we're doing
+5. Other teams, locations or sectors we could help with
 
-A QBR that doesn't generate at least one new opportunity for the next quarter is a wasted QBR.
+A review that doesn't produce at least one new opportunity is a wasted review.
 
-## Client Satisfaction (NPS) — the early warning system
+## Warning signs to watch
 
-Client satisfaction surveys go out automatically at key moments — after a placement, after a quarter of work, after a major milestone. The platform sends them via the Feedback feature: [https://www.sebenzahub.co.za/dashboard/recruiter/feedback](https://www.sebenzahub.co.za/dashboard/recruiter/feedback).
+- **Home → "Where is my next client?"** lists clients that have gone quiet for 20 working days, with a button to draft a check-in.
+- **Clients → Attention** flags clients that need something now.
+- **Clients → Quiet** shows who you haven't spoken to for longest.
+- **A client's Revenue tab** shows what they're worth. If a top client's revenue falls quarter on quarter, call them.
 
-The score that matters most is **NPS** (Net Promoter Score), a 0–10 rating that asks "how likely are you to recommend us?" Industry interpretation:
+## A weekly client routine
 
-- **9–10 (Promoters)** — they'd recommend you. Ask for testimonials and referrals.
-- **7–8 (Passives)** — neutral. They'll keep working with you but won't actively recommend you. Investigate why they're not promoters.
-- **0–6 (Detractors)** — at risk. **This is your early warning.** A detractor is six months away from churning unless you intervene.
+Keep it to 30 minutes a week:
 
-When a detractor score lands, the platform flags it on your dashboard. **Respond within 48 hours.** Pick up the phone, ask what went wrong, and address it. The detractor → churn path is recoverable if you act fast; ignored detractors become lost clients with a story about how you didn't care.
+1. **Monday (15 min):** Open **Board → Tasks**. For every deal in Qualified or Proposal, what's the next action? Update it.
+2. **Monday (5 min):** Open **Calls → Follow-ups**. Anything overdue? Do it today.
+3. **Friday (5 min):** Open **Clients → Quiet**. Any top clients you haven't spoken to in three weeks? Book a call.
+4. **Friday (5 min):** Check **Clients → Attention** and clear what you can.
 
-NPS also feeds into your Reputation Score (Chapter 6). Detractors don't just hurt the relationship — they hurt your AI credibility scores too.
-
-## Client Revenue tracking
-
-Every placement that happens against a client engagement creates a revenue line. You can see the rolling total per client in their detail page → Revenue tab. This is your honest record of what each client is worth to you.
-
-A common eye-opening exercise: sort your client list by total revenue and look at the bottom 50%. How much time do you spend on those clients vs the top 20%? The platform's KPI Dashboard (Chapter 25) makes this analysis easy.
-
-If a Tier A client's revenue has been declining quarter-over-quarter, they're at risk. Treat it like a detractor NPS — investigate immediately.
-
-## A weekly client management routine
-
-Don't let CRM become bureaucracy. Use a tight 30-minute weekly routine:
-
-1. **Monday morning (15 min):** Open Client Pipeline. Review every opportunity in Negotiating or Proposing. For each, what's the next action and who owns it? Update.
-2. **Monday morning (5 min):** Open the call notes timeline filtered to "follow_up". Anything overdue? Action it today.
-3. **Friday afternoon (5 min):** Open the client list sorted by Last activity. Any Tier A or Tier B clients you haven't touched in 3+ weeks? Send a quick email or schedule a call for next week.
-4. **Friday afternoon (5 min):** Review any new NPS responses. Detractor? Phone call on Monday.
-
-That's your CRM rhythm. Half an hour a week keeps the relationships healthy. Skipping it for a month means losing a client per quarter you didn't have to lose.
+Half an hour a week keeps relationships healthy. Skipping it for a month can cost you a client you didn't have to lose.
 
 ## Pro tips
 
-- **Pin the important notes.** Pricing conversations, escalations, scope changes — pin them so they're always at the top of the timeline.
-- **WhatsApp consent matters.** Check the `whatsappConsent` flag on a contact before messaging them on WhatsApp. POPIA isn't optional. (Chapter 27 has more.)
-- **Use status changes deliberately.** Moving a client from active to dormant is a real signal — don't do it casually. But do do it accurately.
-- **Don't share contact details across agencies.** Even if you've left another agency and brought clients with you, your relationship history stays at the previous agency. Start fresh in your current organisation.
+- **Check the contact's preferred channel** before messaging them. If you use WhatsApp, make sure they've agreed to it. POPIA isn't optional (Chapter 27).
+- **Change a client's status on purpose.** Moving a client from Active to Dormant is a real signal. Do it accurately.
+- **Don't carry contact details between agencies.** If you've moved firms, your history stays with your previous firm. Start fresh.
 
 ## Checklist
 
-- [ ] Client Pipeline has at least one opportunity in it (or you've noted that you're 100% on existing mandates)
-- [ ] Call Notes has at least one entry — you're in the habit
-- [ ] You've scheduled monthly check-ins for your top 3 clients
-- [ ] You know how to read NPS responses and how to respond to a detractor
-- [ ] You have a weekly 30-minute CRM routine you'll actually do
+- [ ] The Board has at least one deal (or you've noted that all your work is existing mandates)
+- [ ] You've logged at least one call, and you're in the habit
+- [ ] Every active client has a next action with a date
+- [ ] You've booked check-ins with your top 3 clients
+- [ ] You have a weekly 30-minute client routine you'll actually do
 
 ## Next chapter
 

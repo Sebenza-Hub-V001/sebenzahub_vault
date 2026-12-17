@@ -2,7 +2,7 @@
 title: "Chapter 1 — What Sebenza Hub is for recruiters"
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
+updated: 2026-12-17
 tags: [how-to, recruiter, introduction]
 status: draft
 user-types: [recruiter]
@@ -39,14 +39,14 @@ You don't need any technical background. You don't need to read every chapter �
 ## Three things to know before you continue
 
 1. **Sebenza Hub is built around South African compliance.** POPIA (privacy), B-BBEE, and Employment Equity are not optional add-ons — they shape how you onboard, how you screen, how you store data, and what you have to report. This is good news if you're tired of foreign software that pretends none of this exists.
-2. **There are several user types on the platform.** Individuals (job seekers / candidates), Recruiters (you), Businesses (corporate hiring teams that buy your placement services), and Admins (the team running Sebenza Hub itself). This guide covers only the Recruiter experience. Businesses interact with you through a Hiring Manager Portal — that's the only part of the Business experience you'll touch.
+2. **There are several user types on the platform.** Individuals (job seekers / candidates), Recruiters (you), Businesses (corporate hiring teams that buy your placement services), and Admins (the team running Sebenza Hub itself). This guide covers only the Recruiter experience. Businesses interact with you through the **Manager Portal** — that's the only part of the Business experience you'll touch.
 3. **Your role is locked after onboarding.** Once you choose "Recruiter" during signup, you can't switch this same login to a Business or Individual account. If you also need to test the candidate experience or set up a Business client account, you'll need a separate email address. Chapter 2 explains the implications before you click anything.
 
 ## How big is this thing, really?
 
-The Recruiter side of Sebenza Hub has **101 distinct pages** across 11 feature categories. That sounds overwhelming, and on day one it is. The good news: you don't need most of them in your first week. The platform is organised into a **Recruitment Path** (the steps you walk through to make a placement) and four **Parallel Tracks** (Communication, Analytics, Compliance, Brand) that activate at specific moments — when you're drowning in messages, when fill rates drop, when an audit lands, when you're trying to grow.
+The Recruiter side of Sebenza Hub has about **36 menu rows in 10 groups**, and many pages hold several tools as tabs. That sounds like a lot, and on day one it is. The good news: you don't need most of it in your first week. The side menu is organised into a **Recruitment Path** (the steps you walk through to make a placement) and four **Parallel Tracks** (Communication & Automation, Analytics & AI, Compliance & Governance, Brand & Growth) that matter at specific moments — when you're drowning in messages, when fill rates drop, when an audit lands, when you're trying to grow. You start every day on **Home**, which tells you what needs your attention.
 
-Chapter 4 walks you through the dashboard so you can see this layout for yourself.
+Chapter 4 walks you through Home and the side menu so you can see this layout for yourself.
 
 ## What you'll be able to do by the end of this guide
 
@@ -73,5 +73,5 @@ Parts 6–9 cover the parallel tracks (communication, analytics, compliance, bra
 ## References
 
 - [[01 How-To Documents/recruiter/02-creating-your-account|Chapter 2 — Creating your account]]
-- [[01 How-To Documents/recruiter/03-agency-onboarding|Chapter 3 — Agency onboarding]]
+- [[01 How-To Documents/recruiter/03-agency-onboarding|Chapter 3 — Naming your firm and your first day on Home]]
 - [[03-workflows/recruiter-journey]] — The full recruitment path with scenarios

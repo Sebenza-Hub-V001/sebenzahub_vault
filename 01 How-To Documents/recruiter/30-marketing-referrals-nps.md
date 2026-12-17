@@ -2,283 +2,158 @@
 title: "Chapter 30 — Recruitment Marketing, Referrals, and Candidate NPS"
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
-tags: [how-to, recruiter, marketing, referrals, nps, growth, candidate-coaching]
+updated: 2026-12-17
+tags: [how-to, recruiter, marketing, referrals, nps, growth, candidate-coaching, references]
 status: draft
 user-types: [recruiter]
 ---
 
 # Chapter 30 — Recruitment Marketing, Referrals, and Candidate NPS
 
-Chapter 29 covered the *infrastructure* of brand and growth — your Brand Page, Career Site, job boards. This chapter covers the *active* growth tools: marketing campaigns, structured referral programmes, and candidate satisfaction tracking. These three tools share a common premise: **the best source of candidates is the candidates you've already worked with.**
+The best agencies don't only chase candidates. Candidates come to them. This chapter covers the tools that build that pull: **marketing**, **referrals**, **candidate feedback** and **references**.
 
 ## Where it lives
 
-| Page | Purpose |
+| Tool | Where |
 |---|---|
-| [https://www.sebenzahub.co.za/dashboard/recruiter/recruitment-marketing](https://www.sebenzahub.co.za/dashboard/recruiter/recruitment-marketing) | Marketing campaigns to candidates and clients |
-| [https://www.sebenzahub.co.za/dashboard/recruiter/referrals](https://www.sebenzahub.co.za/dashboard/recruiter/referrals) | Structured referral programmes |
-| [https://www.sebenzahub.co.za/dashboard/recruiter/feedback](https://www.sebenzahub.co.za/dashboard/recruiter/feedback) (Candidate NPS) | NPS surveys and response tracking |
-| [https://www.sebenzahub.co.za/dashboard/recruiter/reference-checks](https://www.sebenzahub.co.za/dashboard/recruiter/reference-checks) | Automated reference collection |
+| **Recruitment Marketing** | **Marketing** in the side menu (Brand & Growth) |
+| **Referrals** | **Find Talent → Referrals** |
+| **Candidate NPS** | **Analytics → Candidate NPS** |
+| **Candidate coaching report** | **Video Interviews → Video Analysis → Coaching** |
+| **Reference checks** | **Background Checks → References** |
 
-## 1. Recruitment Marketing — [https://www.sebenzahub.co.za/dashboard/recruiter/recruitment-marketing](https://www.sebenzahub.co.za/dashboard/recruiter/recruitment-marketing)
+Old links to Referrals, Feedback and Reference Checks open the right tab.
 
-Recruitment Marketing is the campaign tool for reaching candidates and prospective clients at scale across multiple channels. Where Sequences (Chapter 23) are 1:1 nurture flows, recruitment marketing campaigns are 1:many broadcasts with messaging, audience targeting, and analytics.
+## 1. Recruitment Marketing
 
-### Campaign types
+Open **Marketing**: [https://www.sebenzahub.co.za/dashboard/recruiter/recruitment-marketing](https://www.sebenzahub.co.za/dashboard/recruiter/recruitment-marketing).
 
-- **Job promotion campaigns** — promote a specific role across email, social, paid channels
-- **Employer brand campaigns** — promote a *client's* employer brand to attract candidates passively
-- **Re-engagement campaigns** — bring dormant candidates back into active conversation
-- **Sector launch campaigns** — announce that your agency now serves a new sector or geography
-- **Event campaigns** — promote meetups, hackathons, networking events you're hosting or attending
-- **Thought leadership** — share insights to position your agency as a sector expert
-
-### Channels
-
-- **Email** to your candidate database (filtered by tags, pools, status)
-- **WhatsApp** (where consent exists — Chapter 24)
-- **LinkedIn organic posts** (via integration)
-- **Paid social** (LinkedIn Ads, Facebook Ads via integration)
-- **Your Brand Page and Career Site** (banner placements, featured roles)
-
-### Building a campaign
-
-1. Open [https://www.sebenzahub.co.za/dashboard/recruiter/recruitment-marketing](https://www.sebenzahub.co.za/dashboard/recruiter/recruitment-marketing).
-2. Click **+ New campaign**.
-3. Pick a campaign type (the platform pre-configures some defaults based on type).
-4. Define the audience:
-   - For candidate campaigns: a talent pool, a tag filter, or an uploaded list
-   - For client campaigns: prospects from your client pipeline, sector targeting
-5. Build the creative:
-   - Subject lines and body copy per channel
-   - Images, videos, links
-   - Call to action
-6. Pick a launch date and schedule
-7. Set tracking goals (clicks, applications, replies, calls booked)
-8. Launch
+The tabs are **Campaigns**, **Content Studio**, **Audiences**, **Social Media**, **Events**, **Nurture**, **Analytics**, **Competitor Intel**, **Brand Health**, **Autopilot**, **Talent Heatmap** and **Advocacy**.
 
 ![[r-ch30-campaign-builder.png]]
 
-### Measuring marketing
+### Building a campaign
 
-Marketing without measurement is decoration. Every campaign produces:
+1. On **Campaigns**, click **Create Campaign**.
+2. Set the objective and the audience.
+3. Pick the channels, such as LinkedIn, Facebook, Instagram, X, Google Ads, email, job boards or your career site.
+4. Use **Content Studio** to draft the content: a job ad, social post, email, landing page, banner or video script.
+5. Track results on **Analytics**.
 
-- **Reach** — how many people saw it
-- **Engagement** — opens, clicks, watches
-- **Conversion** — how many took the desired action (applied, signed up, replied)
-- **Cost** (for paid campaigns) — total spend and cost-per-conversion
-- **ROI** — for campaigns that lead to placements, the revenue attributable
+**Nurture** builds drip campaigns that keep passive candidates warm. **Competitor Intel** tracks competitors' hiring activity.
 
-The number that matters most: **placements attributable to the campaign**. A campaign that gets 10,000 views and 0 placements is worse than a campaign with 100 views and 2 placements. Watch the conversion to the bottom of the funnel.
+### Plans
 
-## 2. Referrals — [https://www.sebenzahub.co.za/dashboard/recruiter/referrals](https://www.sebenzahub.co.za/dashboard/recruiter/referrals)
+Recruitment marketing campaigns are on Starter (3 campaigns). Growth and above are unlimited.
 
-### Referral Program — _Tier: Premium_
+## 2. Referrals
 
-**What this feature is.** Referral Program is the end-to-end referral management surface — unique referrer links, multi-tier incentive structures, conversion-funnel tracking, automatic payout calculation, and the audit trail that defends every commission paid.
+Open **Find Talent → Referrals**.
 
-**Why it matters.** Referrals are the highest-quality hiring channel you have, but losing track of a single promised commission destroys the programme's reputation in a quarter. Proper management turns referrals from a sometimes-thing into a predictable, compounding source of placements.
+A referral is someone telling you about a person. That person doesn't know you hold their details yet. So each referral is reviewed once:
 
-**How to use it.** Open [https://www.sebenzahub.co.za/dashboard/recruiter/referrals](https://www.sebenzahub.co.za/dashboard/recruiter/referrals), click **Configure programme**, and set the incentive tiers, the legal terms, the referrer journey, and the payout flow as described below.
+- **Ask for their permission**, or
+- **Record that they gave permission**, or
+- **Decline** it, with a reason (for example, already on People).
 
-![[r-ch30-referral-program-dashboard.png]]
+Who refers is counted from the referrals. It's never a score on a person. You can say thank you for a placement, with the placed person's agreement.
 
-### Referral Tracking — _Tier: Standard_
-
-**What this feature is.** Referral Tracking is the operational layer underneath the programme — referrer attribution, status tracking per referred candidate, commission calculation, and payout management with full activity log.
-
-**Why it matters.** Referrals die in disputes about who referred whom and what they were owed. Tracking removes the ambiguity: every referral has a unique link, a verified referrer, and a status the referrer can see in real time. Disputed commissions disappear when both sides see the same record.
-
-**How to use it.** Tracking runs automatically once the programme is live. Spot-check it monthly: open [https://www.sebenzahub.co.za/dashboard/recruiter/referrals](https://www.sebenzahub.co.za/dashboard/recruiter/referrals) → **Tracking**, sort by status, and confirm any referral that's been at "interviewed" for 14+ days has either advanced or been closed with a reason.
+Referral links and reward rules are shown on the page but aren't switched on yet.
 
 ![[r-ch30-referral-tracking-attribution.png]]
 
-A structured referral programme is the highest-leverage growth tool you have. The math: every successful placement is a candidate who now knows you, trusts you, and probably has 5–20 colleagues with similar skills you'd love to recruit. If even 1 in 10 placed candidates refers a single colleague who eventually places, your candidate acquisition cost drops dramatically.
+### When to ask for referrals
 
-### How the platform supports referrals
+- **At the 30-day check-in after a placement.** The person is settled and happy.
+- **After a high NPS score (9 or 10).** They've said they'd recommend you.
+- **In client check-ins.** One client recommending you to another is very valuable.
 
-The Referrals page lets you:
+### What not to do
 
-- **Generate unique referral links** for each candidate (so you can track who referred whom)
-- **Set referral incentives** (cash, gift cards, charity donations, agency swag — whatever fits your brand)
-- **Track the referral funnel** — referrals received → applications → interviews → placements
-- **Manage payouts** when a referral converts to a placement
-- **Measure referral effectiveness** — which candidates refer the most, which referrals convert highest
+- **Don't ask rejected candidates.** It's awkward and rarely works.
+- **Don't make it hard.** A short message beats a long form.
+- **Don't underpay.** A R500 voucher for a referral that earns you a R30 000 fee is insulting.
 
-### Setting up a referral programme
+## 3. Candidate NPS
 
-1. Open [https://www.sebenzahub.co.za/dashboard/recruiter/referrals](https://www.sebenzahub.co.za/dashboard/recruiter/referrals).
-2. Click **Configure programme**.
-3. Set the incentive structure:
-   - **Tier 1**: Reward when a referred candidate is hired (most common)
-   - **Tier 2**: Smaller reward when a referred candidate reaches interview stage (encourages more referrals)
-   - **Tier 3**: Token reward just for referring (encourages volume but dilutes quality)
-4. Set the legal terms (these are visible to referrers — be clear about timing, conditions, taxation)
-5. Build the referrer journey: how they get the link, how they share it, how they get notified
-6. Save and activate
-
-### Where to ask for referrals
-
-The right moments to ask:
-
-- **After a successful placement, at the 30-day check-in** — the candidate is happy, settled, and reminded of your role in their good week
-- **After a high candidate NPS score (9–10)** — they explicitly told you they'd recommend you; let them
-- **In your re-engagement messaging** to dormant candidates — "by the way, if you know someone who might fit a role we're working on..."
-- **In your Tier A client check-ins** — corporate referrals (one client recommending you to another) are extremely high value
-
-### What NOT to do
-
-- **Don't ask for referrals from rejected candidates.** Awkward and rarely productive.
-- **Don't ask immediately after the first placement check-in.** Give it 30 days so the candidate has actual experience to recommend.
-- **Don't make the referral process require effort.** A unique link they share is fine; a 5-page form is not.
-- **Don't underpay the incentive.** A R500 voucher for a referral that earns you a R30,000 fee is insulting and people notice.
-
-## 3. Candidate NPS — [https://www.sebenzahub.co.za/dashboard/recruiter/feedback](https://www.sebenzahub.co.za/dashboard/recruiter/feedback)
-
-Two-line callback: Candidate NPS is the same Standard-tier feature introduced in [[01 How-To Documents/recruiter/27-popia-in-practice|Chapter 27]] as a candidate-experience signal. Here it's used commercially — promoters become referrers, detractors become recovery work — but the surveys, page, and tier are identical.
-
-NPS (Net Promoter Score) is the most diagnostic single metric in recruitment. Asked at the right moments, in the right way, it tells you whether candidates would recommend you (Promoters), tolerate you (Passives), or warn others against you (Detractors).
-
-### When the platform asks NPS
-
-NPS surveys are sent automatically at key moments:
-
-- **After application submission** — was the application experience smooth?
-- **After interview rejection** — was the rejection handled well?
-- **After offer acceptance** — was the recruiting process worth their time?
-- **After 30 days in the new role** — has the placement matched expectations?
-- **After 90 days in the new role** — same again, with retention as the question
-
-Each survey is short (1–3 questions) so completion rates stay high.
-
-### Reading the responses
-
-The classic NPS interpretation:
-
-- **9–10: Promoters** — actively recommend you. Ask them to refer (above) or post a public testimonial.
-- **7–8: Passives** — neutral. They tolerate you but won't promote you. Ask what would have made them a 9 — usually a small, fixable thing.
-- **0–6: Detractors** — at risk of damaging your brand. Reply within 24 hours with a personal message and address whatever went wrong.
+Open **Analytics → Candidate NPS** (Chapter 25).
 
 ![[r-ch30-nps-results-chart.png]]
 
+### Reading the responses
+
+- **9 to 10: Promoters.** Ask them to refer or give a testimonial.
+- **7 to 8: Passives.** Ask what would have made it a 9. It's often small and fixable.
+- **0 to 6: Detractors.** Reply within 24 hours, personally.
+
 ### The detractor playbook
 
-A detractor response is a fire alarm. The right sequence:
+1. **Within 24 hours, reply personally.** Not a template.
+2. **Within 48 hours, call** if it's serious. Calls calm things down; email often doesn't.
+3. **Write it up** on their record.
+4. **Fix what you can.**
+5. **Follow up two weeks later.**
 
-1. **Within 24 hours, reply personally.** Not a template. Acknowledge their score and ask what went wrong.
-2. **Within 48 hours, schedule a call** if their concern is substantive. Email back-and-forth on a complaint usually escalates; voice de-escalates.
-3. **Document the conversation** in their record (Chapter 12 / 22).
-4. **Fix what you can.** If they were ghosted, apologise and explain why. If they were treated rudely, address it with the team member involved.
-5. **Follow up two weeks later** to confirm the issue is resolved (or that they appreciate the response).
+The **Recovery** tab has a playbook for winning back detractors.
 
-A detractor who feels heard often becomes a passive. A passive who feels heard often becomes a promoter. The reverse — ignored detractors — turns into Glassdoor reviews and lost future deals.
+## 4. Turning rejection into goodwill: the coaching report
 
-### NPS feeds your Reputation Score
+On **Video Interviews → Video Analysis → Coaching**, click **Generate Coaching Report**. It writes constructive, shareable feedback for the candidate. Read it before you send it.
 
-Candidate NPS is one of the four sub-scores in your Reputation Score (Chapter 6). High NPS → high reputation → better visibility in inbound matching → more inbound clients. The connection is direct.
-
-## 4. Turning rejection into brand — Candidate Coaching Report
-
-### Candidate Coaching Report — _Tier: Premium_
-
-**What this feature is.** The Candidate Coaching Report is an AI-generated, shareable, constructive feedback document the candidate receives after a rejection — covering what went well, what didn't, and concrete suggestions for their next role.
-
-**Why it matters.** Silent rejection burns candidate goodwill and future pipeline; a real coaching report turns the worst moment of the journey into a brand-building one. Rejected-but-coached candidates become NPS promoters, return as Promoters in your referral programme, and are the warmest re-engagement pool you have.
-
-**How to use it.** From a rejected candidate's record, click **Generate Coaching Report**. Review the AI draft for tone and accuracy — never send it raw, but the AI does 90% of the work. Send via the platform so the timestamp and version are logged. Track the candidate's NPS response after delivery; coaching-report recipients consistently score higher.
+Candidates remember how you treated them when they didn't get the job. Good feedback turns a rejection into a future referral.
 
 ![[r-ch30-coaching-report-document.png]]
 
-## 5. Reference Checks — [https://www.sebenzahub.co.za/dashboard/recruiter/reference-checks](https://www.sebenzahub.co.za/dashboard/recruiter/reference-checks)
+## 5. Reference checks
 
-Reference checks are the structured verification of a candidate's claims with their previous managers and colleagues. Sebenza Hub automates the collection so you don't have to chase referees manually.
-
-### How it works
-
-1. From a candidate's record, click **Request references**.
-2. The candidate enters referee names, roles, and contact details.
-3. The platform sends each referee a digital reference form.
-4. Referees fill out structured questions (rating scales + open text).
-5. Responses are collected, scored, and added to the candidate's record.
-6. You see a summary, and the AI flags any inconsistencies between referees.
+Open **Background Checks → References** (Chapter 17). Its tabs are **Dashboard**, **Requests**, **Candidates**, **AI Questions**, **AI Insights**, **Analytics** and **Intelligence**. Click **New Request** to send a reference request.
 
 ### What to ask
 
-Standard reference questions (the platform provides templates):
+- Confirm the role, dates and responsibilities.
+- Rate skills, communication and reliability.
+- "Would you hire this person again?" This is the most telling question.
+- Strengths and areas to develop.
 
-- Confirm role, dates, responsibilities
-- Rate technical capability, communication, reliability, cultural fit
-- "Would you rehire this person?" (the most diagnostic single question)
-- Open text: strengths, areas for development, anything else relevant
+### When to check references
 
-### Why automated beats manual
+- **At the offer stage**, before the offer goes out.
+- **For senior or sensitive roles.**
+- **When the client requires it.**
 
-- **Faster** — referees fill out a form in 5 minutes instead of taking a 20-minute phone call
-- **Higher response rate** — referees who'd avoid a phone call will fill in a form
-- **Standardised** — every reference produces comparable data
-- **Audited** — every reference is logged in the audit trail
-- **No phone tag** — no losing days to "I'll call you back tomorrow"
+Don't check references for everyone on the shortlist. Check the people you're about to offer.
 
-### When to do reference checks
+Reference checks are on Starter and above.
 
-- **At the offer stage**, before sending the offer — references can change your assessment
-- **For senior or sensitive roles** where verification matters most
-- **For client-mandated references** (some clients require N references before they'll consider an offer)
+## How it all adds up
 
-Don't reference-check every shortlisted candidate. It's not worth the candidate friction. Check the candidate(s) you're seriously about to offer.
-
-## How these tools compound
-
-The cycle that high-growth agencies build:
-
-```
-Run a recruitment marketing campaign
-       ↓
-Get applications and place candidates
-       ↓
-Survey them via NPS at 30 days
-       ↓
-The 9–10s become Promoters
-       ↓
-Ask Promoters to refer via the Referral programme
-       ↓
-Promoters refer their network
-       ↓
-The new referrals enter your funnel as warm leads
-       ↓
-Place them, survey them, ask them to refer
-       ↓
-Compound
-```
-
-This is the loop. Recruitment marketing fills the top, NPS identifies the gold, referrals turn gold into more applicants, references verify quality at the offer stage. None of these tools is decisive on its own. Together they're a moat.
+Good placements lead to happy candidates. Happy candidates refer others and rate you highly. Referrals bring better candidates, which lead to more placements. Marketing and your career site (Chapter 29) make sure people find you in the first place.
 
 ## Pro tips
 
-- **NPS surveys must be short.** 1–3 questions. The moment you go to 5+ questions, completion rates crater and you have less data, not more.
-- **Detractor responses are mandatory.** If you can't respond personally within 24 hours, you're not ready to send NPS surveys at all. Better no NPS than ignored detractors.
-- **Reference check fatigue is real.** Don't reference-check 5 candidates per role. Pick the one or two you're seriously considering and check them.
-- **Referral incentives should be meaningful.** Cheap incentives signal that you don't value referrals. Generous ones (5–10% of the placement fee for the referrer is common) turn referrals into a real channel.
-- **Marketing campaigns need conversion goals, not vanity metrics.** Reach is meaningless. Placements attributable is the metric.
-
-## Features covered in this chapter
-
-| # | Feature | Tier |
-|---|---------|------|
-| 188 | Referral Program | Premium |
-| 241 | Referral Tracking | Standard |
-| 163 | Candidate Coaching Report | Premium |
-| 193 | Candidate NPS (callback to Ch 27) | Standard |
+- **Ask for referrals at the right moment**, not at random.
+- **Reply to every detractor.**
+- **Send coaching feedback to strong candidates who didn't get the job.** They're tomorrow's placements.
+- **Ask "would you hire them again?"** in every reference check.
 
 ## Checklist
 
-- [ ] You're sending NPS surveys at the standard moments
-- [ ] You have a process for responding to detractors within 24 hours
-- [ ] You've set up at least a basic referral programme
-- [ ] You know what the incentive structure is and can explain it to a candidate
-- [ ] You use automated reference checks instead of phone calls for routine roles
-- [ ] At least one recruitment marketing campaign has run with measurable conversion goals
+- [ ] You've created at least one marketing campaign
+- [ ] You review referrals on Find Talent and ask for permission
+- [ ] You ask for referrals at the 30-day check-in
+- [ ] You check Candidate NPS and reply to detractors
+- [ ] You've sent a coaching report to a strong unsuccessful candidate
+- [ ] You check references before offers
+
+## Features covered in this chapter
+
+| # | Feature | Where |
+|---|---------|-------|
+| 1 | Recruitment Marketing | Marketing |
+| 2 | Referrals | Find Talent → Referrals |
+| 3 | Candidate NPS | Analytics → Candidate NPS |
+| 4 | Coaching report | Video Interviews → Video Analysis |
+| 5 | Reference checks | Background Checks → References |
 
 ## Next chapter
 
@@ -286,8 +161,7 @@ This is the loop. Recruitment marketing fills the top, NPS identifies the gold, 
 
 ## References
 
-- [[02-concepts/ai-features]] — AI scoring of NPS sentiment and references
-- [[01 How-To Documents/recruiter/06-ai-profile-assets|Chapter 6 — AI profile assets (NPS feeds Reputation)]]
+- [[02-concepts/ai-features]] — AI in feedback and references
 - [[01 How-To Documents/recruiter/12-talent-pools-crm|Chapter 12 — Talent Pools and Talent CRM]]
 - [[01 How-To Documents/recruiter/29-career-site-brand|Chapter 29 — Career Site, Brand Page, and Job Boards]]
 - [[01 How-To Documents/recruiter/31-fill-rate-dropping|Chapter 31 — Troubleshooting: fill rate dropping]]

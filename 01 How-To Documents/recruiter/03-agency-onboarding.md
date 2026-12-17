@@ -1,105 +1,97 @@
 ---
-title: "Chapter 3 — Agency onboarding"
+title: "Chapter 3 — Naming your firm and your first day on Home"
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
-tags: [how-to, recruiter, onboarding]
+updated: 2026-12-17
+tags: [how-to, recruiter, onboarding, home]
 status: draft
 user-types: [recruiter]
 ---
 
-# Chapter 3 — Agency onboarding: setting up your organisation
+# Chapter 3 — Naming your firm and your first day on Home
 
-After you select **Recruiter** in Chapter 2, you land on the Agency Onboarding form. This is where Sebenza Hub creates your *organisation* — not just your user account. Get this right and the rest of the platform works the way your agency works. Get it wrong and you'll spend weeks fighting against badly-named records and misclassified sectors.
-
-This chapter walks through each field, why it matters, and what gets created behind the scenes.
+After you pick **Recruiter / Agency** in Chapter 2, Sebenza Hub asks one more question: the name of your recruitment firm. That takes a minute. Then you land on **Home**, which shows you the five steps that open your desk.
 
 ![[r-ch03-agency-onboarding-form.png]]
 
-## What you're creating
+## Why the firm comes first
 
-Filling in this form creates three things at once:
+On Sebenza Hub the **firm is the account**, not you. Your team members sit under it, jobs and candidates belong to it, and it is what gets billed. That is why Sebenza Hub asks for the firm's real name before you reach any page. If two people from the same agency each made up their own firm, the agency would end up split in two, with two bills.
 
-1. **Your recruiter profile** — the personal record tied to your email. Holds your role, your link to the agency, your individual settings.
-2. **Your agency organisation** — a separate "organisation" record that other team members can be invited into later. The agency is the entity that owns clients, jobs, candidates, and revenue.
-3. **Your membership** — the link between you and the agency. Your first membership is automatically the **owner** of the agency, with full permissions.
+## Step 1 — Type your firm's name
 
-This three-record structure is why you cannot later "convert" your account to a different agency. You can leave one agency and join another (covered in Chapter 7), but the records are distinct.
+The screen asks: **"What is the name of your recruitment firm?"**
 
-## Step 1 — Agency name (required)
+Type the name the way your clients know it, for example "Ubuntu Recruitment". It needs at least 3 characters. If you type an email address by mistake, the screen tells you and asks for the name instead.
 
-The official name of your agency. Use the registered name if you have one (e.g. "Phakama Recruitment (Pty) Ltd"), not a trading shorthand. Clients and candidates will see this in offer letters and contracts.
+Click **Continue**.
 
-You can change this later in Settings, but it's painful — historical placements, offers, and invoices keep the original name on the record.
+> **Tip:** Use the name clients see on your invoices and offer letters. You can add the full registered name and other details later on your Profile.
 
-## Step 2 — Website, email, phone
+## Step 2 — If your firm is already on Sebenza Hub
 
-The contact details for your agency, not for you personally. These show up on:
+As you type, Sebenza Hub checks whether a firm with that name already exists. If it does, a note appears under the box, and after **Continue** you see **"Is this your team?"** with a card for each match. A card shows the firm's name, how many members it has and its city. It may also show:
 
-- Your public agency Brand page (covered in Part 9)
-- Your career site (covered in Part 9)
-- Offer letters and email signatures
-- The candidate-facing footer of every job listing
+- **Verified owner of your email domain — you go straight in.** The firm has proved it owns your email domain. Click **Join this team** and you are in at once.
+- **Same email domain as their team.** Your email matches theirs, but the firm has not verified its domain. Click **Ask to join this team**. An owner or admin of that firm has to approve you.
 
-If your website isn't live yet, leave it blank — you can fill it in later. Don't put a placeholder like "coming soon"; an empty field is better than a dead link.
+If none of the cards is your firm (two companies can share a name), click **No — mine is a different company**. To fix a typo, click **Change the name**.
 
-## Step 3 — Sectors (multi-select)
+### Waiting for approval
 
-Pick the industries your agency recruits for. This is more important than it looks — sectors drive:
+If you asked to join, you see **Waiting for approval**. Sebenza Hub emails the firm's owners and admins. You get access as soon as one of them approves you. If you would rather not wait, click **Cancel and set up my own instead**.
 
-- **Trust tier categorisation** (covered in Chapter 6). Your reputation is calculated per sector, not globally. An agency that's Platinum in fintech but has no presence in mining will not appear as Platinum to a mining client.
-- **Capacity Signal** (Chapter 6). Whether your agency shows as "Available", "Limited", or "At Capacity" is calculated per sector based on your active workload.
-- **Competitive benchmarking** (Chapter 6). Your performance percentile is compared against peers in the same sectors, not a global recruiter pool.
-- **Inbound matching.** When clients search for agencies, they filter by sector. If your sectors are wrong, you won't appear in the right searches.
+### If you were invited
 
-Pick the sectors you actively recruit in *now*. You can add more later as your business expands. Don't pad the list — being "Platinum in 12 sectors" is less credible than being "Platinum in 3 sectors."
+If someone at your firm already invited your email address, the screen shows a card that says **You have been invited to join** the firm. Click **Join** to go straight in. This keeps you on your firm's account and its one bill. Only set up your own firm if the invite is not yours.
 
-![[r-ch03-sector-multi-select.png]]
+## Step 3 — Land on Home
 
-## Step 4 — Verification proof URL (optional)
+When your firm is set up, you land on **Home**: [https://www.sebenzahub.co.za/dashboard/recruiter/home](https://www.sebenzahub.co.za/dashboard/recruiter/home)
 
-A link to documents that prove your agency's legitimacy and compliance. Typical contents:
+On your first day, Home shows a **Launch path** with a count such as "1 of 5 done". These are the steps that open your desk:
 
-- Company registration document
-- B-BBEE certificate (with rating and validity dates)
-- POPIA compliance declaration
-- Tax clearance certificate
-- Professional indemnity insurance, if you carry it
+| Step | What it does | Where it takes you |
+|------|--------------|--------------------|
+| **Create your account** | Already ticked. Done when you signed up. | — |
+| **Name your agency** | Add the agency name and city clients see on your card and agency page. | Profile → Agency → Details |
+| **Verify your WhatsApp number** | Lets candidates apply to your jobs by WhatsApp. Click **Send the code** and enter the code you receive. | Profile → Agency → Details |
+| **Post your first role** | Every number on Home starts measuring once a role is live. | Jobs |
+| **Publish your card** | Clients find you on the agency page. | Profile → You → Your card |
 
-This is **optional at signup** but **required for trust tier upgrades** (Chapter 6). You can skip it now and add it later, but you'll be stuck at Bronze trust tier until you provide proof.
+Under the steps, **Recommended** shows two more:
 
-The link should point to a document store (Google Drive, Dropbox, your own server). Set the link to "anyone with the link can view" — Sebenza Hub's verification team will need to access it. Don't put sensitive personal documents at this URL; only documents that establish the agency's identity and compliance status.
+- **Bring your book** — import candidates and clients from a spreadsheet or another system. Candidates are asked for consent first.
+- **Connect calendar and email** — Home reads your calendar to draw today's line of interviews and calls, and counts your email reply times.
 
-![[r-ch03-verification-proof-url.png]]
+A sentence at the top tells you what to do next, for example "Your desk opens in two steps." Two buttons sit beside it: **Open my profile** and **Post a role**.
 
-## Step 5 — Submit and land on your dashboard
+> **Joining a firm that already exists?** Your Launch path is different: accept the invitation, take over any roles a colleague handed you, set up your card, and connect your calendar and email.
 
-Click **Complete onboarding**. The system:
+## Where the old agency form went
 
-1. Creates your recruiter profile.
-2. Creates your agency organisation.
-3. Creates your owner membership.
-4. Sets your trust tier to **Bronze** (the default).
-5. Redirects you to your agency profile: [https://www.sebenzahub.co.za/dashboard/recruiter/profile](https://www.sebenzahub.co.za/dashboard/recruiter/profile) — the next step is to fill out the rich agency profile, which Chapter 5 covers.
+Older versions of this guide described a long agency form with sectors and a verification link. That form is gone. The same details now live on your **Profile**, where you can fill them in at your own pace:
 
-Don't worry if the form asks for things you haven't decided yet. The minimum to get past this screen is the agency name and at least one sector. Everything else can be edited from your profile page later.
+- **Sectors** you recruit in: Profile → Agency → **Sectors**.
+- **Fees and terms**: Profile → Agency → **Fees**.
+- **B-BBEE certificate**: Profile → Agency → **Transformation**.
+- **Proof of trust** (identity check and trust badges): Profile → You → **Your card**.
 
-## What happens next
-
-You're now on the recruiter dashboard at [https://www.sebenzahub.co.za/dashboard/recruiter/profile](https://www.sebenzahub.co.za/dashboard/recruiter/profile). Chapter 4 gives you a tour of what you're looking at — the dashboard layout, what each section means, and what to actually do in your first 30 minutes.
+Chapter 5 walks through the Profile page.
 
 ## Checklist
 
-- [ ] You entered your agency's official registered name
-- [ ] You picked the sectors you actively recruit in (not aspirational sectors)
-- [ ] You either uploaded verification documents or noted that you'll need to before requesting a trust tier upgrade
-- [ ] You landed on [https://www.sebenzahub.co.za/dashboard/recruiter/profile](https://www.sebenzahub.co.za/dashboard/recruiter/profile) after submitting
+- [ ] You typed your firm's name the way clients know it
+- [ ] You joined your existing firm if it was already on Sebenza Hub, or chose to set up your own
+- [ ] You landed on **Home** and can see the Launch path
+- [ ] You know the next step: name your agency, verify WhatsApp, post a role, publish your card
 
 ## Next chapter
 
-[[01 How-To Documents/recruiter/04-the-recruiter-dashboard|Chapter 4 — The recruiter dashboard]]
+[[01 How-To Documents/recruiter/03.5-quick-start|Chapter 3.5 — Quick Start: your first 3 actions]], then [[01 How-To Documents/recruiter/04-the-recruiter-dashboard|Chapter 4 — The recruiter dashboard]]
 
 ## References
 
 - [[02-concepts/compliance]] — POPIA, B-BBEE, Employment Equity context
-- [[01 How-To Documents/recruiter/04-the-recruiter-dashboard|Chapter 4 — The recruiter dashboard]]
+- [[01 How-To Documents/recruiter/05-agency-profile|Chapter 5 — Your agency profile]]
+- [[01 How-To Documents/recruiter/07-team-setup|Chapter 7 — Team setup]]

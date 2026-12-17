@@ -2,7 +2,7 @@
 title: "Recruiter Training Manual"
 type: concept
 created: 2026-04-09
-updated: 2026-04-27
+updated: 2026-12-17
 tags: [how-to, recruiter, index]
 status: active
 user-types: [recruiter]
@@ -12,7 +12,7 @@ user-types: [recruiter]
 
 A complete guide for recruitment agencies on Sebenza Hub. Read Parts 1–5 in order if you're new — they walk you from signup to your first placement. Use Parts 6–11 as references when you need a specific tool or when something starts going wrong.
 
-> **Status:** First complete draft. All 34 chapters plus a Quick Start (Chapter 3.5) have body content. Every catalogue feature (#86–216) has a dedicated block with its tier, a "What this feature is" paragraph, a "Why it matters" paragraph, and step-by-step instructions. Chapter 17 (Screening tools) is the densest — 24 features grouped into 6 subsections.
+> **Status:** Updated 17 December 2026 to match the app. All 34 chapters plus the Quick Start (Chapter 3.5) follow the current side menu, the five plans (Free, Starter, Growth, Pro, Enterprise) and the pages that now hold the old separate tools as tabs. Each chapter ends with a table that names the page and tab for every feature it covers.
 
 ## How to use this guide
 
@@ -29,15 +29,15 @@ Every chapter ends with a **Checklist** — tick it off before moving on.
 
 1. [[01 How-To Documents/recruiter/01-what-sebenza-hub-is-for-recruiters|What Sebenza Hub is for recruiters]]
 2. [[01 How-To Documents/recruiter/02-creating-your-account|Creating your account]]
-3. [[01 How-To Documents/recruiter/03-agency-onboarding|Agency onboarding: setting up your organisation]]
+3. [[01 How-To Documents/recruiter/03-agency-onboarding|Naming your firm and your first day on Home]]
 3.5. ⚡ [[01 How-To Documents/recruiter/03.5-quick-start|Quick Start — your first 3 actions]]
-4. [[01 How-To Documents/recruiter/04-the-recruiter-dashboard|The recruiter dashboard: Recruitment Path and Parallel Tracks]]
+4. [[01 How-To Documents/recruiter/04-the-recruiter-dashboard|The recruiter dashboard: Home and the side menu]]
 4.5. [[01 How-To Documents/recruiter/04.5-how-we-charge|How Sebenza Hub charges you]]
 
 ## Part 2 — Build Your Agency
 
-5. [[01 How-To Documents/recruiter/05-agency-profile|Your agency profile (the rich profile)]]
-6. [[01 How-To Documents/recruiter/06-ai-profile-assets|AI profile assets: DNA Card, Reputation Score, Trust Tier]]
+5. [[01 How-To Documents/recruiter/05-agency-profile|Your agency profile]]
+6. [[01 How-To Documents/recruiter/06-ai-profile-assets|Trust badges and your public card]]
 7. [[01 How-To Documents/recruiter/07-team-setup|Team setup: members, roles, and approval chains]]
 
 ## Part 3 — Win and Manage Clients
@@ -48,17 +48,17 @@ Every chapter ends with a **Checklist** — tick it off before moving on.
 
 ## Part 4 — Post Jobs and Source Talent
 
-Sourcing flows warm-to-cold: start with the candidates you already have a relationship with (Ch.12), then resurface dormant and LinkedIn warm-imports (Ch.13), then reach for active database search and cold sourcing (Ch.14).
+Sourcing flows warm to cold: start with the candidates you already know (Ch.12), then past candidates and LinkedIn leads (Ch.13), then search and outreach on Find Talent (Ch.14).
 
 11. [[01 How-To Documents/recruiter/11-posting-a-job|Posting a job (with AI JD Writer)]]
 12. [[01 How-To Documents/recruiter/12-talent-pools-crm|Talent Pools and Talent CRM]]
 13. [[01 How-To Documents/recruiter/13-linkedin-leads-rediscovery|Talent Rediscovery and LinkedIn Leads]]
-14. [[01 How-To Documents/recruiter/14-sourcing-channels|Sourcing channels: AI Search, AI Sourcing, Talent Discovery]]
+14. [[01 How-To Documents/recruiter/14-sourcing-channels|Sourcing channels: Find Talent]]
 
 ## Part 5 — Screen, Interview, Offer, Place
 
 15. [[01 How-To Documents/recruiter/15-screening-config|Configuring screening at the job level]]
-16. [[01 How-To Documents/recruiter/16-the-pipeline|The Pipeline (Kanban)]]
+16. [[01 How-To Documents/recruiter/16-the-pipeline|The Pipeline: your daily workspace]]
 17. [[01 How-To Documents/recruiter/17-screening-tools|Screening tools]]
 18. [[01 How-To Documents/recruiter/18-interview-scheduling|Interview scheduling and interview kits]]
 19. [[01 How-To Documents/recruiter/19-video-interviews|Video interviews and AI video analysis]]

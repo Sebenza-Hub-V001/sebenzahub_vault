@@ -2,14 +2,14 @@
 title: "Wiki Index"
 type: overview
 created: 2026-04-06
-updated: 2026-05-01
+updated: 2026-12-17
 tags: [index, navigation]
 status: active
 ---
 
 # Wiki Index
 
-> Last updated: 2026-05-06 | Pages: 92 | Sources: 16 (+11 raw docs) | Presentations: 0 | How-To's: 3 manuals + 3 quick-starts | AI Features: 152 | Endpoints: 3,741 | Tables: 820+ (delta pending re-count) | Migrations: 87 (was 37, +50 in 2026-04-21 → 2026-05-06 window)
+> Last updated: 2026-12-17 (Recruiter manual updated to the app code) | Pages: 92 | Sources: 16 (+11 raw docs) | Presentations: 0 | How-To's: 3 manuals + 3 quick-starts | AI Features: 152 | Endpoints: 3,741 | Tables: 820+ (delta pending re-count) | Migrations: 87 (was 37, +50 in 2026-04-21 → 2026-05-06 window)
 
 ## Entities
 - [[01-entities/sebenza-hub]] — Multi-sided recruitment & career SaaS platform (South Africa)
@@ -38,7 +38,7 @@ status: active
 
 ## Workflows
 - [[03-workflows/individual-journey]] — Complete 57-feature journey: hiring + AI tools + learning + career dev + community
-- [[03-workflows/recruiter-journey]] — Complete 95+ feature journey: recruitment path + communication + analytics + compliance + brand
+- [[03-workflows/recruiter-journey]] — Agency journey on the current side menu: recruitment path (Steps 1–10) + communication, analytics, compliance and brand tracks (updated 2026-12-17)
 - [[03-workflows/business-journey]] — Complete employer journey: hiring + vendor management + workforce & HR + compliance
 - [[03-workflows/admin-journey]] — Platform operator: 4 operations steps + 3 parallel tracks (AI governance, trust/safety, config)
 
@@ -80,7 +80,7 @@ status: active
 
 ## Dashboards
 - [[15-dashboards/individual-dashboard]] — 51 pages, journey-aligned sidebar (Hiring Path + Parallel Tracks)
-- [[15-dashboards/recruiter-dashboard]] — 101 pages, journey-aligned sidebar (Recruitment Path + Parallel Tracks)
+- [[15-dashboards/recruiter-dashboard]] — Side menu of 5 top items + 9 groups (~35 pages), plus where the old pages went (updated 2026-12-17)
 - [[15-dashboards/business-dashboard]] — 47 pages, journey-aligned sidebar (Hiring Path + Parallel Tracks)
 - [[15-dashboards/admin-dashboard]] — 24 pages, journey-aligned sidebar (Operations Path + Parallel Tracks)
 

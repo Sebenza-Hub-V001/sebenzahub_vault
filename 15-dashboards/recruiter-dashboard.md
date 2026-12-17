@@ -2,9 +2,9 @@
 title: "Recruiter Dashboard"
 type: entity
 created: 2026-04-08
-updated: 2026-04-08
+updated: 2026-12-17
 tags: [dashboard, recruiter, agency, layout]
-sources: [dashboard-layouts]
+sources: [dashboard-layouts, code-review-2026-12-17]
 status: active
 user-types: [recruiter]
 dashboard-path: /dashboard/recruiter/*
@@ -14,179 +14,127 @@ dashboard-path: /dashboard/recruiter/*
 
 **File:** `client/src/pages/dashboard/recruiter/RecruiterDashboard.tsx`
 **Route:** `/dashboard/recruiter/*`
-**Total Pages:** 101
+**Menu:** 5 top items plus 9 groups, about 35 pages. Most old single-purpose pages are now tabs on a "book" page, and their old routes redirect there.
 
-> Sidebar organised into Recruitment Path → Parallel Tracks → Supporting, with glowing headers and a thick divider separating primary path from parallel tracks.
+> Updated 17 December 2026 against the code. The April version listed 101 separate pages in a Recruitment Path → Parallel Tracks → Supporting layout. That layout is gone.
 
 See [[03-workflows/recruiter-journey]] for the full journey with scenarios.
 
 ---
 
-## RECRUITMENT PATH
-
-### Agency Profile (1 page)
+## Top of the menu
 
 | Page | Route |
 |------|-------|
+| Home | `/dashboard/recruiter/home` |
 | Profile | `/dashboard/recruiter/profile` |
-
-### Clients (3 pages)
-
-| Page | Route |
-|------|-------|
+| Team | `/dashboard/recruiter/team` |
 | Clients | `/dashboard/recruiter/clients` |
-| Client Pipeline | `/dashboard/recruiter/client-pipeline` |
-| Call Notes | `/dashboard/recruiter/call-notes` |
+| Manager Portal | `/dashboard/recruiter/hiring-manager` |
 
-### Post Jobs (2 pages)
+## Jobs & Sourcing
 
 | Page | Route |
 |------|-------|
 | Jobs | `/dashboard/recruiter/jobs` |
-| AI JD Writer | `/dashboard/recruiter/ai-writer` |
-
-### Source Candidates (8 pages)
-
-| Page | Route |
-|------|-------|
 | Candidates | `/dashboard/recruiter/candidates` |
-| Talent CRM | `/dashboard/recruiter/talent-crm` |
-| AI Sourcing | `/dashboard/recruiter/candidate-sourcing` |
-| Talent Discovery | `/dashboard/recruiter/talent-discovery` |
-| Rediscovery | `/dashboard/recruiter/talent-rediscovery` |
-| LinkedIn Leads | `/dashboard/recruiter/linkedin-leads` |
 | Talent Pools | `/dashboard/recruiter/talent-pool` |
-| AI Search | `/dashboard/recruiter/ai-search` |
+| Find Talent | `/dashboard/recruiter/candidate-sourcing` |
 
-### Screen & Evaluate (13 pages)
+## Screen & Evaluate
 
 | Page | Route |
 |------|-------|
+| Applications | `/dashboard/recruiter/applications` |
 | Pipeline | `/dashboard/recruiter/pipeline` |
-| Screening Roles | `/dashboard/recruiter/roles` |
-| Compare | `/dashboard/recruiter/comparison` |
-| Compare Detail | `/dashboard/recruiter/comparison/:id` |
-| Scorecards | `/dashboard/recruiter/scorecards` |
-| Screening Bot | `/dashboard/recruiter/screening-chatbot` |
-| Culture Fit Intel | `/dashboard/recruiter/culture-fit` |
-| Predictive Hiring | `/dashboard/recruiter/predictive-hiring` |
-| AI Intelligence | `/dashboard/recruiter/candidate-summary` |
 | Tests | `/dashboard/recruiter/tests` |
-| Test Library | `/dashboard/recruiter/test-library` |
-| Test Templates | `/dashboard/recruiter/test-templates` |
 | Background Checks | `/dashboard/recruiter/background-checks` |
-| Blind Hiring | `/dashboard/recruiter/blind-hiring` |
 
-### Interview (7 pages)
+## Interview
 
 | Page | Route |
 |------|-------|
 | Scheduling | `/dashboard/recruiter/scheduling` |
-| Self-Scheduling | `/dashboard/recruiter/self-scheduling` |
 | Interview Kits | `/dashboard/recruiter/interview-kits` |
 | Video Interviews | `/dashboard/recruiter/video-interviews` |
-| Video Analysis | `/dashboard/recruiter/video-analysis` |
-| AI Questions | `/dashboard/recruiter/ai-questions` |
-| Manager Portal | `/dashboard/recruiter/hiring-manager` |
+| Scorecards | `/dashboard/recruiter/scorecards` |
 
-### Make Offer (11 pages)
+## Offer & Place
 
 | Page | Route |
 |------|-------|
 | Offers | `/dashboard/recruiter/offers` |
-| Offer Letters | `/dashboard/recruiter/offer-letters` |
-| Offer Templates | `/dashboard/recruiter/offer-templates` |
-| Benchmarking | `/dashboard/recruiter/offer-benchmarking` |
-| Offer Approvals | `/dashboard/recruiter/offer-approvals` |
-| Offer Timeline | `/dashboard/recruiter/offer-timeline` |
-| Negotiations | `/dashboard/recruiter/offer-negotiation` |
-| Offer Compare | `/dashboard/recruiter/offer-compare` |
-| Offer Analytics | `/dashboard/recruiter/offer-analytics` |
-| Offer Compliance | `/dashboard/recruiter/offer-compliance` |
-| Offer Predictor | `/dashboard/recruiter/offer-predictor` |
-
-### Place & Retain (9 pages)
-
-| Page | Route |
-|------|-------|
-| Submissions | `/dashboard/recruiter/submissions` |
 | Placements | `/dashboard/recruiter/placements` |
-| KPI Dashboard | `/dashboard/recruiter/kpi-dashboard` |
-| Rapid Workflow | `/dashboard/recruiter/rapid-workflow` |
 | Onboarding | `/dashboard/recruiter/onboarding` |
-| Referrals | `/dashboard/recruiter/referrals` |
-| Candidate NPS | `/dashboard/recruiter/feedback` |
-| Re-Engagement | `/dashboard/recruiter/re-engagement` |
-| Reference Checks | `/dashboard/recruiter/reference-checks` |
 
----
-
-## PARALLEL TRACKS
-
-### Communication & Automation (9 pages)
+## Communication & Automation
 
 | Page | Route |
 |------|-------|
-| Unified Inbox | `/dashboard/recruiter/unified-inbox` |
-| Inbox | `/dashboard/recruiter/inbox` |
+| Inbox | `/dashboard/recruiter/unified-inbox` |
+| Templates | `/dashboard/recruiter/email-templates` |
+| WhatsApp | `/dashboard/recruiter/whatsapp-bot` |
 | Chatbot | `/dashboard/recruiter/chatbot` |
-| Email Templates | `/dashboard/recruiter/email-templates` |
-| Sequences | `/dashboard/recruiter/sequences` |
-| WhatsApp Apply | `/dashboard/recruiter/whatsapp-apply` |
-| WhatsApp Command Center | `/dashboard/recruiter/whatsapp-bot` |
-| WA Campaigns | `/dashboard/recruiter/whatsapp-campaigns` |
 | Automation | `/dashboard/recruiter/workflow-automation` |
 
-### Analytics & Intelligence (7 pages)
+## Analytics & AI
 
 | Page | Route |
 |------|-------|
-| Overview | `/dashboard/recruiter/analytics` |
-| Predictive | `/dashboard/recruiter/predictive-analytics` |
-| Team DNA | `/dashboard/recruiter/team-dna` |
-| Panel Analysis | `/dashboard/recruiter/disagreements` |
-| Engagement Score | `/dashboard/recruiter/engagement` |
-| Diversity Analytics | `/dashboard/recruiter/diversity` |
-| Requirement Check | `/dashboard/recruiter/requirement-check` |
+| Analytics | `/dashboard/recruiter/analytics` |
+| AI Workbench | `/dashboard/recruiter/ai-toolbox` |
 
-### Compliance & Governance (5 pages)
+## Compliance & Governance
 
 | Page | Route |
 |------|-------|
+| Compliance | `/dashboard/recruiter/compliance` |
+| Equity | `/dashboard/recruiter/ee-reports` |
+| Blind Hiring | `/dashboard/recruiter/blind-hiring` |
 | Approvals | `/dashboard/recruiter/approval-workflows` |
-| Audit Trail | `/dashboard/recruiter/audit-trail` |
-| B-BBEE | `/dashboard/recruiter/bbbee` |
-| Employment Equity | `/dashboard/recruiter/ee-reports` |
-| POPIA Compliance | `/dashboard/recruiter/compliance` |
 
-### Brand & Growth (5 pages)
+## Brand & Growth
 
 | Page | Route |
 |------|-------|
-| Career Site | `/dashboard/recruiter/career-site` |
-| Marketing | `/dashboard/recruiter/recruitment-marketing` |
+| Brand | `/dashboard/recruiter/brand` |
 | Job Boards | `/dashboard/recruiter/job-board-integrations` |
-| Brand Page | `/dashboard/recruiter/brand` |
-| Location Intel | `/dashboard/recruiter/location-intel` |
+| Marketing | `/dashboard/recruiter/recruitment-marketing` |
+
+## Account
+
+| Page | Route |
+|------|-------|
+| Wikis | `/dashboard/recruiter/wiki` |
+| Billing | `/dashboard/recruiter/billing` |
+| Settings | `/dashboard/recruiter/settings` |
 
 ---
 
-## SUPPORTING
+## Where the old pages went
 
-### Knowledge Base (3 pages)
+Old routes still work. They redirect to a tab on one of the pages above.
 
-| Page | Route |
-|------|-------|
-| My Wikis | `/dashboard/recruiter/wiki` |
-| Wiki Viewer | `/dashboard/recruiter/wiki/:id` |
-| Wiki Page | `/dashboard/recruiter/wiki/:id/page/:slug` |
-
-### Account (2 pages)
-
-| Page | Route |
-|------|-------|
-| Billing | `/dashboard/recruiter/billing` |
-| Settings | `/dashboard/recruiter/settings` |
+| Old page (route) | Now at |
+|---|---|
+| Predictive Hiring (`predictive-hiring`) | AI Workbench → Predictive Hiring |
+| Team DNA (`team-dna`), Panel Analysis (`disagreements`), Location Intel (`location-intel`) | AI Workbench tabs |
+| Rapid Workflow (`rapid-workflow`) | Automation → Rapid Workflow |
+| KPI Dashboard (`kpi-dashboard`) | Analytics → KPIs |
+| Candidate NPS (`feedback`) | Analytics → Candidate NPS |
+| Submissions (`submissions`) | Placements → Submissions |
+| Reference Checks (`reference-checks`) | Background Checks → References |
+| Referrals (`referrals`) | Find Talent → Referrals |
+| Audit Trail (`audit-trail`) | Compliance → Audit Trail |
+| B-BBEE (`bbbee`), Diversity Analytics (`diversity`) | Equity tabs |
+| Career Site (`career-site`) | Brand → Career Site |
+| Sequences (`sequences`) | Templates → Sequences |
+| Platform inbox (`inbox`) | Inbox → Platform |
+| WhatsApp Apply, WA Campaigns (`whatsapp-apply`, `whatsapp-campaigns`) | WhatsApp |
+| AI JD Writer (`ai-writer`), Screening Roles (`roles`) | Jobs → AI Writer, Screening |
+| Offer Letters (`offer-letters`), Negotiations (`offer-negotiation`) and the other offer pages | Offers tabs |
+| Client Pipeline (`client-pipeline`), Call Notes (`call-notes`) | Clients → Board, Calls |
+| Talent CRM (`talent-crm`), Re-Engagement (`re-engagement`) | Talent Pools → Contacts, Re-Engagement |
 
 ## References
 

@@ -185,4 +185,4 @@ Full gap analysis and prioritised action items are tracked in the internal SA AI
 - [[02-concepts/rbac]] — `data:pii_access` permission for sensitive data
 - [[03-workflows/recruiter-journey]] — Track C: Compliance & Governance
 - Internal source: repo sync 2026-04-20 — POPIA AI consent enforcement, Privacy Policy page, demographic opt-in, pay-equity dashboard
-- Internal source: [[09-sources/repo-sync-2026-05-06]] — KYC (Smile ID), org domain verification, general-purpose `audit_logs` table, POPIA Privacy tab consolidation, B-BBEE total score fix, CV deletion auditing
+- Internal source: the internal 2026-05-06 repo-sync source note — KYC (Smile ID), org domain verification, general-purpose `audit_logs` table, POPIA Privacy tab consolidation, B-BBEE total score fix, CV deletion auditing

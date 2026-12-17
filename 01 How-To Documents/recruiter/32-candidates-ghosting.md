@@ -2,7 +2,7 @@
 title: "Chapter 32 — \"Candidates are ghosting between stages\""
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
+updated: 2026-12-17
 tags: [how-to, recruiter, troubleshooting, ghosting, engagement, scenario, sequences, re-engagement]
 status: draft
 user-types: [recruiter]
@@ -10,189 +10,172 @@ user-types: [recruiter]
 
 # Chapter 32 — "Candidates are ghosting between stages"
 
-You sourced them. You screened them. They were enthusiastic in the first call. Then — silence. They stopped opening emails, stopped replying to WhatsApp, stopped showing up. Ghosting is the most demoralising failure mode in recruitment because it feels personal even when it isn't. This chapter is about the diagnostic, the prevention, and the recovery.
+You sourced them. You screened them. They were keen on the first call. Then, silence. They stop replying to emails and WhatsApps and stop showing up. Ghosting feels personal even when it isn't. This chapter covers spotting it, preventing it and recovering from it.
 
-## What ghosting actually looks like
+## What ghosting looks like
 
-Open the Pipeline (Chapter 16) and filter to **Stage age > 5 days**. Look at each card. The candidates you can identify as "ghosting" usually share these patterns:
+Open the **Pipeline** (Chapter 16) and use the quick filter **Which cards are over the SLA?** The candidates who are ghosting usually share these signs:
 
-- They were responsive at the start, then progressively slower
-- Their last message was non-committal ("Let me think about it")
-- They've stopped opening your emails (visible in the Engagement Score)
-- The platform's sentiment analysis flagged a decline in their messages
-- Calls go to voicemail; messages go unread
+- They replied quickly at first, then more and more slowly.
+- Their last message was vague ("Let me think about it").
+- **AI Workbench → Engagement** shows a high drop-off risk.
+- Calls go to voicemail and messages go unread.
 
-If 5+ candidates show this pattern in a week, it's not random — it's a systemic issue.
+If five or more candidates show this in a week, it isn't random. Something in your process is causing it.
 
 ## Why candidates ghost
 
-Six common causes, in rough order of frequency:
+Six common causes, roughly from most to least common.
 
-### 1. They got a competing offer
+### 1. They got another offer
 
-The most common cause. They didn't tell you because they felt bad about the time you'd invested. They simply went silent.
+The most common cause. They felt bad about the time you'd spent, so they went quiet.
 
-**Detection:** The Offer Predictor (Chapter 20) returned low acceptance probability. Or the candidate was strong and senior — those are the ones with multiple options.
+**Signs:** Strong, senior candidates, who usually have several options.
 
-**Prevention:** Move faster. Reduce time-to-offer. Be the first credible offer they receive.
+**Prevent it:** Move faster. Be the first credible offer.
 
 ### 2. The process is too slow
 
-Long gaps between stages signal indifference to the candidate. After 2 weeks of silence between screening and interview, even motivated candidates lose interest.
+Long gaps between stages tell a candidate you don't care. After two weeks of silence, even keen candidates lose interest.
 
-**Detection:** Stage age in the Pipeline. Anything sitting at 7+ days at one stage is at high risk.
+**Signs:** Cards sitting seven days or more at one stage.
 
-**Prevention:** The 30-second response rule (Chapter 22). Even when you don't have an update, send a "still in review, expect news by [date]" message. Silence kills.
+**Prevent it:** Even with no news, send "still in review, expect news by Thursday". Silence kills.
 
-### 3. The job didn't match what they expected
+### 3. The job isn't what they expected
 
-What you described in the first call doesn't match what they're seeing in the JD or the interview process. They're not interested in the actual role.
+What you described on the first call doesn't match the job description or the interview.
 
-**Detection:** Their engagement was high until they read the JD or had the first interview, then dropped. Specific moment, specific cause.
+**Signs:** They were keen until they read the job description or had the first interview.
 
-**Prevention:** Be honest in the first call. Don't oversell to keep them interested. The candidate who walks away after an honest first call is better than the candidate who ghosts after stage 4.
+**Prevent it:** Be honest on the first call. Don't oversell. Someone who walks away after an honest call is better than someone who ghosts at stage 4.
 
-### 4. Salary expectations are misaligned
+### 4. The pay doesn't match
 
-You didn't ask, or they hedged, or the salary in the JD isn't what you discussed. They've decided it's not worth their time but won't tell you.
+You didn't ask, they hedged, or the pay isn't what you discussed.
 
-**Detection:** They went quiet after seeing the salary. They were active until then.
+**Signs:** They went quiet after seeing the pay.
 
-**Prevention:** Ask the salary question early. First call, no later. "What's your minimum acceptable total compensation for a move?" Don't take "depends" as an answer.
+**Prevent it:** Ask about pay on the first call. "What's the minimum package you'd move for?" Don't accept "it depends".
 
-### 5. They got a counter-offer from their current employer
+### 5. Their employer made a counter-offer
 
-They told their boss they were leaving. Their boss matched or exceeded the move. They decided to stay. Embarrassed, they ghost you.
+They resigned, their boss matched the offer, and they stayed. Embarrassed, they ghost you.
 
-**Detection:** Senior candidates who were close to offer, then suddenly went silent in week 4–6 of the process.
+**Signs:** Senior candidates close to an offer who suddenly go quiet.
 
-**Prevention:** Address the counter-offer risk explicitly during the offer conversation. "What will you do if your current employer offers you a counter?" The honest answer tells you whether to bother proceeding.
+**Prevent it:** Ask during the offer conversation: "What will you do if your employer makes a counter-offer?"
 
-### 6. Personal life intervened
+### 6. Life got in the way
 
-Family issue, health issue, sudden change in circumstances. Recruitment isn't their priority anymore. They didn't tell you because it's personal.
+Family, health or a sudden change. They didn't tell you because it's personal.
 
-**Detection:** Hard to detect upfront. Often comes with a brief explanatory message later.
+**Prevent it:** You can't. But a gentle message after 30 days often brings them back.
 
-**Prevention:** None — but soft re-engagement after 30 days often re-activates them when life settles down.
+## Signals to watch
 
-## The detection signals to watch
+### Engagement
 
-The platform has three signals that predict ghosting before it happens:
-
-### Engagement Score (Chapter 26)
-
-A declining engagement score is the strongest leading indicator. A candidate whose score has dropped 20+ points in two weeks is two weeks away from ghosting.
-
-**Action:** When you see the decline, intervene. Phone call beats another email.
-
-**Try: #129 Candidate Engagement Scorer _(Standard)_.** Why this helps in this scenario: it's the underlying feature that produces the Engagement Score — responsiveness, enthusiasm, reciprocation rolled into one drop-off-risk number per candidate. Full coverage in [[01 How-To Documents/recruiter/26-diversity-panel-ai|Chapter 26]].
+**AI Workbench → Engagement** (Chapter 26) estimates each candidate's drop-off risk from their recent activity and how they respond. When risk rises, step in. A phone call beats another email.
 
 ![[r-ch32-engagement-score-heatmap.png]]
 
-### Sentiment analysis (Chapter 22)
+### The Inbox
 
-The Unified Inbox flags messages with declining or negative sentiment. A candidate whose sentiment has shifted from positive to neutral is on the path.
+**Inbox → Needs Attention** and the **SLA Tracker** (Chapter 22) show conversations where a candidate is waiting on you. Read the message. It's often a small worry you can sort out quickly.
 
-**Action:** Read the message that triggered the flag. Often it's a small concern you can address before it festers.
+### Time in stage
 
-### Stage age in the Pipeline (Chapter 16)
+On the Pipeline, risk climbs sharply after five to seven days at any stage. Start each morning with the quick filters **Who waits on me here?** and **Which cards are over the SLA?**
 
-Days stuck at one stage. Beyond 5–7 days at any stage, the risk of ghosting climbs sharply.
+## Ghosting by stage
 
-**Action:** Daily Pipeline triage. The "stuck > 2 days, my candidates" filter is your morning starting view.
-
-## Stage-specific ghosting patterns
-
-Different stages produce different ghosting causes:
-
-| Stage | Common cause |
+| Stage | Usual cause |
 |---|---|
-| **Sourced → first response** | They never had real interest; cold outreach didn't land |
-| **First call → screening** | Salary surprise, role surprise, scheduling friction |
-| **Screening → interview** | Process is too slow; they got a competing offer |
-| **Interview → second interview** | Bad first interview experience (interviewer was rude, late, unprepared) |
-| **Interview → offer** | Salary insecurity; they suspect the offer will be too low |
-| **Offer sent → response** | Better offer elsewhere; counter-offer from current employer |
-| **Offer accepted → start date** | "Buyer's remorse" — they're regretting the move |
+| **Sourced → first reply** | They were never really interested |
+| **First call → screening** | A surprise about the pay, the role or the timing |
+| **Screening → interview** | The process is too slow, or they got another offer |
+| **Interview → second interview** | A bad interview experience (late, rude or unprepared interviewer) |
+| **Interview → offer** | They suspect the offer will be too low |
+| **Offer sent → answer** | A better offer, or a counter-offer |
+| **Offer accepted → start date** | They regret the move |
 
-The cause changes by stage, so the fix changes too. Ghosting at the final stage is a different problem than ghosting at first response.
+The cause changes by stage, so the fix does too.
 
 ![[r-ch32-dropoff-funnel-stages.png]]
 
-## The prevention rituals
+## Three habits that prevent most ghosting
 
-Three habits prevent 80% of ghosting:
+### 1. Reply fast
 
-### 1. The 30-second response rule (from Chapter 22)
+Answer every candidate message quickly, even if it's only "Got your message, I'll reply properly by end of day." Set SLA rules in the Inbox so slow replies show up (Chapter 22).
 
-Every inbound candidate message gets a response within 30 seconds, even if the response is "Got your message, will reply properly by EOD." Silence is the #1 cause of disengagement.
+### 2. Say what happens next
 
-### 2. Status updates between stages
+After every conversation, send "what happens next, and when". "I'll be in touch by Wednesday with the next step." Then deliver on Wednesday, or apologise for the delay.
 
-After every interaction, send a "what happens next and when" message. "I'll be in touch by Wednesday with the next step" — and then deliver on Wednesday or apologise for the delay.
+**Templates → Sequences** (Chapter 23) can send an automatic email when a candidate changes stage, so silence is never the default.
 
-**Try: #171 Email Sequences _(Premium)_.** Why this helps in this scenario: automated multi-touch sequences with conditional branches (responded / opened-but-no-reply / cold) handle the status-update cadence so silence stops being your default state. Full setup in [[01 How-To Documents/recruiter/23-templates-sequences-chatbot|Chapter 23]].
+### 3. Follow up on time
 
-### 3. Fast follow-ups
-
-Schedule a follow-up the moment you finish a conversation. Not "I'll remember to follow up" — actually create the task in the platform. Manual memory fails; system memory doesn't.
+Plan the follow-up as soon as a conversation ends. **Snooze** the conversation in the Inbox so it comes back when it's due. Memory fails; the system doesn't.
 
 ## The recovery playbook
 
-Sometimes a candidate has already gone silent. The recovery sequence:
+When a candidate has already gone quiet:
 
 ### Day 1 — light touch
 
-Send a single, low-pressure message. "Hi [name], haven't heard from you in a few days — everything OK on your side? No pressure either way, just want to make sure you're not stuck waiting on me for something."
+"Hi Thandi, I haven't heard from you in a few days. Everything OK? No pressure, I just want to make sure you're not waiting on me."
 
-### Day 4 — direct check-in
+### Day 4 — direct
 
-If no response, one more message. Be more direct. "Hi [name], following up — I want to make sure I'm not assuming you're still interested in the [role title] role. If your circumstances have changed, totally fine — just let me know either way so I can plan next steps."
+"Hi Thandi, I don't want to assume you're still interested in the role. If things have changed, that's fine. Just let me know either way so I can plan."
 
-### Day 8 — final touch (optional channel switch)
+### Day 8 — last touch, different channel
 
-Last attempt, ideally on a different channel. If you've been emailing, try WhatsApp (with consent) or LinkedIn. Keep it brief. "Last note from me on this one — if I don't hear back, I'll assume timing isn't right and put your profile on pause. All the best whatever you decide."
+Try another channel, such as WhatsApp (only with consent). "Last note from me. If I don't hear back, I'll assume the timing isn't right. All the best."
 
 ### After Day 8 — let go
 
-Move the candidate to a re-engagement pool (Chapter 13). Don't keep messaging. Pursuing harder makes you look desperate. Let them come back to you when they're ready.
+Stop messaging. Add them to a talent pool, and use **Talent Pools → Re-Engagement** (Chapter 13) to reach out again later. Chasing harder makes you look desperate.
 
-**Try: #172 Candidate Re-Engagement _(Standard)_.** Why this helps in this scenario: AI-generated re-engagement strategies and tailored messaging for past candidates — the cheapest source of qualified people you have, because they already know you. Lives alongside Talent Rediscovery in [[01 How-To Documents/recruiter/13-linkedin-leads-rediscovery|Chapter 13]].
+Handling it gracefully is what makes them reachable in three months, when their situation changes.
 
-The fact that you handled the ghost gracefully — without pressure, without guilt, without final-attempt drama — is what makes them reachable in three months when their situation changes.
+## What not to do
 
-## What NOT to do
-
-- **Don't send guilt messages.** "After all the time I invested in you" is the fastest way to ensure you never hear from them again.
-- **Don't escalate to their current employer.** Ever. Career-ending move.
-- **Don't blast them with sequences.** Daily emails for two weeks is harassment, not persistence.
-- **Don't take it personally.** Most ghosting is about the candidate's situation, not your value. Your reaction matters more than the ghost itself.
+- **Don't send guilt messages.** "After all the time I spent on you" guarantees you'll never hear from them again.
+- **Never contact their current employer.**
+- **Don't flood them.** Daily emails for two weeks is harassment, not persistence.
+- **Don't take it personally.** Most ghosting is about their situation, not you.
 
 ## Pro tips
 
-- **The Engagement Score is your superpower.** Watch it. Act on declines before they become ghosts.
-- **The 30-second response rule prevents more ghosting than any other tactic.** It's that simple.
-- **Honesty in the first call is the best ghost insurance.** Honest descriptions filter out the people who'd ghost; oversold descriptions attract them.
-- **Document why each ghost happened** in their record. Patterns emerge — you may discover that your ghost rate is concentrated at one stage or one client, which points to a fixable cause.
-- **A graceful let-go preserves the future relationship.** Pursue too hard and you lose them forever; let go cleanly and they often come back.
+- **Watch engagement.** Act before a candidate goes quiet.
+- **Fast replies prevent more ghosting than anything else.**
+- **Honesty on the first call is the best insurance.**
+- **Note why each ghosting happened** on the candidate's record. Patterns point to fixable causes.
+- **Let go cleanly.** Candidates often come back.
 
-## Features referenced in this chapter
+## Features used in this chapter
 
-| # | Feature | Tier | Used at step |
-|---|---------|------|--------------|
-| 129 | Candidate Engagement Scorer | Standard | Detection — Engagement Score |
-| 171 | Email Sequences | Premium | Prevention — status updates |
-| 172 | Candidate Re-Engagement | Standard | Recovery — after Day 8 |
+| # | Feature | Where | Used for |
+|---|---------|-------|----------|
+| 1 | Engagement | AI Workbench → Engagement | Spotting drop-off risk |
+| 2 | Needs Attention, SLA Tracker | Inbox | Spotting waiting candidates |
+| 3 | Pipeline quick filters | Pipeline | Time in stage |
+| 4 | Pipeline email sequences | Templates → Sequences | Updates between stages |
+| 5 | Re-Engagement | Talent Pools → Re-Engagement | Recovery after Day 8 |
 
 ## Checklist
 
-- [ ] You're using the Engagement Score as a leading indicator
-- [ ] You're applying the 30-second response rule
-- [ ] You send status updates between stages, not just when you have news
-- [ ] You have a recovery sequence ready (Day 1 / Day 4 / Day 8)
-- [ ] You move ghosted candidates to a re-engagement pool, not delete them
-- [ ] You don't send guilt messages or pursue past Day 8
+- [ ] You watch engagement and step in early
+- [ ] You reply to candidates quickly
+- [ ] You send "what happens next" after every conversation
+- [ ] You have a Day 1, Day 4 and Day 8 recovery plan
+- [ ] You move ghosted candidates to a pool instead of deleting them
+- [ ] You don't send guilt messages or chase past Day 8
 
 ## Next chapter
 
@@ -202,6 +185,6 @@ The fact that you handled the ghost gracefully — without pressure, without gui
 
 - [[01 How-To Documents/recruiter/16-the-pipeline|Chapter 16 — The Pipeline]]
 - [[01 How-To Documents/recruiter/22-unified-inbox|Chapter 22 — Unified Inbox]]
-- [[01 How-To Documents/recruiter/26-diversity-panel-ai|Chapter 26 — Engagement Score]]
+- [[01 How-To Documents/recruiter/26-diversity-panel-ai|Chapter 26 — Engagement]]
 - [[01 How-To Documents/recruiter/13-linkedin-leads-rediscovery|Chapter 13 — Re-engagement]]
 - [[01 How-To Documents/recruiter/33-client-unhappy-calibre|Chapter 33 — Client unhappy with calibre]]

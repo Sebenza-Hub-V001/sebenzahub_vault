@@ -2,182 +2,144 @@
 title: "Chapter 7 — Team setup: members, roles, and approval chains"
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
-tags: [how-to, recruiter, team, roles, permissions, rbac, collaboration, coaching, benchmarking]
+updated: 2026-12-17
+tags: [how-to, recruiter, team, roles, permissions, seats, approvals]
 status: draft
 user-types: [recruiter]
 ---
 
 # Chapter 7 — Team setup: members, roles, and approval chains
 
-Almost every agency outgrows the solo phase eventually. When that happens, you stop being the only person clicking around the platform and start having to think about *who can do what*. Sebenza Hub has a real role and permission system — not just "owner" and "everyone else" — and getting it right early avoids painful migrations later.
-
-This chapter covers what each role can do, how to invite people, how to set up approval chains for offers and contracts, and how to think about team structure for typical agency sizes.
+Most agencies outgrow the solo phase. When that happens, you need to think about who can do what, who pays, and who signs off on big decisions. This chapter covers inviting your team, roles, seats, and approval chains.
 
 ## Where it lives
 
-Team setup lives at:
+- **Team** (side menu, Agency & Clients): [https://www.sebenzahub.co.za/dashboard/recruiter/team](https://www.sebenzahub.co.za/dashboard/recruiter/team) — invite people, approve requests to join, and choose who pays.
+- **Settings → Team & Roles**: [https://www.sebenzahub.co.za/dashboard/recruiter/settings](https://www.sebenzahub.co.za/dashboard/recruiter/settings) — change a member's role and permissions, or remove them.
+- **Approvals** (side menu, Compliance & Governance): [https://www.sebenzahub.co.za/dashboard/recruiter/approval-workflows](https://www.sebenzahub.co.za/dashboard/recruiter/approval-workflows) — approval chains.
 
-- [https://www.sebenzahub.co.za/dashboard/recruiter/team](https://www.sebenzahub.co.za/dashboard/recruiter/team) — invite, list, and deactivate team members
-- [https://www.sebenzahub.co.za/dashboard/recruiter/approval-workflows](https://www.sebenzahub.co.za/dashboard/recruiter/approval-workflows) — configure approval chains for offers and other regulated actions
+## Seats and your plan
 
-## The six built-in roles
+Your plan sets how many people can be in your firm. The Team page shows a chip such as **"2 of 3 seats used"**. Pending invitations count as seats too.
 
-Every membership in your agency has one of these six roles. They're listed from most to least permissive.
-
-| Role | What they can do |
+| Plan | Team seats |
 |---|---|
-| **Owner** | Everything. Cannot be removed. The original signup is automatically the Owner; you can transfer Owner to another user but you can't have zero owners. |
-| **Admin** | Almost everything. Can manage team members, manage billing, manage clients, manage all jobs and candidates. Cannot remove the Owner. Use for trusted senior leadership. |
-| **Manager** | Manages a team within the agency — can manage candidates, jobs, and pipeline activity. Cannot manage billing or invite admins. Use for desk leads and team leaders. |
-| **Recruiter** | The day-to-day workhorse role. Can source candidates, post jobs, run screening, conduct interviews, send offers (subject to approval chain). Cannot manage clients or billing. |
-| **Viewer** | Read-only access to everything within their scope. Use for stakeholders who need visibility but shouldn't change anything (executives, auditors, advisors). |
-| **Member** | The default for newly invited users. Limited to viewing their own assigned candidates and jobs. Effectively a constrained Recruiter — useful when you're hiring junior staff or contractors. |
+| Free | Owner only |
+| Starter | 3 |
+| Growth and above | 10 included |
 
-Each role bundles a sensible set of permissions across the platform — Jobs, Candidates, Pipeline, Interviews, Offers, Clients, Billing, Analytics, Team, Communications, Data, Audit. When you invite someone, you pick the role at invitation time. The role you assign sets what they can do; you don't need to tick individual permissions.
+On Free, or when you're at your limit, the invite button changes to **Upgrade to invite** and takes you to Billing. Chapter 4.5 explains the plans.
 
 ## Inviting a team member
 
-### Team Members — _Tier: Metered — Standard: 5 · Premium: unlimited_
+1. Open **Team** and click **Invite Member**.
+2. Enter their **Email address**.
+3. Pick a **Role**: Member, Recruiter, Hiring Manager or Admin.
+4. Click **Send Invite**.
 
-**What this feature is.** Team Members lets you add recruiters, managers, hiring managers, and viewers to your agency organisation, each with their own login, profile, and permission set. Seats are metered — Standard includes 5 active members, Premium is unlimited. (This feature is technically part of the Corporate seat-metering model, but agencies use the same mechanism — a seat is a seat regardless of organisation type.)
+The invitation appears under **Pending invitations** until they accept. You can **Resend** or **Revoke** it from there.
 
-**Why it matters.** Recruitment is rarely a solo sport once you grow past one desk. Metering on seats aligns cost with team size in a predictable way and prevents the surprise of being charged per-feature for every active person. If you're a solo today on Standard, you have 4 seats in reserve for when you grow.
-
-**How to use it.**
-
-1. Go to [https://www.sebenzahub.co.za/dashboard/recruiter/team](https://www.sebenzahub.co.za/dashboard/recruiter/team).
-2. Click **Invite member**.
-3. Enter their full name and email address.
-4. Pick a role from the dropdown.
-5. Click **Send invitation**.
-
-The invitee receives an email with a magic link. They click it, set up their account (or log in if they already have one on a different agency), and they're added to your team. Their first session lands on the recruiter dashboard with the permissions of the role you assigned.
+When they accept, they join your firm and land on Home. Their Launch path is different from yours: **Accept the invitation**, **Take over your roles**, **Set up your card** and **Connect calendar and email**.
 
 ![[r-ch07-team-invite-form.png]]
 
-> **Important:** A user can belong to multiple agency organisations. If you invite someone who already has a Sebenza Hub Recruiter account at another agency, they can accept and switch between agencies via a context picker in the top nav. They don't need a new email address.
+## Requests to join your team
 
-## Approval chains (for offers and other regulated actions)
+Sometimes a colleague signs up on their own and types your firm's name (Chapter 3). If their email domain doesn't let them straight in, they ask to join instead. Their request appears at the top of the Team page under **Requests to join your team**, with a note if they share your email domain.
 
-Some actions in Sebenza Hub need a second pair of eyes before they go live. The most important is **offer creation** — sending an offer letter to a candidate is a binding act for your client and a commitment for your agency, so it almost always needs approval.
+Click **Approve** or **Decline**. Nobody gets access, or a seat, until you approve.
 
-Approval chains are configured at [https://www.sebenzahub.co.za/dashboard/recruiter/approval-workflows](https://www.sebenzahub.co.za/dashboard/recruiter/approval-workflows). The basic shape:
+## Who pays for this account
 
-1. **Trigger:** an action that requires approval (typical: any offer above R500,000 base salary; any offer for a new client; any offer with non-standard payment terms).
-2. **Approver:** the role or specific user who must approve (typical: Manager, then Admin if above a threshold).
-3. **Threshold:** the condition that activates this rule (typical: salary band, fee amount, or client tier).
-4. **Action if rejected:** rework, escalate, or block.
+The firm has one bill. The **Who pays for this account** card on the Team page shows whose saved card is charged and who receives the invoices. If nobody has been chosen, it's the account owner.
 
-Each approver has a maximum authorised amount they can sign off on. If an offer exceeds their limit, it auto-escalates to the next person in the chain.
+Click **Change** to pick someone else. If the person has **No card on file**, a renewal would fail, so add a card or pick someone who has one.
 
-**Delegation** is supported — if an approver is on leave, they can delegate their approval authority to another user for a date range.
+## Roles and permissions
 
-The approval audit trail (`approval_audit_log`) records every approval, rejection, delegation, and escalation. This is what you'll use to defend a fee or an offer if a client ever disputes the chain of authority. (More on this in Chapter 28.)
+Open **Settings → Team & Roles** to see what each role can do and to change a member's access:
 
-## How the team actually works together
+| Role | What they can do |
+|---|---|
+| **Admin** | Full access to all features, billing and settings. Can manage team members and permissions. |
+| **Member** | Can create jobs, manage candidates, schedule interviews and send offers. Cannot open billing or team settings. |
+| **Viewer** | Read-only access to jobs, candidates and reports. Cannot make changes. |
 
-Roles and permissions decide who *can* do what. The next feature is what your team uses to *actually do it together* — share candidates, leave notes, tag colleagues, and decide as a group instead of in side-channel chats.
+Click a member and choose **Edit Role & Permissions** to change their role, or switch on **Granular Permissions** to fine-tune exactly what they can do. Use **Remove** to take someone out of the firm.
 
-### Team Collaboration — _Tier: Standard_
+> **Only owners and admins can edit the firm's profile.** Other members see the firm's page read-only and can **Suggest a change** (Chapter 5).
 
-**What this feature is.** Team Collaboration lets team members share candidates, comment on profiles, @-mention each other, leave structured scorecard feedback, and follow an activity feed of what's happening across the desk. Conversations live next to the candidate record, not in Slack.
+## Approval chains
 
-**Why it matters.** Hiring is a team sport and the decisions that matter (advance / reject / extend offer) almost always involve at least two people. In-platform collaboration captures the decision context where the work actually lives — so when someone asks "why did we pass on her in March?" the answer is one click away instead of a Slack search.
+Some actions need a second pair of eyes. The most important is an **offer**: sending one commits your client and your agency.
 
-**How to use it.**
+The **Approvals** page has these tabs: **Job posts**, **My Queue**, **All**, **Intelligence**, **Templates**, **Policy Rules**, **Analytics**, **Compliance**, **Audit** and **Delegations**.
 
-1. On any candidate page, use the **Comments** panel to leave notes for the team.
-2. Type `@name` to mention a colleague — they get a notification in their preferred channel (Chapter 4).
-3. Use **Share with team** to give specific members visibility on a private candidate.
-4. The dashboard's **Team activity** feed surfaces what's happened across the agency in the last 24 hours.
+- **My Queue** — what's waiting for your sign-off.
+- **Job posts** — job posts waiting for approval before they go live.
+- **Templates** — start a chain from a template with **Create Workflow from Template**, or build your own with **Create Approval Workflow**.
+- **Policy Rules** — when a chain kicks in, such as offers above a salary or for a new client.
+- **Delegations** — hand your approvals to someone else while you're on leave.
+- **Audit** — every approval, rejection, delegation and escalation, for when a client questions who signed off. Chapter 28 covers the audit trail.
 
-![[r-ch07-collaboration-mention-feed.png]]
+Offers also have their own **Approvals** tab on the **Offers** page (Chapter 20).
 
-## Benchmarks and recruiter performance
+## Seeing the whole firm
 
-Once you have more than one recruiter, you need a way to manage performance that isn't just "going off vibes." The next two features turn team management into a data conversation.
+If you own the firm, **Home** has a **Mine / My firm** switch. **My firm** shows the whole firm's desk and numbers, not just yours.
 
-### Recruiter Benchmark — _Tier: Premium_
+For a deeper look at your team's strengths, open **AI Workbench → Team DNA** (Analytics & AI). It used to be its own page. Old links to `/team-dna` now open this tab.
 
-**What this feature is.** Recruiter Benchmark compares each recruiter's performance against industry standards on placement rate, time-to-fill, and candidate quality — both inside your agency and against anonymised platform-wide data for similar sectors and seniority.
+## Practical setups by agency size
 
-**Why it matters.** Recruiters benchmark themselves against rumour and LinkedIn posts, which is how good people convince themselves they're underperforming and weak people convince themselves they're crushing it. Data benchmarking turns "am I any good?" into a concrete answer — and gives you the evidence that retains your top performers when competitors come knocking.
+### Solo recruiter
 
-**How to use it.** From the team management page, open **Benchmarks**. Each recruiter has their own benchmark card showing their numbers against agency average and platform average. Share the card with the recruiter directly — transparency is the point.
+You're the owner. No team members and no approval chain. Free or Starter is enough.
 
-![[r-ch07-recruiter-benchmark-chart.png]]
+### Small team (2 to 4 recruiters)
 
-### Recruiter DNA — _Tier: Premium_
+- **You** — owner.
+- **One Admin** — a partner or operations lead who can manage billing and the team when you're away.
+- **2 to 3 Recruiters or Members** — the people on the desk.
+- **No approval chain yet.** At this size, a quick conversation is faster.
+- Starter has 3 seats, so a team of 4 or more needs Growth.
 
-**What this feature is.** Recruiter DNA profiles the strengths, sweet spots, and comparative performance of every recruiter on your team. It surfaces patterns — "Sipho fills mid-market fintech roles 40% faster than agency average; struggles with executive search" — that take a manager months of observation to spot manually.
+### Medium agency (5 to 15 recruiters)
 
-**Why it matters.** Agency leaders currently manage by feel and assign roles by who's available. DNA profiling turns that into a deliberate routing decision — the right role goes to the recruiter most likely to fill it well, not the one whose desk is least full. The result is faster fills, better retention, and clearer career conversations.
-
-**How to use it.** Open [https://www.sebenzahub.co.za/dashboard/recruiter/team-dna](https://www.sebenzahub.co.za/dashboard/recruiter/team-dna) (Manager or Admin only). The dashboard shows each recruiter's profile in radar form alongside their sweet-spot sectors and seniority bands. Use it when assigning new mandates and as a long-term coaching reference.
-
-## Practical role setups by agency size
-
-There's no single right structure, but here are sensible defaults:
-
-### Solo recruiter (you alone)
-
-You're the Owner. No team members. No approval chain. Don't waste time setting up roles you don't need.
-
-### Small team (2–4 recruiters)
-
-- **You** — Owner
-- **One Admin** — your business partner or operations lead. Can manage billing, clients, and team in your absence.
-- **2–3 Recruiters** — the people doing the day-to-day desk work.
-- **No approval chain yet** — at this size, real-time hallway conversation is faster than software approvals.
-
-### Medium agency (5–15 recruiters)
-
-- **You** — Owner
-- **1 Admin** — ops lead
-- **2–3 Managers** — desk leads, each running a team of 2–4 recruiters
-- **8–12 Recruiters** — the workhorses
-- **1–2 Viewers** — your accountant, your B-BBEE consultant, anyone who needs read-only visibility
-- **Approval chain enabled** — offers above your average fee threshold need Manager approval; offers above 1.5× average need Admin approval. The threshold protects you from a junior recruiter accidentally committing the agency to a bad deal.
+- **You** — owner, plus **1 Admin** for operations.
+- **Recruiters and Members** for the desks.
+- **Viewers** for your accountant or B-BBEE consultant.
+- **An approval chain on offers** above your usual fee, so a junior recruiter can't commit the firm to a bad deal.
 
 ### Large agency (15+ recruiters)
 
-- **You** — Owner (often a managing director who doesn't run desks anymore)
-- **2–3 Admins** — leadership team
-- **5+ Managers** — one per sector or geography
-- **15+ Recruiters** across sectors
-- **Multiple Viewers** — executives, auditors, finance
-- **Multi-stage approval chains** — offers go Recruiter → Manager → Admin, with escalation thresholds. Custom role definitions for specialist functions (sourcers, researchers, account managers).
+- Several Admins for leadership.
+- Viewers for executives, auditors and finance.
+- **Multi-step approval chains** with delegations set up for leave. Talk to Sebenza Hub about **Enterprise** if you need more than 10 seats included.
 
-## Two things to set up on day one (even as a solo)
+## Two things to do on day one (even as a solo)
 
-Even if you're a solo recruiter today, do these two things now — you'll thank yourself later:
-
-1. **Confirm you're the Owner** in [https://www.sebenzahub.co.za/dashboard/recruiter/team](https://www.sebenzahub.co.za/dashboard/recruiter/team). The role should say "Owner". If for some reason it doesn't (rare bug, or you accepted an existing invite by mistake), fix it immediately.
-2. **Decide who your "in case of bus" person is** — the person you'd want to inherit access if something happened to you. Even if you don't add them as an Admin yet, write down who that person is and how they'd take over. Sebenza Hub has account recovery procedures for incapacitated owners, but they're slow; planning ahead saves a week of friction.
-
-## Note on team size and your plan
-
-Your subscription plan caps how many team members you can invite. If you hit the cap, the invite button greys out and you'll be prompted to either upgrade your plan or remove an existing member to free a seat. The exact cap per plan is visible in [https://www.sebenzahub.co.za/dashboard/recruiter/billing](https://www.sebenzahub.co.za/dashboard/recruiter/billing) → Plan details.
+1. **Check who pays.** On the Team page, make sure the person in **Who pays for this account** has a card on file.
+2. **Decide who would take over** if you couldn't work. Write down who that is, even if you don't invite them yet.
 
 ## Checklist
 
-- [ ] You understand the six built-in roles and what each can do
-- [ ] You've decided which role each current team member should have
-- [ ] You've invited at least one trusted Admin (or noted that you're staying solo for now)
-- [ ] You know where to set up approval chains when you grow into needing them
-- [ ] You've identified your "in case of bus" person, even if not yet invited
-- [ ] You know which seat-metering tier you're on and how many seats you have left
-- [ ] (Premium) You've reviewed Benchmarks and Recruiter DNA at least once
+- [ ] You know how many seats your plan has
+- [ ] You invited your team, or decided to stay solo for now
+- [ ] You checked who pays and that they have a card on file
+- [ ] You know where to change roles (**Settings → Team & Roles**)
+- [ ] You know where approval chains live, for when you need them
 
 ## Features covered in this chapter
 
-| # | Feature | Tier |
-|---|---------|------|
-| 1 | Team Members | Metered — Standard: 5 · Premium: unlimited |
-| 2 | Team Collaboration | Standard |
-| 3 | Recruiter Benchmark | Premium |
-| 4 | Recruiter DNA | Premium |
+| # | Feature | Where |
+|---|---------|-------|
+| 1 | Team members and invitations | Team |
+| 2 | Requests to join | Team |
+| 3 | Who pays for this account | Team |
+| 4 | Roles and granular permissions | Settings → Team & Roles |
+| 5 | Approval chains | Approvals |
+| 6 | Team DNA | AI Workbench → Team DNA |
 
 ## Next chapter
 
@@ -186,5 +148,5 @@ Your subscription plan caps how many team members you can invite. If you hit the
 ## References
 
 - [[02-concepts/multi-tenancy]] — Organisation and team architecture
-- [[01 How-To Documents/recruiter/06-ai-profile-assets|Chapter 6 — AI profile assets]]
+- [[01 How-To Documents/recruiter/06-ai-profile-assets|Chapter 6 — Trust badges and your public card]]
 - [[01 How-To Documents/recruiter/08-adding-clients|Chapter 8 — Adding corporate clients]]

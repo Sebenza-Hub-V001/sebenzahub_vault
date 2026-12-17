@@ -2,175 +2,156 @@
 title: "Chapter 31 — \"My fill rate is dropping\""
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
-tags: [how-to, recruiter, troubleshooting, fill-rate, scenario, market-pulse, screening-intel]
+updated: 2026-12-17
+tags: [how-to, recruiter, troubleshooting, fill-rate, scenario, requirement-check, analytics]
 status: draft
 user-types: [recruiter]
 ---
 
 # Chapter 31 — "My fill rate is dropping"
 
-This is the most common alarm bell in agency recruitment. You glance at your KPI Dashboard (Chapter 25) and your fill rate is down — not catastrophically, but consistently for the last 4–6 weeks. The instinct is to panic-source. Don't. Diagnose first, then act.
+This is the most common alarm bell in agency recruitment. You look at your KPIs (Chapter 25) and your fill rate is down: not a disaster, but steadily for four to six weeks. The instinct is to panic and source harder. Don't. Find the cause first, then act.
 
-This chapter walks through the diagnostic process and the most common root causes, in the order you should check them.
+## The 5-step diagnosis
 
-## The 5-step diagnostic
-
-When fill rate drops, these are the questions to answer in this order:
+Answer these questions in this order.
 
 ### Step 1 — Is the drop real or noise?
 
-Open [https://www.sebenzahub.co.za/dashboard/recruiter/kpi-dashboard](https://www.sebenzahub.co.za/dashboard/recruiter/kpi-dashboard) and look at the trend, not the snapshot.
+Open **Analytics → KPIs** and look at the trend, not one week.
 
 - **One bad week** is noise. Don't react.
-- **Three weeks of consistent decline** is signal. Continue diagnosing.
-- **Seasonality** matters — December and January in SA are dead months for hiring. Compare year-on-year, not just week-on-week.
-- **Sample size** matters — if you usually do 2 placements a month, dropping to 1 isn't a 50% decline, it's normal variance.
+- **Three weeks of decline** is a signal. Keep going.
+- **Seasons matter.** December and January are quiet in South Africa. Compare with the same time last year.
+- **Small numbers mislead.** If you usually make 2 placements a month, making 1 isn't a crisis.
 
-### Step 2 — Where in the funnel is the drop happening?
+### Step 2 — Where in the funnel is the drop?
 
-Open the **Pipeline conversion funnel** in [https://www.sebenzahub.co.za/dashboard/recruiter/analytics](https://www.sebenzahub.co.za/dashboard/recruiter/analytics). Compare this period to your historical baseline:
+Open **Analytics → Pipeline**, or the **Funnel** tab on **KPIs**. Compare now with your usual numbers:
 
 ```
-Stage             Historical    Current    Change
-Applied → Screen    35%           35%       OK
-Screen → Interview  40%           20%       ⚠️ HALVED
-Interview → Offer   60%           55%       OK
-Offer → Placed      85%           75%       slight drop
+Stage                Usual    Now     Change
+Applied → Screened    35%     35%     OK
+Screened → Interview  40%     20%     ⚠️ HALVED
+Interview → Offer     60%     55%     OK
+Offer → Placed        85%     75%     slight drop
 ```
 
-In this example, the drop is between Screening and Interview. That's where you investigate, not at sourcing or offers.
+Here the drop is between screening and interview. That's where to look, not at sourcing or offers.
 
 ![[r-ch31-fill-rate-trend-diagnostic.png]]
 
-The funnel **localises** the problem. Without it, you're guessing.
+### Step 3 — Check the stuck jobs
 
-### Step 3 — Run Requirement Check on stuck jobs
+For each job that's open longer than your usual time to fill:
 
-Open [https://www.sebenzahub.co.za/dashboard/recruiter/requirement-check](https://www.sebenzahub.co.za/dashboard/recruiter/requirement-check) for each job that's been open longer than your average time-to-fill. The tool tells you:
+- Open **AI Workbench → Requirement Check**. It shows which requirements shrink the pool the most.
+- Open **Jobs → Health** to see which jobs need attention.
 
-- Which screening criterion is doing the most rejecting
-- Whether the median candidate matches the role's requirements
-- Whether the salary band is competitive
-- Whether the location is too restrictive
-
-You're looking for patterns across multiple jobs, not just one. If three jobs all show "85%+ rejected at the SQL knockout question" — that knockout is the problem, not the sourcing.
-
-**Try: #97 Job AI Insights _(Standard)_.** Why this helps in this scenario: it surfaces day-1 red flags on each affected job — wrong salary, wrong location, over-restrictive criteria — without you having to deduce them from the funnel. Full detail: covered alongside job posting in [[01 How-To Documents/recruiter/11-posting-a-job|Chapter 11]].
-
-**Try: #131 Requirement Restriction Analyzer _(Standard)_.** Why this helps in this scenario: it scores each requirement on the Job Description for how much it shrinks the candidate pool, so you can show the client exactly which "nice-to-have" is killing the fill rate. Pair with the client conversation in [[01 How-To Documents/recruiter/33-client-unhappy-calibre|Chapter 33]].
+Look for patterns across several jobs. If three jobs all lose most applicants at the same knock-out, that knock-out is the problem, not the sourcing.
 
 ![[r-ch31-requirement-restriction-flags.png]]
 
-### Step 4 — Check sourcing channel effectiveness
+### Step 4 — Check your sources
 
-In [https://www.sebenzahub.co.za/dashboard/recruiter/analytics](https://www.sebenzahub.co.za/dashboard/recruiter/analytics), look at **source effectiveness** — which channels brought you placements last quarter vs this one. If your top channel has gone quiet (LinkedIn algorithm change, Talent Pool gone stale, AI Search returning weak matches), that's the cause.
+On **Analytics**, check which sources brought placements last quarter and this quarter. If your top source has gone quiet, that may be the cause. **Find Talent → Market** (Chapter 14) shows what's happening in the market for the role, such as pay and competitor activity.
 
-**Try: #114 Search Market Pulse _(Premium)_.** Why this helps in this scenario: it analyses your saved-search criteria against live SA market signals — candidate supply, demand shifts, salary movement, geographic hotspots — so you can see whether the channel went quiet or whether the market moved. Run it from any saved search on [https://www.sebenzahub.co.za/dashboard/recruiter/candidates](https://www.sebenzahub.co.za/dashboard/recruiter/candidates) (full walkthrough in [[01 How-To Documents/recruiter/14-sourcing-channels|Chapter 14]]).
+### Step 5 — Check by recruiter
 
-**Try: #134 Screening Market Intelligence _(Premium)_.** Why this helps in this scenario: it tells you what candidates for the affected role *currently* look like — salary bands, supply depth, competitor activity — so you know if your offer or sourcing footprint is now off-market. Surface inside the screening config covered in [[01 How-To Documents/recruiter/15-screening-config|Chapter 15]].
+Open **Analytics → KPIs → Team**. If everyone's fill rate is down, it's a process or market problem. If one recruiter is down, it's a coaching conversation.
 
-### Step 5 — Check team-level patterns
-
-Use Team DNA (Chapter 26) to see if the drop is concentrated in one or two recruiters. If everyone's fill rate is down, it's a process or market problem. If only one recruiter is down, it's a coaching problem.
-
-## The 8 common root causes
-
-By the time you've worked through the diagnostic, the cause usually fits one of these patterns:
+## The 8 common causes
 
 ### 1. Screening is too tight
 
-**Symptom:** Big drop between Screening and Interview stages. Jobs have plenty of applicants but very few advance.
+**Signs:** A big drop between screening and interview. Plenty of applicants, few move on.
 
-**Fix:** Relax one knockout question per stuck job. Rerun and watch the volume increase. If quality stays acceptable, leave it relaxed.
+**Fix:** Relax one knock-out on each stuck job. If quality holds, leave it relaxed.
 
-### 2. Salary band is below market
+### 2. The pay is below market
 
-**Symptom:** Offer Predictor returns low acceptance probabilities. Candidates accept interviews but decline offers. Decline reasons skew toward "competing offer" or "compensation."
+**Signs:** Candidates take interviews but decline offers. Decline reasons are "competing offer" or "pay".
 
-**Fix:** Run Offer Benchmarking (Chapter 20) on the affected roles. If you're below the 25th percentile, go back to the client and have the salary conversation. Don't keep submitting candidates to a doomed offer.
+**Fix:** Check the role on **Offers → Pay** (Chapter 20). If you're well below the market, talk to the client about pay. Don't keep submitting candidates to an offer that will fail.
 
-### 3. Sourcing channel has gone dry
+### 3. A source has dried up
 
-**Symptom:** Top sourcing channel from last quarter is producing fewer or weaker candidates this quarter. Application volume is down across multiple jobs.
+**Signs:** Fewer or weaker candidates from your usual source, across several jobs.
 
-**Fix:** Diversify. If LinkedIn used to be your top channel and has gone quiet, lean harder on AI Search of your existing database (Chapter 14), Talent Rediscovery (Chapter 13), Talent Pools (Chapter 12), or paid recruitment marketing (Chapter 30).
+**Fix:** Widen your net: search your own database on Find Talent (Chapter 14), rediscover past candidates (Chapter 13), use your talent pools (Chapter 12) or run a marketing campaign (Chapter 30).
 
-### 4. Time-to-fill has crept up
+### 4. Time to fill has crept up
 
-**Symptom:** Time-to-fill has slowly increased (e.g. from 28 days to 40 days). Candidates are getting picked off by competitors before you can move them forward.
+**Signs:** Time to fill has slowly grown, say from 28 to 40 days. Competitors snap up candidates first.
 
-**Fix:** Audit your stage age in the Pipeline (Chapter 16). Anything that consistently takes 4+ days at one stage is a process problem. Common culprits: slow client feedback, unclear next steps after interview, slow approval chains for offers.
+**Fix:** Check how long candidates sit in each stage on the Pipeline (Chapter 16). Anything that regularly takes four days or more at one stage is a process problem. Usual causes: slow client feedback, unclear next steps after interview and slow offer approvals.
 
-### 5. Client expectations have shifted
+### 5. One client's expectations have changed
 
-**Symptom:** A specific client's roles have become harder to fill. Other clients are normal.
+**Signs:** One client's roles are harder to fill. Others are normal.
 
-**Fix:** Have the difficult conversation (Chapter 33). The client's brief may have drifted upward, the market may have tightened, or their internal hiring process may have slowed. Address it directly, not by sourcing harder.
+**Fix:** Have the honest conversation (Chapter 33). Don't just source harder.
 
-### 6. The market has shifted
+### 6. The market has changed
 
-**Symptom:** All your fintech roles are slow. Or all your senior roles. Or all your roles in one city. The pattern is sector-wide, not job-specific.
+**Signs:** All your roles in one sector, level or city are slow.
 
-**Fix:** This is real. Markets cycle. Use Location Intel (Chapter 29) and Predictive Analytics (Chapter 25) to confirm. Once confirmed, broaden your sectors (run Talent Discovery in adjacent areas), or have honest conversations with clients about realistic timelines.
+**Fix:** Confirm it with **AI Workbench → Location Intel** (Chapter 29), **Analytics → Predictive** (Chapter 25) and **Find Talent → Market**. Then widen your sectors, or give clients realistic timelines.
 
-### 7. A team member is underperforming
+### 7. A recruiter is struggling
 
-**Symptom:** Team DNA shows one recruiter's metrics have declined. Their candidates are stuck more often than the team average.
+**Signs:** One recruiter's numbers have dropped. Their candidates get stuck more often.
 
-**Fix:** Coaching conversation. Look at their Pipeline — are they slow at responding? Are their scorecards thin? Are they hoarding candidates without progressing them? The pattern in their data tells you what to coach.
+**Fix:** Look at their pipeline together. Are they slow to reply? Are their scorecards thin? Are they holding candidates without moving them? Their data shows you what to coach.
 
-### 8. Your AI tools have drifted
+### 8. Your job requirements are off
 
-**Symptom:** AI match scores look reasonable but the candidates they're surfacing don't actually convert. AI screening is recommending people who fail at interview.
+**Signs:** AI match scores look fine, but the candidates they surface don't get hired.
 
-**Fix:** Audit the requirement tagging on your jobs — if requirements are mis-tagged, the AI optimises for the wrong thing. Re-tag and rerun.
+**Fix:** Check the requirements on your jobs. If they're wrong, matching looks for the wrong things. Fix them and match again.
 
-## The action sequence
+## What to do once you know
 
-Once you've diagnosed:
+1. **Pick the one cause with the biggest impact.** Don't fix everything at once.
+2. **Make the fix.**
+3. **Wait two weeks** and check again.
+4. **If it worked, keep it.** If not, move to the next cause.
 
-1. **Pick the single highest-impact cause** from the diagnosis. Don't try to fix everything at once.
-2. **Make the fix.** Loosen the knockout, have the client conversation, retag the requirements, coach the recruiter — whichever applies.
-3. **Wait two weeks** and re-check the metric. Two weeks is the minimum window to see signal vs noise on a fix.
-4. **If improved, leave it.** If not improved, move to the next-highest-impact cause and repeat.
-
-Don't change five things at once. You'll have no idea which fix worked.
+Don't change five things at once. You won't know which one worked.
 
 ## When to escalate
 
-Some fill rate drops aren't your problem to solve alone:
-
-- **Market-wide downturn** — talk to leadership about cost discipline and pipeline focus
-- **Major client churning** — talk to the account owner immediately
-- **Legal/compliance issue** affecting hiring — talk to your compliance lead
-- **Predictive Analytics shows the trend continuing** for 8+ weeks — this isn't a tactical fix, it's a strategic conversation
+- **A market-wide downturn** — talk to leadership about costs and focus.
+- **A major client leaving** — tell the account owner straight away.
+- **A legal or compliance issue** — talk to your compliance lead.
+- **Predictive shows the trend continuing** for 8 weeks or more — this is a strategy conversation.
 
 ## Pro tips
 
-- **Track baselines.** Without knowing your historical fill rate, you can't tell whether you're dropping. Spend 30 minutes establishing your baselines for fill rate, time-to-fill, conversion ratios.
-- **Don't react to one bad week.** Noise is noise. Wait for signal.
-- **Cross-check with team perception.** Sometimes the data shows a drop your team has already felt and discussed at lunch. Their qualitative read is usually right; the data just confirms it.
-- **Fix one thing at a time.** Multiple simultaneous changes destroy your ability to learn from the result.
-- **Document the diagnosis.** Even if you fix it quickly, write down what was wrong and what worked. Six months later when it happens again, you'll thank yourself.
+- **Know your normal.** Without your usual fill rate, time to fill and conversion rates, you can't spot a drop.
+- **Don't react to one bad week.**
+- **Ask your team.** They often feel a drop before the data shows it.
+- **Fix one thing at a time.**
+- **Write down what happened.** Next time, you'll know where to look.
 
-## Features referenced in this chapter
+## Features used in this chapter
 
-| # | Feature | Tier | Used at step |
-|---|---------|------|--------------|
-| 97 | Job AI Insights | Standard | Step 3 — diagnose stuck jobs |
-| 131 | Requirement Restriction Analyzer | Standard | Step 3 — quantify over-restriction |
-| 114 | Search Market Pulse | Premium | Step 4 — confirm market shift |
-| 134 | Screening Market Intelligence | Premium | Step 4 — current-market role view |
+| # | Feature | Where | Step |
+|---|---------|-------|------|
+| 1 | KPIs and funnel | Analytics → KPIs | Steps 1, 2 and 5 |
+| 2 | Requirement Check | AI Workbench → Requirement Check | Step 3 |
+| 3 | Job health | Jobs → Health | Step 3 |
+| 4 | Market view | Find Talent → Market | Step 4 |
+| 5 | Pay benchmarking | Offers → Pay | Cause 2 |
 
 ## Checklist
 
-- [ ] You've confirmed the drop is real (not noise) using trend, not snapshot
-- [ ] You've localised the problem using the funnel conversion view
+- [ ] You've confirmed the drop is real, using the trend
+- [ ] You've found the stage where it happens
 - [ ] You've run Requirement Check on stuck jobs
-- [ ] You've checked sourcing channel effectiveness
-- [ ] You've checked team-level patterns
-- [ ] You've picked one fix and waited two weeks before judging it
+- [ ] You've checked your sources
+- [ ] You've checked the numbers by recruiter
+- [ ] You've made one fix and waited two weeks before judging it
 
 ## Next chapter
 
@@ -180,6 +161,6 @@ Some fill rate drops aren't your problem to solve alone:
 
 - [[01 How-To Documents/recruiter/16-the-pipeline|Chapter 16 — The Pipeline]]
 - [[01 How-To Documents/recruiter/25-reading-your-analytics|Chapter 25 — Reading your analytics]]
-- [[01 How-To Documents/recruiter/26-diversity-panel-ai|Chapter 26 — Team DNA and analytics]]
+- [[01 How-To Documents/recruiter/26-diversity-panel-ai|Chapter 26 — The AI Workbench]]
 - [[01 How-To Documents/recruiter/32-candidates-ghosting|Chapter 32 — Candidates ghosting]]
 - [[01 How-To Documents/recruiter/33-client-unhappy-calibre|Chapter 33 — Client unhappy with calibre]]

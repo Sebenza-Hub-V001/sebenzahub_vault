@@ -2,8 +2,8 @@
 title: "Chapter 33 — \"My client is unhappy with the calibre\""
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
-tags: [how-to, recruiter, troubleshooting, client-management, scenario, predictive-hiring, culture-fit, social-proof, references]
+updated: 2026-12-17
+tags: [how-to, recruiter, troubleshooting, client-management, scenario, predictive-hiring, culture-fit, references]
 status: draft
 user-types: [recruiter]
 ---
@@ -58,13 +58,13 @@ You thought "senior backend developer" meant tech lead level. The client meant i
 
 **Fix:** Apologise once, briefly, and move on. Long apologies are uncomfortable for everyone. Focus on getting the brief right going forward, not on relitigating the misread.
 
-**Pro tip:** Use the Job Intake Scorecard (referenced in Chapter 9) more carefully on your next brief. The intake scorecard exists to prevent exactly this kind of misread — fill it in carefully and review it back to the client before sourcing starts.
+**Pro tip:** Read the brief back to the client in writing before you start sourcing. Each job's **Overview** in the job panel also shows an intake score out of 10, with a bar for each part of the brief. A low score is a warning that the brief needs work.
 
-**Try: #124 Culture Fit Assessment _(Standard)_.** Why this helps in this scenario: a 6-dimension AI cultural-alignment score per candidate gives the panel a defensible reason for the calibre call beyond "gut feel" — and surfaces fit gaps you missed at intake. Run it on the next round before you ship the shortlist.
+**Try: Tests → Culture fit** (Chapter 17). A culture-fit check gives the panel something more concrete than "gut feel", and can show fit gaps you missed at intake. Run it on the next round before you send the shortlist.
 
 ![[r-ch33-culture-fit-disagreement.png]]
 
-**Try: #123 Predictive Hiring _(Premium)_.** Why this helps in this scenario: it predicts on-the-job success and retention risk for each shortlisted candidate against the client's historical hiring patterns — so you can rank by likely outcomes, not just CV match. Lives at [https://www.sebenzahub.co.za/dashboard/recruiter/predictive-hiring](https://www.sebenzahub.co.za/dashboard/recruiter/predictive-hiring) (covered in [[01 How-To Documents/recruiter/34-advanced-and-platinum|Chapter 34]]).
+**Try: AI Workbench → Predictive Hiring** (Chapter 34). It estimates each shortlisted candidate's likely success and retention risk, so you can discuss likely outcomes, not just CV match. Treat it as a guide, never a decision.
 
 ![[r-ch33-predictive-vs-actual-performance.png]]
 
@@ -74,14 +74,14 @@ The client wants a "senior dev with 12 years' experience, R600k–R800k budget, 
 
 **Fix:** This is the hardest conversation. You need to push back, with evidence.
 
-- **Pull Salary Benchmarking** (Chapter 20) for this role and location. Show the client what the realistic salary range is.
-- **Pull Location Intel** (Chapter 29) for the talent pool size at their salary band.
-- **Pull Predictive Analytics** showing realistic time-to-fill for this kind of role at this salary.
+- **Pull the pay benchmark** from **Offers → Pay** (Chapter 20) for this role and location. Show the client the realistic range.
+- **Pull Location Intel** from the **AI Workbench** (Chapter 29) to show how much talent there is.
+- **Pull Find Talent → Market** (Chapter 14) for pay and competitor activity.
 - **Show the data, then make the choice clear:** "Here are the trade-offs. We can find someone in your salary band, but you'll need to relax X. Or we can find your ideal profile, but the salary needs to be Y. Which trade-off works for you?"
 
 **Pro tip:** Don't try to soften the message. Clients respect recruiters who tell them the truth backed by data. They don't respect recruiters who keep submitting hope-and-pray candidates against an impossible brief.
 
-**Try: #184 Social Proof Summary _(Standard)_.** Why this helps in this scenario: pulls your placement data into a one-page summary — "47 placements in fintech, average TTF 23 days, 89% retention at 12 months" — that backs your push-back with track record, not opinion. Generate before the difficult call. Lives in the brand surface covered in [[01 How-To Documents/recruiter/29-career-site-brand|Chapter 29]].
+**Try: your own track record.** Before the call, pull your numbers from **Analytics → KPIs** (Chapter 25), for example placements in this sector, your time to fill and how many placements passed their guarantee. A track record backs your push-back with facts, not opinion.
 
 ## After the diagnostic: the recovery plan
 
@@ -120,7 +120,7 @@ A written recovery plan does three things:
 2. **Forces specificity.** Vague feedback turns into concrete actions.
 3. **Creates accountability** for both sides. The client knows what's coming; you know what's expected.
 
-**Try: #167 Reference Check Summary _(Standard)_.** Why this helps in this scenario: when calibre is the complaint, attaching a 3-sentence AI summary of each shortlisted candidate's references (with red flags called out) shows the client you've verified what they're worried about. Run it on the next shortlist before submission, not after the complaint. Workflow lives at [https://www.sebenzahub.co.za/dashboard/recruiter/reference-checks](https://www.sebenzahub.co.za/dashboard/recruiter/reference-checks) (Chapter 30).
+**Try: reference checks before you submit.** When calibre is the complaint, check references on the next shortlist before you send it, not after. **Background Checks → References → AI Insights** (Chapter 30) summarises what referees said and points out concerns, so you can show the client you've checked what they're worried about.
 
 ## When to push back vs accept
 
@@ -174,12 +174,14 @@ A walked-away client is better than a client who churns six months later with da
 
 ## Features referenced in this chapter
 
-| # | Feature | Tier | Used at step |
-|---|---------|------|--------------|
-| 124 | Culture Fit Assessment | Standard | Pattern 2 — re-shortlist with fit data |
-| 123 | Predictive Hiring | Premium | Pattern 2 — rank by likely outcome |
-| 184 | Social Proof Summary | Standard | Pattern 3 — back push-back with track record |
-| 167 | Reference Check Summary | Standard | Recovery plan — verify before submission |
+| # | Feature | Where | Used for |
+|---|---------|-------|----------|
+| 1 | Culture fit | Tests → Culture fit | Pattern 2: re-shortlist with fit data |
+| 2 | Predictive Hiring | AI Workbench → Predictive Hiring | Pattern 2: discuss likely outcomes |
+| 3 | Pay benchmark | Offers → Pay | Pattern 3: push back with data |
+| 4 | Location Intel | AI Workbench → Location Intel | Pattern 3: show the talent supply |
+| 5 | Your KPIs | Analytics → KPIs | Pattern 3: show your track record |
+| 6 | Reference checks | Background Checks → References | Recovery plan: check before you submit |
 
 ## Checklist
 

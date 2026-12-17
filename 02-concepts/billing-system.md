@@ -88,7 +88,7 @@ This refactoring replaced duplicated billing code in `RecruiterBilling.tsx` and 
 
 ## 30-Day Free Trial System (Phases 7–10, 2026-04-24)
 
-A multi-phase trial rollout shipped during 2026-04-24. See [[09-sources/repo-sync-2026-05-06]] for full detail.
+A multi-phase trial rollout shipped during 2026-04-24. See the internal 2026-05-06 repo-sync source note for full detail.
 
 | Phase | What | Commit |
 |-------|------|--------|
@@ -127,4 +127,4 @@ A multi-phase trial rollout shipped during 2026-04-24. See [[09-sources/repo-syn
 - [[03-workflows/recruiter-journey]] — Billing in the recruiter journey
 - [[03-workflows/business-journey]] — Billing in the Business journey
 - Source: repo sync 2026-04-20 — Centralised pricing, feature entitlements seeding, unified AI-Governance/billing registries
-- Source: [[09-sources/repo-sync-2026-05-06]] — 30-day → 14-day trial default, trial Phases 7–10, overage billing, admin credit packs, plans/features xlsx export, renewal columns
+- Source: the internal 2026-05-06 repo-sync source note — 30-day → 14-day trial default, trial Phases 7–10, overage billing, admin credit packs, plans/features xlsx export, renewal columns

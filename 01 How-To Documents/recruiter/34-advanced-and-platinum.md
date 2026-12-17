@@ -2,244 +2,191 @@
 title: "Chapter 34 — Predictive Hiring, Rapid Workflow, and the path to Platinum trust"
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
-tags: [how-to, recruiter, advanced, predictive, rapid-workflow, platinum, automation, fraud-detection, hiring-manager-portal, api]
+updated: 2026-12-17
+tags: [how-to, recruiter, advanced, predictive, rapid-workflow, platinum, automation, hiring-manager-portal]
 status: draft
 user-types: [recruiter]
 ---
 
 # Chapter 34 — Predictive Hiring, Rapid Workflow, and the path to Platinum trust
 
-You've made it through 33 chapters. You know how to source, screen, interview, place, communicate, analyse, comply, and grow. This final chapter is about the things that separate good agencies from agencies competing at the top of the platform: **Predictive Hiring** for forecasting future needs, **Rapid Workflow** for urgent fills, and the consolidated playbook for reaching Platinum trust tier.
+You've made it through 33 chapters. You know how to source, screen, interview, place, communicate, analyse, comply and grow. This last chapter covers the tools you grow into once the basics run smoothly: **Predictive Hiring**, **Rapid Workflow**, **Automation**, the **Manager Portal**, and the path to **Platinum** trust.
 
-These are not features you need on day one. They're features you grow into once your basic recruitment engine is humming.
+## 1. Predictive Hiring
 
-## 1. Predictive Hiring — [https://www.sebenzahub.co.za/dashboard/recruiter/predictive-hiring](https://www.sebenzahub.co.za/dashboard/recruiter/predictive-hiring)
+Open **AI Workbench → Predictive Hiring**.
 
-Predictive Hiring is the AI tool that forecasts your clients' future hiring needs before the clients themselves know what they'll need. It analyses:
-
-- **Historical hiring patterns** at each client (frequency, role types, seasonality)
-- **Industry trends** in their sector
-- **Growth signals** (funding announcements, expansion news, executive hires)
-- **Internal signals** from the platform (your call notes, meeting frequency, recent searches the client has run)
-- **Macro indicators** (interest rates, sector hiring trends)
-
-The output: a probability-weighted forecast of what each client is likely to hire for in the next 30 / 60 / 90 days.
-
-### Why this matters
-
-The agencies that win don't wait for clients to send a brief. They walk in with: "Based on what we're seeing, you'll probably need 2 senior developers and a DevOps lead in the next 60 days. We've already started shortlisting." That's not magic — that's Predictive Hiring plus disciplined client management.
-
-When the client confirms the need, you're already 4 weeks ahead of competing agencies who are starting from scratch.
+Predictive Hiring looks at a candidate for a role and estimates how things are likely to go: their likely success, retention risk and the chance they accept. Its tabs include **Predict**, **Results**, **What-If**, **Counter-Offer**, **Compare**, **Rankings**, **Salary**, **Retention**, **Risk** and **Ghosting**.
 
 ### How to use it
 
-1. Open [https://www.sebenzahub.co.za/dashboard/recruiter/predictive-hiring](https://www.sebenzahub.co.za/dashboard/recruiter/predictive-hiring).
-2. Pick a client.
-3. Review the forecasted needs:
-   - Probable role types
-   - Probable timing
-   - Confidence level
-   - The signals that drove the prediction
-4. Decide which forecasts are worth pre-sourcing for.
-5. Start pre-emptive sourcing — build a shortlist before the brief lands.
-6. Send the client a "thinking ahead" note: "We've been watching your space and started lining up some senior dev profiles in case the team grows over the next quarter — happy to share the shortlist whenever you're ready."
-
-This message is the killer move. Even if the prediction is wrong, you've signalled that you're proactive and embedded enough to anticipate. Even when wrong, the gesture earns trust.
+1. On **Predict**, choose the candidate and the role.
+2. Read the **Results**, with the reasons behind them.
+3. Use **What-If** to test options, such as a higher salary, a fully remote role or hiring one level lower with a growth plan.
+4. Use **Counter-Offer** and **Ghosting** to spot candidates you might lose (Chapter 32).
+5. Use **Compare** to discuss two or three finalists with your client.
 
 ### The honest limits
 
-Predictive Hiring is a forecasting tool, not a crystal ball. The forecasts are probabilistic — sometimes they're wrong. Use them as a planning aid, not a guarantee. Don't over-invest in pre-sourcing for a forecast that hasn't been confirmed; do invest enough that you're not starting cold when the brief lands.
+Predictions are likelihoods, not certainties. Use them to prepare better questions and conversations. **Never use a prediction as the reason to reject someone.** The decision stays with people.
 
-## 2. Rapid Workflow — [https://www.sebenzahub.co.za/dashboard/recruiter/rapid-workflow](https://www.sebenzahub.co.za/dashboard/recruiter/rapid-workflow)
+## 2. Rapid Workflow
 
-### Rapid Workflow — _Tier: Standard_
+Open **Automation → Rapid Workflow**.
 
-**What this feature is.** Rapid Workflow is the streamlined quick-action recruitment lane for high-volume, lower-complexity roles — and the same compression engine you reach for in genuine urgency. It cuts clicks by ~60% on the simple cases by parallelising sourcing and screening, collapsing approval chains, and shortening the offer window.
-
-**Why it matters.** High-volume desks drown in admin and lose deals to slower competitors. Rapid Workflow reclaims time for the harder cases and lets you say yes to "I need someone yesterday" without burning two weeks of normal process.
-
-**How to use it.** Open [https://www.sebenzahub.co.za/dashboard/recruiter/rapid-workflow](https://www.sebenzahub.co.za/dashboard/recruiter/rapid-workflow) and follow the checklist below — confirm urgency is real, pull from existing pools, get explicit client buy-in to the compressed cadence, schedule the panel within 48 hours, offer within 24 hours of panel.
+Rapid Workflow helps you get through a big pile of applicants for one job quickly, and suits high-volume roles and genuine "we need someone now" requests.
 
 ![[r-ch34-rapid-workflow-quick-actions.png]]
 
-Rapid Workflow is for the moment a client says: "I need someone yesterday." Standard recruitment timelines (30–45 days) don't apply. This is for genuine emergencies — the senior developer who quit unexpectedly, the contract role that starts in 2 weeks, the executive who needs to be in place before a board meeting.
+### How it works
 
-Rapid Workflow compresses the standard process by removing non-essential steps and parallelising what's normally sequential.
+1. **Choose an active job** to fill and click **Start Workflow**.
+2. **Auto-Shortlist Candidates.** A keyword shortlist ranks the applicants. It's a keyword score, not AI.
+3. **Review the candidates** as cards. Approve (press **A**), or open the detail. You can review card by card or approve the strongest in one go.
+4. **Schedule interviews** for the candidates you approved.
 
-### What it changes
+**Rapid Workflow never rejects anyone on its own.** Candidates below the bar are marked **Needs review**, and a person decides on each one. Give a reject reason every time.
 
-| Standard process | Rapid Workflow |
-|---|---|
-| Sourcing → screening → interviewing → offer | Sourcing + screening in parallel; interview within 48 hours of identifying a fit |
-| Multiple interview rounds | Single panel interview |
-| Sequential approval chain | Pre-approved fast-track approval |
-| Standard background check timing | Expedited (paid uplift) |
-| 5-day offer window | 24-hour offer window |
+**History** and **Performance** show your past runs.
 
-### When to use it (and when not to)
+### When to use it
 
-**Use Rapid Workflow when:**
-- The client has a clear, time-bound need
-- You have an existing strong shortlist (Top 50 pool, Talent Pool, recent contacts)
-- The salary band is competitive enough to attract fast yes/no decisions
-- The role is well-defined enough to skip multiple interview rounds
+**Use it when:**
 
-**Don't use Rapid Workflow when:**
-- The need is artificial urgency (client just being demanding)
-- You don't have warm candidates ready
-- The role is genuinely complex and needs multiple interview rounds for fit
-- The salary is below market — fast offers below market still get declined
+- The client has a clear, time-bound need.
+- The role is well defined and has many applicants.
+- The pay is competitive enough for quick decisions.
 
-### The Rapid Workflow checklist
+**Don't use it when:**
 
-1. **Confirm the urgency is real.** Ask the client what the cost is if the role isn't filled in time. If they can't quantify it, the urgency probably isn't real.
-2. **Pull from existing pools first.** Don't cold source. Use Top 50, Talent Rediscovery (Chapter 13), recent NPS Promoters (Chapter 30).
-3. **Get the client's buy-in to a compressed process.** Single interview, fast decision, expedited background. Explicit agreement upfront.
-4. **Pre-position your strongest 2–3 candidates.** Don't try to find 10. Find 3 strong ones fast.
-5. **Schedule the panel within 48 hours of identifying the candidates.**
-6. **Make the offer within 24 hours of the panel.** The whole point is speed.
-7. **Confirm acceptance within 24 hours of offer.** Don't let the candidate "sleep on it" — that's how rapid placements collapse.
+- The urgency isn't real.
+- The role is complex and needs several interview rounds.
+- The pay is below market. Fast offers below market still get declined.
 
-### What it costs
+### A rapid placement checklist
 
-Rapid Workflow uses more credits than standard process — expedited background checks, premium AI services, prioritised matching. Your billing will reflect it. Pass these costs through to the client as part of the urgency surcharge.
+1. **Check the urgency is real.** Ask the client what it costs if the role isn't filled in time.
+2. **Start with people you know.** Use your talent pools and past candidates (Chapter 13) before cold sourcing.
+3. **Agree a short process with the client up front**: one interview and a fast decision.
+4. **Focus on your best two or three candidates.**
+5. **Interview within 48 hours** of finding them.
+6. **Make the offer within 24 hours** of the interview.
 
-Many agencies charge a **rapid placement premium** (10–25% above standard fee) for Rapid Workflow placements. The client is paying for speed; they should pay for the operational lift it requires.
+Many agencies charge a **rapid placement premium** for urgent roles. The client is paying for speed and the extra work it takes.
 
-## 3. Hands-off automation — Workflow Automation
+## 3. Automation
 
-The next feature sits at the highest end of the productivity curve. It turns the recruiter from operator into supervisor — but it only works safely once your underlying process is clean. Don't reach for it in month one.
+Open **Automation** (Chapter 23). It turns you from operator into supervisor, but only once your process is clean. Don't start here in month one.
 
-### Workflow Automation — _Tier: Premium_
+Start with one rule, not ten. Good first rules:
 
-**What this feature is.** Workflow Automation is the rules engine for repetitive hiring tasks — automatic stage transitions, notifications, bulk actions, scheduled follow-ups — driven by custom triggers you define against pipeline events.
+- When a candidate moves to **Interview**, send the interview email.
+- When an offer is accepted, create the onboarding checklist.
+- When a candidate goes quiet, tag them for re-engagement.
 
-**Why it matters.** Every recruiter has 10 admin patterns they repeat daily. Automating those reclaims 5–8 hours per week per recruiter — pure margin to the bottom line — and removes the consistency drift that creeps in when humans do the same task at different times of day.
-
-**How to use it.** Open [https://www.sebenzahub.co.za/dashboard/recruiter/workflow-automation](https://www.sebenzahub.co.za/dashboard/recruiter/workflow-automation). Start with one rule, not ten. Common first rules: "when candidate moved to Interview, send scheduling link"; "when offer accepted, trigger background check"; "when candidate inactive 7 days, send re-engagement message." Add rules incrementally and audit weekly for unexpected behaviour.
+Add rules one at a time and check **History** weekly for surprises.
 
 ![[r-ch34-workflow-automation-rule-builder.png]]
 
-## 4. Hiring Manager Portal — [https://www.sebenzahub.co.za/dashboard/recruiter/hiring-manager](https://www.sebenzahub.co.za/dashboard/recruiter/hiring-manager)
+Workflow automation is on Starter (5 workflows). Growth and above are unlimited.
 
-### Hiring Manager Portal — _Tier: Premium_
+## 4. Manager Portal
 
-**What this feature is.** The Hiring Manager Portal is a stripped-down, no-training-needed interface where your client's hiring managers review candidates, leave feedback, and approve or reject — without touching the full ATS or needing a recruiter login.
+Open **Manager Portal** in the side menu. Its tabs are **Today**, **Decisions**, **Team**, **Flow**, **Targets**, **Fairness** and **Settings**.
 
-**Why it matters.** Hiring managers won't learn a full ATS — they ghost the process and your placements stall waiting for feedback that never arrives. A simplified portal means they actually engage, which compresses time-to-fill by days per role and shows up directly in your KPI Dashboard.
+The Manager Portal is your firm's management view: the decisions waiting, how work flows through the team, targets and fairness checks.
 
-**How to use it.** Open [https://www.sebenzahub.co.za/dashboard/recruiter/hiring-manager](https://www.sebenzahub.co.za/dashboard/recruiter/hiring-manager) (it appears as **Manager Portal** in your sidebar). From the client record (Chapter 10), click **Invite Hiring Manager**. They get an email link, set a password, and land directly on the candidate review surface for their open roles. They never see other clients' candidates, your full pipeline, or anything outside their requisitions. Track engagement in the portal usage analytics — managers who never log in are a churn risk to flag at the next account check-in.
+Client hiring managers won't learn a full recruitment system. When they don't engage, feedback stalls and placements wait. So use **Manager Portal → Ask a client to review**. The client's hiring manager reviews by link and sees only the candidates who agreed to be shared (Chapter 18).
 
 ![[r-ch34-hiring-manager-portal.png]]
 
-## 5. The path to Platinum trust tier
+## 5. The path to Platinum trust
 
-Trust tier was introduced in Chapter 6. The 7-badge formula:
+Chapter 6 introduced trust tiers. Your tier depends on how many of the badges you've earned:
 
-```
-trustScore = (earnedCount / 7) * 100
-trustTier = score >= 85 ? Platinum
-         : score >= 65 ? Gold
-         : score >= 40 ? Silver
-         : Bronze
-```
+| Badges earned | Tier |
+|---|---|
+| 0 to 2 of 7 | **Bronze** |
+| 3 to 4 of 7 | **Silver** |
+| 5 of 7 | **Gold** |
+| 6 to 7 of 7 | **Platinum** |
 
-Reaching Platinum requires **6 or 7 of the 7 badges**. By the time you've worked through this guide, here's the consolidated playbook for each:
+Badges come from records, not from figures you type in.
 
-### Badges 1–3: The fast wins (within Week 1)
-
-These three badges require zero placements — they're earned from profile fields:
+### Week 1: the quick wins
 
 | Badge | What to do |
 |---|---|
-| **🆔 Identity Verified** | Verify your email address (automatic on signup) |
-| **🔗 LinkedIn Verified** | Add and verify your agency LinkedIn URL in your profile |
-| **🇿🇦 B-BBEE Certified** | Add your B-BBEE level AND upload your certificate document URL |
+| **Identity Verified** | Your email counts today. Click **Verify your identity** for the stronger ID check. |
+| **LinkedIn Verified** | Connect LinkedIn in Settings. LinkedIn must also confirm your identity. |
+| **B-BBEE Certified** | Add your B-BBEE level under **Agency → Fees** and upload your certificate under **Agency → Transformation**. |
 
-After Week 1, you should have 3 badges. **You're at Silver.** This is the floor every working agency should clear immediately.
+Three badges puts you at **Silver**.
 
-### Badges 4–5: The Month 1–2 wins (achievable with discipline)
+### Month 1: client testimonials
 
-| Badge | What to do | Time to earn |
-|---|---|---|
-| **⭐ Client Endorsed** | Use the smart testimonial engine to request testimonials from 3 best existing clients | 2–4 weeks |
-| **⚡ Response Champion** | Maintain consistent fast response times across the platform | 2–6 weeks of disciplined response |
+| Badge | What to do |
+|---|---|
+| **Client Endorsed** | Get three or more client testimonials. Use **Ask a client** so they answer it themselves. |
 
-After Month 1–2, you should have 5 badges. **You're at Gold.**
+### The first year: real placements
 
-### Badges 6–7: The first-year wins
+| Badge | What to do |
+|---|---|
+| **Placement Proven** | Record 10 or more placements on Sebenza Hub (Chapter 21). |
+| **Retention Star** | Have 5 or more recorded placements past 90 days, with at least 85% still in the job. |
 
-These require real platform volume:
+With six badges, you reach **Platinum**. (No rule earns the **Response Champion** badge yet, so Platinum needs the other six.)
 
-| Badge | What to do | Time to earn |
-|---|---|---|
-| **🏆 Placement Proven** | Reach 10 platform-recorded placements | 6–18 months for most agencies |
-| **💚 Retention Star** | Achieve 85%+ avg retention rate on those placements | Same window, but depends on screening quality |
+### Discipline, not luck
 
-After 12+ months of disciplined work, you should have 7 badges. **You're at Platinum.**
+There are no shortcuts. You can't buy Platinum or type it in. You earn it by:
 
-### What Platinum unlocks commercially
+1. Filling in your profile completely (Chapter 5).
+2. Using the platform every day (Chapters 11 onwards).
+3. Treating candidates well (Chapters 22 and 30).
+4. Recording real placements and looking after them through the guarantee (Chapter 21).
+5. Building client relationships that lead to testimonials (Chapter 10).
 
-Platinum isn't just a badge. It changes how the platform treats you:
-
-- **Inbound matching priority** — clients searching for agencies see Platinum first
-- **Premium client filters** — clients who filter "Platinum or above" can only see you
-- **Higher commission tiers** on certain platform features
-- **Visible signal of trust** — when pitching new clients, "We're a Platinum-tier agency on Sebenza Hub" is a credible third-party validation
-- **Better client retention** — clients see your tier on their dashboard and it reinforces their decision to work with you
-
-### The path is about discipline, not luck
-
-There are no shortcuts to Platinum. There's no money you can pay, no favour you can ask, no setting you can flip. You earn it by:
-
-1. Filling in your profile completely (Chapter 5)
-2. Using the platform consistently (every chapter from 11 onwards)
-3. Treating candidates well (Chapters 22, 30 — NPS, response times)
-4. Placing real candidates and tracking retention honestly (Chapter 21)
-5. Building client relationships that generate testimonials (Chapter 10)
-
-The 33 chapters before this one are the path to Platinum. This chapter is just the consolidated reminder.
+The 33 chapters before this one are the path to Platinum.
 
 ## A final word on running the agency
 
-Twenty years in recruitment will teach you a few things, and this guide is an attempt to compress them. The most important ones aren't features:
+The most important lessons aren't features:
 
-1. **The candidates and clients you treat best in the worst moments are the ones who become your moat.** Great service when things are smooth is table stakes; great service when things are hard is what builds lasting relationships.
+1. **How you treat people when things go wrong is what they remember.** Good service when things are smooth is expected. Good service when things are hard builds loyalty.
+2. **Track everything, act on the few things that matter.** The rhythm in Chapter 25 is what you need each week.
+3. **Steady beats heroic.** Two placements a month for five years is 120 placements. Four a month for six months, then burnout, is 24.
+4. **Honesty costs nothing.** Tell candidates the truth about a role, clients the truth about their brief, and yourself the truth about your numbers.
+5. **The platform is a tool, not a strategy.** It amplifies what you bring. It doesn't replace it.
 
-2. **Track everything, but act on the few things that matter.** The platform gives you 30 dashboards. The four reports in Chapter 25 are the ones you actually need weekly. The rest is for specific moments.
-
-3. **Compounding beats heroics.** A recruiter who places 2 candidates a month for 5 years places 120 candidates. A recruiter who places 4 candidates a month for 6 months and burns out places 24. Sustainable rhythms win.
-
-4. **Honesty is the cheapest competitive advantage.** Telling a candidate the truth about a role, telling a client the truth about their unrealistic brief, telling yourself the truth about your numbers — none of these cost anything, and they all compound into trust.
-
-5. **The platform is a tool, not a strategy.** Sebenza Hub is the most capable recruitment platform built for South Africa. But the agencies that win on it are the ones whose strategy was right *before* they used the platform. The platform amplifies what you bring; it doesn't substitute.
-
-You now have everything you need to use the platform properly. The rest is execution. Good luck.
+You now have what you need. The rest is doing it. Good luck.
 
 ## Features covered in this chapter
 
-| # | Feature | Tier |
-|---|---------|------|
-| 210 | Rapid Workflow | Standard |
-| 214 | Workflow Automation | Premium |
-| 204 | Hiring Manager Portal | Premium |
+| # | Feature | Where |
+|---|---------|-------|
+| 1 | Predictive Hiring | AI Workbench → Predictive Hiring |
+| 2 | Rapid Workflow | Automation → Rapid Workflow |
+| 3 | Automation rules | Automation |
+| 4 | Manager Portal | Manager Portal |
+| 5 | Trust badges and tiers | Profile → You → Your card (Chapter 6) |
 
 ## Checklist
 
-- [ ] You understand what Predictive Hiring is and when to use it
-- [ ] You know the conditions under which Rapid Workflow is appropriate
-- [ ] You can list the 7 trust badges and how to earn each one
-- [ ] You have a realistic plan for moving from your current trust tier to the next one
-- [ ] You've internalised the principle that the platform amplifies discipline, doesn't replace it
+- [ ] You know what Predictive Hiring does, and that it never decides
+- [ ] You know when Rapid Workflow fits, and that a person reviews every candidate
+- [ ] You've started with one automation rule
+- [ ] You can list the badges and how to earn each one
+- [ ] You have a plan to move up one trust tier
 
 ## End of guide
 
-You've reached the end. The plan and source pages remain in the wiki — use [[01 How-To Documents/recruiter/index|the guide index]] to jump back to any chapter.
+You've reached the end. Use [[01 How-To Documents/recruiter/index|the guide index]] to jump back to any chapter.
 
 ## References
 
 - [[01 How-To Documents/recruiter/index|Manual index]]
 - [[01 How-To Documents/recruiter/06-ai-profile-assets|Chapter 6 — Trust tier playbook]]
-- [[01 How-To Documents/recruiter/25-reading-your-analytics|Chapter 25 — Predictive analytics]]
-- [[03-workflows/recruiter-journey]] — The full journey doc this guide is built on
+- [[01 How-To Documents/recruiter/25-reading-your-analytics|Chapter 25 — Reading your analytics]]
+- [[03-workflows/recruiter-journey]] — The full journey this guide is built on

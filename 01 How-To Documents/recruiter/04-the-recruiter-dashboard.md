@@ -2,44 +2,48 @@
 title: "Chapter 4 — The recruiter dashboard"
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
-tags: [how-to, recruiter, dashboard, navigation, analytics, billing, notifications]
+updated: 2026-12-17
+tags: [how-to, recruiter, dashboard, navigation, home, billing, notifications]
 status: draft
 user-types: [recruiter]
 ---
 
-# Chapter 4 — The recruiter dashboard: Recruitment Path and Parallel Tracks
+# Chapter 4 — The recruiter dashboard: Home and the side menu
 
-You've just finished onboarding and landed on [https://www.sebenzahub.co.za/dashboard/recruiter/profile](https://www.sebenzahub.co.za/dashboard/recruiter/profile). Before you start clicking around, take ten minutes to understand the dashboard layout. The recruiter side of Sebenza Hub has roughly 100 pages organised into an 8-step Recruitment Path and four Parallel Tracks — knowing how they're grouped will save you hours of hunting.
+After you name your firm, you land on **Home**: [https://www.sebenzahub.co.za/dashboard/recruiter/home](https://www.sebenzahub.co.za/dashboard/recruiter/home). Before you start clicking around, take ten minutes to learn the layout. The recruiter side of Sebenza Hub has about 36 menu rows in 10 groups. Many pages hold several tools as **tabs**, so knowing where things live will save you hours of hunting.
 
 ![[r-ch04-dashboard-full-view.png]]
 
-## The three sections of the sidebar
+## The side menu
 
-The left sidebar is divided into three sections, in this order from top to bottom:
+The side menu has three parts, from top to bottom:
 
-1. **Recruitment Path** — the linear journey from agency profile to placement.
-2. **Parallel Tracks** — the four "always-on" sets of tools that support the path.
-3. **Supporting** — knowledge base, billing, settings.
+1. **Recruitment Path** — five groups that follow a placement from agency to onboarding.
+2. **Parallel Tracks** — four groups of "always-on" tools that support the path.
+3. **Account** — your wikis, billing and settings.
 
-A thick visual divider separates the Recruitment Path from the Parallel Tracks. This is intentional. The Recruitment Path is what you walk through to make a placement; the Parallel Tracks are tools you reach for at specific moments.
+A divider separates the Recruitment Path from the Parallel Tracks. The Recruitment Path is what you walk through to make a placement. The Parallel Tracks are tools you reach for at specific moments.
 
 ## The Recruitment Path (in order)
 
-The path follows the actual sequence of work in an agency:
+| Group | Menu rows | What you do here |
+|-------|-----------|------------------|
+| **Agency & Clients** | Home · Profile · Team · Clients · Manager Portal | Your daily start page, your agency profile and card, your team, your corporate clients, and the portal you share with client hiring managers |
+| **Jobs & Sourcing** | Jobs · Candidates · Talent Pools · Find Talent | Post jobs, keep your candidate records, build talent pools, and source new people |
+| **Screen & Evaluate** | Applications · Pipeline · Tests · Background Checks | Read applications, move candidates through stages, test them, and run checks |
+| **Interview** | Scheduling · Interview Kits · Video Interviews · Scorecards | Book interviews, prepare questions, run video interviews, and score candidates |
+| **Offer & Place** | Offers · Placements · Onboarding | Make and track offers, record placements, and onboard new hires |
 
-| Step | Sidebar group | What you do here |
-|------|---------------|------------------|
-| 1 | Agency Profile | Fill out who your agency is — branding, credentials, performance, terms |
-| 2 | Clients | Add and manage corporate clients |
-| 3 | Post Jobs | Create and publish jobs (your own or for clients) |
-| 4 | Source Candidates | Find candidates through 8 different sourcing tools |
-| 5 | Screen & Evaluate | Pipeline (Kanban), screening tools, scorecards, tests |
-| 6 | Interview | Scheduling, interview kits, video, hiring manager portal |
-| 7 | Make Offer | Templates, approvals, negotiation, predictor, analytics |
-| 8 | Place & Retain | Submissions, placements, KPIs, post-hire onboarding |
+Several of these pages hold more tools as tabs. The big ones:
 
-Some groups have a single page; others have many. **Source Candidates** has 8 pages (each is a different sourcing channel); **Make Offer** has 11 (the offer lifecycle is rich). Don't try to learn them all on day one — the guide takes you through them in order in Parts 2–5.
+- **Find Talent** holds AI Search, Talent Discovery, LinkedIn Leads, Referrals and Market Intel.
+- **Candidates** holds Rediscover and CV Exports.
+- **Talent Pools** holds Contacts and Re-Engagement.
+- **Jobs** holds the AI JD Writer and Screening.
+- **Tests** holds the Library, Templates and Culture Fit.
+- **Background Checks** holds References.
+- **Offers** holds Letters, Templates, Approvals, Compliance, Analytics, Compare, Activity, Negotiations and Pay tools (benchmarking, the salary calculator and the offer predictor).
+- **Placements** holds Submissions.
 
 ![[r-ch04-recruitment-path-sidebar.png]]
 
@@ -47,74 +51,83 @@ Some groups have a single page; others have many. **Source Candidates** has 8 pa
 
 Below the divider you'll find:
 
-- **Communication & Automation** (9 pages) — Unified Inbox, sequences, templates, chatbot, WhatsApp, workflow automation. You'll start using this on Day 2 once you have your first candidates.
-- **Analytics & Intelligence** (7 pages) — KPI Dashboard, predictive analytics, team DNA, panel analysis, engagement scores, diversity, requirement check. You'll start using this in Week 2 when you have data to look at.
-- **Compliance & Governance** (5 pages) — POPIA, B-BBEE, EE Reports, Audit Trail, Approval Workflows. You'll touch these monthly for routine reporting and during audits.
-- **Brand & Growth** (5 pages) — Career Site, Brand Page, Job Boards, Recruitment Marketing, Location Intel. You'll set these up in your first month and revisit when you're growing or entering new markets.
+- **Communication & Automation** — Inbox, Templates (with Sequences as a tab), WhatsApp (with Apply and Broadcasts as tabs), Chatbot (with the Screening bot as a tab) and Automation (with Rapid workflow as a tab). You start using these once you have your first candidates.
+- **Analytics & AI** — Analytics (with Reports, KPIs, Predictive and Candidate NPS as tabs) and the **AI Workbench** (Team DNA, Panel Analysis, Engagement, Requirement Check, Candidate Summary, Location Intel, Predictive Hiring and Batch jobs). You start using these once you have data to look at.
+- **Compliance & Governance** — Compliance (POPIA, with the Audit Trail as a tab), Equity (Employment Equity, with B-BBEE and Diversity as tabs), Blind Hiring and Approvals. You touch these for routine reporting and during audits.
+- **Brand & Growth** — Brand (with the Career Site as a tab), Job Boards and Marketing. You set these up in your first month and come back when you're growing.
 
-The Parallel Tracks are not optional, but they don't need attention every day. They activate at specific moments — when you're drowning in messages, when fill rates drop, when an audit lands, when you're trying to win a new client.
+The Parallel Tracks are not optional, but they don't need attention every day. They matter at specific moments: when you're drowning in messages, when fill rates drop, when an audit lands, when you're trying to win a new client.
 
 ![[r-ch04-parallel-tracks-sidebar.png]]
 
-## Supporting
+> **Old links still work.** Many pages that used to have their own menu row are now tabs. If you have an old bookmark, such as `/dashboard/recruiter/offer-letters`, it opens the right tab on the new page (here, Offers → Letters).
+
+## Account
 
 At the bottom you'll find:
 
-- **Knowledge Base** — your own internal wikis (notes, processes, playbooks for your team). Different from Sebenza Hub's product documentation.
-- **Billing** — your subscription, invoices, usage.
-- **Settings** — team members, integrations, pipeline customisation, notification preferences.
+- **Wikis** — your own internal notes, processes and playbooks for your team. Different from this guide.
+- **Billing** — your plan, invoices, payments and credits.
+- **Settings** — organisation details, team and roles, notifications, integrations, pipeline stages and more.
 
-You can ignore Knowledge Base on day one. Billing and Settings you'll touch within your first week.
+You can ignore Wikis on day one. Billing and Settings you'll touch within your first week.
 
-## What the dashboard actually shows you
+## Home — your start page
 
-Two features are wired into the dashboard from day one — one tells you how your desk is performing, the other tells you what you're spending. Both are free on every plan. Get familiar with both before you start posting jobs.
+Home is the first row in the menu and the page you land on after you sign in.
 
-### Basic Analytics — _Tier: Free_
+### On your first day
 
-**What this feature is.** Basic Analytics shows job views, applicant counts, and the headline recruitment metrics at the job and desk level. It's the always-on summary block on your dashboard — no setup required, populated automatically as activity flows in.
+Until your desk is live, Home shows the **Launch path**: create your account, name your agency, verify your WhatsApp number, post your first role and publish your card. Chapter 3 explains each step.
 
-**Why it matters.** Every recruiter wants to know "how's my desk doing?" without opening a separate analytics page. Free basics anchor that question inside Sebenza Hub instead of pushing you to spreadsheets — which is the only way the daily check-in habit forms. Deeper analytics (time-to-hire, funnel conversion, cost-per-hire) are covered in Chapter 25.
+### Once your desk is live
 
-**How to use it.** Runs automatically. Open `/dashboard/recruiter` and the metrics tiles are at the top. Click any tile to drill into the underlying job or applicant list.
+When your first role is live, Home changes. From top to bottom:
 
-### Billing & Usage Limits — _Tier: Free (all paying users)_
+- **The band.** A greeting, the date and one sentence that sums up your desk. Beside it are **Log a call** and **Post a role**. If you own the firm, you can switch between **Mine** and **My firm** to see your own desk or the whole firm's.
+- **The Desk Agent bar.** Type a question about your desk, such as "Which client is slowest to answer?". It answers from your own records. Press **/** to jump to it.
+- **Three tiles:** **Yours to move** (work waiting on you, late items first), **Waiting on others** (who owes you an answer) and **On today's line** (interviews, calls and debriefs).
+- **Desk cards**, each answering one question:
+  - *Who is waiting on me?* — offers, applications, checks, interviews, jobs and clients that need your next move.
+  - *Where must I be today?* — today's interviews and calls. Connect your calendar to see the rest of your day.
+  - *Where is each role stuck?* — where each live role's candidates sit, and which stage has stopped moving.
+  - *Who do I already know for this role?* — people in your book who fit a live role and agreed to be matched.
+  - *Where is my next client?* — clients who have gone quiet for 20 working days, with a button to draft a check-in.
+  - *What do clients see on my card?* — your public card.
+- **Your desk in numbers.** Charts for the last 15 South African working days: Arrivals, When they apply, Source to stage, How far, First reply, Kept in touch and Coming in. Each chart says what it counts and when it was read.
 
-**What this feature is.** Billing & Usage Limits shows your current plan, invoices, payment methods, and — most importantly — real-time consumption of every metered feature against your monthly cap. Everything commercial about your account lives at [https://www.sebenzahub.co.za/dashboard/recruiter/billing](https://www.sebenzahub.co.za/dashboard/recruiter/billing).
+### Morning summary
 
-**Why it matters.** No one wants a surprise bill. Transparent usage-vs-limit tracking is what stops you from hitting a paywall in the middle of a sprint and what tells you when an upgrade would save money compared to credit top-ups. Chapter 4.5 explains the commercial model in detail; this is where you watch it.
+From Home you can switch on a **Morning summary**. It sends you a short summary of your desk each working morning on your verified WhatsApp number, at a time you choose. You choose what it includes: the summary sentence, your first three rows and the first thing on your line. You can stop it at any time.
 
-**How to use it.** Bookmark [https://www.sebenzahub.co.za/dashboard/recruiter/billing](https://www.sebenzahub.co.za/dashboard/recruiter/billing) from day one. Check the *Usage history* tab weekly during your first month so you learn which metered features you actually consume. The *Plan recommendation* card flags when your usage pattern suggests an upgrade.
+> **Keyboard shortcuts:** **J** and **K** move through the queue, **Enter** does the focused row's action, **/** opens the Desk Agent, and **?** shows all shortcuts.
+
+![[r-ch04-home-live-desk.png]]
+
+## Billing — know what you're spending
+
+Everything commercial about your account lives at [https://www.sebenzahub.co.za/dashboard/recruiter/billing](https://www.sebenzahub.co.za/dashboard/recruiter/billing). Your plan belongs to your **firm**, not to you personally.
+
+The Billing page has these tabs: **Overview**, **Invoices**, **Payments**, **Credits**, **Expenses**, **Health Score**, **Budget**, **Tax Hub**, **Intelligence**, **Referrals** and **Plans**.
+
+Start with **Overview**, which shows your current plan and how much of each monthly allowance you have used. **Plans** is where you compare and change plans. **Credits** is where you buy top-ups. Chapter 4.5 explains how plans and credits work.
 
 ![[r-ch04-billing-usage-page.png]]
 
 ## Notifications — set them once, on day one
 
-The dashboard is also where you tell Sebenza Hub how to reach you when something needs your attention. Configure notification channels now so interview reminders, offer deadlines, and candidate replies never sit in a tab you forgot to open.
+Tell Sebenza Hub how to reach you, so interview reminders, offer deadlines and candidate replies never sit in a tab you forgot to open.
 
-### Email Notifications — _Tier: Free_
+Open Settings: [https://www.sebenzahub.co.za/dashboard/recruiter/settings](https://www.sebenzahub.co.za/dashboard/recruiter/settings) → **Notifications**.
 
-**What this feature is.** Email Notifications send alerts and updates to your inbox — new matches, application status changes, messages from candidates and clients, scheduling events. The default channel for every account.
+Each event has a switch for three channels: **Email**, **Push** and **Slack**. The events are grouped:
 
-**Why it matters.** Email is the baseline notification channel everyone expects. Free access ensures no recruiter misses a critical update — interview time, offer acceptance, client reply — just because of their plan tier.
+- **Application Notifications** — new application received, application stage changed, application withdrawn.
+- **Interview Notifications** — interview scheduled, interview reminder, interview feedback due, candidate no-show.
+- **Offer Notifications** — offer accepted, offer declined, offer expiring soon.
+- **Team & Collaboration** — team member joined, mentions and tags, task assigned to you.
 
-**How to use it.** Open Settings: [https://www.sebenzahub.co.za/dashboard/recruiter/settings](https://www.sebenzahub.co.za/dashboard/recruiter/settings) → **Notifications** and toggle the event types you want emailed. Defaults are sensible; tighten or loosen per your inbox tolerance.
-
-### SMS Notifications — _Tier: Standard_
-
-**What this feature is.** SMS Notifications deliver time-critical alerts to your mobile — interview reminders, offer deadlines, 2FA codes, urgent client replies.
-
-**Why it matters.** SMS has a ~98% open rate and reaches you without data. For time-critical moments (interview in 2 hours, candidate accepted overnight), SMS is the only channel that reliably gets through — and the same applies when SMS goes out to candidates on your behalf.
-
-**How to use it.** In **Notifications**, add a verified mobile number and tick the events you want via SMS. Keep the list short — every channel deserves a deliberate choice, not a check-everything default.
-
-### All Notification Channels — _Tier: Premium_
-
-**What this feature is.** Full channel coverage — email, SMS, push, and WhatsApp — with per-event channel rules. You can route candidate messages to WhatsApp, offer deadlines to SMS, and dashboard digests to email all from one config.
-
-**Why it matters.** Different people prefer different channels, and a senior recruiter on a busy day needs every channel available to reach high-priority candidates and clients. Multi-channel routing is the power-user setting that turns notifications from noise into signal.
-
-**How to use it.** In **Notifications**, switch the view to **Per-event channels** and pick the channel for each event type. Set quiet hours to suppress non-urgent channels overnight.
+Under **Digest & Quiet Hours** you can get a digest instead of single alerts, and set quiet hours so non-urgent alerts wait until morning.
 
 ![[r-ch04-notifications-settings.png]]
 
@@ -122,46 +135,46 @@ The dashboard is also where you tell Sebenza Hub how to reach you when something
 
 Don't try to use everything. Here's the right order for your first half-hour:
 
-1. **Stay on Profile** — [https://www.sebenzahub.co.za/dashboard/recruiter/profile](https://www.sebenzahub.co.za/dashboard/recruiter/profile) — and fill in the rich agency profile basics (5–10 minutes; you can perfect it later). Chapter 5 walks through this in detail. The reason this comes first: nothing else looks credible until your profile is complete.
-2. **Skip to Clients** — [https://www.sebenzahub.co.za/dashboard/recruiter/clients](https://www.sebenzahub.co.za/dashboard/recruiter/clients) — and add at least one client (2 minutes). Even if you're a solo agency and your "client" is yourself for direct hires, the system needs at least one client before you can post a job that has commercial meaning. Chapter 8 covers this properly.
-3. **Go to Jobs** — [https://www.sebenzahub.co.za/dashboard/recruiter/jobs](https://www.sebenzahub.co.za/dashboard/recruiter/jobs) — and create a job draft (5 minutes). Don't publish it yet — just see how the form works. Chapter 11 walks through this properly. Save as draft.
-4. **Open Pipeline** — [https://www.sebenzahub.co.za/dashboard/recruiter/pipeline](https://www.sebenzahub.co.za/dashboard/recruiter/pipeline) — (2 minutes). It will be empty. That's fine. This is where you'll spend most of your daily time once candidates start flowing in. Chapter 16 explains the Kanban view.
-5. **Visit Settings** — [https://www.sebenzahub.co.za/dashboard/recruiter/settings](https://www.sebenzahub.co.za/dashboard/recruiter/settings) — (5 minutes) and check who's listed as a team member, what notifications are on, and whether your time zone is correct.
+1. **Work through the Launch path on Home** (10 minutes). Name your agency and verify your WhatsApp number on your Profile. Chapter 5 walks through the Profile page.
+2. **Add a client** at [https://www.sebenzahub.co.za/dashboard/recruiter/clients](https://www.sebenzahub.co.za/dashboard/recruiter/clients) (2 minutes). Even a solo agency needs at least one client, because every job sits under a client. Chapter 8 covers this properly.
+3. **Create a job draft** at [https://www.sebenzahub.co.za/dashboard/recruiter/jobs](https://www.sebenzahub.co.za/dashboard/recruiter/jobs) (5 minutes). Just see how the form works. Chapter 11 walks through it.
+4. **Open the Pipeline** at [https://www.sebenzahub.co.za/dashboard/recruiter/pipeline](https://www.sebenzahub.co.za/dashboard/recruiter/pipeline) (2 minutes). It will be empty. Chapter 16 explains it.
+5. **Visit Settings** at [https://www.sebenzahub.co.za/dashboard/recruiter/settings](https://www.sebenzahub.co.za/dashboard/recruiter/settings) (5 minutes). Check who's on your team (**Team & Roles**) and which notifications are on.
 
-That's it. Don't sign up for AI Search, don't import LinkedIn leads, don't run a WhatsApp campaign. None of that is useful until your profile, clients, and jobs are real.
+That's it. Don't start AI sourcing, LinkedIn imports or WhatsApp broadcasts yet. None of that is useful until your profile, clients and jobs are real.
 
-## AI progress messaging — what those status updates mean
+## AI progress messages — what those status updates mean
 
-When you trigger an AI feature (screening a CV, generating a JD, running video analysis, scoring a candidate), you'll see a multi-phase status indicator instead of a generic spinner: typically **drafting → validating → scoring → finalising**, with the active phase highlighted. This isn't decorative — it tells you what the platform is actually doing on your behalf.
+When you start an AI feature (screening a CV, writing a job description, analysing a video interview, scoring a candidate), you see a status that moves through phases instead of a plain spinner. This tells you what the platform is doing:
 
-Two practical effects:
+- **You can tell whether it's stuck.** If the status has not moved for two minutes, that's worth reporting. If it has moved through several phases, it's just a slow run.
+- **Every AI feature works the same way**, so later chapters don't repeat this.
 
-- **You know whether it's stuck.** A spinner that hasn't moved in 30 seconds could be doing real work or could be hung. The phase indicator makes the difference visible — if you've been on "validating" for two minutes, that's a real problem worth reporting; if it's moved through three phases, it's just a slow run.
-- **Feature chapters don't need to repeat it.** Every AI feature in this manual uses the same progress pattern. When chapter 17 says "AI screening runs against every application", or chapter 19 says "video analysis runs automatically on every recorded interview", that's the same drafting → validating → scoring → finalising flow you saw on the dashboard.
+Many AI features also ask for your **AI consent** the first time you use them, and some use **credits**. The button usually says so, for example "Rewrite with AI · 1 credit".
 
 ## Two patterns to watch out for
 
-1. **The "shiny tools" trap.** Sebenza Hub has Predictive Hiring, Video Analysis, Offer Predictor, AI Intelligence, Team DNA, and a dozen other AI features. They're all useful — but they're useful *after* you have data to feed them. On day one, they have nothing to predict. Resist the urge to enable them all immediately. Part 11 covers them properly once you have a baseline.
-2. **The "everything at once" trap.** New users sometimes try to set up automation, sequences, the chatbot, the career site, the brand page, and the WhatsApp integration all in their first session. None of this works without real candidates and real client jobs. Build the recruitment path first; layer the tracks on top once it's flowing.
+1. **The "shiny tools" trap.** The AI Workbench, predictive hiring, video analysis and the offer predictor are all useful, but only after you have data to feed them. On day one they have nothing to work from. Chapter 34 covers them once you have a baseline.
+2. **The "everything at once" trap.** New users sometimes try to set up automation, sequences, the chatbot, the career site, the brand page and WhatsApp all in the first session. None of it works without real candidates and real jobs. Build the Recruitment Path first, then add the Parallel Tracks once it's flowing.
 
 ## Checklist
 
-- [ ] You can identify the three sidebar sections: Recruitment Path, Parallel Tracks, Supporting
-- [ ] You understand the path is linear (Steps 1–8) and the tracks are situational
-- [ ] You've spent your first 30 minutes on profile + client + job draft, not on shiny AI tools
-- [ ] You've checked Settings for time zone and notifications
-- [ ] You've bookmarked [https://www.sebenzahub.co.za/dashboard/recruiter/billing](https://www.sebenzahub.co.za/dashboard/recruiter/billing) → *Usage history*
-- [ ] You've configured at least Email Notifications (and SMS if you're on Standard or above)
+- [ ] You can name the three parts of the side menu: Recruitment Path, Parallel Tracks, Account
+- [ ] You know that many tools are now tabs inside a bigger page
+- [ ] You know what Home shows on day one (the Launch path) and once your desk is live
+- [ ] You spent your first 30 minutes on the Launch path, a client and a job draft, not on AI tools
+- [ ] You checked **Settings → Notifications**
+- [ ] You know where your plan and credits are: **Billing → Overview** and **Plans**
 
 ## Features covered in this chapter
 
-| # | Feature | Tier |
-|---|---------|------|
-| 1 | Basic Analytics | Free |
-| 2 | Billing & Usage Limits | Free (all paying users) |
-| 3 | Email Notifications | Free |
-| 4 | SMS Notifications | Standard |
-| 5 | All Notification Channels | Premium |
+| # | Feature | Where |
+|---|---------|-------|
+| 1 | Home (Launch path, desk cards, desk numbers) | Home |
+| 2 | Desk Agent | Home |
+| 3 | Morning summary | Home |
+| 4 | Billing and usage | Billing |
+| 5 | Notifications (Email, Push, Slack) | Settings → Notifications |
 
 ## Next chapter
 

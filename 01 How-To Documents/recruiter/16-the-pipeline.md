@@ -2,8 +2,8 @@
 title: "Chapter 16 — The Pipeline (Kanban)"
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
-tags: [how-to, recruiter, pipeline, kanban, daily-workflow, engagement-scoring, requirement-analyzer]
+updated: 2026-12-17
+tags: [how-to, recruiter, pipeline, kanban, daily-workflow, team-votes, auto-pilot, equity]
 status: draft
 user-types: [recruiter]
 ---
@@ -12,174 +12,150 @@ user-types: [recruiter]
 
 ![[r-ch16-pipeline-kanban-hero.png]]
 
-If you only opened one page in Sebenza Hub every morning, it should be the Pipeline. This is where every candidate for every active job sits, organised by stage, with everything you need to move them forward visible at a glance. Most successful recruiters spend 60% of their platform time here.
-
-This chapter walks through how to read the Pipeline, how to move candidates through it efficiently, the daily routine that turns it into a habit instead of a chore, and the two AI signals that ride alongside the Kanban — engagement scoring and requirement-restriction analysis.
+If you only opened one page in Sebenza Hub every morning, it should be the Pipeline. Every candidate on a job sits here, by stage, with what's owed next. This chapter covers how to read it, how to move people through it, and a daily routine that makes it a habit.
 
 ## Where it lives
 
-[https://www.sebenzahub.co.za/dashboard/recruiter/pipeline](https://www.sebenzahub.co.za/dashboard/recruiter/pipeline) — the master Kanban board for your entire agency.
+Open **Pipeline** in the side menu (Screen & Evaluate): [https://www.sebenzahub.co.za/dashboard/recruiter/pipeline](https://www.sebenzahub.co.za/dashboard/recruiter/pipeline).
 
-### Pipeline View — _Tier: Free_
+The Pipeline shows **one job (requisition) at a time**. Use the switcher at the top to pick a job, or press **J** and **K** to step through them. To compare jobs, tick several to show them side by side in lanes.
 
-**What this feature is.** The Pipeline View is a visual recruitment funnel with stage tracking — sourced, screened, interviewed, offered, placed — for every candidate on every active job in your agency.
+The Pipeline is on every plan. Free has a basic three-stage board. Starter adds custom stages, compare and Auto-Pilot (3 rules). Growth and above have unlimited Auto-Pilot rules.
 
-**Why it matters.** Every recruiter needs a Kanban of their pipeline; making it free means no one on your team has a reason to fall back to a spreadsheet. That's how Sebenza Hub becomes the daily tool, not just an ATS you log into when you remember.
+## The tabs
 
-**How to use it.** Open [https://www.sebenzahub.co.za/dashboard/recruiter/pipeline](https://www.sebenzahub.co.za/dashboard/recruiter/pipeline). Read the columns left-to-right (New → Placed). Drag and drop a card to advance a candidate. The rest of this chapter is the playbook for using it well.
+| Tab | What it's for |
+|---|---|
+| **Board** | The Kanban board: one column per stage |
+| **Stages** | How many sit in each stage, how long they've been there, and who is past the target |
+| **Compare** | Select two or more cards on the board, then compare them side by side |
+| **Team votes** | Each person on the hiring team votes once per candidate |
+| **Auto-Pilot** | Rules that act when a card enters a stage, sits too long or gets scored |
+| **Equity** | The share of designated-group candidates at each stage |
+| **Saved** | Comparisons you've saved |
 
-## The Kanban view
+## The Board
 
-The Pipeline is laid out as columns, one per stage. The default stage set:
+The default stages are:
 
 | Stage | What's here |
 |---|---|
-| **New** | Just applied, not yet reviewed |
-| **Screening** | Under active screening (chatbot, tests, manual review) |
-| **Interview** | Scheduled for or in the interview process |
-| **Offer** | Offer extended, awaiting response |
-| **Placed** | Candidate accepted and started (or starting) |
-| **Rejected** | Rejected at any stage |
-| **Withdrawn** | Candidate withdrew |
+| **New** | Just applied, or just added, not yet reviewed |
+| **Screening** | Being screened |
+| **Interview** | In the interview process |
+| **Offer** | Offer made, waiting for an answer |
+| **Hired** | Accepted |
+| **Rejected** | Turned down at any stage |
+| **Withdrawn** | The candidate pulled out |
 
-Each column shows a stack of candidate cards. Each card shows:
+A job can have its own stages. Set them in the job's create pane, on the **Publishing** tab (Chapter 11).
 
-- Candidate name (or anonymised ID if blind hiring is on)
-- The job they're applied to
-- AI match score (the number that helps you prioritise)
-- Last activity timestamp
-- Stage age (how long they've been stuck in the current stage)
-- Quick-action icons (notes, schedule, message, reject)
+You can show the board as **Board**, **List** or **Compact**, and order it by **Board order** or by **Waiting on** (who owes the next step). Each card shows the candidate, their AI match score and what's waiting. If blind hiring is on, names are hidden (Chapter 17).
 
-You can drag and drop a card from one column to another to advance the candidate. The status updates instantly, the audit trail records the move, and any automation rules tied to the new stage fire (e.g. an "interview scheduled" auto-message).
+### Moving candidates
+
+Drag a card to another column, or select it and use **Move to**. To move many at once, select several cards and move them together. Any card that can't move is named, never skipped silently.
+
+**Ask before notifying** decides whether each move asks if the candidate should be told. On, every move asks. Off, moves are quiet. Leave it on until you know your process well.
 
 ![[r-ch16-drag-between-stages.png]]
+
+### Quick filters
+
+The quick filters answer the questions you ask most:
+
+- **Who waits on me here?**
+- **Which cards are over the SLA?** (past the stage's day target)
+- **Whose scorecard is owed?**
+- **How does each stage pass by group?**
+
+You can also filter by score: **Excellent** (80% and up), **Good** (60 to 79%), **Fair** (40 to 59%), **Low** (under 40%) or **Not scored**. Search by name, email or skills.
+
+### Other actions
+
+- **Add candidates** — pick people from your database. They join the **New** stage.
+- **Read by AI** — the AI gives an opinion on the board. It uses your AI quota.
+- **Export CVs** — opens CV Exports with your selection already picked.
+- **Open in WhatsApp** — message a candidate on WhatsApp.
 
 ## How to read the Pipeline at a glance
 
 The Pipeline tells you four things in 30 seconds:
 
-1. **How healthy is each job?** A job with 50 candidates in New, 5 in Screening, and 0 in Interview is in trouble — the screening stage is the bottleneck.
-2. **Where are people stuck?** Cards with high *stage age* (e.g. 7+ days in Screening) are problems. They're ghosting either you or the platform.
-3. **Where's your next placement coming from?** Cards in Offer with strong match scores are your imminent revenue. If that column is empty, your forecast is empty.
-4. **What did you ignore yesterday?** Sort by last activity ascending — the cards at the top haven't been touched in days. They need attention now.
+1. **How healthy is this job?** 50 in New, 5 in Screening and none in Interview means screening is the bottleneck.
+2. **Where are people stuck?** The **Stages** tab shows who's past the stage target.
+3. **Where's your next placement coming from?** Strong cards in Offer are your next revenue. If that column is empty, so is your forecast.
+4. **What's waiting on you?** Order by **Waiting on**, or use **Who waits on me here?**.
 
-### Candidate Engagement Scorer — _Tier: Standard_
+## Team votes
 
-**What this feature is.** The Engagement Scorer rates each candidate's engagement throughout the pipeline — responsiveness, enthusiasm, reciprocation — and flags those whose signals predict drop-off.
+On **Team votes**, each person on the hiring team votes once per candidate. The word on top is the team's overall read. Votes make it easy to see where the team agrees and where it needs to talk.
 
-**Why it matters.** You lose candidates silently in week 2 of a 4-week process. By the time you notice they've gone quiet, they've usually accepted somewhere else. Engagement scoring surfaces the cooling-off candidates while there's still time to intervene.
+## Auto-Pilot
 
-**How to use it.** The score sits on each candidate card next to the AI match score. Filter the Pipeline by **Engagement: declining** once a day — anyone in that bucket gets a personal call or WhatsApp, not another templated email. If you're already messaging via the Unified Inbox (Chapter 22), the sentiment indicator there is the same signal in real-time.
+**Auto-Pilot** holds rules for this job that act when a card enters a stage, sits too long, or gets scored. Use it for repetitive moves, such as a reminder when someone sits in Screening too long. Chapter 23 covers automation in depth.
 
-![[r-ch16-engagement-score-card.png]]
+## Equity
 
-### Requirement Restriction Analyzer — _Tier: Standard_
-
-**What this feature is.** AI scans a job's requirements and flags criteria that are unnecessarily restricting your candidate pool — "5+ years" when 3 would do, "degree required" when work-sample would do, location bands narrower than the role actually needs.
-
-**Why it matters.** Every nice-to-have you treat as a must-have cuts the funnel. The Analyzer shows the hiring manager — in concrete numbers — how much each constraint is costing them, which is the conversation you can't have on gut feel alone.
-
-**How to use it.** Open any job that's stalling for volume in the Pipeline and click **Analyze requirements**. The platform reports which criteria are doing the heaviest rejecting and what the candidate count would look like with each one relaxed. Take the report into your next client check-in (Chapter 10) when you need them to soften a requirement.
-
-![[r-ch16-requirement-restriction-warning.png]]
-
-## Filters that matter
-
-The Pipeline has filters at the top. The five you'll use most:
-
-| Filter | What it does |
-|---|---|
-| **Job** | Show only candidates for one specific job |
-| **Recruiter** | Show only candidates owned by one team member (yours) |
-| **Stage** | Show only candidates in one stage (e.g. only Interview) |
-| **Source** | Filter by where the candidate came from (direct, AI Search, LinkedIn, etc.) |
-| **AI score range** | Show only high-scoring matches |
-
-A common daily filter combo: **My candidates** + **Stages: Screening, Interview, Offer**. That's your action-required list — everything that's mid-flight and needs attention.
-
-## Bulk actions
-
-For high-volume roles, single-card actions are too slow. Bulk actions let you select multiple cards (shift-click or drag-select) and:
-
-- Move them to another stage
-- Send a bulk template message (sequences if you want multi-step)
-- Tag them
-- Reject with a reason
-- Assign to a different team member
-- Add to a talent pool
-
-The two bulk actions that save the most time:
-
-1. **Bulk-reject the New column with a polite template.** After your first review pass, reject the obvious "no"s in batch with a respectful message. Don't leave them ghosted — that hurts your candidate NPS (Chapter 6).
-2. **Bulk-tag for talent pool harvesting.** Strong candidates who didn't fit *this* role often fit a future role. Bulk-tag them as `future-fit:senior-dev` and they'll surface in your saved searches and Talent Rediscovery.
+**Equity** shows the share of designated-group candidates at each stage, from the candidates' own declarations. Only totals per stage are shown, and no card shows how anyone declared. Use it to spot a stage where one group drops off. Chapter 28 covers employment equity.
 
 ## The daily Pipeline routine
 
-The agencies that win run a tight daily routine. This is the one to copy:
+### Morning (15 minutes)
 
-### Morning (15 minutes, first thing)
-
-1. **Open the Pipeline filtered to "My candidates" + "Stage age > 2 days"**. These are your stuck candidates. Action each one — message, schedule, escalate, or reject. Five minutes.
-2. **Open Stage: Offer**. Any cards waiting on a candidate response? Send a follow-up. Any cards waiting on you to send an offer? Send it now. Two minutes.
-3. **Open Stage: Interview**. Any interviews today? Confirm them. Any feedback from yesterday's interviews not yet logged? Log it. Three minutes.
-4. **Open Stage: New, sorted by AI score descending.** Review the top 5 highest-scoring new applications. Move them to Screening or reject. Five minutes.
+1. **Who waits on me here?** Act on each one: message, schedule, move or reject.
+2. **Offer column.** Follow up with anyone who hasn't answered. Send any offer that's waiting on you.
+3. **Interview column.** Confirm today's interviews. Make sure yesterday's scorecards are in (**Whose scorecard is owed?**).
+4. **New column.** Review the top new applications by score. Move them to Screening or reject them.
 
 ### Midday (10 minutes)
 
-5. **Quick check on detractor signals**. Any candidate NPS responses or warning flags from this morning? Address them while they're fresh.
+5. **Over the SLA?** Check who's past the stage target and nudge things along.
 
 ### End of day (10 minutes)
 
-6. **Plan tomorrow.** Which 5 candidates need your attention first thing tomorrow? Pin them or add a follow-up reminder.
+6. **Plan tomorrow.** Pick the five candidates who need you first thing.
 
-That's 35 minutes a day on the Pipeline itself. Everything else (sourcing, client management, analytics) sits *around* the Pipeline routine, not instead of it.
-
-## Stage configuration
-
-You can customise the stages in Settings ([https://www.sebenzahub.co.za/dashboard/recruiter/settings](https://www.sebenzahub.co.za/dashboard/recruiter/settings)) → Pipeline. Common customisations:
-
-- **Add an "Internal Review" stage** between Screening and Interview, for the hand-off when a manager validates the recruiter's shortlist
-- **Add a "Client Review" stage** between Screening and Interview, for when the corporate client reviews your shortlist before agreeing to interview
-- **Split "Interview" into "Interview Round 1" and "Interview Round 2"** for multi-stage interview processes
-- **Add a "Placed — In Notice" stage** between Offer and Placed, for the awkward window when the candidate has accepted but hasn't started yet
-
-Don't go overboard with stages. Five to seven is the sweet spot; more than ten and the Kanban becomes unreadable.
-
-![[r-ch16-stage-config-settings.png]]
+About 35 minutes a day. Sourcing, client work and analytics fit around this routine, not instead of it.
 
 ## Pipeline as the source of truth
 
-A candidate's stage in the Pipeline is the **single source of truth** for where they are. Don't keep parallel notes in spreadsheets or email folders — the Pipeline is the record everyone on your team relies on, including your KPI Dashboard, your audit trail, and your client reporting.
+A candidate's stage on the Pipeline is the **one record** of where they are. Don't keep parallel notes in spreadsheets or email. If a stage doesn't match reality, fix it. If your team uses stages differently, agree what each stage means.
 
-If a stage move doesn't reflect reality, fix it. If your team is moving cards inconsistently (one person uses "Interview" loosely, another only after first round confirmed), have the conversation and standardise.
+## Related tools
+
+- **Engagement** — how engaged each candidate is. Now on **AI Workbench → Engagement**.
+- **Requirement Check** — finds requirements that shrink your candidate pool for no good reason. Now on **AI Workbench → Requirement Check**. Run it on any job that's short of applicants.
 
 ## Pro tips
 
-- **Stage age is your most important metric.** A pipeline with no stage-age problems means everyone's moving. A pipeline littered with 14-day stuck cards means your process is broken. Stage age is more diagnostic than total volume.
-- **Resist the urge to add candidates to multiple stages "just in case".** A candidate has one stage. Move them when reality moves them. Don't pre-promote.
-- **Don't reject without a reason code.** When you reject, pick a reason (skills mismatch, salary, location, ghosted, withdrew). The reason codes feed your analytics — without them, you can't diagnose why your funnel converts the way it does.
-- **Screen-share the Pipeline in team meetings.** It's the most honest view of agency activity. If your weekly team meeting starts with "let's open the Pipeline and walk through it", everyone is anchored to reality immediately.
-- **Don't multi-task in the Pipeline.** Filter to one job, work it, switch. Trying to juggle 6 jobs simultaneously in one view is how candidates get forgotten.
+- **Time in stage is your key number.** A board full of 14-day-old cards means your process is stuck.
+- **One stage per candidate.** Move people when reality moves. Don't move them early "just in case".
+- **Reject with care.** Tell candidates when they're out. Ghosting hurts your reputation.
+- **Walk the Pipeline in team meetings.** It's the most honest view of what's happening.
+- **Work one job at a time.** Juggling six jobs at once is how candidates get forgotten.
 
 ## Checklist
 
-- [ ] You've opened the Pipeline at least once and understand the column layout
-- [ ] You've drag-and-dropped a candidate from one stage to another to test the flow
-- [ ] You've set up the "My candidates + stage age > 2 days" filter as your daily starting view
-- [ ] You have a daily morning ritual of 15 minutes on the Pipeline
-- [ ] You're using reject reason codes consistently
-- [ ] You haven't added 12 custom stages on day one (resist the urge)
-- [ ] You filter by Engagement: declining at least once a day
-- [ ] You've run Requirement Restriction Analyzer on any job that's stuck for volume
+- [ ] You've opened the Pipeline and switched between jobs
+- [ ] You've moved a candidate from one stage to another
+- [ ] You've decided whether **Ask before notifying** stays on
+- [ ] You use **Who waits on me here?** every morning
+- [ ] You've tried **Team votes** with your hiring team
+- [ ] You've run **Requirement Check** on any job short of applicants
 
 ## Features covered in this chapter
 
-| # | Feature | Tier |
-|---|---------|------|
-| 101 | Pipeline View | Free |
-| 129 | Candidate Engagement Scorer | Standard |
-| 131 | Requirement Restriction Analyzer | Standard |
+| # | Feature | Where |
+|---|---------|-------|
+| 1 | Pipeline board | Pipeline → Board |
+| 2 | Stages and SLA | Pipeline → Stages |
+| 3 | Compare and saved comparisons | Pipeline → Compare, Saved |
+| 4 | Team votes | Pipeline → Team votes |
+| 5 | Auto-Pilot | Pipeline → Auto-Pilot |
+| 6 | Equity by stage | Pipeline → Equity |
+| 7 | Engagement | AI Workbench → Engagement |
+| 8 | Requirement Check | AI Workbench → Requirement Check |
 
 ## Next chapter
 
@@ -187,7 +163,6 @@ If a stage move doesn't reflect reality, fix it. If your team is moving cards in
 
 ## References
 
-- [[02-concepts/application-lifecycle]] — Stage definitions and status enum
+- [[02-concepts/application-lifecycle]] — Stage definitions
 - [[01 How-To Documents/recruiter/15-screening-config|Chapter 15 — Screening configuration at the job level]]
 - [[01 How-To Documents/recruiter/17-screening-tools|Chapter 17 — Screening tools]]
-- [[01 How-To Documents/recruiter/06-ai-profile-assets|Chapter 6 — AI profile assets (NPS feeds back here)]]
