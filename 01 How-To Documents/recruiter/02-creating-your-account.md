@@ -2,7 +2,7 @@
 title: "Chapter 2 — Creating your account"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [how-to, recruiter, signup]
 status: draft
 user-types: [recruiter]
@@ -45,7 +45,7 @@ A green note confirms the link was sent. Check your inbox. The email from Sebenz
 
 Click the link in the email. It opens in your browser and signs you in.
 
-> **Note:** The magic link works for **15 minutes**. If it has expired, request a new one.
+> **Note:** The magic link works for **15 minutes** and signs you in **once**. If it has expired, or you have already used it, request a new one.
 
 ![[ch02-magic-link-email.png]]
 
@@ -59,7 +59,7 @@ The first time you sign in, Sebenza Hub asks who you are. You land on **/onboard
 
 Click **Get Started** on the **Recruiter / Agency** card.
 
-> ⚠️ **This is the most important click in the guide.** Once you pick a role, it is **locked** to this login. You cannot later switch the same login to a Business or Job Seeker account. If you pick the wrong role, the clean fix is to sign up again with a different email address.
+> ⚠️ **This is the most important click in the guide.** If you pick Recruiter / Agency by mistake, you can undo it on the next screen: click **Back to choose your path**. That only works until you set up a firm, join one, or ask to join one. After that the role is **locked** to this login, and you cannot switch it to a Business or Job Seeker account.
 
 If you also need to:
 
@@ -74,13 +74,16 @@ These are separate accounts. They cannot share a login.
 
 After you pick Recruiter / Agency, the next screen asks one question: **"What is the name of your recruitment firm?"** That screen is covered in [[01 How-To Documents/recruiter/03-agency-onboarding|Chapter 3]].
 
+Picked the wrong card? Click **Back to choose your path** at the top of this screen before you continue. The link is on the website. The phone app does not have it yet, so sign in on the website to change your role.
+
 ## What to do if sign-up fails
 
 - **The Get Started Free button is greyed out.** Fill in all three fields and tick the POPIA box.
+- **You see "Please enter a valid email address, like name@example.com."** There is a typing mistake in the email address. No link was sent. Fix the address and try again.
 - **No magic link arrived after five minutes.** Check spam, then request a new link. If still nothing, your agency's mail server may be blocking it. Ask your IT person to allow mail from Sebenza Hub.
-- **The link says it has expired.** Request a new one. Links last 15 minutes by design.
+- **The link says it has expired.** Request a new one. Links last 15 minutes and stop working shortly after you use them.
 - **The link works but takes you to the wrong place.** Clear your browser cookies for Sebenza Hub and try again. You may have an old session from an earlier visit.
-- **You picked the wrong role.** See the warning above. The fix is a fresh email address. There is no role switch in the app.
+- **You picked the wrong role.** If you are still on the firm name screen, click **Back to choose your path** and pick again. If you have already set up, joined or asked to join a firm, or you picked **Job Seeker**, the role is locked. Sign up again with a different email address.
 
 ## Checklist
 
@@ -88,7 +91,7 @@ After you pick Recruiter / Agency, the next screen asks one question: **"What is
 - [ ] You filled in your first name and surname and ticked the POPIA consent box
 - [ ] You clicked the magic link and signed in
 - [ ] You picked **Recruiter / Agency** as your role
-- [ ] You understand that the role is locked to this login
+- [ ] You understand that the role locks to this login once your firm is set up
 
 ## Next chapter
 

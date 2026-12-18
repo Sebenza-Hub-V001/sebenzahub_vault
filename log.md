@@ -783,3 +783,21 @@
 - Screenshot placeholders: old embed names kept. 5 new placeholders in Ch 4 to 6 (`r-ch04-home-live-desk`, `r-ch05-agency-settings`, `r-ch05-profile-overview`, `r-ch05-your-card`, `r-ch06-trust-badges`) replace shots of removed features. No screenshots are captured yet.
 - Cross-site lint: clean on both layers. Layer 2 had 5 pre-existing links to `09-sources/repo-sync-2026-05-06` in [[02-concepts/ai-features]], [[02-concepts/billing-system]] and [[02-concepts/compliance]] (added 2026-05-06). They are now plain text.
 - New pages: none
+
+## [2026-12-18] docs | App changes since 2026-12-17 synced into the vault
+- Source of truth: `Sebenza_Hub_Claude_V2`, commits `61e1e5f8c` to `46123adf6` (16 merged PRs), read as code diffs.
+- Scope: only pages that those changes made wrong or incomplete. The Individual book and the rest of the Corporate book still hold their April and May text.
+- What changed:
+  - Role choice: recruiter and business users can click **Back to choose your path** on the firm name screen. The role locks once they set up, join or ask to join a firm. Website only; the phone app has no Back link yet. Individuals are unchanged.
+  - Sign-in: a malformed email gets a clear message and no link. A used magic link stops working 2 minutes after its first use.
+  - WhatsApp number check: the number is typed in the slip on Home and saved to the profile once the code is confirmed.
+  - Getting Started card: the profile step needs all nine agency details, and the job step needs a job that has gone live.
+  - Create pane: Save needs every blocker cleared. Unsaved work is kept as you type and deleted after 24 hours untouched. The job title list now includes the OFO 2021 titles.
+  - Settings: Team & Roles lists everyone in the firm, owner first. Interview hours, duration and providers are kept on record only. Branding checks links, colours and lengths before saving.
+- Pages touched:
+  - [[01 How-To Documents/recruiter/index]] and recruiter chapters 01, 02, 03, 03.5, 07, 11 and 18
+  - [[01 How-To Documents/corporate/01-what-sebenza-hub-is-for-corporates]], [[01 How-To Documents/corporate/02-creating-your-account]], [[01 How-To Documents/corporate/03-setting-up-your-org]]
+  - [[02-concepts/authentication]], [[02-concepts/multi-tenancy]]
+  - [[03-workflows/recruiter-journey]], [[03-workflows/business-journey]]
+- Not written up: the public Watch Videos page (`/watch-videos`), live counts on the sign-up pages, the "Top of this list" label on the public job board, portal address redirects, and name escaping in emails. No manual page covers them.
+- New pages: none

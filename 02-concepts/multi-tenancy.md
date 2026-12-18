@@ -2,7 +2,7 @@
 title: "Multi-Tenancy (Organizations)"
 type: concept
 created: 2026-04-07
-updated: 2026-04-11
+updated: 2026-12-18
 tags: [architecture, multi-tenancy, organizations, teams]
 sources: [repo-audit-2026-04-07]
 status: active
@@ -94,7 +94,7 @@ Each organization can configure:
 
 | Table | Settings |
 |-------|----------|
-| `interviewSettings` | Calendar provider, video provider, working hours, timezone, panel templates |
+| `interviewSettings` | Calendar provider, video provider, working hours, timezone, panel templates. Duration, hours and providers are kept on record only: bookings use each interviewer's own hours |
 | `complianceSettings` | EE data capture, POPIA consent text, data retention days |
 | `organizationIntegrations` | Slack webhook, ATS provider, API keys |
 

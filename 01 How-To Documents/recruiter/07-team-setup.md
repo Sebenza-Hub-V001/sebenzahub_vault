@@ -2,7 +2,7 @@
 title: "Chapter 7 — Team setup: members, roles, and approval chains"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [how-to, recruiter, team, roles, permissions, seats, approvals]
 status: draft
 user-types: [recruiter]
@@ -57,7 +57,7 @@ Click **Change** to pick someone else. If the person has **No card on file**, a 
 
 ## Roles and permissions
 
-Open **Settings → Team & Roles** to see what each role can do and to change a member's access:
+Open **Settings → Team & Roles** to see everyone in your firm. The owner is at the top, then the other members however they joined, then invitations that are still open (**Pending**). This is also where you see what each role can do and change a member's access:
 
 | Role | What they can do |
 |---|---|
@@ -65,7 +65,7 @@ Open **Settings → Team & Roles** to see what each role can do and to change a 
 | **Member** | Can create jobs, manage candidates, schedule interviews and send offers. Cannot open billing or team settings. |
 | **Viewer** | Read-only access to jobs, candidates and reports. Cannot make changes. |
 
-Click a member and choose **Edit Role & Permissions** to change their role, or switch on **Granular Permissions** to fine-tune exactly what they can do. Use **Remove** to take someone out of the firm.
+Click a member and choose **Edit Role & Permissions** to change their role, or switch on **Granular Permissions** to fine-tune exactly what they can do. Use **Remove** to take someone out of the firm. The owner's row has no buttons, because the owner can't be edited or removed here.
 
 > **Only owners and admins can edit the firm's profile.** Other members see the firm's page read-only and can **Suggest a change** (Chapter 5).
 

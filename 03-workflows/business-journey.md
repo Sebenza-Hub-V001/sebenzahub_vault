@@ -2,7 +2,7 @@
 title: "Business Journey: The Complete Employer Experience"
 type: concept
 created: 2026-04-07
-updated: 2026-04-08
+updated: 2026-12-18
 tags: [workflow, business, journey, hiring, employer, hr, vendor, compliance]
 sources: [repo-audit-2026-04-07, business-journey-gap-analysis]
 status: active
@@ -69,7 +69,8 @@ See [[02-concepts/authentication]] for technical details.
 Company settings:
   ├─ /profile — Company profile (logo, description, website)
   ├─ /sso-config — SSO configuration (if enterprise — SAML/OIDC)
-  ├─ Interview settings (calendar provider, video, working hours, timezone)
+  ├─ Interview settings (calendar provider, video, working hours, timezone;
+  │    kept on record only, bookings use each interviewer's own hours)
   ├─ Compliance settings (EE data capture, POPIA consent text, data retention)
   └─ Integration settings (Slack webhook, ATS provider via /hris-integration)
     ↓

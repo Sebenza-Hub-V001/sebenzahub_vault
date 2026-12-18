@@ -2,7 +2,7 @@
 title: "Chapter 11 — Posting a job"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [how-to, recruiter, jobs, posting, ai-jd-writer, bias-detection, compliance, seo, distribution, whatsapp, job-boards]
 status: draft
 user-types: [recruiter]
@@ -40,7 +40,7 @@ Click **Create job**. The **Create a job posting** sheet offers five ways to sta
 | **Sebenza DOCX** | Fill in the Sebenza Hub Word template (**Download the template**), then import it. |
 | **CSV / Excel** | Import many jobs at once. Every row lands as a **draft** with its own reference number. |
 
-Every start ends in the same place: the **create pane**, where you finish the job.
+Apart from **CSV / Excel**, every start ends in the same place: the **create pane**, where you finish the job. Nothing becomes a job until you save it there.
 
 ## Step 2 — Write the description with the AI JD Writer
 
@@ -75,7 +75,12 @@ The create pane has these tabs. Fill in what's relevant and skip what isn't:
 | **History** | What changed on this draft. |
 | **Performance** | Appears once the job is live. How the posting is doing. |
 
-Click **Save draft** as you go (or press Ctrl/⌘ S).
+**Job titles.** Pick the industry first, then the title from the list. The list now includes the job titles from South Africa's official occupation list (OFO 2021). If yours isn't there, choose **Other — type your own job title…**.
+
+### Saving your work
+
+- **Save draft** (or Ctrl/⌘ S) saves the job only when there are no **blockers** left. A blocker is something required that is still missing. Unless your firm has changed the minimums, you need at least 5 key responsibilities, 5 required skills, 1 qualification and 1 experience requirement, plus the POPIA and background check consents on **Compliance**. If anything is missing, Save shows you the list.
+- **Until you save, your work is kept as you type.** It comes back when you open the pane again. Only you can see it, and it is deleted if you leave it untouched for 24 hours.
 
 ### External application
 

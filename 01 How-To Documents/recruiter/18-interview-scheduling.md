@@ -2,7 +2,7 @@
 title: "Chapter 18 — Interview scheduling and interview kits"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [how-to, recruiter, interviews, scheduling, calendar, booking-links, scorecards, interview-kits, ai-questions]
 status: draft
 user-types: [recruiter]
@@ -43,8 +43,11 @@ Open **Scheduling**: [https://www.sebenzahub.co.za/dashboard/recruiter/schedulin
 Open **Setup** before your first interview:
 
 - **Connect your calendar.** Google Calendar or Microsoft Outlook. Each interviewer connects their own. Only they can, because Google and Microsoft ask them to sign in. You can send them a request.
+- **Set your interview hours.** Click **Set my hours** and choose when you take interviews on each working day. Booking links only offer times inside these hours, so with no hours set there are no times to offer. Each interviewer sets their own.
 - **Create interview formats.** A format holds the length, the place (in person, phone, or video on Google Meet, MS Teams or another tool), the prep notes and what the candidate is told. **Book an interview** starts from a format.
 - **Set when a scorecard is late.** After how many South African working days a missing scorecard counts as late.
+
+> **Note:** **Settings → Interview** also has hours, a usual duration and preferred calendar and video providers. Those are kept on record only. They don't limit or change your bookings.
 
 ### Booking an interview
 

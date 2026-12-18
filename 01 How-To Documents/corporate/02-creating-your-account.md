@@ -2,7 +2,7 @@
 title: "Chapter 2 — Creating your account"
 type: concept
 created: 2026-04-20
-updated: 2026-04-26
+updated: 2026-12-18
 tags: [how-to, corporate, signup, authentication]
 status: active
 user-types: [business]
@@ -49,7 +49,7 @@ Choose **Business**.
 
 ![[c-ch02-role-selection-business.png]]
 
-> Warning. **This is the most important click in the guide.** Once you select Business and complete onboarding, your role is **locked** to this account. You cannot later switch this same login to a Recruiter account or an Individual account. If you accidentally pick the wrong role, the cleanest fix is to use a different email address and start over.
+> Warning. **This is the most important click in the guide.** If you pick Business by mistake, you can undo it on the next screen: click **Back to choose your path** (on the website). That only works until you set up a company, join one, or ask to join one. After that your role is **locked** to this account, and you cannot switch this login to a Recruiter account or an Individual account.
 
 If you also need to:
 
@@ -83,7 +83,7 @@ The trial is designed so you can run a real evaluation: stand up your team, post
 - **No magic link arrived after five minutes** — check spam and quarantine, then request a new link. If still nothing, your corporate mail server is likely blocking it. Talk to IT to whitelist the Sebenza Hub sender domain. As a workaround, use a personal address just to get in, then transfer ownership to a corporate email later.
 - **The link says "expired"** — request a new one. Old links die quickly by design.
 - **The link works but takes you to the wrong place** — clear your browser cookies for the Sebenza Hub domain and try again. You may have a stale session from a previous visit.
-- **You picked the wrong role** — see the warning above. The fix is a fresh email address; there's no in-app role switch.
+- **You picked the wrong role** — if you haven't set up, joined or asked to join a company yet, click **Back to choose your path** on the company name screen. After that the role is locked, and the fix is a fresh email address.
 - **You need SSO before the first login** — not possible. SSO is configured from inside the dashboard, which requires at least one admin account. Create the first admin with magic-link, then enforce SSO for everyone else.
 
 ## Checklist
@@ -91,7 +91,7 @@ The trial is designed so you can run a real evaluation: stand up your team, post
 - [ ] You used a real corporate work email (not a personal one)
 - [ ] You clicked the magic link and logged in
 - [ ] You selected **Business** as your role
-- [ ] You understand role is locked to this account
+- [ ] You understand the role locks to this account once your company is set up
 - [ ] The person who completed signup is the right long-term owner of the organisation record
 
 ## Next chapter

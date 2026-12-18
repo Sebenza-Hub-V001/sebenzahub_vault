@@ -2,7 +2,7 @@
 title: "Chapter 1 — What Sebenza Hub is for corporates"
 type: concept
 created: 2026-04-20
-updated: 2026-04-26
+updated: 2026-12-18
 tags: [how-to, corporate, introduction, ats, hris, workforce-planning]
 status: active
 user-types: [business]
@@ -53,7 +53,7 @@ If your business model is genuinely both — for example, a large group with an 
 ## Three things to know before you continue
 
 1. **Sebenza Hub is built around South African compliance.** POPIA, B-BBEE, and Employment Equity are not optional add-ons — they shape how candidate data is stored, how demographic fields are captured, and what you can report. This is good news if you've been retrofitting US-built ATS software for SA reality.
-2. **Your role is locked after onboarding.** When you sign up and choose **Business** (the role value Corporate accounts use), you can't later convert that login into a Recruiter or Individual account. Chapter 2 covers this before you click anything.
+2. **Your role locks once your company is set up.** When you sign up and choose **Business** (the role value Corporate accounts use), you can still go back and change it until you set up a company, join one, or ask to join one. After that, you can't convert that login into a Recruiter or Individual account. Chapter 2 covers this before you click anything.
 3. **The Corporate product is built around a multi-stakeholder team.** Almost every workflow assumes you have recruiters, hiring managers, HRBPs, and interviewers using the system — not a single admin. Set team members up properly in Chapter 3 before you try to run a requisition.
 
 Every new Business account also gets a **30-day Premium trial** with the full feature set — Chapter 2 explains what that includes and what happens when it ends.
@@ -76,7 +76,7 @@ By the time you finish:
 
 - [ ] You understand Corporate is for in-house enterprise HR/TA teams, not agencies
 - [ ] You know the role value to choose at signup is **Business**
-- [ ] You're aware that role is locked after onboarding
+- [ ] You're aware that your role locks once your company is set up
 - [ ] You've accepted that the platform is built around a multi-stakeholder team
 
 ## Next chapter

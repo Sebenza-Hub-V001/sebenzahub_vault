@@ -2,7 +2,7 @@
 title: "Chapter 3 — Setting up your organisation"
 type: concept
 created: 2026-04-20
-updated: 2026-04-26
+updated: 2026-12-18
 tags: [how-to, corporate, team, rbac, sso, branding, collaboration, billing]
 status: active
 user-types: [business]
@@ -116,6 +116,8 @@ Keep one **break-glass owner account** on magic-link login outside the SSO domai
 4. Upload a hero image for your career page — typically a real workplace photo, not a stock image. Real photos lift apply rates measurably.
 5. Pick a font family from the supported list. If your corporate font isn't available, pick the closest match.
 6. Preview the result on a sample job listing and your career page before publishing.
+
+> **If the save is refused,** look for the marked fields. Links must start with `https://`, colours must be hex codes like `#6366f1`, the tagline can be up to 255 characters and About Us up to 5 000. Fix the marked fields, then save again.
 
 ![[c-ch03-company-branding-upload-preview.png]]
 

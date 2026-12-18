@@ -2,7 +2,7 @@
 title: "Authentication System"
 type: concept
 created: 2026-04-07
-updated: 2026-04-07
+updated: 2026-12-18
 tags: [auth, security, magic-link, session]
 sources: [repo-audit-2026-04-07]
 status: active
@@ -61,7 +61,9 @@ Sebenza Hub uses **passwordless magic-link authentication**. Users enter their e
 ## Important Implementation Details
 
 - **Verify endpoint skips session middleware** — to prevent corrupted/old session cookies from blocking login. The verify endpoint manually initializes a clean session after token validation.
-- **Role is locked after onboarding** — users cannot change their role once `onboardingComplete = true`. Only Admins can force role changes.
+- **Role lock** — an individual's role is locked once `onboardingComplete = true`. A recruiter or business user can still change role while the firm step is owed: no membership and no pending join request. Setting up, joining or asking to join a firm locks it. After that, only Admins can force role changes.
+- **Used links stop working** — a link can be reused for 2 minutes after its first use, because some mail apps open links before the user does. Later uses do not extend that time.
+- **Email format is checked first** — a malformed address gets "Please enter a valid email address, like name@example.com." and no link is sent.
 - **No OAuth/social login in core flow** — but `connectedAccounts` and `oauthStateTokens` tables exist for optional LinkedIn/Google connections.
 
 ## Database Tables

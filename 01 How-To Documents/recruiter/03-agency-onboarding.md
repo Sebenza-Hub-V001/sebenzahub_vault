@@ -2,7 +2,7 @@
 title: "Chapter 3 — Naming your firm and your first day on Home"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [how-to, recruiter, onboarding, home]
 status: draft
 user-types: [recruiter]
@@ -27,6 +27,8 @@ Type the name the way your clients know it, for example "Ubuntu Recruitment". It
 Click **Continue**.
 
 > **Tip:** Use the name clients see on your invoices and offer letters. You can add the full registered name and other details later on your Profile.
+
+> **Wrong role?** Click **Back to choose your path** at the top of this screen. This is your last chance to change it: once you set up, join or ask to join a firm, your role is locked to this login (Chapter 2).
 
 ## Step 2 — If your firm is already on Sebenza Hub
 
@@ -55,7 +57,7 @@ On your first day, Home shows a **Launch path** with a count such as "1 of 5 don
 |------|--------------|--------------------|
 | **Create your account** | Already ticked. Done when you signed up. | — |
 | **Name your agency** | Add the agency name and city clients see on your card and agency page. | Profile → Agency → Details |
-| **Verify your WhatsApp number** | Lets candidates apply to your jobs by WhatsApp. Click **Send the code** and enter the code you receive. | Profile → Agency → Details |
+| **Verify your WhatsApp number** | Lets candidates apply to your jobs by WhatsApp. Type your SA mobile number (076 123 4567 or +27 76 123 4567), click **Send the code**, then enter the six-digit code and click **Confirm the number**. That saves the number to your profile. | Profile → Agency → Details |
 | **Post your first role** | Every number on Home starts measuring once a role is live. | Jobs |
 | **Publish your card** | Clients find you on the agency page. | Profile → You → Your card |
 
@@ -65,6 +67,8 @@ Under the steps, **Recommended** shows two more:
 - **Connect calendar and email** — Home reads your calendar to draw today's line of interviews and calls, and counts your email reply times.
 
 A sentence at the top tells you what to do next, for example "Your desk opens in two steps." Two buttons sit beside it: **Open my profile** and **Post a role**.
+
+On your other pages, a small **Getting Started** card sits in the side menu. **Complete company profile** ticks only when all nine agency details on your Profile are filled in. **Post your first job** ticks only once a job has gone live. A draft doesn't count.
 
 > **Joining a firm that already exists?** Your Launch path is different: accept the invitation, take over any roles a colleague handed you, set up your card, and connect your calendar and email.
 

@@ -2,7 +2,7 @@
 title: "Chapter 1 — What Sebenza Hub is for recruiters"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [how-to, recruiter, introduction]
 status: draft
 user-types: [recruiter]
@@ -40,7 +40,7 @@ You don't need any technical background. You don't need to read every chapter �
 
 1. **Sebenza Hub is built around South African compliance.** POPIA (privacy), B-BBEE, and Employment Equity are not optional add-ons — they shape how you onboard, how you screen, how you store data, and what you have to report. This is good news if you're tired of foreign software that pretends none of this exists.
 2. **There are several user types on the platform.** Individuals (job seekers / candidates), Recruiters (you), Businesses (corporate hiring teams that buy your placement services), and Admins (the team running Sebenza Hub itself). This guide covers only the Recruiter experience. Businesses interact with you through the **Manager Portal** — that's the only part of the Business experience you'll touch.
-3. **Your role is locked after onboarding.** Once you choose "Recruiter" during signup, you can't switch this same login to a Business or Individual account. If you also need to test the candidate experience or set up a Business client account, you'll need a separate email address. Chapter 2 explains the implications before you click anything.
+3. **Your role locks once your firm is set up.** You choose "Recruiter" during signup. You can still go back and change that until you set up a firm, join one, or ask to join one. After that, you can't switch this same login to a Business or Individual account. If you also need to test the candidate experience or set up a Business client account, you'll need a separate email address. Chapter 2 explains the implications before you click anything.
 
 ## How big is this thing, really?
 
@@ -63,7 +63,7 @@ Parts 6–9 cover the parallel tracks (communication, analytics, compliance, bra
 
 - [ ] You understand that Sebenza Hub is an end-to-end agency platform, not just a sourcing tool
 - [ ] You know that this guide covers the Recruiter experience specifically
-- [ ] You're aware that your role is locked after onboarding
+- [ ] You're aware that your role locks once your firm is set up
 - [ ] You've accepted that the platform is large but you don't need everything at once
 
 ## Next chapter

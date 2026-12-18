@@ -2,7 +2,7 @@
 title: "Recruiter Journey: The Complete Agency Experience"
 type: concept
 created: 2026-04-07
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [workflow, recruiter, journey, placement, revenue, analytics, compliance, brand]
 sources: [repo-audit-2026-04-07, recruitment-features-2026-04-07, recruiter-journey-gap-analysis, code-review-2026-12-17]
 status: active
@@ -61,9 +61,11 @@ Free (R0), Starter (R999 a month), Growth (R2 499), Pro (R6 999) and Enterprise 
 ```
 Sign-up page: First Name, Surname, Email, POPIA consent → magic link
     ↓
-/onboarding → choose "Recruiter / Agency" (role is locked to the login)
+/onboarding → choose "Recruiter / Agency"
     ↓
 "What is the name of your recruitment firm?"
+  ├─ Wrong role? → Back to choose your path (website only; the role locks
+  │                once you set up, join or ask to join a firm)
   ├─ Firm already on Sebenza Hub? → Join this team / Ask to join (owner or admin approves)
   ├─ Invited? → Join
   └─ New firm → created; you are its owner
