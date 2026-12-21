@@ -2,8 +2,8 @@
 title: "Chapter 9 — Browse vs Auto Match vs Manual Search"
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
-tags: [how-to, individual, search, jobs, basic-search, advanced-search, auto-match]
+updated: 2026-12-21
+tags: [how-to, individual, job-search, all-jobs, manual-search, ai-search, auto-match, match-score, ghost-jobs]
 status: active
 user-types: [individual]
 ---
@@ -12,7 +12,7 @@ user-types: [individual]
 
 Sebenza Hub gives you three ways to find jobs. Each one suits a different mode of looking. You'll probably use all three over time, but the trick is knowing which to reach for in each situation — otherwise you waste effort and miss roles you would have liked.
 
-What follows is short: the three modes, when each is best, and how to read the signals (match scores, ghost-risk scores) that show up alongside listings.
+What follows is short: the three modes, when each is best, and how to read the signals (match scores, ghost-job warnings) that show up alongside listings.
 
 ![[i-ch09-search-modes-nav.png]]
 
@@ -20,9 +20,9 @@ What follows is short: the three modes, when each is best, and how to read the s
 
 | Mode | Open it | Best for |
 |------|---------|----------|
-| **All Jobs** | [https://www.sebenzahub.co.za/dashboard/individual/all-jobs](https://www.sebenzahub.co.za/dashboard/individual/all-jobs) | Browsing the full market, getting a sense of what's out there |
-| **Auto Match** | [https://www.sebenzahub.co.za/dashboard/individual/auto-match](https://www.sebenzahub.co.za/dashboard/individual/auto-match) | Letting AI surface roles that fit your profile |
-| **Manual Search** | [https://www.sebenzahub.co.za/dashboard/individual/manual-search](https://www.sebenzahub.co.za/dashboard/individual/manual-search) | When you have specific criteria in mind (salary, location, remote, industry) |
+| **All Jobs** (sidebar **Find Jobs → Jobs**) | [https://www.sebenzahub.co.za/dashboard/individual/all-jobs](https://www.sebenzahub.co.za/dashboard/individual/all-jobs) | Browsing the full market, getting a sense of what's out there |
+| **Auto Match** (sidebar **Find Jobs → Auto Match**) | [https://www.sebenzahub.co.za/dashboard/individual/auto-match](https://www.sebenzahub.co.za/dashboard/individual/auto-match) | Letting AI surface roles that fit your profile |
+| **Manual Search** (sidebar **Find Jobs → Manual Search**) | [https://www.sebenzahub.co.za/dashboard/individual/manual-search](https://www.sebenzahub.co.za/dashboard/individual/manual-search) | When you have specific criteria in mind (salary, location, remote, industry) |
 
 Use them roughly like this:
 
@@ -38,9 +38,15 @@ Use them roughly like this:
 
 **Why it matters.** This is the front door. Friction here loses you to Pnet, CareerJunction, or LinkedIn before you've even begun, so it's free on every plan. For Sebenza Hub it's also the SEO surface — every indexed job page is an acquisition funnel. For you it means you can do the obvious "what's out there in Cape Town?" search without paying anything.
 
-**How to use it.** Open **All Jobs**: [https://www.sebenzahub.co.za/dashboard/individual/all-jobs](https://www.sebenzahub.co.za/dashboard/individual/all-jobs) — type a keyword (a role, a skill, a company), set the location, and scroll. The basic filters live in the sidebar. If your search returns hundreds of results and you need to cut them down, that's the cue to switch to Advanced Search (next section).
+**How to use it.** Open **All Jobs**: [https://www.sebenzahub.co.za/dashboard/individual/all-jobs](https://www.sebenzahub.co.za/dashboard/individual/all-jobs) — type a keyword (a role, a skill, a company) in the search bar, set the location, and scroll. The filters sit in a bar under the search box: **All Provinces**, **All Cities**, a radius, **All Industries**, sub-industry, **All Types**, and a sort (Newest, Closing Soon, Salary High to Low, Best Match, Best Odds). Click **More Filters** for the rest: Work Arrangement, Seniority Level, NQF Level, Posted Within, Driver's License, Language Required, Right to Work, Travel Requirement, Benefits, Company name, Closing Within, Featured, Verified, and Min/Max Salary (ZAR). You can switch between list, grid and Salary Radar views. If your search still returns hundreds of results, that's the cue to switch to Manual Search (below).
 
 ![[i-ch09-all-jobs-results.png]]
+
+> [!screenshot] Retake i-ch09-all-jobs-results.png
+> **Screen:** /dashboard/individual/all-jobs
+> **Show:** The All Jobs page with the search bar, the filter bar (More Filters closed) and the first two job cards with their match score, salary and source badge
+> **Highlight:** The filter bar
+> **Data:** demo data only — no real company names
 
 This is the full job listing on the platform — both jobs **posted directly** by Recruiters and Businesses on Sebenza Hub *and* jobs **aggregated externally** from sources like Adzuna and CareerJet. The mix is important to understand, because the two types behave differently:
 
@@ -58,36 +64,40 @@ Both types have their place. Aggregated jobs roughly double the volume you can s
 ### What to ignore in All Jobs
 
 - Don't apply scattershot. The volume here is overwhelming if you treat every listing as a candidate. Use Favourites (Chapter 10) to triage.
-- Don't trust every aggregated listing. Some are stale, some are reposts, some are ghost jobs — the platform flags these via ghost-risk scores (more below).
+- Don't trust every aggregated listing. Some are stale, some are reposts, some are ghost jobs — the platform flags likely ones with a **Ghost Job?** badge (more below).
 
 ## Auto Match
 
 ### AI Auto Match — _Tier: see Pricing_
 
-**What this feature is.** AI Auto Match is the engine that scans new jobs against your profile and surfaces the ones that fit best — each one comes with an explainable match score (e.g. 87%) and a list of reasons. It runs continuously in the background; every time a new job is posted or aggregated, it gets scored against you.
+**What this feature is.** AI Auto Match is the engine that scores jobs against your profile and matching preferences and surfaces the ones that fit best — each one comes with an explainable match score (e.g. 87%) and a short reason. It runs when you click **Run Matching**, and every morning if you turn on **Daily auto-run**.
 
 **Why it matters.** Job seekers often don't know which titles to search for. A "Financial Analyst" might be equally qualified for "FP&A Associate" roles they'd never type into a search box. Auto Match expands the part of the market you can actually see, and the explanations let you challenge the score rather than trust it blindly.
 
-**How to use it.** Runs automatically once your profile is in place — here's what you'll see.
+**How to use it.** Open **Auto Match**: [https://www.sebenzahub.co.za/dashboard/individual/auto-match](https://www.sebenzahub.co.za/dashboard/individual/auto-match).
 
-Auto Match is the AI feature that scans new jobs against your profile and surfaces the ones it thinks fit. It runs continuously in the background — every time a new job is posted or aggregated, it gets scored against you.
+1. In the **Matching Preferences** card, click **Import from Profile** to fill it from your profile, then adjust: **Desired Job Titles**, **Province**, **City**, **Industries** (up to 5), **Sub-Industries**, **Employment Types**, **Work Arrangements**, **Seniority Level** and **Expected Salary Range (ZAR)**.
+2. Make sure **Auto-matching active** is on. Turn on **Daily auto-run** if you want it to match every morning.
+3. Click **Save Preferences**, then **Run Matching**.
 
-What it uses to match you:
+Each job is scored on seven factors: **Job Title**, **Skills**, **Industry**, **Salary**, **Location**, **Seniority** and **Work Arrangement**. Your skills (Chapter 7) and preferences carry the most weight.
 
-- Your **skills** and proficiency levels (Chapter 7)
-- Your **work history** and seniority
-- Your **location and remote preference**
-- Your **target job title and experience level** from onboarding
-- Your **CV** content
-- Your **Career DNA** and **Opportunity Weights** (Chapter 21, if you've set them)
+What you get back, in the **Results** tab:
 
-What you get back:
-
-- A ranked list of jobs, highest match first
-- A **match score** (0–100) per job
+- A ranked list of jobs (sort by Best Match, Newest, or salary)
+- A **match score** (0–100) per job, with a confidence label (High Confidence, Moderate or AI Uncertain)
 - A list of **matched skills** (what you have that the job wants) and **missing skills** (what you lack)
+- **Show Score Breakdown** — a bar for each of the seven factors
+
+The other tabs — **Skill Gaps**, **Market Pulse**, **Insights** and **Auto-Apply** — look across all your matches.
 
 ![[i-ch09-auto-match-ranked-list.png]]
+
+> [!screenshot] Retake i-ch09-auto-match-ranked-list.png
+> **Screen:** /dashboard/individual/auto-match
+> **Show:** The Matching Preferences card (Import from Profile, Auto-matching active, Daily auto-run, Desired Job Titles) next to the Results tab with three ranked match cards
+> **Highlight:** The Run Matching button and the top match score
+> **Data:** demo data only — no real company names or real job titles from your own profile
 
 ### Why your profile quality matters here
 
@@ -95,35 +105,37 @@ Auto Match is only as good as the input. If your profile is thin, your matches w
 
 ### When to use Auto Match
 
-- Daily or weekly check-in once your profile is solid
+- Daily or weekly check-in once your profile is solid (or let Daily auto-run do it)
 - As your *primary* discovery channel, with All Jobs and Manual Search as supplements
-- After any major profile update (new skill, new credential, new experience)
+- After any major profile update (new skill, new credential, new experience) — click **Run Matching** again
 
 ## Manual Search
 
 ### Advanced Job Search — _Tier: see Pricing_
 
-**What this feature is.** Advanced Job Search is multi-criteria filtering across salary bands, experience level, industry, remote/hybrid, B-BBEE status, company size, and province-level geography — with boolean operators and the ability to save result views. It's the precision tool, where you set the filters yourself instead of letting the AI infer them.
+**What this feature is.** Advanced Job Search is multi-criteria filtering across salary, seniority, NQF level, industry, work arrangement and location — with the ability to save a search and re-run it. It's the precision tool, where you set the filters yourself instead of letting the AI infer them. If you'd rather describe what you want in plain words, switch to **AI Search** at the top of the page.
 
-**Why it matters.** Serious job hunters filter hard. The difference between 500 results and 12 relevant ones is the difference between actually applying and giving up. The advanced filters are usually the first paywall you'll hit on the platform — Standard unlocks them, and the productivity jump from basic to advanced is substantial once you know what you're looking for.
+**Why it matters.** Serious job hunters filter hard. The difference between 500 results and 12 relevant ones is the difference between actually applying and giving up.
 
-**How to use it.** Open **Manual Search**: [https://www.sebenzahub.co.za/dashboard/individual/manual-search](https://www.sebenzahub.co.za/dashboard/individual/manual-search). Set the filters you actually care about — don't add filters for the sake of it. Save the result view if it's a search you'll re-run (Chapter 10 covers that). The same filter set is available inside Saved Searches.
+**How to use it.** Open **Manual Search**: [https://www.sebenzahub.co.za/dashboard/individual/manual-search](https://www.sebenzahub.co.za/dashboard/individual/manual-search). Type in the search bar (job title, keywords, skills, or company) and click **Search**, then set the filters you actually care about in the **Filters** panel — don't add filters for the sake of it. Click **Save** and give it a **Search Name** if it's a search you'll re-run (Chapter 10 covers that). **Reset** clears everything.
 
-Manual Search is the precision tool. You set the filters yourself instead of letting AI infer them.
+The filters in the panel:
 
-Available filters typically include:
+- **Location** — Province, City, Work Arrangement (On-site, Hybrid, Remote)
+- **Job Type & Industry** — Industry, Sub-Industry, Employment Type (permanent, contract, temporary, internship, part-time, freelance and more), Featured only
+- **Salary Range** — Min and Max in ZAR, or a quick pick (R10k+ up to R80k+)
+- **Experience & Qualifications** — Seniority Level, NQF Level
+- **Date Posted**
 
-- **Job title and keywords**
-- **Location** (province, city, radius)
-- **Remote / hybrid / on-site**
-- **Salary range**
-- **Industry / sub-industry**
-- **Employment type** (permanent, contract, temporary)
-- **Experience level**
-- **Company name** (if you're targeting specific employers)
-- **Posted within** (last 24 hours, last week, last month)
+Sort the results by newest, oldest, highest or lowest salary, or title. Click a job to open its details, with **Details**, **AI Match**, **AI Tools** and **Safety** tabs, and tick jobs to compare them side by side.
 
 ![[i-ch09-manual-search-filters.png]]
+
+> [!screenshot] Retake i-ch09-manual-search-filters.png
+> **Screen:** /dashboard/individual/manual-search
+> **Show:** The Manual Search page with the Manual / AI Search switch, the search bar, the Filters panel (Location and Job Type & Industry open, a province picked) and two result cards with match scores
+> **Highlight:** The Filters panel and the Save button
+> **Data:** demo data only — no real company names
 
 ### When to use Manual Search
 
@@ -142,36 +154,48 @@ Two scores show up next to many listings. Understand them before you use them.
 
 ### AI Match Score (0–100)
 
-This is how well the platform thinks the job matches *you* specifically. It's based on the same inputs Auto Match uses — skills, history, location, preferences — and it's automatically calculated when a job is posted or when you apply to one.
+This is how well the platform thinks the job matches *you* specifically. It's based on the same inputs Auto Match uses — skills, job title, industry, salary, location, seniority and work arrangement — and it shows on job cards across All Jobs, Manual Search and Auto Match.
 
-Rough interpretation:
+The score's colour tells you its band:
 
-| Score | What it means |
-|-------|---------------|
-| **80+** | Strong fit. Apply. |
-| **60–79** | Good fit. Worth a closer look — read the JD, decide for yourself. |
-| **40–59** | Borderline. Apply only if there's a specific reason it appeals to you. |
-| **<40** | Weak fit on paper. The AI thinks you're missing major requirements. |
+| Score | Band | What it means |
+|-------|------|---------------|
+| **80+** | Excellent (green) | Strong fit. Apply. |
+| **60–79** | Good (yellow) | Good fit. Worth a closer look — read the JD, decide for yourself. |
+| **40–59** | Fair (orange) | Borderline. Apply only if there's a specific reason it appeals to you. |
+| **<40** | Low (grey) | Weak fit on paper. The AI thinks you're missing major requirements. |
 
 A low score isn't always a no. The AI doesn't know your context — that you're willing to change industry, that you have a referral, that you're prepared to take a step back. But a low score is a signal worth taking seriously, especially when you're choosing where to spend your effort.
 
 ![[i-ch09-match-score-explanation.png]]
 
-### Ghost Risk Score (0–100)
+> [!screenshot] Retake i-ch09-match-score-explanation.png
+> **Screen:** /dashboard/individual/auto-match → a match card → Show Score Breakdown
+> **Show:** One match card with its score and band label, the one-line reason, Matched Skills, and the open score breakdown (Job Title, Skills, Industry, Salary, Location, Seniority, Work Arrangement bars and the radar chart)
+> **Highlight:** The score breakdown bars
+> **Data:** demo data only — no real company names
 
-This is the platform's estimate that the listing is **fake, stale, or otherwise not a real opportunity**. Common reasons jobs get flagged:
+### Ghost job warnings
 
-- The same job has been reposted month after month with no hires
-- The employer doesn't engage with applications
-- Aggregator sources show the role has been listed for an unusually long time
-- Patterns matching known scam or fishing listings
+The platform also estimates whether a listing is **stale or not a real, active vacancy**. You'll see this in two places:
 
-| Score | What it means |
-|-------|---------------|
-| **<25** | Looks legitimate. |
-| **25–49** | Some risk. Read the listing carefully, look up the employer separately. |
-| **50–74** | High risk. Apply only if you have independent reason to believe it's real. |
-| **75+** | Very likely a ghost or fraudulent listing. Avoid. |
+- **On job cards** — a purple **Ghost Job?** badge appears when the warning confidence is 40% or higher. Click it to see the confidence and the reasons.
+- **In Manual Search** — open a job and go to the **Safety** tab, then click **Analyze Job Legitimacy**. You get a **Low**, **Medium** or **High Risk** rating with a score out of 100, a recommendation, and the risk factors.
+
+Common reasons a listing gets flagged:
+
+- It was posted a long time ago
+- No salary information is given
+- The description is very short, or lists no specific skills or requirements
+- Many people have viewed it but nobody has applied
+- The company name is not disclosed
+- The closing date passed more than a week ago
+
+How to act on it:
+
+- **No badge / Low Risk** — looks legitimate.
+- **Medium Risk** — read the listing carefully and look up the employer separately.
+- **Ghost Job? badge / High Risk** — apply only if you have independent reason to believe it's real.
 
 ### Matched skills vs missing skills
 
@@ -197,7 +221,7 @@ Spend 20 minutes doing this:
 - [ ] Tried Auto Match at least once
 - [ ] Tried Manual Search at least once
 - [ ] Found at least 5 jobs that look genuinely worth applying to
-- [ ] You understand what the AI Match Score and Ghost Risk Score mean
+- [ ] You understand what the AI Match Score and the ghost job warnings mean
 - [ ] You know which mode is going to be your default
 
 ## Features covered in this chapter

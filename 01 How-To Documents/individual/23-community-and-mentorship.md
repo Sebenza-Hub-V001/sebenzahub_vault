@@ -2,8 +2,8 @@
 title: "Chapter 23 — Community and mentorship"
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
-tags: [how-to, individual, community, mentorship, portfolio]
+updated: 2026-12-21
+tags: [how-to, individual, community, mentorship, interview-vault, portfolio]
 status: active
 user-types: [individual]
 ---
@@ -12,37 +12,58 @@ user-types: [individual]
 
 The hiring path in this guide treats Sebenza Hub as a tool you use mostly alone — a profile, a tracker, a search engine, a coach. The Community and Mentorship features step outside that frame. They put you in contact with other people: other job seekers, people who've already done what you want to do, and people learning the same things you are.
 
-This is the last chapter of the guide. Treat the Community as something you opt into when it suits you, not as another box to tick.
+This is the last chapter of the main guide (Chapter 24 covers the mobile app). Treat the Community as something you opt into when it suits you, not as another box to tick.
 
 ## What's in the Community and Mentorship section
 
-The Individual dashboard has seven pages here:
+The **Community** group in the sidebar has two pages: **Community** and **Mentorship**. The Community page — titled **Community Forum** — holds most of the features as tabs:
 
-| Page | Open it | What it is |
+| Tab | Open it | What it is |
 |------|---------|------------|
-| **Community Forum** | [https://www.sebenzahub.co.za/dashboard/individual/community](https://www.sebenzahub.co.za/dashboard/individual/community) | Open discussion forum with other job seekers |
-| **Trending** | [https://www.sebenzahub.co.za/dashboard/individual/community-trending](https://www.sebenzahub.co.za/dashboard/individual/community-trending) | Popular topics and active threads |
-| **Leaderboard** | [https://www.sebenzahub.co.za/dashboard/individual/community-leaderboard](https://www.sebenzahub.co.za/dashboard/individual/community-leaderboard) | User rankings based on participation, badges, contributions |
-| **Interview Vault** | [https://www.sebenzahub.co.za/dashboard/individual/community-interviews](https://www.sebenzahub.co.za/dashboard/individual/community-interviews) | Shared interview experiences and questions, by company and role |
-| **Mentor Connect** | [https://www.sebenzahub.co.za/dashboard/individual/community-mentors](https://www.sebenzahub.co.za/dashboard/individual/community-mentors) | Browse and reach out to mentors who've opted into discovery |
-| **Mentorship** | [https://www.sebenzahub.co.za/dashboard/individual/mentorship](https://www.sebenzahub.co.za/dashboard/individual/mentorship) | The structured-programme experience for ongoing mentor relationships |
-| **Badges** | [https://www.sebenzahub.co.za/dashboard/individual/community-badges](https://www.sebenzahub.co.za/dashboard/individual/community-badges) | Achievement badges and recognition |
+| **Feed** | [https://www.sebenzahub.co.za/dashboard/individual/community](https://www.sebenzahub.co.za/dashboard/individual/community) | Open discussion forum with other job seekers |
+| **Trending** | [https://www.sebenzahub.co.za/dashboard/individual/community?tab=trending](https://www.sebenzahub.co.za/dashboard/individual/community?tab=trending) | Popular topics and active threads |
+| **Saved** and **My Posts** | On the same tab bar | Posts you've bookmarked, and posts you've written |
+| **Leaderboard** | [https://www.sebenzahub.co.za/dashboard/individual/community?tab=leaderboard](https://www.sebenzahub.co.za/dashboard/individual/community?tab=leaderboard) | User rankings based on participation, badges, contributions |
+| **Interviews** (the Interview Vault) | [https://www.sebenzahub.co.za/dashboard/individual/community?tab=interviews](https://www.sebenzahub.co.za/dashboard/individual/community?tab=interviews) | Shared interview experiences and questions, by company and role |
+| **Hired!** | On the same tab bar | Success stories from members who landed a role |
+| **Badges** | [https://www.sebenzahub.co.za/dashboard/individual/community?tab=badges](https://www.sebenzahub.co.za/dashboard/individual/community?tab=badges) | Achievement badges and recognition |
+| **Challenges** | On the same tab bar | Weekly community challenges |
+| **Mentors** (Mentor Connect) | [https://www.sebenzahub.co.za/dashboard/individual/community?tab=mentors](https://www.sebenzahub.co.za/dashboard/individual/community?tab=mentors) | Browse and request mentors who've opted in |
+| **Teach** | [https://www.sebenzahub.co.za/dashboard/individual/community?tab=teach](https://www.sebenzahub.co.za/dashboard/individual/community?tab=teach) | Peer teaching |
+| **Pulse** | On the same tab bar | Community activity at a glance |
+
+The separate **Mentorship** page — [https://www.sebenzahub.co.za/dashboard/individual/mentorship](https://www.sebenzahub.co.za/dashboard/individual/mentorship) — is where you find mentors and run your mentor relationships. Older links such as `/community-interviews` or `/community-mentors` still work; they open the matching tab.
 
 You don't need all of them. The three that actually move your job hunt are **Interview Vault**, **Mentor Connect**, and **Mentorship** — Mentor Connect is for finding the relationship, Mentorship is for running it.
 
 ![[i-ch23-community-hub.png]]
 
+> [!screenshot] Screenshot needed: Community Forum (i-ch23-community-hub.png)
+> **Screen:** /dashboard/individual/community → Feed tab
+> **Show:** The Community Forum header, the community stats bar, the full tab bar (Feed, Trending, Saved, My Posts, Leaderboard, Interviews, Hired!, Badges, Challenges, Mentors, Teach, Pulse) and a few demo posts in the feed
+> **Highlight:** The Interviews and Mentors tabs
+> **Data:** demo data only
+
 ## The community features that actually help your job hunt
 
 ### Interview Vault
 
-**Interview Vault** — [https://www.sebenzahub.co.za/dashboard/individual/community-interviews](https://www.sebenzahub.co.za/dashboard/individual/community-interviews) — is a collection of interview experiences shared by other Sebenza Hub users. Search by company, role, or interview type. You'll find:
+**Interview Vault** — the **Interviews** tab on the Community page: [https://www.sebenzahub.co.za/dashboard/individual/community?tab=interviews](https://www.sebenzahub.co.za/dashboard/individual/community?tab=interviews) — is a collection of interview experiences shared by other Sebenza Hub users. Search by company name and filter by outcome. Each entry can show:
 
 - Real questions people were asked
-- Format details (number of rounds, panel composition, technical vs behavioural mix)
-- How the candidate responded
-- The outcome
+- The interview stages (for example Phone Screen, Technical Test, Panel Interview, Assessment Centre, Final Round)
+- A difficulty rating, from Very Easy to Very Hard
+- The overall experience, in the candidate's own words
+- The outcome (Got the job!, Rejected, Waiting or Withdrew)
 - Tips for the next person
+
+You can upvote entries that helped you.
+
+> [!screenshot] Screenshot needed: Interview Vault
+> **Screen:** /dashboard/individual/community?tab=interviews
+> **Show:** The "Search by company name..." box, the Outcome filter, the Share Your Experience button, and two demo entries, one expanded to show questions asked, stages, difficulty and tips
+> **Highlight:** The search box and the Share Your Experience button
+> **Data:** demo data only
 
 This is gold when you have an interview booked at a specific company. Even one or two posts about how a company runs its process can change how you prepare.
 
@@ -51,11 +72,11 @@ How to use it well:
 1. **Search for the company you're interviewing with** before each interview
 2. **Read every entry**, even the older ones — patterns matter more than individual data points
 3. **Cross-check against Company Research** (Chapter 11) — Interview Vault tells you the *process*; Company Research tells you the *context*
-4. **Contribute back after your own interview**, regardless of the outcome. The vault only works because people share. Sharing your bad interviews is at least as valuable as sharing your good ones.
+4. **Contribute back after your own interview**, regardless of the outcome. Click **Share Your Experience** and fill in Company Name, Job Title, the stages, the questions asked, the outcome and your tips. The vault only works because people share. Sharing your bad interviews is at least as valuable as sharing your good ones.
 
 ### Mentor Connect (find a mentor)
 
-**Mentor Connect** — [https://www.sebenzahub.co.za/dashboard/individual/community-mentors](https://www.sebenzahub.co.za/dashboard/individual/community-mentors) — is the platform's mentor-discovery and matching surface. You can browse experienced professionals who have opted in to mentor others, filtered by industry, role, seniority, or specific topic, and reach out to start a conversation.
+**Mentor Connect** — the **Mentors** tab on the Community page: [https://www.sebenzahub.co.za/dashboard/individual/community?tab=mentors](https://www.sebenzahub.co.za/dashboard/individual/community?tab=mentors) — is the platform's mentor-discovery surface. You can browse experienced professionals who have opted in to mentor others, search by name, industry or expertise, and send a mentorship request. Each mentor card shows their headline, years of experience, industries, expertise and how many mentee spots are left. The **Find Mentors** tab on the Mentorship page does the same job, with filters for Industry, Availability and Min Rating.
 
 A good mentor relationship is one of the highest-leverage things in any career. A bad one wastes everyone's time. The difference is almost entirely in how you approach it.
 
@@ -65,16 +86,22 @@ Filter for someone who:
 
 - Has done the role you want, recently — within the last 5–10 years, ideally
 - Is in your sector or has crossed into it from a related sector
-- Has been a mentor before (the platform usually shows badges or ratings)
+- Has been a mentor before (the Find Mentors tab on the Mentorship page lets you filter by rating)
 - Is geographically and culturally close enough that their advice transfers
 
 Don't just pick the most senior person available. A senior executive with 30 years of experience may be too far removed from your day-to-day to give relevant advice. A mid-career person five years ahead of you is often more useful.
 
 ![[i-ch23-mentor-connect-match.png]]
 
+> [!screenshot] Screenshot needed: Mentor Connect (i-ch23-mentor-connect-match.png)
+> **Screen:** /dashboard/individual/community?tab=mentors
+> **Show:** The Mentor Connect heading, the "Search mentors by name, industry, or expertise..." box, the Become a Mentor button, and two or three demo mentor cards with headline, years of experience, industry and expertise badges, spots left and the Request button
+> **Highlight:** The Request button on one card
+> **Data:** demo data only
+
 #### Asking for a mentor relationship
 
-When you reach out, send a short message that includes:
+Click **Request** on a mentor's card. The **Request Mentorship** dialog has a **Message** box and **Goals** you can tick (CV Writing, Interview Skills, Networking, Career Transition, Salary Negotiation, Leadership, Tech Skills, Remote Work, Entrepreneurship). Then click **Send Request**. In the message, include:
 
 - Who you are professionally (one sentence)
 - Why you specifically picked them (one sentence — and make it specific to them, not a generic "I admire your career")
@@ -102,22 +129,26 @@ Bad mentees:
 
 ### Mentorship (run the relationship)
 
-**Mentorship** — [https://www.sebenzahub.co.za/dashboard/individual/mentorship](https://www.sebenzahub.co.za/dashboard/individual/mentorship) — is the page where active mentor relationships live. Where Mentor Connect is the discovery surface, Mentorship is the structured-programme experience that takes over once you have a mentor in place.
+**Mentorship** — [https://www.sebenzahub.co.za/dashboard/individual/mentorship](https://www.sebenzahub.co.za/dashboard/individual/mentorship) — is the page where active mentor relationships live. Where Mentor Connect is the discovery surface, Mentorship is where you run the relationship once you have a mentor in place.
 
-You'll find:
+Across the top are four numbers: **Active Mentors**, **Sessions Completed**, **Hours of Mentorship** and **Goals Achieved**. Below them are four tabs:
 
-- **Programmes** — multi-week mentorship arcs you and your mentor can opt into together (career change, skill build, interview prep, leadership transition)
-- **Session notes** — a shared place to capture what was discussed and what was committed to between sessions
-- **Goals and milestones** — what you're working toward and how close you are
-- **Recommended next sessions** — based on the goals and the cadence you've agreed
+- **Find Mentors** — search mentors and filter by Industry, Availability (Available, Limited, Fully Booked) and Min Rating, then click **Request**
+- **My Mentors** — each active mentor, with your **Next Session** (and a **Join Session** button), your **Mentorship Goals** with milestones you can tick off, and the **Notes** and **Action Items** from past sessions
+- **Sessions** — upcoming sessions with their agenda and a **Join** button, and past sessions with their **Session Notes**
+- **Become a Mentor** — the mentor application (Headline, Bio, Industries, Expertise, Years of Experience, Max Mentees). Your mentor profile goes live as soon as you submit it.
+
+> [!screenshot] Screenshot needed: Mentorship – My Mentors
+> **Screen:** /dashboard/individual/mentorship → My Mentors tab
+> **Show:** The four stat tiles, the tab bar (Find Mentors, My Mentors, Sessions, Become a Mentor) and one demo mentor expanded to show Next Session with Join Session, Mentorship Goals with milestones, and a past session's Notes and Action Items
+> **Highlight:** The Mentorship Goals milestones and the Action Items
+> **Data:** demo data only
 
 How to use it well:
 
-- **Don't enter a programme without a goal.** "I want to be better" isn't a goal. "I want to land a Senior PM role at a fintech in the next 9 months" is.
-- **Treat the session notes as a contract with yourself.** What you said you'd do between sessions is what your mentor will check on — and what your future self can read back to see whether you actually did the work.
+- **Don't start a mentorship without a goal.** "I want to be better" isn't a goal. "I want to land a Senior PM role at a fintech in the next 9 months" is.
+- **Treat the action items as a contract with yourself.** What you said you'd do between sessions is what your mentor will check on — tick them off as you go, so your future self can see whether you actually did the work.
 - **Re-evaluate every 90 days.** If the relationship has stopped producing concrete movement, that's a reason to pause and reset, not a reason to grind on out of politeness.
-
-If you don't have a structured mentor yet but you know someone informally who agreed to talk monthly, the Mentorship page still works as a journal — track goals and notes there even without a programme attached.
 
 ## Bring something to share — your Portfolio
 
@@ -125,34 +156,46 @@ Community and mentorship work best when you have something concrete to point at.
 
 ### Portfolio Builder — _Tier: see Pricing_
 
-**What this feature is.** Portfolio Builder creates a public, shareable portfolio page for projects, writing, designs, case studies, or test results, with a custom URL you can share.
+**What this feature is.** Portfolio Builder (titled **Portfolio Project Builder**) lets you build up portfolio projects — what the problem was, what you did, the tech stack, skills shown, outcomes and links — and set each one to Private, Unlisted or Public. A **Portfolio Showcase** tab pulls your finished work together, with a **Share Portfolio** link and a **Download** option.
 
 **Why it matters.** For creative roles and senior engineers, the portfolio is what gets you hired — not the CV. Having a native builder means you don't fragment your presence across Wix, Notion, GitHub Pages, and a personal domain. One link, kept current, used everywhere from mentor introductions to Interview Vault contributions to LinkedIn featured posts.
 
 **How to use it.**
 
-1. Open **Portfolio Builder**: [https://www.sebenzahub.co.za/dashboard/individual/portfolio-builder](https://www.sebenzahub.co.za/dashboard/individual/portfolio-builder)
+1. Open **Skills & Credentials** in the sidebar and click the **Portfolio Builder** tab: [https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=portfolio-builder](https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=portfolio-builder). (The old `/portfolio-builder` link opens this tab.) Stuck for ideas? The **AI Project Idea Generator** suggests projects from your skills, target role, complexity and time commitment.
 
 ![[i-ch23-portfolio-builder-editor.png]]
 
-2. Pick three to six pieces of work you'd actually defend in conversation. Quality over volume — a sparse portfolio of strong work beats a dense one of weak work.
-3. Write a one-paragraph context note for each piece: what it was, what you did, what changed because of it.
-4. Publish. Add the URL to your profile, your CV, your LinkedIn, your email signature, and the first message you send any new mentor.
+> [!screenshot] Screenshot needed: Portfolio Builder (i-ch23-portfolio-builder-editor.png)
+> **Screen:** /dashboard/individual/skill-verifications?tab=portfolio-builder → My Projects tab
+> **Show:** The Portfolio Project Builder header with New Project, the stat tiles (Total Projects, Featured, Skills Shown), Portfolio Strength, and the project form open with Title, Role, Company, Description, Problem, Outcomes, Technical Stack and Visibility filled with demo values
+> **Highlight:** The New Project button and the Visibility choice
+> **Data:** demo data only
+
+2. Pick three to six pieces of work you'd actually defend in conversation. Quality over volume — a sparse portfolio of strong work beats a dense one of weak work. Click **New Project** for each.
+3. Write a one-paragraph context note for each piece: what it was, what you did, what changed because of it. Set the pieces you want seen to **Public**.
+4. Open the **Portfolio Showcase** tab and click **Share Portfolio** to copy your Portfolio Link, or **Download** to save a summary.
 
 ![[i-ch23-published-portfolio-page.png]]
 
+> [!screenshot] Screenshot needed: Portfolio Showcase (i-ch23-published-portfolio-page.png)
+> **Screen:** /dashboard/individual/skill-verifications?tab=portfolio-builder → Portfolio Showcase tab
+> **Show:** Your Portfolio Overview, Portfolio Completeness, Featured Projects with tech stack, and the Share Portfolio dialog open showing the Portfolio Link with its copy button
+> **Highlight:** The Share Portfolio button and the Portfolio Link
+> **Data:** demo data only
+
 5. Refresh quarterly. Old portfolios date you faster than old CVs.
 
-If you're using Mentor Connect, attach the portfolio link to your introduction message. Mentors decide whether to engage based on what you've actually built — they're scanning for that link before they read the rest.
+If you're using Mentor Connect, mention your portfolio in your request message. Mentors decide whether to engage based on what you've actually built — they're scanning for that link before they read the rest.
 
 ## The features you can mostly ignore
 
 These are present, may be useful for some people, but are not load-bearing for your job hunt:
 
-- **Community Forum and Trending** — fine for occasional context, can be a time sink
+- **Feed and Trending** — fine for occasional context, can be a time sink
 - **Leaderboard** — gamification, mostly motivational
-- **Badges** — recognition, mostly motivational
-- **Peer Teaching** (technically a Learning page, not Community) — useful if you're stuck on a learning goal, niche otherwise
+- **Badges and Challenges** — recognition, mostly motivational
+- **Teach** (peer teaching) — useful if you're stuck on a learning goal, niche otherwise
 
 You can use any of these if they happen to suit how you work. None of them is a should-do.
 
@@ -204,7 +247,7 @@ Good luck.
 
 ## Manual complete
 
-You've reached the end. Use [[01 How-To Documents/individual/index|the guide index]] to jump back to any chapter.
+You've reached the end of the main guide. Use [[01 How-To Documents/individual/index|the guide index]] to jump back to any chapter, or carry on to [[01 How-To Documents/individual/24-mobile-app|Chapter 24 — Using the mobile app]].
 
 ## References
 

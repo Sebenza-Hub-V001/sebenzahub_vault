@@ -2,8 +2,8 @@
 title: "Chapter 7 — Screening and evaluating"
 type: concept
 created: 2026-04-26
-updated: 2026-04-28
-tags: [how-to, corporate, screening, video-interviews, scorecards, background-checks, ai, ai-screening, ai-matching, batch-screening]
+updated: 2026-12-21
+tags: [how-to, corporate, screening, screening-roles, screening-bot, video-interviews, scorecards, background-checks, ai-matching, batch-screening]
 status: active
 user-types: [business]
 ---
@@ -12,230 +12,281 @@ user-types: [business]
 
 Once applications are landing in the pipeline (covered in [[01 How-To Documents/corporate/06-receiving-applications|Chapter 6]]), the next job is to compress 100 applications into a shortlist of 10 with as little manual work as possible — and to get a defensible record of the decisions you made along the way. This is the densest chapter in the manual, because Sebenza Hub has more screening surface area than any other workflow. The features split cleanly into four groups, each handled in its own section below:
 
-1. **AI matching and screening** — the always-on engine that scores every CV against every requisition and returns a ranked shortlist with reasoning
-2. **Configurable screening flow** — the per-role criteria (Screening Roles), the conversational chatbot, and the structured one-page summary
-3. **Interviews and scorecards** — async one-way / live two-way video, plus the structured feedback form
+1. **AI matching and screening** — the match score and verdict on each application, and AI ranking against a screening role
+2. **Configurable screening flow** — the per-role criteria (Screening Roles), the conversational Screening Bot, and AI insights on a candidate
+3. **Interviews and scorecards** — live and on-demand video, plus the structured feedback form
 4. **Verification** — third-party background checks before you make an offer
 
 The pages you'll use, in the order you'll reach for them:
 
-- **Screening Roles** ([https://www.sebenzahub.co.za/dashboard/business/screening-roles](https://www.sebenzahub.co.za/dashboard/business/screening-roles)) — the qualifying questions and screening criteria attached to each role family. Set up at posting time (see [[01 How-To Documents/corporate/05-posting-jobs|Chapter 5]]) and revisited from here as criteria evolve.
-- **Screening Bot** ([https://www.sebenzahub.co.za/dashboard/business/screening-bot](https://www.sebenzahub.co.za/dashboard/business/screening-bot)) — conversational pre-screen at the Applied stage that runs the Screening-Roles question set.
-- **Video Interviews** ([https://www.sebenzahub.co.za/dashboard/business/video-interviews](https://www.sebenzahub.co.za/dashboard/business/video-interviews)) — async one-way and live two-way video interviews.
-- **Scorecards** ([https://www.sebenzahub.co.za/dashboard/business/scorecards](https://www.sebenzahub.co.za/dashboard/business/scorecards)) — structured interview feedback against a competency framework.
+- **Screening Roles** ([https://www.sebenzahub.co.za/dashboard/business/screening-roles](https://www.sebenzahub.co.za/dashboard/business/screening-roles)) — the criteria the AI ranks candidates against, per role or role family. First set up around posting time (see [[01 How-To Documents/corporate/05-posting-jobs|Chapter 5]]) and revisited from here as criteria evolve.
+- **Screening Bot** ([https://www.sebenzahub.co.za/dashboard/business/screening-bot](https://www.sebenzahub.co.za/dashboard/business/screening-bot)) — a conversational pre-screen you send to candidates.
+- **Video Interviews** ([https://www.sebenzahub.co.za/dashboard/business/video-interviews](https://www.sebenzahub.co.za/dashboard/business/video-interviews)) — live and on-demand (async) video interviews.
+- **Scorecards** ([https://www.sebenzahub.co.za/dashboard/business/scorecards](https://www.sebenzahub.co.za/dashboard/business/scorecards)) — structured interview feedback against set criteria.
 - **Background Checks** ([https://www.sebenzahub.co.za/dashboard/business/background-checks](https://www.sebenzahub.co.za/dashboard/business/background-checks)) — third-party verification before extending an offer.
-- **AI Candidate Summary** — embedded on every candidate record (no standalone page).
-- **AI Candidate Screening, Match Scoring, Resume vs JD Scoring, Batch Screening** — embedded on candidate records and accessible via per-card actions on the Pipeline.
+- **The application pane** — opens from Applications or a Pipeline card. Its **Match** tab holds the AI match score and the verdict check.
+- **The candidate record** — opens from Candidates. Its **AI** tab holds the AI insights on that person.
+
+The **Screen & Evaluate** sidebar group also holds **Compare**, **Culture Fit**, **Tests**, **Test Library**, **Test Templates**, **Reference Checks** and **Blind Hiring**.
 
 ## 1. AI matching and screening
 
-Four always-on AI features score CVs against requisitions and surface as numbers on every candidate card. None of them have a dedicated sidebar item — they run constantly in the background and you interact with them from the Pipeline and the candidate record.
+None of these features has its own sidebar item. You work with them from the application pane, the Applications inbox and Screening Roles.
 
-### AI Candidate Screening — _Tier: Premium · Metered_
+### AI match score and the verdict check
 
-**What this feature is.** Automated AI-powered CV screening that evaluates every applicant against the requisition's criteria and returns a ranked shortlist with reasoning per candidate.
+**What this feature is.** Every application gets an **AI match** score, shown on its Pipeline card and in the Applications inbox. The **verdict check** goes further: it reads the application against the job's requirements and writes a verdict, showing how many requirements were met and whether any must-have was not met.
 
-**Why it matters.** Screening 300 CVs manually takes 10 hours; AI does it in 10 minutes with more consistency than any single recruiter. This is the biggest time-saver in the entire TA workflow. The metering aligns cost with the volume of requisitions you're actually screening — corporate plans typically include enough headroom for ongoing hiring without surprises, but high-season volume can tip you over the included tier.
+**Why it matters.** Match scores focus your attention on the right 10 of 200 candidates instead of forcing you to read all 200. The verdict gives you something defensible to show a hiring manager who asks "why is this candidate ranked higher than that one?". The AI similarity score is a guide; **the verdict is what counts**, and the decision is always yours.
 
-**How to use it.** Runs automatically on every new application that passes knockouts. Open the requisition's screening workspace from the Pipeline to see the ranked list and the AI's reasoning per candidate. Override the rank where the reasoning misses context (e.g. internal candidate the AI doesn't know is a strong fit because of context outside the CV).
-
-![[c-ch07-ai-candidate-screening-shortlist.png]]
-
-### AI Resume vs JD Scoring — _Tier: Standard_
-
-**What this feature is.** A targeted comparison of one specific resume against one specific job description, producing a percentage fit and a written explanation.
-
-**Why it matters.** Hiring-manager calls always involve "is this person right for the role?" This is the one-click answer — faster than re-reading the CV, defensible to the hiring manager when they ask why you advanced a particular candidate. It's also the artifact you can attach to an audit trail entry that says "this candidate was advanced because of X, Y, Z" rather than "the recruiter's gut said yes".
-
-**How to use it.** Click **Score against JD** on any candidate card. Useful when re-running an existing candidate (someone in the Candidates database from a previous req) against a new role, or when the hiring manager asks for a written rationale.
+**How to use it.** Open an application and go to the **Match** tab. Read **Why this score**, and click **Run the check** to run the verdict check if it hasn't run yet. The Applications inbox's **Verdicts** tab shows which jobs have applications not yet judged, or verdicts that are out of date. Run the check again after you change a job's requirements.
 
 ![[c-ch07-resume-vs-jd-scoring-card.png]]
 
-### AI Candidate-Job Matching — _Tier: Premium · Metered_
+> [!screenshot] Screenshot needed: Application Match tab with verdict (c-ch07-resume-vs-jd-scoring-card.png)
+> **Screen:** /dashboard/business/applications → open an application → Match
+> **Show:** The application pane on the Match tab with the AI match card, "Why this score", and the Verdict check card showing requirements met and must-haves met
+> **Highlight:** The Verdict check card
+> **Data:** demo data only
 
-**What this feature is.** AI-scored matching with detailed breakdowns across skills, experience, location, and culture fit — the underlying engine that powers candidate ranking on every Pipeline card.
+### AI screening against a screening role
 
-**Why it matters.** Match scores are the single most useful number in a recruiter's day. They focus your attention on the right 10 of 200 candidates instead of forcing you to read all 200. The breakdown lets you defend the ranking when a hiring manager asks "why is this candidate ranked higher than that one?" with structured evidence rather than a guess.
+**What this feature is.** Inside a screening role, the AI ranks candidates against the role's criteria and gives each one an **Overall Score**, with **AI Reasoning**, any **Flags**, and whether they were **Knocked Out**.
 
-**How to use it.** Surfaces automatically as the match score on every Pipeline card. Click into the score for the breakdown by dimension — useful when a candidate scores high overall but you want to understand which dimension is carrying the score (sometimes it's the location dimension carrying a weak skills match, which is a bad reason to advance).
+**Why it matters.** Screening 300 CVs manually takes 10 hours; AI does it much faster and more consistently than any single recruiter. This is one of the biggest time-savers in the TA workflow. AI screening uses your plan's AI allowance; the Pricing page lists 50 AI candidate screenings a month on Starter and unlimited on Growth and above.
 
-### Batch Screening — _Tier: Premium · Metered_
+**How to use it.** Open a screening role (see section 2), add candidates, and click **AI Screen** for one candidate, **Bulk AI Screen** for many, or **Multi-Agent Screen**, where four AI agents each look at a different side of the candidate. The **Rankings** tab shows the ranked list. Override the rank where the reasoning misses context (e.g. an internal candidate the AI doesn't know is a strong fit because of context outside the CV).
 
-**What this feature is.** Screens multiple candidates against a JD simultaneously, producing a ranked batch report you can review in one session.
+![[c-ch07-ai-candidate-screening-shortlist.png]]
 
-**Why it matters.** High-volume requisitions (call centres, graduate programmes, retail) bring 500+ applications. Batch screening turns a multi-day review into a 20-minute one without losing quality. For corporate hiring, this is the feature that makes graduate-recruitment season feasible without doubling headcount.
+> [!screenshot] Screenshot needed: Screening role Rankings (c-ch07-ai-candidate-screening-shortlist.png)
+> **Screen:** /dashboard/business/screening-roles → a role → Rankings
+> **Show:** The Rankings tab for a demo screening role, with candidates in score order, their Overall Score and score band (Excellent, Good, Average, Below)
+> **Highlight:** The top-ranked candidate's score
+> **Data:** demo data only
 
-**How to use it.** From the screening workspace, select multiple candidates → **Batch screen**. The report ranks them and groups them into advance / maybe / reject buckets you can act on with bulk actions on the Pipeline.
+### Batch screening
+
+**What this feature is.** **Batch Screen** queues a screening run in the background for a whole screening role, and opens a batch job page where you watch it progress.
+
+**Why it matters.** High-volume requisitions (call centres, graduate programmes, retail) bring 500+ applications. Batch screening turns a multi-day review into a short one. For corporate hiring, this is the feature that makes graduate-recruitment season feasible without doubling headcount.
+
+**How to use it.** In a screening role, click **Batch Screen**. One run takes up to 50 candidates who haven't been screened yet; the message says how many went in and how many are still waiting. Press **Batch Screen** again once the run has finished to screen the rest. You land on the batch job's page ([https://www.sebenzahub.co.za/dashboard/business/batch-jobs](https://www.sebenzahub.co.za/dashboard/business/batch-jobs)) while it runs.
 
 ![[c-ch07-batch-screening-report.png]]
 
+> [!screenshot] Screenshot needed: Batch screening job (c-ch07-batch-screening-report.png)
+> **Screen:** /dashboard/business/batch-jobs/<id>
+> **Show:** A demo batch screening job ("Screen: <job title>") with its progress and the candidates it has screened
+> **Highlight:** The progress line
+> **Data:** demo data only
+
 ## 2. Configure the screening criteria
 
-### Screening Roles — _Tier: Standard_
+### Screening Roles
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/screening-roles](https://www.sebenzahub.co.za/dashboard/business/screening-roles), in the **Screen & Evaluate** sidebar group.
 
-**What it does.** Screening Roles is where the qualifying-question sets and screening criteria for each role family are maintained. The criteria attach to a requisition at posting time (see [[01 How-To Documents/corporate/05-posting-jobs|Chapter 5]]) and are reused across requisitions in the same family — Junior Engineering, Senior Engineering, Sales, Operations, Customer Support, Graduate Programme, etc. — so you're not redefining "what does a Senior Engineer screen for?" on every new req.
+**What it does.** A screening role holds the criteria the AI ranks and evaluates candidates against: must-have skills, nice-to-have skills, knockouts and scoring weights. Keep one per role family — Junior Engineering, Senior Engineering, Sales, Operations, Customer Support, Graduate Programme, etc. — so you're not redefining "what does a Senior Engineer screen for?" on every new req.
 
-**Why it matters.** Without role-family criteria, every recruiter screens differently and the result is the wrong-people-advanced problem that destroys hiring-manager trust in the TA function. Centralising the criteria fixes this and makes the screening defensible — the audit trail shows exactly which question set each candidate was screened against.
+**Why it matters.** Without role-family criteria, every recruiter screens differently and the result is the wrong-people-advanced problem that destroys hiring-manager trust in the TA function. Centralising the criteria fixes this and makes the screening defensible: every screened candidate was ranked against the same criteria.
 
 **How to use it.**
 
-1. Define a role family (e.g. "Senior Engineering") with the must-have criteria — work eligibility, notice period band, salary expectation band, the technical signal questions.
-2. Attach the role-family screening criteria to each new requisition as you create it. The chatbot (next section) and the AI screening engine both consume the criteria automatically.
-3. Revisit the criteria quarterly. Markets shift; what was a must-have a year ago may now be a nice-to-have, and the Requirement Restriction Analyzer in the Pipeline (Ch.6) will tell you when a criterion is doing more harm than good.
+1. Click **Create Screening Role**, fill in the **Job title** and description, and click **AI generate criteria** for a first draft. Review the **Must-have skills**, **Nice-to-have skills**, **Knockouts** and **Scoring weights**, then click **Create role**.
+2. Add candidates to the role — by hand, from your candidate pool, or by dropping CVs — and screen them (section 1). The role's tabs are **Candidates**, **Rankings**, **AI Insights** (recurring concerns across candidates) and **Activity**. From a candidate you can **Shortlist**, reject, **Add to talent pool** or add a note.
+3. Revisit the criteria quarterly. Markets shift; what was a must-have a year ago may now be a nice-to-have, and the **AI bias check** on the job (Chapter 6) will tell you when a requirement is doing more harm than good.
 
 ![[c-ch07-screening-roles-editor.png]]
 
-### Screening Bot — _Tier: Premium_
+> [!screenshot] Screenshot needed: Screening role with candidates (c-ch07-screening-roles-editor.png)
+> **Screen:** /dashboard/business/screening-roles → a role → Candidates
+> **Show:** The Screening Roles page with a demo role open on the Candidates tab, its criteria visible, and the **AI Screen**, **Bulk AI Screen**, **Batch Screen** and **Multi-Agent Screen** buttons
+> **Highlight:** The screening buttons
+> **Data:** demo data only
 
-**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/screening-bot](https://www.sebenzahub.co.za/dashboard/business/screening-bot), in the **Screen & Evaluate** sidebar group.
+### Screening Bot
 
-**What it does.** A conversational pre-screen that runs at the **Applied** stage, asks the qualifying questions you'd otherwise ask on a first phone screen (notice period, salary expectation, must-have qualifications, work eligibility, location), and surfaces a structured result on the candidate record. You configure the question set per role family using **Screening Roles**; the bot handles tone and follow-up clarification.
+**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/screening-bot](https://www.sebenzahub.co.za/dashboard/business/screening-bot), in the **Screen & Evaluate** sidebar group. The page is called **AI Screening Bot**.
 
-**Why it matters.** Recruiter time spent on first phone screens is the single biggest time tax in volume hiring. The bot doesn't replace the phone screen for a senior or scarce-skill role — but for the high-applicant volume requisitions where most candidates fail on a basic must-have, it removes the work entirely and surfaces only the candidates worth a real call.
+**What it does.** A conversational pre-screen that asks the questions you'd otherwise ask on a first phone screen (notice period, salary expectation, must-have qualifications, work eligibility, location), captures the answers and analyses them. You build the question sets on the bot's own **Templates** and **Questions** tabs; the other tabs are **Dashboard**, **Sessions**, **Campaigns**, **Leaderboard**, **Playbooks**, **Insights** and **AI Scripts**. Start one with **New Screening**, or create a **Self-Service Link** and send it to candidates.
+
+**Why it matters.** Recruiter time spent on first phone screens is the single biggest time tax in volume hiring. The bot doesn't replace the phone screen for a senior or scarce-skill role — but for high-applicant-volume requisitions where most candidates fail on a basic must-have, it removes much of the work and surfaces the candidates worth a real call.
 
 **When to use it.**
 
-- Volume hiring where recruiter time on first screens is the bottleneck. Removes the worst time tax in any high-applicant-count requisition.
+- Volume hiring where recruiter time on first screens is the bottleneck.
 - Skip it for executive search and scarce-skill engineering — at that level the candidate experience is the recruitment, and a chatbot first-touch feels patronising.
+
+The Pricing page lists the Screening Bot as basic on Starter and with custom flows on Growth and above.
 
 ![[c-ch07-screening-bot-conversation.png]]
 
-While the AI is working you'll see a multi-phase **AI Progress Messaging** indicator — drafting, validating, scoring, finalising — so you know the model is progressing rather than wondering if the page has hung.
+> [!screenshot] Screenshot needed: AI Screening Bot sessions (c-ch07-screening-bot-conversation.png)
+> **Screen:** /dashboard/business/screening-bot?tab=sessions
+> **Show:** The AI Screening Bot page with its tab strip, the Sessions tab open on a completed demo screening conversation with its score breakdown (Technical Fit, Experience, Communication, Cultural Fit, Motivation), and the **New Screening** button
+> **Highlight:** The **New Screening** button
+> **Data:** demo data only
 
-### AI Candidate Summary — _Tier: Premium_
+### AI insights on a candidate
 
-**Where it lives.** Embedded on every candidate record across the dashboard. There is no standalone page.
+**Where it lives.** On the **AI** tab of a candidate record (open one from **Candidates**). There is no standalone page.
 
-**What it does.** A one-paragraph summary that pulls the highlights from CV, application answers, and any captured screening conversation — strengths, gaps, interesting context. Updates as the candidate moves through the pipeline.
+**What it does.** Click **Generate insights** and the AI writes a fit read, skill gaps and career gaps for the candidate. Nothing is generated until you ask, because each run uses your AI allowance.
 
-**When to use it.** Every time you open a candidate record after the first screen. Saves the recruiter and the hiring manager from re-reading the same CV across stages, which is what causes interviewer fatigue and inconsistent rating across a panel.
+**When to use it.** When you open a candidate record after the first screen. It saves the recruiter and the hiring manager from re-reading the same CV across stages, which is what causes interviewer fatigue and inconsistent rating across a panel.
 
-**A note on judgement.** AI Candidate Summary, the Screening Bot, and AI Candidate Screening are good at narrowing 200 candidates to a shortlist of 20. They are not good at picking the one you should hire. Use them for the first kind of work; make the second yourself.
+**A note on judgement.** AI insights, the Screening Bot and AI screening are good at narrowing 200 candidates to a shortlist of 20. They are not good at picking the one you should hire. Use them for the first kind of work; make the second yourself.
 
 ![[c-ch07-ai-candidate-summary.png]]
 
+> [!screenshot] Screenshot needed: Candidate AI insights (c-ch07-ai-candidate-summary.png)
+> **Screen:** /dashboard/business/candidates → a candidate → AI
+> **Show:** A demo candidate record on the AI tab after **Generate insights**, showing the Fit read, Skill gaps and Career gaps sections
+> **Highlight:** The **Generate insights** button
+> **Data:** demo data only
+
 ## 3. Interviews and scorecards
 
-### Video Interviews — _Tier: Premium_
+### Video Interviews
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/video-interviews](https://www.sebenzahub.co.za/dashboard/business/video-interviews), in the **Screen & Evaluate** sidebar group.
 
-**What it does.** Schedules and hosts video interviews against candidate records — both async one-way (the candidate records answers to set questions on their own time) and live two-way (synchronous panel interviews). Recordings, transcripts, and the link to the relevant scorecard are kept against the candidate record.
+**What it does.** Creates and runs video interviews: **On-Demand (Async)**, where the candidate records answers to set questions in their own time, and **Live Interview**. The tabs are **Dashboard**, **Interviews**, **Live Rooms**, **Templates**, **Scorecards**, **Analytics**, **Intelligence**, **Rankings** and **Settings**. Each interview's detail has **Overview**, **AI Analysis**, **Evaluations**, **Notes** and **Collaboration**.
 
-**Why it matters.** Async one-way video is the cheapest way to get a structured first-round signal on a candidate without a recruiter on the call — useful for high-volume requisitions where 50 candidates need a basic communication and motivation check. Live video is just calendar-integrated video for the panel interviews you were going to do anyway, with the difference that everything stays attached to the candidate record rather than scattered across Zoom recordings nobody can find.
+**Why it matters.** Async video is the cheapest way to get a structured first-round signal on a candidate without a recruiter on the call — useful for high-volume requisitions where 50 candidates need a basic communication and motivation check. Live video keeps the panel interview and its evaluations together in one place rather than scattered across recordings nobody can find.
 
 **How to use it.**
 
-1. From the candidate record or the pipeline, schedule a video interview. Choose async (set the questions and a deadline) or live (pick attendees and a time slot).
-2. For async, the candidate gets a link, records their answers, and the recording lands back on the record. Reviewers watch on their own time and leave a scorecard.
-3. For live, the interview is calendar-invited to attendees with the meeting link. Recording is available with consent.
+1. Click **New Interview**. In **Create Video Interview**, optionally pick a template, enter the candidate's name and email, and choose the **Interview Type**: **Live Interview** or **On-Demand (Async)**. Set the duration, the date and time, retakes, the time limit per question and the **Complete by** date.
+2. For on-demand interviews, the candidate records their answers and the recording lands on the interview. Reviewers watch in their own time and add their evaluation.
+3. For live interviews, use the scheduled time and **Live Rooms**.
 4. Pair video with a scorecard (next section). The recording is evidence; the scorecard is the structured judgement.
 
 ![[c-ch07-video-interview-async-recording.png]]
 
-### Scorecards — _Tier: Standard_
+> [!screenshot] Screenshot needed: Create Video Interview dialog (c-ch07-video-interview-async-recording.png)
+> **Screen:** /dashboard/business/video-interviews → New Interview
+> **Show:** The Create Video Interview dialog with a demo candidate name and email, Interview Type set to On-Demand (Async), and the duration, Max Retakes, time limit and Complete by fields
+> **Highlight:** The Interview Type field
+> **Data:** demo data only
+
+### Scorecards
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/scorecards](https://www.sebenzahub.co.za/dashboard/business/scorecards), in the **Screen & Evaluate** sidebar group.
 
-**What it does.** Scorecards are the structured feedback form interviewers fill out against a competency framework. Each scorecard ties the rating, written feedback, and interviewer to a specific candidate, requisition, and stage — and the aggregated view shows the panel's collective verdict before you make the offer call.
+**What it does.** Scorecards are the structured feedback form interviewers fill out against set criteria. Each criterion is rated from 1 (**Poor**) to 5 (**Excellent**), and each evaluation ends with a recommendation: **Strong Yes**, **Yes**, **No** or **Strong No**. The tabs are **Overview**, **Responses**, **Analytics**, **Calibration**, **Insights**, **Bias**, **Predictive**, **Live Cal.**, **360° Intel** and **Templates**.
 
-**Why it matters.** Unstructured feedback ("seemed fine, would hire") is how hiring decisions become legally indefensible and how interviewers anchor on the wrong things. Scorecards force the interviewer to rate against the competencies that matter, give written rationale, and let the panel's verdict be aggregated rather than averaged in someone's head. They're also the input for the hiring-to-performance loop covered in [[01 How-To Documents/corporate/13-workforce-and-hr|Chapter 13]] — without scorecards, you can't tell six months later whether your interviewers are good at predicting who'll perform.
+**Why it matters.** Unstructured feedback ("seemed fine, would hire") is how hiring decisions become legally indefensible and how interviewers anchor on the wrong things. Scorecards force the interviewer to rate against the criteria that matter, give written rationale, and let the panel's verdict be compared rather than averaged in someone's head. They're also the input for the hiring-to-performance loop covered in [[01 How-To Documents/corporate/13-workforce-and-hr|Chapter 13]].
 
 **How to use it.**
 
-1. Define a scorecard template per role family — the competencies (technical, behavioural, leadership) you want to rate, on a consistent scale (typically 1–4 with no neutral midpoint).
-2. Attach the relevant scorecard to each interview round. Interviewers see the scorecard alongside the candidate record and complete it in the platform rather than in email.
-3. Once the panel has all submitted, the aggregate view shows individual ratings, written feedback, and the average. Disagreement (e.g., one strong-no on a panel of three strong-yeses) is surfaced rather than averaged out — that disagreement is the conversation worth having before offering.
+1. Click **Create Scorecard** and add the criteria (**Add Criterion**) you want to rate: technical, behavioural, leadership. Five to eight criteria per scorecard works well. Start from **Templates** if one fits.
+2. Interviewers file their scorecard after the interview. A scorecard filed from Scheduling or from the candidate's card counts either way.
+3. Read the panel's results on **Responses** (filter by scorecard, recommendation, evaluator or score range). **Calibration** shows where interviewers score the same candidate differently. Disagreement (e.g., one Strong No on a panel of three Strong Yeses) is the conversation worth having before offering.
 
 ![[c-ch07-scorecard-panel-aggregate.png]]
 
-4. **For interviewers who are not full team members,** use the scorecard-only flow. They can leave structured feedback without consuming a Team Member seat — set this up in [[01 How-To Documents/corporate/03-setting-up-your-org|Chapter 3]].
+> [!screenshot] Screenshot needed: Scorecards Responses (c-ch07-scorecard-panel-aggregate.png)
+> **Screen:** /dashboard/business/scorecards?tab=responses
+> **Show:** The Scorecards page on the Responses tab with demo evaluations from three interviewers for one candidate, their recommendations (Strong Yes, Yes, No) and scores, and the filters (All Scorecards, All Recommendations, All Evaluators, All Scores)
+> **Highlight:** The differing recommendations
+> **Data:** demo data only
 
 **Standardise scorecards across the function.** Different scorecards for different recruiters or hiring managers means no useful comparison across hires. One scorecard per role family, used by everyone — TA-leader responsibility to enforce.
 
 ## 4. Verification
 
-### Background Checks — _Tier: Standard · per-check fees_
+### Background Checks
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/background-checks](https://www.sebenzahub.co.za/dashboard/business/background-checks), in the **Screen & Evaluate** sidebar group.
 
-**What this feature is.** Background Checks is the page where you order verification on a candidate before extending an offer — criminal record, credit, qualification, employment history, and reference checks — and where the results, timestamps, and consent records are kept for audit. The platform integrates with third-party verification providers; you order the package, the candidate completes consent, the provider runs the check, and the result lands back on the candidate record.
+**What this feature is.** Background Checks is the page where you order verification on a candidate before extending an offer, and where the results, timestamps, and consent records are kept for audit. Checks run through **MIE**, the main supplier for most check types. The tabs are **Checks**, **Decisions**, **Disputes**, **Compliance**, **Re-screening**, **Documents**, **Packages**, **Providers**, **Settings**, **Insights** and **Campaigns**.
 
 **Why it matters.** SA hiring at any scale needs verification — qualifications get embellished, criminal records get hidden, and the cost of a bad senior hire is far higher than the cost of the check. Doing it inside the platform keeps the consent record, the result, and the audit trail tied to the candidate, which is what you need when an EE audit asks "what verification did you do before this hire?" or when a regulator (financial-services FAIS, healthcare HPCSA) asks for the registered-professional check.
 
 **How to use it.**
 
-1. From the candidate record, click **Run background check** and pick the package — typically Criminal + Credit for permanent hires, plus Qualifications for senior or regulated roles.
-2. The candidate receives a consent request via email. They cannot proceed without explicit consent — this is a POPIA requirement and the platform records the consent against the candidate record with a timestamp.
+1. Click **New check** on the Background Checks page, or open an application, go to its **Background checks** tab and click **Request a check**. Pick the package. Each check shows its cost before you order.
+2. Every check starts at **awaiting consent**. It is held until the candidate's POPIA consent is recorded against it, and the provider is only called after that. The platform does not message the candidate for you: get their consent, then record it.
 
 ![[c-ch07-background-check-consent-flow.png]]
 
-3. The verification provider runs the check. Turnaround varies: criminal record checks are typically 24–48 hours, qualification verification can take a week.
-4. The result lands on the candidate record with a status (clear / flagged / failed). Flagged results need a human review before you proceed; the system does not auto-reject.
+> [!screenshot] Screenshot needed: Background check awaiting consent (c-ch07-background-check-consent-flow.png)
+> **Screen:** /dashboard/business/background-checks → Checks
+> **Show:** The Checks tab with a demo check at awaiting consent, its candidate pane open showing the consent step, and the **New check** button in the page head
+> **Highlight:** The awaiting-consent status
+> **Data:** demo data only
+
+3. The provider runs the check. Turnaround varies: criminal record checks are typically 24–48 hours, qualification verification can take a week.
+4. Each finding comes back as **Clear**, **Consider** or **Not verified**. A finding marked Consider needs a human decision before you proceed (the **Decisions** tab); the system does not auto-reject. If the candidate disputes a result, it goes to **Disputes**.
 
 ![[c-ch07-background-check-result.png]]
 
+> [!screenshot] Screenshot needed: Background check result (c-ch07-background-check-result.png)
+> **Screen:** /dashboard/business/background-checks → a completed check
+> **Show:** A completed demo check in its pane with findings marked Clear, Consider and Not verified
+> **Highlight:** The Consider finding
+> **Data:** demo data only
+
 5. The Audit Trail (covered in [[01 How-To Documents/corporate/12-compliance-and-audit-trail|Chapter 12]]) records who ordered the check, when consent was captured, and when the result returned.
 
-**When to order.** At the offer stage, not at screening. Background checks cost real money — only run them on candidates you're seriously about to offer. For client-mandated checks (regulated industries — financial services, healthcare, education), order earlier in the process; the cost is part of the cost of operating in those sectors.
+**When to order.** At the offer stage, not at screening. Background checks cost real money — only run them on candidates you're seriously about to offer. For checks your sector requires earlier (regulated industries — financial services, healthcare, education), order earlier in the process; the cost is part of the cost of operating in those sectors.
 
-**Privacy.** Results contain sensitive personal data. They're stored encrypted with access logged in the audit trail. Don't export, don't email, don't store outside the platform.
+**Privacy.** Results contain sensitive personal data. Don't export, don't email, don't store outside the platform.
 
-**During the trial.** Background Checks have a per-trial cap of **2 checks**. After two, you'll be prompted to upgrade to a paid plan to run more. This protects against trial abuse — the verification API costs real money per call.
+**During the trial.** Background Checks have a per-trial cap of **2 checks**. After two, you'll be prompted to upgrade to a paid plan to run more. This protects against trial abuse — the verification API costs real money per call. The Pricing page lists background checks on Starter and above.
 
-**POPIA reality.** Background checks are processing of personal information by an Operator on your behalf. Your relationship with the verification provider is governed by the Sebenza-managed contract; the consent record on the candidate side is the part you have to do correctly, and the platform makes that part mechanical.
+**POPIA reality.** Background checks are processing of personal information by an Operator on your behalf. The consent record on the candidate side is the part you have to do correctly, and the platform holds every check until that consent is recorded.
 
 ## How to combine the screening tools — a defensible sequence
 
 For a typical mid-level corporate role, here's a sequence that combines the screening tools well:
 
-1. **Application** — knockout questions on the requisition auto-reject the unqualified (configured in Screening Roles)
-2. **Auto** — Screening Bot runs, AI Candidate Screening assigns rank, Engagement Scorer (covered in [[01 How-To Documents/corporate/06-receiving-applications|Chapter 6]]) starts watching
-3. **Triage** — review chatbot transcripts and AI rank for the top 20 candidates; decide who advances using the AI Candidate Summary as your re-read aid, the Resume vs JD Scoring report as your defensible rationale
-4. **Hiring-manager shortlist review** — the hiring manager reviews the shortlist (with summaries, not raw CVs) and confirms who they want to interview. Use the Hiring Manager Portal (covered in [[01 How-To Documents/corporate/19-advanced-and-ai-orchestration|Chapter 19]]) to keep this in-platform rather than email.
-5. **Video interview round** — async one-way for the volume cut (top 20 → top 8), live two-way for the panel round (top 8 → top 3)
-6. **Scorecards** — every interview leaves a scorecard. Aggregate view for the panel debrief.
+1. **Applications** — review the inbox and run the verdict check on the job (section 1)
+2. **Rank** — screen the strongest against a screening role, with **Batch Screen** for volume
+3. **Converse** — send the Screening Bot to the top candidates, if the role suits it
+4. **Hiring-manager shortlist review** — the hiring manager reviews the shortlist (with AI insights and verdicts, not raw CVs) and confirms who they want to interview. **Team votes** on the Pipeline keeps their view in the platform rather than in email.
+5. **Video interview round** — on-demand for the volume cut (top 20 → top 8), live for the panel round (top 8 → top 3)
+6. **Scorecards** — every interview leaves a scorecard. Compare them on **Responses** for the panel debrief.
 7. **Background check** — only for the candidate(s) you're offering. Order at the offer-creation moment.
 
 Each layer rejects a smaller, more carefully-selected portion of the funnel. By the time someone reaches a background check, you're confident enough to spend money on verification.
 
 ## Pro tips
 
-- **Read AI screening outputs, don't worship them.** Override is always there. AI scores can be biased against unconventional career paths, gaps, and underrepresented backgrounds. Your Diversity Analytics ([[01 How-To Documents/corporate/14-analytics-and-reporting|Chapter 14]]) tracks whether your AI-assisted decisions are skewing demographics — if your AI-screened shortlist is significantly less diverse than the application pool, that's a signal to audit.
-- **Don't rely on a single tool.** Chatbot alone is too thin (people game the question set). AI Candidate Screening alone misses context the CV doesn't show. Scorecards alone miss verification. Combine.
+- **Read AI screening outputs, don't worship them.** Override is always there. AI scores can be biased against unconventional career paths, gaps, and underrepresented backgrounds. Under POPIA (section 71), a decision about a person must not rest on an automated score alone. Your Diversity Analytics ([[01 How-To Documents/corporate/14-analytics-and-reporting|Chapter 14]]) and the Pipeline's **Equity** tab show whether a stage is skewing demographics.
+- **Don't rely on a single tool.** Chatbot alone is too thin (people game the question set). AI screening alone misses context the CV doesn't show. Scorecards alone miss verification. Combine.
 - **Order background checks once, late.** Don't burn money checking everyone — only the people you're committed to offering. The exception is regulated sectors where the check is mandatory at shortlist, not at offer.
-- **Audit your screening for bias quarterly.** Run Diversity Analytics on your last 100 screenings. If demographics drop sharply at one stage, that stage has a bias problem — and it's almost always at the chatbot or at the hiring-manager shortlist review, not at the AI screening engine.
-- **Keep Screening Roles fresh.** Quarterly review against the Requirement Restriction Analyzer is the difference between criteria that filter for fit and criteria that filter for "people who look like the last person we hired".
+- **Audit your screening for bias quarterly.** If demographics drop sharply at one stage, that stage needs a closer look.
+- **Keep Screening Roles fresh.** A quarterly review against the job's **AI bias check** is the difference between criteria that filter for fit and criteria that filter for "people who look like the last person we hired".
 
 ## Checklist
 
-- [ ] Screening Roles are defined per role family and attached to live requisitions
-- [ ] Screening Bot is configured and running on every volume requisition; bypassed for executive search
-- [ ] AI Candidate Screening is being read on every shortlist; the override is being used where context warrants
-- [ ] AI Candidate-Job Matching scores are visible on Pipeline cards and informing the daily triage
-- [ ] Batch Screening is in use on the high-volume requisitions (graduate programmes, call centres, retail)
-- [ ] Video Interviews are linked to a scorecard for every round; recordings stay on the candidate record
-- [ ] Scorecard templates exist per role family with competencies that match the rest of the framework (and align to the Performance Management framework in Chapter 13)
-- [ ] Background Checks are run before every offer; consent is captured before any third-party data flows
-- [ ] AI Candidate Summary is being used to compress re-reads, not to make decisions
+- [ ] Screening Roles are defined per role family
+- [ ] The verdict check has been run on every live job, and re-run after requirement changes
+- [ ] AI screening is being read on every shortlist; the override is being used where context warrants
+- [ ] Batch Screen is in use on the high-volume requisitions (graduate programmes, call centres, retail)
+- [ ] The Screening Bot is set up for volume requisitions; bypassed for executive search
+- [ ] Video Interviews are paired with a scorecard for every round
+- [ ] Scorecard templates exist per role family (and align to the Performance Management framework in Chapter 13)
+- [ ] Background Checks are run before every offer; consent is recorded before any check runs
+- [ ] AI insights are being used to compress re-reads, not to make decisions
 - [ ] Diversity Analytics is reviewed quarterly to detect bias drift in the screening funnel
 
 ## Features covered in this chapter
 
-| # | Feature | Tier | Route |
-|---|---------|------|-------|
-| 1 | Screening Roles | Standard | [https://www.sebenzahub.co.za/dashboard/business/screening-roles](https://www.sebenzahub.co.za/dashboard/business/screening-roles) |
-| 2 | Screening Bot | Premium | [https://www.sebenzahub.co.za/dashboard/business/screening-bot](https://www.sebenzahub.co.za/dashboard/business/screening-bot) |
-| 3 | AI Candidate Screening | Premium · Metered | _embedded on candidate records and Pipeline_ |
-| 4 | AI Resume vs JD Scoring | Standard | _per-card action on Pipeline_ |
-| 5 | AI Candidate-Job Matching | Premium · Metered | _embedded as match score on every Pipeline card_ |
-| 6 | Batch Screening | Premium · Metered | _from the screening workspace_ |
-| 7 | AI Candidate Summary | Premium | _embedded on candidate records_ |
-| 8 | Video Interviews | Premium | [https://www.sebenzahub.co.za/dashboard/business/video-interviews](https://www.sebenzahub.co.za/dashboard/business/video-interviews) |
-| 9 | Scorecards | Standard | [https://www.sebenzahub.co.za/dashboard/business/scorecards](https://www.sebenzahub.co.za/dashboard/business/scorecards) |
-| 10 | Background Checks | Standard · per-check fees · trial cap of 2 | [https://www.sebenzahub.co.za/dashboard/business/background-checks](https://www.sebenzahub.co.za/dashboard/business/background-checks) |
+| # | Feature | Where |
+|---|---------|-------|
+| 1 | Screening Roles | [https://www.sebenzahub.co.za/dashboard/business/screening-roles](https://www.sebenzahub.co.za/dashboard/business/screening-roles) |
+| 2 | Screening Bot | [https://www.sebenzahub.co.za/dashboard/business/screening-bot](https://www.sebenzahub.co.za/dashboard/business/screening-bot) |
+| 3 | AI screening (AI Screen, Bulk AI Screen, Multi-Agent Screen) | Screening Roles → a role |
+| 4 | AI match score and verdict check | Application pane → Match; Applications → Verdicts |
+| 5 | Batch screening | Screening Roles → a role → Batch Screen |
+| 6 | AI insights on a candidate | Candidates → a candidate → AI |
+| 7 | Video Interviews | [https://www.sebenzahub.co.za/dashboard/business/video-interviews](https://www.sebenzahub.co.za/dashboard/business/video-interviews) |
+| 8 | Scorecards | [https://www.sebenzahub.co.za/dashboard/business/scorecards](https://www.sebenzahub.co.za/dashboard/business/scorecards) |
+| 9 | Background Checks (per-check fees, trial cap of 2) | [https://www.sebenzahub.co.za/dashboard/business/background-checks](https://www.sebenzahub.co.za/dashboard/business/background-checks) |
 
 ## Next chapter
 

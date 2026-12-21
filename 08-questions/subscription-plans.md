@@ -2,7 +2,7 @@
 title: "What are the 18 subscription plans and their pricing?"
 type: question
 created: 2026-04-07
-updated: 2026-04-09
+updated: 2026-12-21
 tags: [billing, plans, pricing, monetisation, question]
 status: active
 confidence: high
@@ -99,7 +99,7 @@ The metered limits per plan tier are stored in `feature_entitlements` and manage
 
 - [[02-concepts/billing-system]] — Billing overview
 - [[01-entities/admin-user]] — Plan management
-- [[01 How-To Documents/recruiter/04.5-how-we-charge]] — User-facing recruiter billing chapter
+- [[01 How-To Documents/recruiter/04-understand-plans-seats-and-credits]] — User-facing recruiter billing chapter
 - Source: [[09-sources/features-inventory-2026-04-07]]
 - Source: [[09-sources/seo-plan-2026-04-07]]
 - Code: `server/seed-plans.ts` (full plan structure)

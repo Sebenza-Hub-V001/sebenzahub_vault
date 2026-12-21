@@ -2,8 +2,8 @@
 title: "Chapter 7 — Adding skills, credentials, and a video intro"
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
-tags: [how-to, individual, profile, skills, credentials, competency-tests, credential-gap, credential-roadmap]
+updated: 2026-12-21
+tags: [how-to, individual, skills, skill-verifications, credentials, certifications, competency-tests, credential-gap, video-profile, portfolio-builder]
 status: active
 user-types: [individual]
 ---
@@ -14,7 +14,15 @@ A good CV gets you read. A complete profile gets you *picked*. This chapter is a
 
 You don't have to do all of this in one sitting. Treat the chapter as a checklist you work through over a few days. The order matters less than the fact that you eventually do all of it.
 
+Almost everything in this chapter lives on one page: **Skills & Credentials** in the sidebar (**Home & Profile → Skills & Credentials**), which opens [https://www.sebenzahub.co.za/dashboard/individual/skill-verifications](https://www.sebenzahub.co.za/dashboard/individual/skill-verifications). Its tabs include **My Skills**, **Challenges**, **Credentials**, **Certifications**, **Video Profile** and **Portfolio Builder**. Competency tests sit on the separate **Assessments** page.
+
 ![[i-ch07-profile-skills-nav.png]]
+
+> [!screenshot] Screenshot needed: Skills & Credentials page (i-ch07-profile-skills-nav.png)
+> **Screen:** /dashboard/individual/skill-verifications
+> **Show:** The sidebar with Skills & Credentials selected, the "Skill Verifications" header with the Select, Import from CV, Import from JD and Add Skill buttons, and the tab row (Overview, My Skills, Requests, Challenges … Credentials, Certifications, Video Profile, Portfolio Builder)
+> **Highlight:** The Add Skill button and the tab row
+> **Data:** demo data only
 
 ## Why this matters
 
@@ -29,7 +37,7 @@ You added 1–10 skills during onboarding (Chapter 3). Now expand and refine tha
 
 ### Step 1 — Add the skills that aren't there yet
 
-Open **Profile**: [https://www.sebenzahub.co.za/dashboard/individual/profile](https://www.sebenzahub.co.za/dashboard/individual/profile) — find the Skills section. Add every skill that:
+Open **Skills & Credentials**: [https://www.sebenzahub.co.za/dashboard/individual/skill-verifications](https://www.sebenzahub.co.za/dashboard/individual/skill-verifications) — and click **Add Skill** (or use **Import from CV** to pull skills from one of your CVs). The Add Skill form takes a **Skill Name**, a **Category** (Technical Skills, Soft Skills, Languages, Certifications, Industry Knowledge), a **Proficiency**, and optionally your years of experience, a provider or issuer, a credential URL and a skill group. Your skills then show in the **My Skills** tab. Add every skill that:
 
 - Is mentioned in your CV
 - You've used professionally for more than a few months
@@ -45,7 +53,7 @@ There's no hard upper limit, but somewhere between 10 and 25 well-chosen skills 
 
 ### Step 2 — Set proficiency levels honestly
 
-Each skill takes a proficiency rating. The exact labels depend on the skill type, but they generally map to:
+Each skill takes a proficiency rating, chosen in the **Proficiency** field when you add or edit it:
 
 | Level | What it means |
 |-------|---------------|
@@ -62,15 +70,20 @@ Come back to this once a quarter. People consistently over-rate skills they have
 
 ## Part B — Skill Verifications and Competency Tests
 
-Anyone can claim a skill. Verified skills are different — they carry a badge that's visible to recruiters and signals you've proven the skill against a standardised test.
+Anyone can claim a skill. Verified skills are different — they carry a verified status that signals you've proven the skill, either by passing a test or by having someone vouch for it.
 
 ### Competency Tests — _Tier: see Pricing_
 
-**What this feature is.** Competency Tests are skills tests you can take either when a recruiter assigns one as part of an application or as a self-assessment from your profile. Scores are recorded on your profile and visible to recruiters reviewing you.
+**What this feature is.** Competency Tests are skills tests you can take either when a recruiter sends you one as part of an application or as a self-assessment. They live on the **Assessments** page (the page is headed **Tests & Assessments**). Your attempts and scores are kept in the **My Attempts** tab.
 
 **Why it matters.** Without verified skills, candidates look the same as everyone else in the pile. Free tests are critical for surfacing unknown talent — a degree-less self-taught developer proves themselves here, and a senior with two decades of experience can confirm they still know the fundamentals. Keeping tests free means no candidate gets locked out of proving they're real.
 
-**How to use it.** Most tests come to you — when you apply to a role that uses one, the recruiter assigns it and you'll see it in your Inbox or Application Portal. To take a self-assessment, go to your **Profile** → **Skills** section, find a skill that has a test available, and click **Take test**. Tests are typically a mix of multiple choice and short structured tasks, timed, and run inside the browser. Your score sits next to the skill on your profile from then on.
+**How to use it.** Open **Assessments** (sidebar **Career Growth → Assessments**): [https://www.sebenzahub.co.za/dashboard/individual/tests](https://www.sebenzahub.co.za/dashboard/individual/tests).
+
+- **A recruiter sent you a test:** go to the **Access Test** tab, type the **Test Reference Number** the recruiter gave you (it looks like *TEST-ABC123*), and click **Access Test**.
+- **A self-assessment:** go to the **Test Library** tab, pick a test (each card shows the number of questions, the duration and the pass rate), and click **Start Self-Assessment**.
+
+Tests are timed and run inside the browser.
 
 ![[i-ch07-competency-test-interface.png]]
 
@@ -84,11 +97,19 @@ Verify skills that are:
 
 ### How to verify
 
-1. Open **Skill Verifications**: [https://www.sebenzahub.co.za/dashboard/individual/skill-verifications](https://www.sebenzahub.co.za/dashboard/individual/skill-verifications)
-2. Pick a skill from your profile that has a verification test available.
-3. Take the test. Tests are typically multiple choice plus short structured tasks, timed.
-4. Pass → a verified badge attaches to that skill on your profile.
-5. Fail → you can usually retake after a cooldown period.
+1. Open **Skills & Credentials**: [https://www.sebenzahub.co.za/dashboard/individual/skill-verifications](https://www.sebenzahub.co.za/dashboard/individual/skill-verifications) and go to the **Challenges** tab (**Skill Challenges**). These are short, timed tests for your skills.
+2. Pick a challenge for a skill you want verified. Each card shows the number of questions, the time limit and the pass mark.
+3. Click **Take Challenge** and answer the questions before the time runs out.
+4. Pass → the skill is verified automatically.
+5. Fail → click **Retake**. You get up to three attempts per challenge.
+
+You can also ask someone to vouch for a skill: click **Verify** on the skill in **My Skills** to send a verification request by email. Track these in the **Requests** tab.
+
+> [!screenshot] Screenshot needed: Skill Challenges tab
+> **Screen:** /dashboard/individual/skill-verifications → Challenges
+> **Show:** The Skill Challenges tab with two or three challenge cards showing question count, minutes and pass mark, and the Take Challenge button
+> **Highlight:** The Take Challenge button
+> **Data:** demo data only
 
 Verified badges are tamper-evident — once issued, they can't be edited or back-dated, which is what makes them worth more to recruiters than self-rated skills.
 
@@ -98,9 +119,9 @@ Plan to verify 2–5 skills, not all of them. Quality over quantity.
 
 Credentials are the formal stuff: certifications, degrees, licences, professional memberships.
 
-### Step 1 — Upload what you already have
+### Step 1 — Add what you already have
 
-Open **Credentials**: [https://www.sebenzahub.co.za/dashboard/individual/credentials](https://www.sebenzahub.co.za/dashboard/individual/credentials) — and upload:
+Open **Skills & Credentials** and go to the **Certifications** tab: [https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=certifications](https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=certifications) — click **Add Certification** and add:
 
 - Degree certificates
 - Professional certifications (PMP, AWS, Google, Microsoft, CFA, ACCA, etc.)
@@ -108,18 +129,27 @@ Open **Credentials**: [https://www.sebenzahub.co.za/dashboard/individual/credent
 - Licences (driving, professional registration)
 - Course completion certificates that are *substantive* — not the ones you got for finishing a 30-minute video
 
-Each credential takes:
+Each certification takes:
 
-- A name ("BCom Accounting", "AWS Solutions Architect — Associate")
-- The issuing body
-- Issue date
-- Expiry date (if applicable)
-- The document file itself (PDF, image)
-- Optionally, a verification source link
+- **Certification Name** ("BCom Accounting", "AWS Solutions Architect — Associate") — the only required field
+- **Issuing Organisation**
+- **Category**
+- **Issue Date**
+- **Expiry Date** (if applicable)
+- **Credential URL** and **Credential ID** — a link or number someone can use to check it
+- **Visible on public profile** — tick it to show the certification on your public profile
 
-### Step 2 — Set expiry reminders
+The Add Certification form doesn't take a file. To keep the documents themselves on the platform, upload them on your Profile's **Documents** tab, or use **Smart Document Upload** (Skills & Credentials → **Credentials** → **Auto-Import**) to split one PDF holding your CV, ID and certificates into separate documents.
 
-Several credentials expire (AWS certs every three years, professional registrations annually, etc.). Sebenza Hub can remind you before yours lapse — set the reminder when you upload, not later.
+> [!screenshot] Screenshot needed: Add Certification form
+> **Screen:** /dashboard/individual/skill-verifications?tab=certifications → Add Certification
+> **Show:** The Add Certification dialog with demo values in Certification Name, Issuing Organisation, Issue Date and Expiry Date, and the Visible on public profile tick box
+> **Highlight:** The Expiry Date field
+> **Data:** demo data only
+
+### Step 2 — Set expiry dates
+
+Several credentials expire (AWS certs every three years, professional registrations annually, etc.). Enter the **Expiry Date** when you add each one. The Certifications tab then marks a certification **Expiring Soon** in the 90 days before it lapses and **Expired** after, so you can see at a glance what needs renewing.
 
 ### Why verified credentials matter
 
@@ -131,18 +161,24 @@ Once your existing credentials are loaded, the obvious next question is: *what s
 
 #### Credential Gap Analysis — _Tier: see Pricing_
 
-**What this feature is.** Credential Gap Analysis compares your credentials — qualifications, certifications, NQF levels — against the typical requirements for your target roles in the South African market. The output is a ranked list of gaps: which credentials you're missing, how often the missing credentials block applications in your target band, and what alternatives might count.
+**What this feature is.** Credential Gap Analysis (**Your Credentials vs Market Demand**) compares your credentials against what the South African market is asking for in your target role. The output shows your **Market Coverage**, a **Credential Demand Map** (each credential marked High Demand, Growing or Stable), what's **Trending This Month in SA**, and **Quick-Earn Suggestions** for credentials you could add quickly.
 
 **Why it matters.** SA hiring is credential-heavy, and many roles auto-reject on NQF level alone. This tells you whether a R30,000 certification is actually going to unlock the next tier of roles or whether it's vanity spend. The same analysis also reveals when your credentials *are* sufficient and the problem is somewhere else (CV, profile, network) — so you stop chasing certificates you don't need.
 
 **How to use it.**
 
-1. Open **Credentials**: [https://www.sebenzahub.co.za/dashboard/individual/credentials](https://www.sebenzahub.co.za/dashboard/individual/credentials) — and switch to the **Match** tab — that's where the gap analysis lives.
-2. Confirm the target role(s), industry, and experience level you're aiming for. The analysis pulls from your profile preferences, but you can adjust them per run.
-3. Run the analysis. Results come back with each gap categorised as critical, useful, or nice-to-have.
+1. Open **Skills & Credentials** → **Credentials** tab: [https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=credentials](https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=credentials) — and switch to its **Match** tab. That's where the gap analysis lives.
+2. Fill in the **Target Role**, and the **Industry** and **Sub-Industry** if you want to narrow it.
+3. Click **Analyse My Gaps**. Read the coverage figure first, then the demand map and the quick-earn suggestions.
 4. Cross-reference with your own market research — the AI doesn't know about regional nuances or specific employers' quirks.
 
 ![[i-ch07-credential-gap-output.png]]
+
+> [!screenshot] Retake i-ch07-credential-gap-output.png
+> **Screen:** /dashboard/individual/skill-verifications?tab=credentials → Match
+> **Show:** The "Your Credentials vs Market Demand" card after Analyse My Gaps: Market Coverage, the Credential Demand Map with its High Demand / Growing / Stable legend, Trending This Month in SA, and Quick-Earn Suggestions
+> **Highlight:** Market Coverage
+> **Data:** demo data only
 
 ## Part D — Video Profile (optional but powerful)
 
@@ -173,8 +209,8 @@ That's it. Don't read from a script — practise three times and then record. Si
 
 ### How to record
 
-1. Open **Video Profile**: [https://www.sebenzahub.co.za/dashboard/individual/video-profile](https://www.sebenzahub.co.za/dashboard/individual/video-profile)
-2. Either record directly in the browser or upload a video file you've recorded elsewhere.
+1. Open **Skills & Credentials** → **Video Profile** tab: [https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=video-profile](https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=video-profile)
+2. Give it a **Video Title** and, optionally, a **Category / Target Role**. Then pick how to add it: **Record** in the browser (click **Enable Camera**), **Upload** a video file you've recorded elsewhere, or paste a **URL** (YouTube, Vimeo or a direct link). The **Script Builder** and **Resume** tabs help you plan what to say, and **Practice** lets you rehearse first.
 3. Preview it. If it makes you cringe in a fixable way, re-record. If it's just first-time-on-camera awkwardness, post it anyway — it's still better than no video.
 
 ![[i-ch07-video-profile-recorder.png]]
@@ -195,10 +231,16 @@ Skip the portfolio if your value is mostly process-based, confidential, or relat
 
 ### How to build one
 
-1. Open **Portfolio Builder**: [https://www.sebenzahub.co.za/dashboard/individual/portfolio-builder](https://www.sebenzahub.co.za/dashboard/individual/portfolio-builder)
-2. Add projects. Each project takes a title, a one-paragraph description, and the work itself (file uploads, links, embedded media).
-3. Organise by skill or industry — whichever helps a recruiter scan it quickly.
-4. Save and share the portfolio link. You can paste it into applications and your video intro.
+1. Open **Skills & Credentials** → **Portfolio Builder** tab: [https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=portfolio-builder](https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=portfolio-builder)
+2. Click **New Project**. Each project takes a **Title** and **Description** (both required), plus optional role, company, status, dates, tech stack and skills used. Show the work itself with links: a **GitHub URL** or a **Live Demo URL**. Set the **Visibility** (private, public or unlisted) and mark your best work as **Featured**.
+3. Stuck for ideas? The **Templates** tab and the AI project idea generator suggest projects to build.
+4. Share the portfolio link from the **Portfolio Showcase** tab. You can paste it into applications and your video intro.
+
+> [!screenshot] Screenshot needed: Portfolio Builder new project
+> **Screen:** /dashboard/individual/skill-verifications?tab=portfolio-builder → New Project
+> **Show:** The new project form with demo values in Title, Description, GitHub URL and Live Demo URL, and the Visibility and Featured options
+> **Highlight:** The Visibility setting
+> **Data:** demo data only
 
 ## What recruiters see when you're done
 
@@ -209,9 +251,9 @@ The next chapter (Chapter 8) covers what's *visible* and what isn't, and the pri
 ## Checklist
 
 - [ ] Added at least 10 skills with honest proficiency ratings
-- [ ] Verified 2–5 of your most important skills
+- [ ] Verified 2–5 of your most important skills (Skill Challenges or a verification request)
 - [ ] Taken at least one Competency Test for a self-assessment
-- [ ] Uploaded all current credentials (certs, degrees, licences) with expiry dates set
+- [ ] Added all current certifications (certs, degrees, licences) with expiry dates set
 - [ ] Run Credential Gap Analysis at least once to see what's missing
 - [ ] Decided whether you need a Video Profile and recorded one if so
 - [ ] Decided whether you need a Portfolio and built one if so

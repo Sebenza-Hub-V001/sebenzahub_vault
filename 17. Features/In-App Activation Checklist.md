@@ -54,7 +54,7 @@ The checklist is the persistent nudge. The complement is **active empty-state CT
 
 - Wiki quick-start chapters that this would mirror in-product:
   - [[01 How-To Documents/individual/03.5-quick-start]]
-  - [[01 How-To Documents/recruiter/03.5-quick-start]]
+  - [[01 How-To Documents/recruiter/03-find-your-way-around]]
   - [[01 How-To Documents/corporate/03.5-quick-start]]
 - Source spines for the journeys the checklist front-loads:
   - [[03-workflows/individual-journey]]

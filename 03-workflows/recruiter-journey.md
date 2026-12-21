@@ -52,7 +52,7 @@ The complete experience of a recruitment agency on Sebenza Hub, from signup thro
 
 ## Plans
 
-Free (R0), Starter (R999 a month), Growth (R2 499), Pro (R6 999) and Enterprise (R14 999). Annual billing is cheaper per month. Source: `client/src/data/plans.ts`. See [[01 How-To Documents/recruiter/04.5-how-we-charge]].
+Free (R0), Starter (R999 a month), Growth (R2 499), Pro (R6 999) and Enterprise (R14 999). Annual billing is cheaper per month. Source: `client/src/data/plans.ts`. See [[01 How-To Documents/recruiter/04-understand-plans-seats-and-credits]].
 
 ---
 

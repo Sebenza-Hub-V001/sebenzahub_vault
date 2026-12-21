@@ -2,8 +2,8 @@
 title: "Chapter 17 — I'm not getting responses"
 type: concept
 created: 2026-04-09
-updated: 2026-04-20
-tags: [how-to, individual, troubleshooting, linkedin, networking, rejection, weakness, ai-feedback]
+updated: 2026-12-21
+tags: [how-to, individual, troubleshooting, application-analytics, ai-feedback, coaching, linkedin, networking, rejection]
 status: active
 user-types: [individual]
 ---
@@ -28,14 +28,14 @@ If you have 10–20 applications across 2+ weeks and you're getting close to zer
 
 ## Step 1 — Diagnose using Application Analytics
 
-Open **Application Analytics**: [https://www.sebenzahub.co.za/dashboard/individual/application-analytics](https://www.sebenzahub.co.za/dashboard/individual/application-analytics). Don't skip this. Without the data, you'll guess at the wrong cause.
+Open **Application Analytics** (under **Applications** in the sidebar): [https://www.sebenzahub.co.za/dashboard/individual/application-analytics](https://www.sebenzahub.co.za/dashboard/individual/application-analytics). Don't skip this. Without the data, you'll guess at the wrong cause.
 
-Look for:
+The page shows **Total Applications**, **Response Rate**, **Interview Rate**, **Active** and **This Week** at the top, then four charts: **Application Volume (8 Weeks)**, **Status Distribution**, **Match Score Distribution** and **Top Companies Applied To**. Look for:
 
-- **Stage distribution.** What fraction of your applications have moved past `Applied`?
-- **Response rate.** What percentage of applications got any human response?
-- **Stage where you're getting stuck.** Are most rejections at screening, at interview, or after the first conversation?
-- **Source breakdown.** Are Auto Match applications doing better or worse than Manual Search applications? What about referrals?
+- **Status distribution.** What fraction of your applications have moved past `Applied`?
+- **Response rate.** What percentage of applications were at least viewed by the employer (the page counts "Viewed or beyond")?
+- **Interview rate.** What percentage reached interview or offer? Are most of your applications stopping before interview, or after it?
+- **Match score distribution.** Are you mostly applying to jobs with low match scores?
 
 The pattern in the data tells you what to fix. Three common patterns:
 
@@ -49,9 +49,21 @@ Pick the most likely cause based on your actual data, not your worst-case fear.
 
 ![[i-ch17-application-analytics.png]]
 
+> [!screenshot] Screenshot needed: Application Analytics (i-ch17-application-analytics.png)
+> **Screen:** /dashboard/individual/application-analytics
+> **Show:** The five stat cards (Total Applications, Response Rate, Interview Rate, Active, This Week) and the Application Volume (8 Weeks), Status Distribution and Match Score Distribution charts
+> **Highlight:** The Response Rate card and the Status Distribution chart
+> **Data:** demo data only
+
 ### AI Application Feedback (callback to Chapter 12)
 
-You don't have to guess application by application — **AI Application Feedback** runs after each application and tells you exactly how well your CV/profile matched that specific job, with concrete improvement suggestions. If you've been ignoring those notifications, go back into the last 10 applications and read the feedback. The pattern across them is often clearer than Analytics on its own. Full walk-through is in Chapter 12.
+You don't have to guess application by application. **AI Application Feedback** tells you how well your skills and experience matched a specific job, with concrete improvement suggestions. Open **My Applications** ([https://www.sebenzahub.co.za/dashboard/individual/applications](https://www.sebenzahub.co.za/dashboard/individual/applications)) and click **Feedback** on each of your last 10 applications to open its AI Application Feedback. The pattern across them is often clearer than Analytics on its own. Full walk-through is in Chapter 12.
+
+> [!screenshot] Screenshot needed: AI Application Feedback dialog
+> **Screen:** /dashboard/individual/applications → Feedback on an application card
+> **Show:** An application card with its Feedback button, and the AI Application Feedback dialog open with its results
+> **Highlight:** The Feedback button on the card
+> **Data:** demo data only
 
 ## Cause A — Wrong jobs (targeting)
 
@@ -88,7 +100,7 @@ If you're getting screened but rejected at the screening stage, the CV is the bo
 ### Fixes
 
 1. **Re-run CV Review.** Read the feedback this time. Action it.
-2. **Run Skill Gap Analysis**: [https://www.sebenzahub.co.za/dashboard/individual/skill-gap](https://www.sebenzahub.co.za/dashboard/individual/skill-gap). It compares your skills to your target role and tells you what's missing. The missing items are usually exactly what's hurting you on screening.
+2. **Check your skill gaps in Career Path**: [https://www.sebenzahub.co.za/dashboard/individual/career-path](https://www.sebenzahub.co.za/dashboard/individual/career-path). Enter your **Current Role** and **Career Goals** and click **Map Career Paths**. Each path lists **Skills You Have** and **Skills to Acquire**. The missing items are usually exactly what's hurting you on screening.
 3. **Tailor a CV for one specific role you want.** Don't apply with a generic CV to a senior role; rewrite it with that role in mind. This is the highest-ROI thing you can do if your problem is screening.
 4. **Switch to an ATS-friendly template.** If you're using a fancy template with tables and columns, replace it with a Modern or Professional template from CV Templates (Chapter 5). Many ATS systems can't read decorative layouts.
 5. **Have a human read your CV.** Ideally someone who hires for the kind of role you're going after. AI feedback is good but not perfect.
@@ -121,17 +133,23 @@ If your CV is good but your profile fields are incomplete, you might be invisibl
 
 **Why it matters.** Around 70% of South African recruiters source on LinkedIn. If you're not surfacing in their searches, you don't exist as far as they're concerned — no matter how good your Sebenza Hub profile is. The fix is mechanical: the right keywords in the right places.
 
-**How to use it.** Open **Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)) and switch to the **LinkedIn** tab. Paste or connect your LinkedIn profile. Read the suggested rewrites. Apply the headline and About-section changes first — they have the biggest impact on search rank. Re-run after a week to see what else has shifted. If you're getting recruiter views but no responses, the headline is usually the problem. If you're getting no views at all, it's the keyword density across the whole profile.
+**How to use it.** Open **Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)) and switch to the **LinkedIn** tab (under **Documents & Profile**). Paste your **Current Headline** and **Current About/Summary**, enter your **Target Role** (required), and add your key skills and a short experience summary. Read the suggested rewrites and your profile strength score. Apply the headline and About-section changes first — they have the biggest impact on search rank. Re-run after a week to see what else has shifted. If you're getting recruiter views but no responses, the headline is usually the problem. If you're getting no views at all, it's the keyword density across the whole profile.
 
 ![[i-ch17-linkedin-optimizer.png]]
 
+> [!screenshot] Screenshot needed: LinkedIn Optimizer results (i-ch17-linkedin-optimizer.png)
+> **Screen:** /dashboard/individual/coaching → LinkedIn
+> **Show:** The LinkedIn Profile Optimizer form (Current Headline, Current About/Summary, Target Role, Key Skills) and the results with the Profile Strength Score and rewritten headline
+> **Highlight:** The Profile Strength Score
+> **Data:** demo data only
+
 ## Cause D — Interview performance (callback to Chapter 14)
 
-If applications convert to first interviews but you stall there, the problem isn't your CV or profile — it's the interview itself. Go to Chapter 14 and work through the simulator + STAR + Anxiety loop. The Interview Scheduling page also keeps a Past Interviews tab that lets you compare scoring across sessions, which surfaces the same kind of question killing you across multiple interviews.
+If applications convert to first interviews but you stall there, the problem isn't your CV or profile — it's the interview itself. Go to Chapter 14 and work through the simulator + STAR + Anxiety loop. The **Interviews** page ([https://www.sebenzahub.co.za/dashboard/individual/interview-scheduling?tab=history](https://www.sebenzahub.co.za/dashboard/individual/interview-scheduling?tab=history)) also has a **History** tab with **Self-Assessment**, **Reflection Journal** and **Past Interviews**, which helps you spot the same kind of question tripping you up across multiple interviews.
 
 ## Cause E — Coaching helps when you're stuck on diagnosis
 
-If you've done the above and you're still stuck, try **AI Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)). It's a structured conversation tool that asks you about your situation, your goals, and your constraints, and then suggests specific next steps. It's most useful when you don't yet know what your real problem is — not when you already do.
+If you've done the above and you're still stuck, try the **Career Coach** tab in **AI Career Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)). Describe your situation, your goals and your constraints in **Your Question** (add a **Target Role** if you have one) and click **Get Career Advice**. It reads your default CV and returns advice plus a list of action items. It's most useful when you don't yet know what your real problem is, not when you already do.
 
 ## Cause F — You're answering "weakness" questions badly
 
@@ -143,9 +161,15 @@ If you're getting to interviews but not progressing past the first round, and yo
 
 **Why it matters.** "What's your biggest weakness?" is answered badly by 90% of candidates, and it's one of the few questions where a rehearsed answer beats an authentic one. A clean reframing is real competitive edge for not very much effort.
 
-**How to use it.** Open **Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)) and switch to the **Weakness Alchemist** tab. Input two or three real weaknesses — not made-up ones. The tool returns reframed versions you can use in interviews. Pick the one that feels most honest to you (the others will sound rehearsed when you say them out loud). Practise it until it sounds natural, then forget about it until the question comes up.
+**How to use it.** Open **Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)) and switch to the **Weakness Alchemist** tab (under **Interview Mastery**). In **Your Weaknesses / Concerns**, describe two or three real weaknesses, not made-up ones; add a target role and any context if you like. The tool returns a reframed growth story and a word-for-word interview script you can use. Pick the one that feels most honest to you (the others will sound rehearsed when you say them out loud). Practise it until it sounds natural, then forget about it until the question comes up.
 
 ![[i-ch17-weakness-alchemist.png]]
+
+> [!screenshot] Screenshot needed: Weakness Alchemist results (i-ch17-weakness-alchemist.png)
+> **Screen:** /dashboard/individual/coaching → Weakness Alchemist
+> **Show:** The Weakness-to-Strength Alchemist form filled in and the results: Your Growth Story and the Word-for-Word Interview Script with its Copy button
+> **Highlight:** The Word-for-Word Interview Script
+> **Data:** demo data only
 
 ## Cause G — A specific recent rejection has you stuck
 
@@ -157,9 +181,15 @@ Sometimes the issue isn't a pattern — it's a single rejection that's left you 
 
 **Why it matters.** Job searches are 90% rejection. The candidates who keep their momentum after a hard "no" outperform the ones who go silent for two weeks. This isn't just a wellness tool — it's a retention mechanism for *you*, in your own search.
 
-**How to use it.** Open **Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)) and switch to the **Rejection Recovery** tab. Run it after any rejection that's hit you harder than the rest. Don't run it after every rejection — that turns into noise. Use it specifically when you're stuck and need a structured way out.
+**How to use it.** Open **Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)) and switch to the **Rejection Recovery** tab (under **Networking & Resilience**). Paste the **Rejection Message** (or describe it), enter the **Role Applied For** and the **Stage Rejected At**, and optionally say how you're feeling. The plan covers what likely happened, what was and wasn't in your control, a follow-up strategy and your next steps. Run it after any rejection that's hit you harder than the rest. Don't run it after every rejection — that turns into noise. Use it specifically when you're stuck and need a structured way out.
 
 ![[i-ch17-rejection-recovery-plan.png]]
+
+> [!screenshot] Screenshot needed: Rejection Recovery plan (i-ch17-rejection-recovery-plan.png)
+> **Screen:** /dashboard/individual/coaching → Rejection Recovery
+> **Show:** The Rejection Recovery Coach results: What Likely Happened, What Was In Your Control / What Was NOT In Your Control, Follow-Up Strategy and Your Next Steps
+> **Highlight:** The Follow-Up Strategy card
+> **Data:** demo data only
 
 ## Cause H — You're not networking and the market is tight
 
@@ -167,13 +197,19 @@ Cold applications are slow. Referrals are fast. If your conversion rate is broke
 
 ### Message Crafter — _Tier: see Pricing_
 
-**What this feature is.** Message Crafter drafts professional networking messages and LinkedIn connection requests for specific targets — referrers, recruiters, hiring managers. You give it the target and the context (the role, your angle, any shared connection), and it produces a clean message you can send.
+**What this feature is.** Message Crafter drafts professional networking and outreach messages for specific targets: referrers, recruiters, hiring managers, mentors. You give it the scenario (for example "Asking for a referral/introduction"), the recipient's role and company, your current role, any existing connection, your goal and a tone, and it produces a clean message you can copy, plus a follow-up sequence.
 
 **Why it matters.** 60%+ of senior hires happen through networking, but most candidates never reach out because they don't know what to say. Getting the first message right turns cold profiles into warm referrals. The lift is large because so few candidates do this at all.
 
-**How to use it.** Open **Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)) and switch to the **Message Crafter** tab. Identify 5–10 people at companies you'd actually want to work for. For each, generate a tailored message — not a generic "I'd love to connect." Send the message. Don't expect a response from every one (rates are typically 20–40%); the ones who do reply are now warm referrers for current and future roles. Run this monthly during an active search.
+**How to use it.** Open **Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)) and switch to the **Message Crafter** tab (under **Networking & Resilience**). Identify 5–10 people at companies you'd actually want to work for. For each, generate a tailored message — not a generic "I'd love to connect." Send the message. Don't expect a response from every one (rates are typically 20–40%); the ones who do reply are now warm referrers for current and future roles. Run this monthly during an active search.
 
 ![[i-ch17-networking-message-draft.png]]
+
+> [!screenshot] Screenshot needed: Message Crafter draft (i-ch17-networking-message-draft.png)
+> **Screen:** /dashboard/individual/coaching → Message Crafter
+> **Show:** The Networking Message Crafter form (Scenario, Recipient's Role, Your Current Role, Your Goal, Tone) and the drafted message with its Copy Message button and the Follow-Up Sequence
+> **Highlight:** The Copy Message button
+> **Data:** demo data only
 
 ## When the problem isn't you
 
@@ -206,7 +242,7 @@ Pick the one cause that best matches your data. Make the fix. Apply 10+ jobs ove
 ## Checklist
 
 - [ ] Reviewed Application Analytics and identified the actual pattern
-- [ ] Read AI Application Feedback on your last 10 applications
+- [ ] Read AI Application Feedback (the Feedback button in My Applications) on your last 10 applications
 - [ ] Picked one cause based on the data
 - [ ] If targeting: tightened target role and trusted Auto Match
 - [ ] If CV: re-ran CV Review and acted on it

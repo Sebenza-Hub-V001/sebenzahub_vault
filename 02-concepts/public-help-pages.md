@@ -56,7 +56,7 @@ The top menu's **How-To Guide** dropdown (desktop and mobile) has four options: 
 
 - Both pages are public. They need no account.
 - Watch Videos is for short screen recordings. Knowledge Base Articles is for written step-by-step guides with screenshots.
-- New Knowledge Base articles come from the same How-To chapters as the recruiter manual, starting with [[01 How-To Documents/recruiter/02-creating-your-account|Chapter 2]] and [[01 How-To Documents/recruiter/03-agency-onboarding|Chapter 3]].
+- New Knowledge Base articles come from the same How-To chapters as the recruiter manual, starting with [[01 How-To Documents/recruiter/02-create-your-account-and-name-your-agency|Chapter 2]] and [[01 How-To Documents/recruiter/03-find-your-way-around|Chapter 3]].
 
 ## Open Questions
 

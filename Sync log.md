@@ -13,6 +13,93 @@ One entry per vault sync against the Sebenza Hub app code (`Sebenza_Hub_Claude_V
 
 > **Branch tracked:** from 2026-12-21 syncs read the app's **GitHub default branch**, `claude/build-sebenza-hub-website-559Nz` (Wes's choice). Earlier entries read `main`.
 
+## 2026-12-21 (third sync, full chapter review) — branch `claude/build-sebenza-hub-website-559Nz`, app commit `442af88ec`
+
+- **Branch read:** `origin/claude/build-sebenza-hub-website-559Nz` at `442af88ec` (merge of PR #8594, 2026-12-21 04:52). Previous sync: `9df6bcf0f`. This was a **full chapter review**: every chapter note in all three manuals was checked screen by screen against the code, not only the changes since the last sync.
+- **Recruiter manual rebuilt to the 90-chapter plan (Wes's choice):** one note per plan chapter, in 13 parts. 34 old notes were renamed to their plan number and title (history kept), 2 were folded in and removed (03 Agency onboarding, 03.5 Quick start), 43 chapters were split out of the broad old notes, and 13 chapters were written new from the code (8, 9, 13, 25, 41, 49, 57, 64, 72, 83, 84, 86, 87). Every chapter has `title: "Chapter N — …"`, `part:` and `updated: 2026-12-21`. [[01 How-To Documents/recruiter/index]] is rebuilt by part.
+- **Individual manual:** all 25 chapters reviewed and changed (1 to 24 plus 3.5), plus [[01 How-To Documents/individual/index]].
+- **Corporate manual:** all 21 chapters reviewed and changed (1 to 19 plus 3.5 and 4.5), plus [[01 How-To Documents/corporate/index]].
+- **Also changed:** [[01 How-To Documents/index]] (chapter counts, plan names), [[index]], [[02-concepts/public-help-pages]], [[03-workflows/recruiter-journey]], [[08-questions/subscription-plans]], [[08-questions/trust-tier-calculation]], [[17. Features/In-App Activation Checklist]] (links to the renamed recruiter chapters).
+- **Screenshot placeholders now in the manuals:** recruiter 466, individual 119, corporate 136 (721 in all), each with Screen, Show, Highlight and Data lines. Individual chapters 6 to 9 also carry 10 "Retake" callouts for old screenshots that show real names or companies.
+- **Old recruiter notes → plan chapters (36 old notes):** the first chapter named is the main home (the renamed file, history kept, or for 03 and 03.5 the chapter that absorbed it); the others took sections.
+  - `01-what-sebenza-hub-is-for-recruiters` → [[01 How-To Documents/recruiter/01-what-sebenza-hub-does-for-recruiters|Ch 1]]
+  - `02-creating-your-account` → [[01 How-To Documents/recruiter/02-create-your-account-and-name-your-agency|Ch 2]]
+  - `03-agency-onboarding` → [[01 How-To Documents/recruiter/02-create-your-account-and-name-your-agency|Ch 2]] (sections also went to Ch 3) (note removed; text folded in)
+  - `03.5-quick-start` → [[01 How-To Documents/recruiter/03-find-your-way-around|Ch 3]] (note removed; text folded in)
+  - `04-the-recruiter-dashboard` → [[01 How-To Documents/recruiter/03-find-your-way-around|Ch 3]] (sections also went to Ch 4, Ch 8)
+  - `04.5-how-we-charge` → [[01 How-To Documents/recruiter/04-understand-plans-seats-and-credits|Ch 4]] (sections also went to Ch 85)
+  - `05-agency-profile` → [[01 How-To Documents/recruiter/05-build-your-agency-profile|Ch 5]] (sections also went to Ch 6)
+  - `06-ai-profile-assets` → [[01 How-To Documents/recruiter/06-complete-your-own-profile-and-get-verified|Ch 6]] (sections also went to Ch 80)
+  - `07-team-setup` → [[01 How-To Documents/recruiter/07-invite-your-team|Ch 7]] (sections also went to Ch 21)
+  - `08-adding-clients` → [[01 How-To Documents/recruiter/10-add-and-import-clients|Ch 10]] (sections also went to Ch 11, Ch 12)
+  - `09-engagement-terms` → [[01 How-To Documents/recruiter/12-record-agreements-fees-and-documents|Ch 12]] (sections also went to Ch 55)
+  - `10-managing-client-relationships` → [[01 How-To Documents/recruiter/14-win-new-clients-with-the-board|Ch 14]] (sections also went to Ch 11, Ch 13, Ch 15)
+  - `11-posting-a-job` → [[01 How-To Documents/recruiter/18-create-and-publish-a-job|Ch 18]] (sections also went to Ch 17, Ch 19, Ch 22)
+  - `12-talent-pools-crm` → [[01 How-To Documents/recruiter/27-build-a-talent-pool|Ch 27]] (sections also went to Ch 23, Ch 24, Ch 28, Ch 34)
+  - `13-linkedin-leads-rediscovery` → [[01 How-To Documents/recruiter/26-rediscover-past-candidates|Ch 26]] (sections also went to Ch 28, Ch 29)
+  - `14-sourcing-channels` → [[01 How-To Documents/recruiter/29-find-new-talent|Ch 29]] (sections also went to Ch 30)
+  - `15-screening-config` → [[01 How-To Documents/recruiter/20-set-up-screening-for-a-job|Ch 20]] (sections also went to Ch 35)
+  - `16-the-pipeline` → [[01 How-To Documents/recruiter/33-move-candidates-through-the-pipeline|Ch 33]] (sections also went to Ch 34)
+  - `17-screening-tools` → [[01 How-To Documents/recruiter/31-work-your-applications-inbox|Ch 31]] (sections also went to Ch 32, Ch 35, Ch 36, Ch 37, Ch 38, Ch 40, Ch 66)
+  - `18-interview-scheduling` → [[01 How-To Documents/recruiter/43-schedule-interviews|Ch 43]] (sections also went to Ch 16, Ch 44, Ch 45, Ch 48)
+  - `19-video-interviews` → [[01 How-To Documents/recruiter/46-run-video-interviews|Ch 46]] (sections also went to Ch 47)
+  - `20-making-an-offer` → [[01 How-To Documents/recruiter/50-create-and-send-an-offer|Ch 50]] (sections also went to Ch 51, Ch 52, Ch 53)
+  - `21-recording-a-placement` → [[01 How-To Documents/recruiter/54-record-a-placement-and-track-your-fee|Ch 54]] (sections also went to Ch 37, Ch 42, Ch 55, Ch 56)
+  - `22-unified-inbox` → [[01 How-To Documents/recruiter/58-use-your-inbox|Ch 58]]
+  - `23-templates-sequences-chatbot` → [[01 How-To Documents/recruiter/59-create-email-templates|Ch 59]] (sections also went to Ch 60, Ch 65, Ch 66, Ch 67)
+  - `24-whatsapp-at-scale` → [[01 How-To Documents/recruiter/61-set-up-whatsapp|Ch 61]] (sections also went to Ch 62, Ch 63)
+  - `25-reading-your-analytics` → [[01 How-To Documents/recruiter/69-read-your-analytics|Ch 69]] (sections also went to Ch 70, Ch 71, Ch 73)
+  - `26-diversity-panel-ai` → [[01 How-To Documents/recruiter/73-use-the-advanced-ai-tools|Ch 73]] (sections also went to Ch 72, Ch 79)
+  - `27-popia-in-practice` → [[01 How-To Documents/recruiter/74-manage-consent-data-requests-and-retention|Ch 74]] (sections also went to Ch 75, Ch 76)
+  - `28-bbbee-ee-audit-trail` → [[01 How-To Documents/recruiter/77-set-up-employment-equity|Ch 77]] (sections also went to Ch 21, Ch 76, Ch 78, Ch 79)
+  - `29-career-site-brand` → [[01 How-To Documents/recruiter/80-build-your-employer-brand-page|Ch 80]] (sections also went to Ch 22, Ch 73, Ch 81)
+  - `30-marketing-referrals-nps` → [[01 How-To Documents/recruiter/82-run-marketing-campaigns|Ch 82]] (sections also went to Ch 30, Ch 39, Ch 71)
+  - `31-fill-rate-dropping` → [[01 How-To Documents/recruiter/88-fix-a-falling-fill-rate|Ch 88]]
+  - `32-candidates-ghosting` → [[01 How-To Documents/recruiter/89-stop-candidates-from-going-quiet|Ch 89]]
+  - `33-client-unhappy-calibre` → [[01 How-To Documents/recruiter/90-win-back-an-unhappy-client|Ch 90]]
+  - `34-advanced-and-platinum` → [[01 How-To Documents/recruiter/68-fill-a-job-fast-with-rapid-workflow|Ch 68]] (sections also went to Ch 6, Ch 16, Ch 67, Ch 71)
+- **Public manual URLs that changed (36), old → new, for redirects in the app later.** Base: `https://publish.obsidian.md/sebenzahub-manual/01+How-To+Documents/recruiter/`
+  - `01-what-sebenza-hub-is-for-recruiters` → `01-what-sebenza-hub-does-for-recruiters`
+  - `02-creating-your-account` → `02-create-your-account-and-name-your-agency`
+  - `03-agency-onboarding` → `02-create-your-account-and-name-your-agency`
+  - `03.5-quick-start` → `03-find-your-way-around`
+  - `04-the-recruiter-dashboard` → `03-find-your-way-around`
+  - `04.5-how-we-charge` → `04-understand-plans-seats-and-credits`
+  - `05-agency-profile` → `05-build-your-agency-profile`
+  - `06-ai-profile-assets` → `06-complete-your-own-profile-and-get-verified`
+  - `07-team-setup` → `07-invite-your-team`
+  - `08-adding-clients` → `10-add-and-import-clients`
+  - `09-engagement-terms` → `12-record-agreements-fees-and-documents`
+  - `10-managing-client-relationships` → `14-win-new-clients-with-the-board`
+  - `11-posting-a-job` → `18-create-and-publish-a-job`
+  - `12-talent-pools-crm` → `27-build-a-talent-pool`
+  - `13-linkedin-leads-rediscovery` → `26-rediscover-past-candidates`
+  - `14-sourcing-channels` → `29-find-new-talent`
+  - `15-screening-config` → `20-set-up-screening-for-a-job`
+  - `16-the-pipeline` → `33-move-candidates-through-the-pipeline`
+  - `17-screening-tools` → `31-work-your-applications-inbox`
+  - `18-interview-scheduling` → `43-schedule-interviews`
+  - `19-video-interviews` → `46-run-video-interviews`
+  - `20-making-an-offer` → `50-create-and-send-an-offer`
+  - `21-recording-a-placement` → `54-record-a-placement-and-track-your-fee`
+  - `22-unified-inbox` → `58-use-your-inbox`
+  - `23-templates-sequences-chatbot` → `59-create-email-templates`
+  - `24-whatsapp-at-scale` → `61-set-up-whatsapp`
+  - `25-reading-your-analytics` → `69-read-your-analytics`
+  - `26-diversity-panel-ai` → `73-use-the-advanced-ai-tools`
+  - `27-popia-in-practice` → `74-manage-consent-data-requests-and-retention`
+  - `28-bbbee-ee-audit-trail` → `77-set-up-employment-equity`
+  - `29-career-site-brand` → `80-build-your-employer-brand-page`
+  - `30-marketing-referrals-nps` → `82-run-marketing-campaigns`
+  - `31-fill-rate-dropping` → `88-fix-a-falling-fill-rate`
+  - `32-candidates-ghosting` → `89-stop-candidates-from-going-quiet`
+  - `33-client-unhappy-calibre` → `90-win-back-an-unhappy-client`
+  - `34-advanced-and-platinum` → `68-fill-a-job-fast-with-rapid-workflow`
+- **Biggest screen changes:** new accounts start on Free (no 30-day Premium trial); plans are Free, Starter, Growth, Pro, Enterprise; individual sign-up has POPIA consent and a 3-card role pick; account deletion is 90 days, not 30; Find Talent searches only people you hold; scheduling makes you the only interviewer and Sebenza Hub sends nothing; only 6 of 18 automation actions run; many WhatsApp, onboarding, marketing and background-check buttons save a record but send nothing.
+- **Open questions** (kept out of the notes; reported to Wes): seat limits differ between the plan cards and what the app enforces; several saved settings are never read (AI Autopilot, Security tab, Candidate XP except SLA timers, Branding except primary colour, Interview tab, ATS/HRIS/Video choices); WhatsApp agency templates are never read, so New broadcast cannot finish; Manager Portal outside clients probably cannot submit reviews; several money fields are typed in cents; some tools need raw IDs typed in; legal stance on the 72-hour breach rule.
+- **App links to fix:** the app's "How-To Guide" links (`DashboardLayout.tsx`, `Header.tsx`, `InteractiveDemo.tsx`) still point to the old recruiter chapter 1 URL `01-what-sebenza-hub-is-for-recruiters`.
+- **Checks:** cross-site lint clean on both layers; no broken note links in the manuals (only screenshots not yet taken); Next chapter chain 1 to 90 in order; no real client data in note text.
+
 ## 2026-12-21 (second sync) — branch `claude/build-sebenza-hub-website-559Nz`, app commit `9df6bcf0f`
 
 - **Branch read:** `origin/claude/build-sebenza-hub-website-559Nz` (confirmed as the GitHub default branch), merge of PR #8581 (2026-12-21 04:29). Previous sync: `fbb163f3c` on `main`, whose tree matches this branch at `13baf48fe`, so the delta is 97 commits.

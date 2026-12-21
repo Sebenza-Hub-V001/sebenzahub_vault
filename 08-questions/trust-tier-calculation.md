@@ -2,7 +2,7 @@
 title: "How are recruiter trust tiers calculated?"
 type: question
 created: 2026-04-07
-updated: 2026-04-09
+updated: 2026-12-21
 tags: [recruiter, trust, gamification, reputation, question]
 status: active
 confidence: high
@@ -108,7 +108,7 @@ Individual users (candidates) also have a `trustTier` field on `candidateProfile
 ## References
 
 - [[01-entities/recruiter-user]] — Trust tier fields on profile
-- [[01 How-To Documents/recruiter/06-ai-profile-assets]] — Where this is documented user-facing (when drafted)
+- [[01 How-To Documents/recruiter/06-complete-your-own-profile-and-get-verified]] — Where this is documented user-facing (when drafted)
 - Source: [[09-sources/recruitment-features-2026-04-07]]
 - Source: [[09-sources/ai-enhancement-opportunities-2026-04-07]]
 - Code: `server/routes.ts` lines 5625–5682 (recruiter trust)

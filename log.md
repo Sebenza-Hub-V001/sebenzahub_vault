@@ -836,3 +836,13 @@ status: active
 - Updated dates: every note changed today carries `updated: 2026-12-21`; [[index]] was bumped, and this log got frontmatter.
 - New pages: none
 - Checks: cross-site lint clean on both layers; no broken wikilinks in the touched pages; no real client data; frontmatter valid.
+
+## [2026-12-21] docs | Full chapter review against app 442af88ec; recruiter manual rebuilt to 90 chapters
+- Source of truth: `Sebenza_Hub_Claude_V2` `origin/claude/build-sebenza-hub-website-559Nz` at `442af88ec` (previous sync `9df6bcf0f`). Fetched only; read with git show; the local app checkout was not touched.
+- Scope: every chapter note in the recruiter, individual and corporate manuals checked screen by screen against the code (routes, labels, buttons, tabs, plans, workflows). Wrong steps rewritten, retired screens removed, nothing invented.
+- Recruiter: rebuilt to Wes's 90-chapter plan in 13 parts. 34 notes renamed with git mv, 2 folded in and removed, 43 chapters split out, 13 written new from code. Old → new mapping and the 36 changed public URLs are in [[Sync log]].
+- Individual: 25 of 25 chapters changed. Corporate: 21 of 21 chapters changed. Manual indexes updated.
+- Screenshot placeholders: 721 in the manuals (recruiter 466, individual 119, corporate 136), plus 10 retake callouts for screenshots showing real data.
+- Pages touched: all chapters under `01 How-To Documents/`, the three manual indexes, [[01 How-To Documents/index]], [[index]], [[Sync log]], [[02-concepts/public-help-pages]], [[03-workflows/recruiter-journey]], [[08-questions/subscription-plans]], [[08-questions/trust-tier-calculation]], [[17. Features/In-App Activation Checklist]]
+- New pages: 56 recruiter chapters (43 split out, 13 new)
+- Checks: cross-site lint clean on both layers; no broken note links in the manuals; no real client data in note text; `updated: 2026-12-21` on every changed note.

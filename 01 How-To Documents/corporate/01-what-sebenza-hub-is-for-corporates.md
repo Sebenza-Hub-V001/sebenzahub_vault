@@ -2,7 +2,7 @@
 title: "Chapter 1 — What Sebenza Hub is for corporates"
 type: concept
 created: 2026-04-20
-updated: 2026-12-18
+updated: 2026-12-21
 tags: [how-to, corporate, introduction, ats, hris, workforce-planning]
 status: active
 user-types: [business]
@@ -12,6 +12,12 @@ user-types: [business]
 
 ![[c-ch01-corporate-dashboard-hero.png]]
 
+> [!screenshot] Screenshot needed: Corporate dashboard overview (c-ch01-corporate-dashboard-hero.png)
+> **Screen:** /dashboard/business/home
+> **Show:** The full Business dashboard: left sidebar with the "Hiring Path" and "Parallel Tracks" headers, the "Welcome, <first name>" header, the Getting Started checklist, the three Key Metrics tiles (Active Jobs, Total Applications, Avg Applications/Job) and the Quick Actions card
+> **Highlight:** nothing
+> **Data:** demo data only
+
 Sebenza Hub is a South African recruitment platform built for three audiences: job seekers, recruitment agencies, and **corporate hiring teams**. As a **Corporate** customer — typically an enterprise of around 500+ employees with an in-house Talent Acquisition or HR function — you use it as your applicant tracking system, your internal mobility board, your vendor management layer for the agencies you contract, and your workforce-planning tool. It's where requisitions, candidates, hires, and headcount strategy all live in one place.
 
 ## Who Corporate is for
@@ -19,7 +25,7 @@ Sebenza Hub is a South African recruitment platform built for three audiences: j
 You should be using the Corporate product if you're at an organisation that:
 
 - Runs **enterprise hiring in-house** with a TA or HR team responsible for end-to-end requisition management.
-- Has a **real HRIS** (SAP SuccessFactors, Workday, BambooHR, Sage HR) and needs the ATS to talk to it bidirectionally.
+- Has an **HRIS** and wants its employee directory pulled into the platform. BambooHR is connected today; SAP SuccessFactors, Workday and Sage People show as "coming soon" on the HRIS page.
 - Hires **at scale** — 50+ permanent hires a year, possibly mixed with a substantial contract workforce.
 - Engages **multiple recruitment agencies** and needs a single place to manage POs, performance, compliance, and spend across them.
 - Is subject to **SA compliance reality** — POPIA for candidate data, B-BBEE and Employment Equity for reporting.
@@ -35,12 +41,18 @@ Specifically:
 
 - **Applicant tracking that scales.** Structured pipelines for every requisition, with custom stages, automation rules, SLA tracking, and cross-requisition reporting once you outgrow the defaults. See [[01 How-To Documents/corporate/05-posting-jobs|Chapter 5]] through [[01 How-To Documents/corporate/09-making-offers|Chapter 9]].
 - **Internal mobility as a first-class workflow.** A private internal job board with role-visibility rules, succession planning, and performance integration — closing the loop between who you hire, how they perform, and where they go next. See [[01 How-To Documents/corporate/13-workforce-and-hr|Chapter 13]].
-- **Vendor management that recovers spend.** Centralised PO, performance, compliance, and payment tracking across the 5–10 agencies most enterprises use, plus a Talent CRM and AI-powered candidate search. The transparency alone typically recovers 5–10% of agency spend. See [[01 How-To Documents/corporate/10-vendor-management-and-sourcing|Chapter 10]].
-- **HRIS integration that doesn't lose data.** Bidirectional sync with the major SA HRIS systems so hires don't get manually re-keyed and demographic data flows correctly into EE reports. See [[01 How-To Documents/corporate/13-workforce-and-hr|Chapter 13]].
+- **Vendor management that recovers spend.** Centralised PO, performance, compliance, and payment tracking across the 5–10 agencies most enterprises use, plus a Talent CRM for the people you want to keep in touch with. The transparency alone typically recovers 5–10% of agency spend. See [[01 How-To Documents/corporate/10-vendor-management-and-sourcing|Chapter 10]].
+- **HRIS integration that doesn't lose data.** Sync your employee directory from your HRIS so people don't get re-keyed by hand. BambooHR is fully connected; other providers are marked "coming soon". See [[01 How-To Documents/corporate/13-workforce-and-hr|Chapter 13]].
 - **Workforce planning aligned to budget.** Headcount forecasting, capacity modelling, and budget alignment integrated with the requisition system — so the plan and the execution share one source of truth. See [[01 How-To Documents/corporate/13-workforce-and-hr|Chapter 13]].
 - **SA compliance built in.** POPIA-compliant candidate data handling, B-BBEE and EE reporting, and an immutable audit trail. See [[01 How-To Documents/corporate/12-compliance-and-audit-trail|Chapter 12]].
 
 ![[c-ch01-three-user-types-diagram.png]]
+
+> [!screenshot] Screenshot needed: The three account types (c-ch01-three-user-types-diagram.png)
+> **Screen:** /onboarding (role picker)
+> **Show:** The three role cards side by side: Job Seeker, Recruiter / Agency, and Business / Corporate, each with its subtitle and four feature lines
+> **Highlight:** The Business / Corporate card
+> **Data:** demo data only
 
 ## How Corporate differs from the Recruiter product
 
@@ -53,17 +65,17 @@ If your business model is genuinely both — for example, a large group with an 
 ## Three things to know before you continue
 
 1. **Sebenza Hub is built around South African compliance.** POPIA, B-BBEE, and Employment Equity are not optional add-ons — they shape how candidate data is stored, how demographic fields are captured, and what you can report. This is good news if you've been retrofitting US-built ATS software for SA reality.
-2. **Your role locks once your company is set up.** When you sign up and choose **Business** (the role value Corporate accounts use), you can still go back and change it until you set up a company, join one, or ask to join one. After that, you can't convert that login into a Recruiter or Individual account. Chapter 2 covers this before you click anything.
+2. **Your role locks once your company is set up.** When you sign up and choose **Business / Corporate**, you can still go back and change it until you set up a company, join one, or ask to join one. After that, you can't convert that login into a Recruiter or Individual account. Chapter 2 covers this before you click anything.
 3. **The Corporate product is built around a multi-stakeholder team.** Almost every workflow assumes you have recruiters, hiring managers, HRBPs, and interviewers using the system — not a single admin. Set team members up properly in Chapter 3 before you try to run a requisition.
 
-Every new Business account also gets a **30-day Premium trial** with the full feature set — Chapter 2 explains what that includes and what happens when it ends.
+Every new Business account starts on the **Free** plan. You can upgrade from the **Billing** page whenever you're ready. Chapter 4 explains the plans and how to upgrade.
 
 ## What you'll be able to do by the end of this guide
 
 By the time you finish:
 
 - Set up your organisation, team, RBAC, SSO, and branding (Chapters 2–3).
-- Understand your trial and billing lifecycle and convert before it ends (Chapter 4).
+- Understand the plans, any trial, and how to upgrade (Chapter 4).
 - Run a requisition end-to-end: posting jobs, receiving applications, screening, interviewing, and offers (Chapters 5–9).
 - Manage your external recruitment agencies and source from your Talent CRM (Chapter 10).
 - Run multi-channel candidate communication and approval routing (Chapter 11).
@@ -75,7 +87,7 @@ By the time you finish:
 ## Checklist
 
 - [ ] You understand Corporate is for in-house enterprise HR/TA teams, not agencies
-- [ ] You know the role value to choose at signup is **Business**
+- [ ] You know the card to choose at signup is **Business / Corporate**
 - [ ] You're aware that your role locks once your company is set up
 - [ ] You've accepted that the platform is built around a multi-stakeholder team
 

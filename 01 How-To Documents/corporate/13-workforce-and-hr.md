@@ -2,47 +2,57 @@
 title: "Chapter 13 — Workforce and HR"
 type: concept
 created: 2026-04-26
-updated: 2026-04-26
-tags: [how-to, corporate, workforce-planning, hris, internal-mobility, performance, succession, contract, team-dna]
+updated: 2026-12-21
+tags: [how-to, corporate, workforce-planning, hris, internal-mobility, performance, succession, contract-workers, team-dna]
 status: active
 user-types: [business]
 ---
 
 # Chapter 13 — Workforce and HR
 
-The **Workforce & HR** sidebar group is everything that sits above and around the requisition — how the requisition got planned, where the demographic and headcount data flows from and to, how internal candidates compete for the same roles, how performance feeds back into hiring quality, and how succession plans get built off real data instead of vibes. Seven pages, sequenced to build on each other.
+The **Workforce & HR** sidebar group is everything that sits above and around the job post: where your employee data comes from, how headcount gets planned, how internal candidates compete for roles, how performance is recorded, how successors are identified, and how contract staff are tracked. Seven pages.
 
 The pages you'll use:
 
-- **HRIS Integration** ([https://www.sebenzahub.co.za/dashboard/business/hris-integration](https://www.sebenzahub.co.za/dashboard/business/hris-integration)) — bidirectional sync with SuccessFactors / Workday / BambooHR / Sage HR.
-- **Workforce Planning** ([https://www.sebenzahub.co.za/dashboard/business/workforce-planning](https://www.sebenzahub.co.za/dashboard/business/workforce-planning)) — headcount forecast, capacity model, budget alignment.
-- **Internal Job Board** ([https://www.sebenzahub.co.za/dashboard/business/internal-job-board](https://www.sebenzahub.co.za/dashboard/business/internal-job-board)) — private employees-only board with manager routing.
-- **Performance** ([https://www.sebenzahub.co.za/dashboard/business/performance](https://www.sebenzahub.co.za/dashboard/business/performance)) — review cycles and competency framework.
-- **Succession Planning** ([https://www.sebenzahub.co.za/dashboard/business/succession-planning](https://www.sebenzahub.co.za/dashboard/business/succession-planning)) — successor mapping for critical roles.
-- **Contract Workers** ([https://www.sebenzahub.co.za/dashboard/business/contract-workers](https://www.sebenzahub.co.za/dashboard/business/contract-workers)) — fixed-term, contractor, temp workforce as a first-class track.
-- **Team DNA** ([https://www.sebenzahub.co.za/dashboard/business/team-dna](https://www.sebenzahub.co.za/dashboard/business/team-dna)) — the composition profile of teams, used in hiring and succession.
+- **HRIS** ([https://www.sebenzahub.co.za/dashboard/business/hris-integration](https://www.sebenzahub.co.za/dashboard/business/hris-integration)) — sync your employee directory from your HRIS.
+- **Workforce Planning** ([https://www.sebenzahub.co.za/dashboard/business/workforce-planning](https://www.sebenzahub.co.za/dashboard/business/workforce-planning)) — planning scenarios, headcount and budget, and AI projections.
+- **Internal Job Board** ([https://www.sebenzahub.co.za/dashboard/business/internal-job-board](https://www.sebenzahub.co.za/dashboard/business/internal-job-board)) — promote roles to existing employees, with eligibility rules and manager approval.
+- **Performance** ([https://www.sebenzahub.co.za/dashboard/business/performance](https://www.sebenzahub.co.za/dashboard/business/performance)) — employee performance records, goals and feedback.
+- **Succession** ([https://www.sebenzahub.co.za/dashboard/business/succession-planning](https://www.sebenzahub.co.za/dashboard/business/succession-planning)) — successors for critical roles on a 9-box grid.
+- **Contract Workers** ([https://www.sebenzahub.co.za/dashboard/business/contract-workers](https://www.sebenzahub.co.za/dashboard/business/contract-workers)) — contractors, freelancers and temporary staff.
+- **Team DNA** ([https://www.sebenzahub.co.za/dashboard/business/team-dna](https://www.sebenzahub.co.za/dashboard/business/team-dna)) — AI tools that profile a team and what makes hires succeed in it.
+
+> [!screenshot] Screenshot needed: Workforce & HR sidebar group
+> **Screen:** /dashboard/business/workforce-planning (sidebar open)
+> **Show:** The Workforce & HR group expanded, listing HRIS, Workforce Planning, Internal Job Board, Performance, Succession, Contract Workers and Team DNA
+> **Highlight:** The group heading
+> **Data:** demo data only
 
 ## Wire to your HRIS
 
 ### HRIS Integration — _Tier: Premium_
 
-**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/hris-integration](https://www.sebenzahub.co.za/dashboard/business/hris-integration), in the **Workforce & HR** sidebar group.
+**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/hris-integration](https://www.sebenzahub.co.za/dashboard/business/hris-integration), in the **Workforce & HR** sidebar group, labelled **HRIS**. The page is titled **HRIS Integrations**.
 
-**What this feature is.** HRIS Integration provides bidirectional data flow between Sebenza Hub and the major SA HRIS systems — SAP SuccessFactors, Workday, BambooHR, Sage HR. Hires created in Sebenza flow into the HRIS automatically; org structure and headcount data flows back from the HRIS into Sebenza.
+**What this feature is.** HRIS Integration syncs your employee directory from your HRIS into Sebenza Hub. **BambooHR** is fully wired. **Workday**, **SAP SuccessFactors** and **Sage People** appear in the provider list marked "(coming soon)".
 
-**Why it matters.** Without HRIS sync, every hire becomes a manual re-key into the HRIS — which produces typos, missed onboarding triggers, and demographic data that doesn't reconcile across systems. For any enterprise with a real HRIS, integration is table stakes; without it, the ATS becomes a data-integrity disaster within a quarter.
+**Why it matters.** With your employee list in Sebenza Hub, internal mobility, succession and workforce planning start from the real people in your organisation rather than a hand-typed list.
 
 **How to use it.**
 
-1. Open HRIS Integration and choose your HRIS vendor.
+1. Open HRIS and click **Add Connection**.
+2. In the **Add HRIS Connection** dialog, choose the **Provider**. For BambooHR, enter your **BambooHR API key** (from BambooHR → API Keys) and **Company subdomain** (for example "acme" from acme.bamboohr.com), then save.
 
 ![[c-ch08-hris-integration-config.png]]
 
-2. Provide the API credentials your HRIS team supplies. The exact mechanism varies by vendor (OAuth for Workday, API key for BambooHR, certificate-based for SuccessFactors).
-3. Configure the field mapping: which Sebenza fields correspond to which HRIS fields. The system ships with default mappings per HRIS that cover most cases; customise where your HRIS has non-standard fields.
-4. Choose the sync direction per object: hires (Sebenza → HRIS), org structure and active employee list (HRIS → Sebenza), open requisitions (depends on which system is the source of truth).
-5. Test with a non-production hire first. Verify the new hire appears in the HRIS with the right department, manager, start date, and demographic data before going live.
-6. Monitor the **Sync Health** dashboard for errors. Most issues are field-mapping mismatches that surface on a specific record type; fix the mapping and replay.
+> [!screenshot] Screenshot needed: Add HRIS Connection dialog (c-ch08-hris-integration-config.png)
+> **Screen:** /dashboard/business/hris-integration → Add Connection
+> **Show:** The Add HRIS Connection dialog with the Provider dropdown open (BambooHR, plus Workday, SAP SuccessFactors and Sage People marked "coming soon"), and the BambooHR API key and Company subdomain fields
+> **Highlight:** The Provider dropdown
+> **Data:** demo data only
+
+3. On the connection card, click **Test** to check the credentials, then **Sync now** to pull your employees.
+4. Click the people icon on the card to see **Synced employees**, each marked Active or Terminated. Run **Sync now** again whenever you need a fresh copy.
 
 ## Plan the workforce
 
@@ -50,39 +60,37 @@ The pages you'll use:
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/workforce-planning](https://www.sebenzahub.co.za/dashboard/business/workforce-planning), in the **Workforce & HR** sidebar group.
 
-**What this feature is.** Workforce Planning is the strategic layer that sits above the requisition system: headcount forecasting (by department, role family, location, and time period), capacity modelling (current team output vs target), budget alignment (every planned hire mapped to a budget line and approved by Finance), and scenario modelling (what happens to capacity and budget if revenue grows 20%, contracts 10%, or stays flat). It's integrated with the requisition system, so as you hire, the plan updates in real time.
+**What this feature is.** Workforce Planning is where you create and manage planning scenarios. Each plan card shows its status (draft or active), the fiscal year, headcount (current → planned) and total budget. A plan's detail view shows **Headcount and budget** (department, period, current, planned and approved headcount, net new hires, total budget and spent) and its **Roles**. Below the plans, **AI Scenario Modeling** generates projections, scenarios and risks from your plans.
 
-**Why it matters.** Hiring without a plan produces two failure modes that cost real money. The first is overspend — hiring above plan because the requisition system has no concept of the budget. The second is capacity gaps — under-hiring because nobody noticed the plan needed an upward revision. A workforce planning tool integrated with the requisition system means the plan is living: every requisition draws against a planned slot, every hire moves the actual line closer to the planned line, and the variance is visible to Finance and HR weekly, not yearly. This is the difference between HR-as-admin and HR-as-strategy.
+**Why it matters.** Hiring without a plan produces two failure modes that cost real money: overspend (hiring above plan) and capacity gaps (under-hiring because nobody noticed the plan needed revising). Keeping the plan in the same system as your hiring makes the gap visible.
 
 **How to use it.**
 
-1. Go to **Workforce Planning → Build plan** at the start of your fiscal year (or whenever you're ready). Import your existing org structure from the HRIS (above) so the starting headcount is correct.
+1. Click **Create Plan**. In **Create Workforce Plan**, give it a **Plan Name** (for example "Q3 2026 Expansion") and **Notes** describing the scenario and its objectives, then click **Create Plan**. New plans start as drafts for the current fiscal year.
 
 ![[c-ch09-workforce-planning-dashboard.png]]
 
-2. For each department / role family / location, set the **target headcount by quarter** for the planning horizon (typically 12 months, with the next quarter at fine grain and outer quarters at coarser grain).
+> [!screenshot] Screenshot needed: Workforce Planning plans (c-ch09-workforce-planning-dashboard.png)
+> **Screen:** /dashboard/business/workforce-planning
+> **Show:** The Workforce Planning header with the Create Plan button, two plan cards (one draft with an Activate button, one active) showing headcount and budget, and the AI Scenario Modeling card below
+> **Highlight:** The Activate button on the draft plan
+> **Data:** demo data only
+
+2. Click **View** on a plan to see its headcount, budget and roles.
 
 ![[c-ch09-headcount-forecast-chart.png]]
 
-3. For each planned slot, capture:
-   - **Role family** (Engineering, Sales, Operations, etc.)
-   - **Seniority band** (junior / mid / senior / lead)
-   - **Permanent vs contract** (links to **Contract Workers** below for the contract budget)
-   - **Budget line** the slot is funded from, **all-in annual cost** (salary + benefits + on-costs), and the **Finance approval** status
-   - **Start-by date** — when the slot needs to be filled to deliver the business outcome
-4. Get Finance approval for each planned slot before opening the requisition. Sebenza Hub blocks requisition creation against unapproved planned slots — this is the control that prevents over-hiring.
-5. As requisitions are created and hires happen, the system updates the **plan vs actual** view automatically. Each filled slot moves the actual headcount line; each open requisition counts as committed spend against budget.
-6. Run scenario modelling for the planning conversations. The system supports common scenarios — revenue +20% / -10% / flat — and shows the resulting headcount and budget implications. Use these as the spine of the quarterly business review with the CFO.
+> [!screenshot] Screenshot needed: Workforce plan detail (c-ch09-headcount-forecast-chart.png)
+> **Screen:** /dashboard/business/workforce-planning → View on a plan
+> **Show:** The plan detail with the Headcount and budget section (Department, Period, Current headcount, Planned headcount, Approved headcount, Net new hires, Total budget, Spent) and the Roles list
+> **Highlight:** Planned headcount versus current headcount
+> **Data:** demo data only
 
-![[c-ch09-capacity-vs-budget-alignment.png]]
+3. When the plan is agreed, click **Activate**.
+4. Click **Run AI Model** under **AI Scenario Modeling**. The results show **Projections**, **Scenarios**, **Risks** and an **Analysis**. Use them as a starting point for planning conversations with Finance, not as a forecast you commit to.
+5. Review the plan monthly with the relevant business leaders.
 
-7. Review the plan monthly with the relevant business leaders.
-
-**The integration that makes this work.** Workforce Planning is only as useful as its integration with the rest of the system. The HRIS connection (above) gives you the starting headcount; the requisition system (covered in [[01 How-To Documents/corporate/05-posting-jobs|Chapter 5]]) draws against planned slots; Contract Workers (below) captures the contingent budget; Internal Job Board and Succession Planning (below) close loops on internal-vs-external sourcing; Vendor Management ([[01 How-To Documents/corporate/10-vendor-management-and-sourcing|Chapter 10]]) attributes external-hire spend back to the budget line. Without these wired up, Workforce Planning is just another deck.
-
-**Honest tradeoffs.** Workforce Planning is the most administratively heavy feature in the Corporate product. Setting up the initial plan with budget lines and Finance approvals is a real project — typically two to four weeks for a 500-person organisation, longer for groups with multiple operating companies. The payoff is structural: you don't run that exercise again, you maintain it.
-
-**Forecasting accuracy.** First-year forecasts will be wrong. They're always wrong. The point isn't perfect forecasts — it's a defensible plan that updates as reality differs from forecast. After a year of running real plan-vs-actual data, your forecasting accuracy improves measurably.
+**Forecasting accuracy.** First-year plans will be wrong. They always are. The point isn't a perfect forecast; it's a defensible plan that you update as reality differs from it.
 
 ## Run a real internal mobility programme
 
@@ -90,131 +98,158 @@ The pages you'll use:
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/internal-job-board](https://www.sebenzahub.co.za/dashboard/business/internal-job-board), in the **Workforce & HR** sidebar group.
 
-**What this feature is.** The Internal Job Board is a private, employees-only job board with role-visibility rules (e.g., "Director-level and above hidden from the general listing"), manager routing (so an employee's current manager is notified when they apply), and an internal-only application flow that runs through a parallel pipeline from external candidates.
+**What this feature is.** The Internal Job Board promotes roles to existing employees. Each internal posting is based on one of your existing jobs and has a visibility rule, a minimum tenure, an eligibility window, and an optional manager-approval gate. The page has two tabs: **Postings** and **Applications**.
 
-**Why it matters.** Internal mobility programmes that live in a policy document and not a tool produce three failure modes: employees don't know what's open, managers find out their report applied somewhere else from the offer letter, and HR can't report on internal-vs-external hire mix. A dedicated internal board makes the programme operational rather than aspirational. It's also the cheapest way to lift retention — employees who see growth paths internally don't update their LinkedIn.
+**Why it matters.** Internal mobility programmes that live in a policy document produce three failure modes: employees don't know what's open, managers find out their report applied elsewhere from the offer letter, and HR can't report on internal hires. A dedicated board makes the programme real. It's also one of the cheapest ways to lift retention.
 
 **How to use it.**
 
-1. Open the Internal Job Board page and enable it for your organisation.
-2. Set the default visibility rule. Most enterprises start with "All non-confidential roles visible to all employees" and then add exceptions: confidential executive searches, succession-only roles, and roles tagged for a specific business unit.
-3. Configure the manager-routing policy. Standard setup: when an employee applies, their direct manager is notified within 24 hours. Some companies prefer the manager only finds out at offer stage to avoid retaliation risk — pick the policy that matches your culture.
-4. When you create a requisition (Chapter 5), choose **Internal first**, **Internal + External**, or **External only**. Most roles should be Internal + External; a smaller number (executive search, niche specialist) will be External only.
-5. Internal applicants flow into a parallel pipeline tagged "Internal". They get reviewed under the same scorecard process as external candidates but with the additional context of their internal performance history (Performance, below).
+1. Click **New Internal Posting**.
+2. Pick the **Source job** (the existing job to promote internally).
+3. Set **Visibility**: **All employees**, **Same department only** or **Management only**.
+4. Set **Min tenure (months)** (employees must have been with you at least this long) and **Eligibility window (days)** (the posting closes itself after this many days).
+5. Switch on **Require manager approval** if an applicant's manager must approve before the application goes ahead. Click **Create posting**.
 
 ![[c-ch06-internal-job-board-list.png]]
 
-6. Run a quarterly review of internal-vs-external hire ratio. If less than 20% of hires are internal, the programme has a discoverability problem (employees don't know what's posted) or a credibility problem (employees who applied previously felt punished for it). Both are fixable; both require attention.
+> [!screenshot] Screenshot needed: Internal Job Board postings (c-ch06-internal-job-board-list.png)
+> **Screen:** /dashboard/business/internal-job-board → Postings tab
+> **Show:** The Internal Job Board header with New Internal Posting, the Postings and Applications tabs, and a list of internal postings with their visibility, tenure and window details (one marked "Window expired")
+> **Highlight:** The New Internal Posting button
+> **Data:** demo data only
 
-**The credibility test.** The first internal applicant who feels they were treated worse than an external candidate will tell five colleagues, and the programme dies. Train hiring managers explicitly: internal candidates get a real interview, real feedback, and real follow-through. Without that, the board exists but the programme doesn't.
+6. On the **Applications** tab, applications waiting for manager approval show **Approve** and **Reject**. Rejecting needs a **Reason** for the audit trail; you can add optional notes either way.
+7. Run a quarterly review of internal versus external hires. If very few hires are internal, the programme has a discoverability problem (employees don't know what's posted) or a credibility problem (employees who applied before felt punished for it). Both are fixable.
 
-## Run performance
+**The credibility test.** The first internal applicant who feels they were treated worse than an external candidate will tell five colleagues, and the programme dies. Train hiring managers explicitly: internal candidates get a real interview, real feedback and real follow-through.
+
+## Record performance
 
 ### Performance — _Tier: Premium_
 
-**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/performance](https://www.sebenzahub.co.za/dashboard/business/performance), in the **Workforce & HR** sidebar group.
+**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/performance](https://www.sebenzahub.co.za/dashboard/business/performance), in the **Workforce & HR** sidebar group. The page is titled **Performance Management**.
 
-**What this feature is.** Performance is the employee performance tracking and review tool inside Sebenza Hub — review cycles, ratings, manager and peer feedback, and competency scorecards — integrated with hiring history. The interview scorecards used to *hire* someone become traceable to how they actually *perform*, closing the loop on hiring quality.
+**What this feature is.** Performance tracks employee performance records, goals and feedback. Each record has the employee, the review period, an overall rating (Needs Improvement, Below Expectations, Meets Expectations, Exceeds Expectations or Outstanding), goals, feedback, and an optional **Source of Hire**. **Get AI Insights** generates performance trends, at-risk employees and a team health score.
 
-**Why it matters.** Most ATS products end at the offer letter. The hiring decision then disappears into a separate performance system, and there is no way to ask "the candidates we rated 'strong hire' on the team-fit scorecard — how are they performing two years in?" Without that loop, hiring quality is a guess. With it, you can measurably tune your scorecards, your interview questions, and your sourcing channels based on what actually predicts performance. It's also what makes Succession Planning defensible: the readiness bands are anchored in performance data, not on whoever the boss likes.
+**Why it matters.** Most hiring tools stop at the offer letter. Recording the **Source of Hire** on each performance record lets you start asking which channels produce your strongest performers.
 
 **How to use it.**
 
-1. Configure your review cycles — annual, biannual, or quarterly. Most enterprises run annual with a mid-year light touch.
-2. Define your competency framework. Reuse the competencies from your interview scorecards (covered in [[01 How-To Documents/corporate/07-screening-and-evaluating|Chapter 7]]) if at all possible — this is what creates the hiring-to-performance loop. Common frameworks: role-specific technical competencies + a shared set of leadership / collaboration competencies.
-3. For each review cycle, define the inputs: self-review, manager review, peer feedback (optional), upward feedback (optional). Light is better than heavy — every additional input increases the time tax and reduces the response rate.
-4. Run the cycle. Managers complete reviews against the framework; the system aggregates ratings; the result is a per-employee competency profile.
+1. Click **Add Record**. In **Add Performance Record**, enter the **Employee Name**, **Review Period** (for example "Q1 2026"), **Overall Rating**, **Goals** (one per line), **Feedback** and, if you know it, **Source of Hire** (for example "LinkedIn" or "Internal Referral"). Click **Save Record**.
+2. The table lists each record with Employee, Period, Rating and Source of Hire. Click **View** to read the goals and feedback.
 
 ![[c-ch06-performance-management-review.png]]
 
-5. Use the **Hiring-to-Performance Report** (under Analytics — see [[01 How-To Documents/corporate/14-analytics-and-reporting|Chapter 14]]) to compare interview scorecard ratings against actual first-year performance. Patterns emerge: certain interviewers are systematically over-rating; certain scorecard dimensions are predictive while others aren't; certain sourcing channels produce stronger performers. Tune accordingly.
-6. Feed performance data into Succession Planning (next section) by linking the employee's performance profile to their succession candidate record. Readiness assessments become defensible.
+> [!screenshot] Screenshot needed: Performance Management records (c-ch06-performance-management-review.png)
+> **Screen:** /dashboard/business/performance
+> **Show:** The Performance Management header with Add Record, the records table (Employee, Period, Rating, Source of Hire, Actions), and the AI insights card with Team Health Score, Trends and At-Risk Employees after Get AI Insights has run
+> **Highlight:** The Source of Hire column
+> **Data:** demo data only
 
-**This is a long game.** Performance produces useful insights after one full review cycle (a year for most enterprises). On day one, the data is empty. Don't expect to wire this up Monday and have insights Friday — set the framework now, run the cycles, and the insights compound.
+3. Click **Get AI Insights** once you have a few records. Read the **Team Health Score**, **Trends** and **At-Risk Employees** as prompts for a conversation, not as verdicts.
+
+**This is a long game.** Performance data becomes useful after a full review cycle. On day one the page is empty. Start recording now and the picture builds.
 
 ## Build a succession pipeline
 
 ### Succession Planning — _Tier: Premium_
 
-**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/succession-planning](https://www.sebenzahub.co.za/dashboard/business/succession-planning), in the **Workforce & HR** sidebar group.
+**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/succession-planning](https://www.sebenzahub.co.za/dashboard/business/succession-planning), in the **Workforce & HR** sidebar group, labelled **Succession**.
 
-**What this feature is.** Succession Planning is the workforce tool for identifying internal successors for key roles before those roles open up. You map each critical role to one or more potential successors, track their development progress, and run a structured annual review. When the role opens, the successor is already identified, partially developed, and ready to interview.
+**What this feature is.** Succession Planning identifies successors for critical roles. You create a plan per critical role, then run regular talent reviews that plot each successor candidate on a 9-box grid (performance × potential) and record their readiness. The page has two tabs: **Plans** and **9-Box Grid**.
 
-**Why it matters.** Sudden senior exits are a board-level risk and SA corporates have repeatedly been caught off guard by them. A succession plan that lives in a Word document somewhere is no plan at all — it's an aspiration that decays the moment the org chart changes. A live succession tool turns the annual planning exercise into ongoing practice and gives you a real answer when the board asks "if your CFO leaves tomorrow, what happens?"
+**Why it matters.** Sudden senior exits are a board-level risk. A succession plan that lives in a Word document decays the moment the org chart changes. A live plan with a review cadence gives you a real answer when the board asks "if your CFO leaves tomorrow, what happens?"
 
 **How to use it.**
 
-1. Identify your **critical roles** — the roles where a sudden exit creates material business risk. Typically: every C-level, every direct report to the CEO, and any specialist role with a single point of failure (e.g., the only person who knows the legacy billing system).
-2. For each critical role, map one to three potential successors from your existing employee base. For each successor, capture: their readiness band (Ready Now / Ready 1–2 Years / Ready 3+ Years), their development gaps, and the development actions in flight.
-3. Link succession candidates to their performance history (above) so the readiness assessment is anchored in real data, not vibes.
+1. Identify your **critical roles**: every C-level, every direct report to the CEO, and any specialist role with a single point of failure.
+2. For each one, click **New Plan**. In **New Succession Plan**, enter the **Position title** (required), **Current holder**, **Risk level** (Low, Medium or High) and **Review cadence (months)**.
+3. On the plan, click **Run review**. In **Run Talent Review**, enter the **Candidate name** (required) and **Candidate email**, rate their **Performance** and **Potential**, set **Readiness** (**Ready now**, **1–2 years**, **3+ years** or **Not a fit**), add **Development notes**, and click **Record review**. Repeat for each potential successor.
 
 ![[c-ch06-succession-planning-chart.png]]
 
-4. Review the plan quarterly with the relevant business leaders. Things change: people leave, gaps close, new critical roles emerge, readiness bands shift.
-5. When a critical role opens, run the succession plan first. The successor either gets the role, gets a development plan toward it (with an interim leader), or — if you discover at this point that nobody is actually ready — you've learned that your succession plan was wishful thinking and you go external. Either way, you've learned something.
+> [!screenshot] Screenshot needed: 9-Box Talent Grid (c-ch06-succession-planning-chart.png)
+> **Screen:** /dashboard/business/succession-planning → 9-Box Grid tab
+> **Show:** The 9-Box Talent Grid with successor candidates plotted in boxes such as Stars, High Potentials and Core Players, each with a readiness badge
+> **Highlight:** The Stars box
+> **Data:** demo data only
 
-**Honest tradeoffs.** Succession planning produces uncomfortable conversations: people identified as successors expect promotion timelines; people *not* identified as successors find out and react. Have the people-policy conversation about transparency before you turn this on. Some organisations share readiness bands with the successor; some don't; both can work, but the choice has to be deliberate.
+4. Keep to the review cadence. A plan past its cadence shows **Review overdue**. Use **Show history** on a plan to see past reviews.
+5. When a critical role opens, run the succession plan first. The successor either gets the role, gets a development plan toward it, or you learn nobody is actually ready and go external.
 
-## Run contract workers as a first-class track
+**Honest tradeoffs.** Succession planning produces uncomfortable conversations: people identified as successors expect promotion timelines; people *not* identified find out and react. Decide your transparency policy before you start.
+
+## Track contract workers
 
 ### Contract Workers — _Tier: Premium_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/contract-workers](https://www.sebenzahub.co.za/dashboard/business/contract-workers), in the **Workforce & HR** sidebar group.
 
-**What this feature is.** Contract Workers is a parallel hiring track inside the same platform — same candidate database, same pipelines, same RBAC, but with a distinct workflow tuned for contract hiring: contract type (fixed-term / consultant / temp), contract end-date tracking, payment terms, supplier of record (you, an EOR, a labour broker), and the compliance flags SA labour law actually cares about.
+**What this feature is.** Contract Workers is the register of your contractors, freelancers and temporary staff. Each worker has a name, worker type, start date, end date (or "Ongoing"), hourly rate in ZAR and status. **AI Contract Insights** generates renewal predictions and a cost analysis.
 
-**Why it matters.** Most ATS products were built around permanent hiring and either ignore contract workers entirely or bolt them on as a half-feature. The result: SA corporates run permanent hiring in their ATS and contract hiring in spreadsheets, with no unified view of total workforce, no consistent candidate database, and no audit trail when CCMA disputes land. Unifying contract hiring into the same platform is the competitive advantage against pure ATS vendors — and it's how you actually answer the board's "what's our total contingent workforce exposure?" question without three days of spreadsheet wrangling.
+**Why it matters.** Many SA corporates run permanent hiring in one system and contract staff in spreadsheets, with no single view of the total workforce. Keeping contract workers on the same platform gives you one place to answer "what's our contingent workforce, and when do the contracts end?"
 
 **How to use it.**
 
-1. When creating a requisition (Chapter 5), set **Employment type** to one of: Fixed-Term Contract, Independent Contractor, Temporary (labour broker), or Consultant.
+1. If you're hiring for a contract role, set the job's employment type when you post it ([[01 How-To Documents/corporate/05-posting-jobs|Chapter 5]]): the options include Contract, Temporary, Freelance and Fixed-term.
+2. To add someone to the register, click **Add Worker**. In **Add Contract Worker**, enter the **Full Name**, **Worker Type** (Contractor, Freelancer, Temporary Staff or Consultant), **Start Date**, **End Date (optional)**, **Hourly Rate (ZAR, optional)** and **Department (optional)**. Click **Add Worker**.
 
 ![[c-ch05-contract-worker-form.png]]
 
-2. Fill in contract-specific fields:
-   - **Contract length** (e.g., 6 months, 12 months) and **end date**.
-   - **Renewal eligibility** — is this contract renewable, or is it locked to its end date?
-   - **Supplier of record** — is the worker paid directly by you, by an Employer of Record (EOR), or via a labour broker? This drives compliance and payment workflow.
-   - **Hourly / daily / monthly rate** instead of annual salary.
-   - **Project / cost centre** the contract is billed against (often distinct from the permanent headcount budget — see Workforce Planning above).
-3. The pipeline runs the same way as permanent hiring (Chapters 5–9) but with a contract-specific offer letter template covering: contract end date, notice period for early termination, IP assignment, confidentiality, and supplier-of-record clauses where relevant.
-4. When the candidate is hired, they appear in the **Contract Workers** dashboard separately from permanent staff. End-date tracking starts immediately — you'll receive alerts at 60, 30, and 7 days before contract end so you can decide on renewal, conversion to permanent, or controlled offboarding.
-5. For renewal, run the contract through your standard renewal workflow (typically a single approval). For conversion to permanent, the system carries forward the candidate record, the performance history (if you're using Performance, above), and the work history into a new permanent requisition.
-6. Use the **Contract Workers** dashboard to see your total active contract headcount by department, supplier of record, end-date proximity, and cost. This is the view your CFO and your Risk committee will both ask for.
+> [!screenshot] Screenshot needed: Add Contract Worker dialog (c-ch05-contract-worker-form.png)
+> **Screen:** /dashboard/business/contract-workers → Add Worker
+> **Show:** The Add Contract Worker dialog with Full Name, Worker Type, Start Date, End Date (optional), Hourly Rate (ZAR, optional) and Department (optional)
+> **Highlight:** The Worker Type dropdown
+> **Data:** demo data only
+
+3. Use the table to see every worker with their type, dates, rate and status. Sort out renewals before end dates arrive.
 
 ![[c-ch05-contract-end-date-dashboard.png]]
 
-**Compliance reality.** SA labour law treats fixed-term and temporary employment differently from permanent (Section 198 of the Labour Relations Act, the labour broker regulations, and the dependent-contractor tests). Sebenza Hub captures the data and surfaces the alerts; it does not give legal advice. The platform helps you not lose track; it does not replace your labour law counsel. For the underlying compliance model see [[02-concepts/compliance]].
+> [!screenshot] Screenshot needed: Contract Workers register (c-ch05-contract-end-date-dashboard.png)
+> **Screen:** /dashboard/business/contract-workers
+> **Show:** The Contract Workers table (Name, Type, Start Date, End Date, Rate (ZAR/hr), Status) with a mix of worker types, one marked Ongoing, and the AI Contract Insights card with Renewal Predictions and Cost Analysis
+> **Highlight:** The End Date column
+> **Data:** demo data only
 
-![[c-ch05-section-198-compliance-alert.png]]
+4. Click **AI Contract Insights** for **Renewal Predictions** and a **Cost Analysis**. Treat them as prompts; the renewal decision still needs the budget conversation in Workforce Planning above.
 
-**The conversion question.** Contract-to-permanent conversion is one of the highest-value moves in workforce planning — you've already de-risked the candidate by working with them. The Contract Workers feature makes conversion mechanical (the candidate, performance, and work history carry forward); the decision still requires the budget conversation in Workforce Planning above.
+**Compliance reality.** SA labour law treats fixed-term and temporary employment differently from permanent (Section 198 of the Labour Relations Act, the labour broker rules, and the dependent-contractor tests). Sebenza Hub helps you keep track; it does not give legal advice or replace your labour law counsel. For the underlying compliance model see [[02-concepts/compliance]].
 
-## Read the team's composition
+## Profile a team
 
 ### Team DNA — _Tier: Premium_
 
-**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/team-dna](https://www.sebenzahub.co.za/dashboard/business/team-dna), in the **Workforce & HR** sidebar group.
+**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/team-dna](https://www.sebenzahub.co.za/dashboard/business/team-dna), in the **Workforce & HR** sidebar group. The page is titled **Team DNA Intelligence Suite**: 18 AI tools to decode your team, match candidates, predict conflicts and make data-driven hiring decisions.
 
-**What it does.** Team DNA is the composition profile of teams across the organisation — the mix of skills, seniority, tenure, and competency strengths that makes up each department, function, or sub-team. It's the lens you use to spot when a team is over-indexed in one capability and underweight in another, or when an open requisition is the chance to deliberately rebalance.
+**What it does.** The tools include **Command Center**, **DNA Profiler**, **Candidate Match**, **JD Writer**, **Scenario Lab**, **Conflict Predictor**, **DNA Vault**, **Composition Map**, **Gap Analysis**, **Hiring Persona**, **Dynamics Sim**, **Succession Plan**, **Team Health**, **Role Evolution**, **Collaboration**, **Retention Radar**, **DNA Scorecard** and **Benchmark**. Two to start with:
 
-**Why it matters.** Most hiring decisions get made one role at a time, and the cumulative effect on team composition is invisible until something breaks (the team is all generalists and there's nobody to deepen the technical bench; the team is all senior and nobody can do entry-level work). Team DNA makes the composition visible while there's still time to do something about it.
+- **DNA Profiler** — click **Build Team DNA Profile** after describing the **Role to Fill**, the team, successful past hires, team culture and current challenges. The AI returns the ideal candidate's traits, skill patterns, culture markers, success indicators, red flags and interview focus areas. Profiles are saved to your **DNA Vault**.
+- **Composition Map** — add your team members (name, role, seniority, key skills, personality) with **Add Member**, choose the industry, and get a picture of roles and archetypes, seniority distribution, a skill heatmap and recommendations.
+
+**Why it matters.** Most hiring decisions get made one role at a time, and the effect on the team is invisible until something breaks. Team DNA makes the team's shape visible before you brief the next hire.
 
 **When to use it.**
 
-- Annually as part of workforce planning — what does each team need to look like in 12 months and what's the gap from now?
-- When briefing a senior or critical hire — Team DNA is the input that turns "we need a strong engineer" into "we need a strong engineer who specifically deepens our payments expertise because the rest of the team is platform-leaning".
-- Alongside Succession Planning — readiness bands often look different against a Team DNA snapshot than against a generic "are they ready?" check.
+- Annually as part of workforce planning: what does each team need to look like in 12 months?
+- When briefing a senior or critical hire: it turns "we need a strong engineer" into "we need a strong engineer who deepens our payments expertise because the rest of the team is platform-leaning".
+- Alongside Succession Planning.
+
+> [!screenshot] Screenshot needed: Team DNA Profiler
+> **Screen:** /dashboard/business/team-dna → DNA Profiler
+> **Show:** The Team DNA Intelligence Suite header, the tool list, and the Build Team DNA Profile form (Role to Fill, Team Description, Successful Past Hires, Team Culture, Current Challenges) with a generated profile below it
+> **Highlight:** The Build Team DNA Profile button
+> **Data:** demo data only
 
 ## Checklist
 
-- [ ] HRIS is live, sync-healthy, and reconciles to the source of truth
-- [ ] Workforce Planning has a starting headcount, target headcount per quarter, budget lines with Finance approval, and a monthly review with business leaders
-- [ ] Internal Job Board is enabled with a clear visibility policy and manager-routing rule
-- [ ] Performance cycles are configured with a competency framework that overlaps with interview scorecards
-- [ ] Critical roles are identified with one to three potential successors each, anchored to performance data, with a quarterly review
-- [ ] Contract Workers are tracked with end-date alerts; conversion-vs-renewal-vs-offboard policy is documented
-- [ ] Team DNA is reviewed annually and used as input on senior hires
+- [ ] HRIS is connected (BambooHR), tested, and synced recently
+- [ ] Workforce Planning has an active plan, reviewed monthly with business leaders
+- [ ] Internal Job Board postings have a clear visibility rule, minimum tenure and manager-approval setting
+- [ ] Performance records are being captured, with Source of Hire where known
+- [ ] Critical roles each have a succession plan with reviews recorded and no "Review overdue" flags
+- [ ] Every contractor, freelancer and temp is on the Contract Workers register with an end date where one exists
+- [ ] Team DNA is used as input on senior hires
 
 ## Features covered in this chapter
 

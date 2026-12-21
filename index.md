@@ -89,7 +89,7 @@ status: active
 - [[01 How-To Documents/index]] — End-user how-to guides (one per user type)
 - [[01 How-To Documents/individual/index]] — Individual (job seeker) how-to — all 24 chapters drafted (Ch 20 partial, blocked on Autopilot open question), plus a 5-minute Quick Start
 - [[01 How-To Documents/individual/03.5-quick-start|Individual Quick Start (Ch 3.5)]] — your first 3 actions after onboarding
-- [[01 How-To Documents/recruiter/03.5-quick-start|Recruiter Quick Start (Ch 3.5)]] — your first 3 actions after agency onboarding
+- [[01 How-To Documents/recruiter/03-find-your-way-around|Recruiter Chapter 3 — Find your way around]] — Home, the menu and your first three actions
 - [[01 How-To Documents/corporate/03.5-quick-start|Corporate Quick Start (Ch 3.5)]] — your first 3 actions after org setup
 
 ## Standards

@@ -2,8 +2,8 @@
 title: "Chapter 17 — \"Candidates are ghosting between stages\""
 type: concept
 created: 2026-04-28
-updated: 2026-04-28
-tags: [how-to, corporate, troubleshooting, ghosting, engagement, scenario, sequences, re-engagement]
+updated: 2026-12-21
+tags: [how-to, corporate, troubleshooting, scenario, ghosting, engagement, unified-inbox, pipeline, auto-pilot, re-engagement]
 status: active
 user-types: [business]
 ---
@@ -14,15 +14,21 @@ You sourced them. You screened them. They were enthusiastic in the first call. T
 
 ## What ghosting actually looks like
 
-Open the Pipeline ([[01 How-To Documents/corporate/06-receiving-applications|Chapter 6]]) and filter to **Stage age > 5 days**. Look at each card. The candidates you can identify as "ghosting" usually share these patterns:
+Open the Pipeline ([[01 How-To Documents/corporate/06-receiving-applications|Chapter 6]]) for a requisition and click the **Stages** tab. It shows how many candidates sit in each stage and the average days they've sat there. Back on the **Board**, the **Needs attention** panel counts the cards that are waiting on you or have feedback due. Look at each stuck card. The candidates you can identify as "ghosting" usually share these patterns:
 
 - They were responsive at the start, then progressively slower
 - Their last message was non-committal ("Let me think about it")
-- They've stopped opening your emails (visible in the Engagement Score)
-- The platform's sentiment analysis flagged a decline in their messages
+- Their conversation in the Unified Inbox shows a **low engagement** level or a **negative** sentiment trend
+- They've stopped replying to emails and WhatsApp
 - Calls go to voicemail; messages go unread
 
 ![[c-ch17-stage-age-stuck-cards.png]]
+
+> [!screenshot] Screenshot needed: Pipeline Stages tab with stuck candidates (c-ch17-stage-age-stuck-cards.png)
+> **Screen:** /dashboard/business/pipeline → Stages tab
+> **Show:** One requisition's Stages tab with the count of candidates and the average days in each stage, and the Needs attention panel on the side showing "Waiting on us" and "Feedback due" counts
+> **Highlight:** The stage with the highest average days
+> **Data:** demo data only
 
 If 5+ candidates show this pattern in a week, it's not random — it's a systemic issue.
 
@@ -34,7 +40,7 @@ Six common causes, in rough order of frequency:
 
 The most common cause. They didn't tell you because they felt bad about the time you'd invested. They simply went silent.
 
-**Detection:** Predictive Hiring (Ch.9) returned low acceptance probability. Or the candidate was strong and senior — those are the ones with multiple options.
+**Detection:** Predictive Hiring's **Offer** tab (Ch.9) returned a low acceptance probability. Or the candidate was strong and senior — those are the ones with multiple options.
 
 **Prevention:** Move faster. Reduce time-to-offer. Be the first credible offer they receive. Corporate processes can't always match a startup's speed, but 2 weeks faster is achievable for most teams just by removing one redundant interview round.
 
@@ -42,7 +48,7 @@ The most common cause. They didn't tell you because they felt bad about the time
 
 Long gaps between stages signal indifference to the candidate. After 2 weeks of silence between screening and interview, even motivated candidates lose interest.
 
-**Detection:** Stage age in the Pipeline. Anything sitting at 7+ days at one stage is at high risk.
+**Detection:** Days in stage on the Pipeline's **Stages** tab. Anything sitting at 7+ days at one stage is at high risk.
 
 **Prevention:** The 30-second response rule. Even when you don't have an update, send a "still in review, expect news by [date]" message. Silence kills. Hiring-manager engagement is the most common bottleneck in corporate hiring; chase it actively.
 
@@ -68,7 +74,7 @@ They told their boss they were leaving. Their boss matched or exceeded the move.
 
 **Detection:** Senior candidates who were close to offer, then suddenly went silent in week 4–6 of the process.
 
-**Prevention:** Address the counter-offer risk explicitly during the offer conversation. "What will you do if your current employer offers you a counter?" The honest answer tells you whether to bother proceeding.
+**Prevention:** Address the counter-offer risk explicitly during the offer conversation. "What will you do if your current employer offers you a counter?" The honest answer tells you whether to bother proceeding. Predictive Hiring's **Counter-Offer** tab helps you prepare that conversation.
 
 ### 6. Personal life intervened
 
@@ -80,31 +86,41 @@ Family issue, health issue, sudden change in circumstances. Recruitment isn't th
 
 ## The detection signals to watch
 
-The platform has three signals that predict ghosting before it happens:
+The platform has three signals that help you spot ghosting before it happens:
 
-### Engagement Score (covered in Ch.6 / Ch.14)
+### Ghost risk (Analytics and Predictive Hiring)
 
-A declining engagement score is the strongest leading indicator. A candidate whose score has dropped 20+ points in two weeks is two weeks away from ghosting.
+On **Analytics → Recruitment** ([https://www.sebenzahub.co.za/dashboard/business/analytics](https://www.sebenzahub.co.za/dashboard/business/analytics)), the **Overview** tab's **Talent Pool & Risk** card shows a **Ghost Risk** split: how many candidates are high, medium and low risk. A rising "High" count is your early warning.
 
-**Action:** When you see the decline, intervene. Phone call from the hiring manager beats another email from the recruiter.
+**Action:** When the count rises, find the candidates behind it and intervene. A phone call from the hiring manager beats another email from the recruiter.
 
-**Try: Candidate Engagement Scorer _(Standard)_.** Why this helps in this scenario: it's the underlying feature that produces the Engagement Score — responsiveness, enthusiasm, reciprocation rolled into one drop-off-risk number per candidate. Full coverage in [[01 How-To Documents/corporate/06-receiving-applications|Chapter 6]].
+**Try: Predictive Hiring — Ghosting tab _(Premium)_.** Why this helps in this scenario: the **Candidate Ghosting Predictor** takes one candidate's current stage, days in pipeline, days since last contact, responsiveness and interviews completed, and gives a stage-by-stage risk, a communication playbook and a re-engagement sequence. Open it at [https://www.sebenzahub.co.za/dashboard/business/predictive-hiring](https://www.sebenzahub.co.za/dashboard/business/predictive-hiring), fill in the job and candidate on the **Predict** tab first, then click **Predict Ghosting Risk**.
 
-![[c-ch17-engagement-score-heatmap.png]]
+> [!screenshot] Screenshot needed: Ghost Risk card and Ghosting Predictor
+> **Screen:** /dashboard/business/analytics → Overview tab, and /dashboard/business/predictive-hiring → Ghosting tab
+> **Show:** The Talent Pool & Risk card with the Ghost Risk donut (High, Medium, Low counts); then the Candidate Ghosting Predictor form filled in for one demo candidate with the Stage-by-Stage Risk result below it
+> **Highlight:** The "High" ghost risk count and the Predict Ghosting Risk button
+> **Data:** demo data only
 
-### Sentiment analysis (in the Unified Inbox)
+### Sentiment and engagement (in the Unified Inbox)
 
-The Unified Inbox flags messages with declining or negative sentiment. A candidate whose sentiment has shifted from positive to neutral is on the path.
+Open a conversation in the **Unified Inbox** (Ch.11). The banner at the top of the thread shows a **Health** score, the **sentiment trend** (positive, neutral or negative), the **engagement level** (high, medium or low) and any risk flags. A candidate whose sentiment has shifted from positive to neutral is on the path. The inbox's **Needs Attention** and **SLA Tracker** views, and the **Unanswered Inbound** and **Stale > 3 Days** smart filters, show who is waiting on you.
 
-**Action:** Read the message that triggered the flag. Often it's a small concern you can address before it festers — sometimes it's something a hiring manager said in an interview that the candidate is now stewing on.
+**Action:** Read the latest messages in that thread. Often it's a small concern you can address before it festers — sometimes it's something a hiring manager said in an interview that the candidate is now stewing on.
 
 ![[c-ch17-sentiment-flag-inbox.png]]
+
+> [!screenshot] Screenshot needed: Unified Inbox conversation banner (c-ch17-sentiment-flag-inbox.png)
+> **Screen:** /dashboard/business/unified-inbox → an open thread
+> **Show:** One candidate conversation with the banner at the top showing the Health score, a "negative" sentiment badge, a "low engagement" badge and a risk flag; the Inbox, Needs Attention and SLA Tracker view buttons above
+> **Highlight:** The sentiment and engagement badges
+> **Data:** demo data only
 
 ### Stage age in the Pipeline
 
 Days stuck at one stage. Beyond 5–7 days at any stage, the risk of ghosting climbs sharply.
 
-**Action:** Daily Pipeline triage. The "stuck > 2 days, my requisitions" filter is your morning starting view (Ch.6).
+**Action:** Daily Pipeline triage. Turn on the **Waiting on me** quick filter on the board — cards where the next action is yours, including interview feedback you owe. That's your morning starting view (Ch.6). The **Over SLA** filter shows cards past the day target for their stage, where a target has been set.
 
 ## Stage-specific ghosting patterns
 
@@ -122,6 +138,12 @@ Different stages produce different ghosting causes:
 
 ![[c-ch17-dropoff-funnel-stages.png]]
 
+> [!screenshot] Screenshot needed: Stage Drop-off Waterfall (c-ch17-dropoff-funnel-stages.png)
+> **Screen:** /dashboard/business/analytics → Command Center tab
+> **Show:** The Stage Drop-off Waterfall chart (Retained and Dropped bars per stage) with the "% lost" figures between each pair of stages underneath
+> **Highlight:** The stage pair with the biggest "% lost"
+> **Data:** demo data only
+
 The cause changes by stage, so the fix changes too. Ghosting at the final stage is a different problem than ghosting at first response.
 
 ## The prevention rituals
@@ -134,15 +156,21 @@ Every inbound candidate message gets a response within 30 seconds, even if the r
 
 ### 2. Status updates between stages
 
-After every interaction, send a "what happens next and when" message. "I'll be in touch by Wednesday with the next step" — and then deliver on Wednesday or apologise for the delay.
+After every interaction, send a "what happens next and when" message. "I'll be in touch by Wednesday with the next step" — and then deliver on Wednesday or apologise for the delay. Save your common updates as **Email Templates** (Ch.11), and use **Schedule Send** in the Unified Inbox to line up the Wednesday message now.
 
-**Try: Email Sequences _(Premium)_.** Why this helps in this scenario: automated multi-touch sequences with conditional branches (responded / opened-but-no-reply / cold) handle the status-update cadence so silence stops being your default state. Full setup in [[01 How-To Documents/corporate/11-communication-and-automation|Chapter 11]].
+**Try: Pipeline Auto-Pilot.** Why this helps in this scenario: on a requisition's Pipeline, the **Auto-Pilot** tab holds rules that act when a card enters a stage, sits too long, or gets scored. A **Stage Entry** rule with a **Send Email** action (a saved template or your own message) sends the "what happens next" note every time, so silence stops being your default state. Click **New Rule** to build one, or **Templates** to start from a ready-made rule.
 
 ![[c-ch17-recovery-sequence-day1-day8.png]]
 
+> [!screenshot] Screenshot needed: Auto-Pilot rule and re-engagement sequence (c-ch17-recovery-sequence-day1-day8.png)
+> **Screen:** /dashboard/business/pipeline → Auto-Pilot tab → New Rule; and /dashboard/business/predictive-hiring → Ghosting tab
+> **Show:** The "Create Automation Rule" dialog on the Trigger step with "Stage Entry" chosen, then the Actions step with a Send Email action; and the Ghosting tab's Re-Engagement Sequence card for one demo candidate
+> **Highlight:** The Stage Entry trigger and the Send Email action
+> **Data:** demo data only
+
 ### 3. Fast follow-ups
 
-Schedule a follow-up the moment you finish a conversation. Not "I'll remember to follow up" — actually create the task in the platform. Manual memory fails; system memory doesn't. For corporate teams, this is also where Workflow Automation (Ch.11) earns its keep — auto-create the follow-up task on every stage change.
+Schedule a follow-up the moment you finish a conversation. Not "I'll remember to follow up" — put it in the platform. Manual memory fails; system memory doesn't. For corporate teams, this is also where Auto-Pilot earns its keep — a **Time in Stage** rule with a **Notify Team** action warns the team when a card has sat in a stage for the number of days you set.
 
 ## The recovery playbook
 
@@ -170,35 +198,35 @@ The fact that you handled the ghost gracefully — without pressure, without gui
 
 - **Don't send guilt messages.** "After all the time I invested in you" is the fastest way to ensure you never hear from them again — and ensure the story they tell about your employer brand is "they were pushy when I went quiet".
 - **Don't escalate to their current employer.** Ever. Career-ending move for the candidate, brand-ending move for you.
-- **Don't blast them with sequences.** Daily emails for two weeks is harassment, not persistence.
+- **Don't blast them with automated messages.** Daily emails for two weeks is harassment, not persistence.
 - **Don't take it personally.** Most ghosting is about the candidate's situation, not your value. Your reaction matters more than the ghost itself.
 
 ## Pro tips
 
-- **The Engagement Score is your superpower.** Watch it. Act on declines before they become ghosts.
+- **Ghost risk and the inbox signals are your early warning.** Watch them. Act on declines before they become ghosts.
 - **The 30-second response rule prevents more ghosting than any other tactic.** It's that simple.
 - **Honesty in the first call is the best ghost insurance.** Honest descriptions filter out the people who'd ghost; oversold descriptions attract them.
 - **Document why each ghost happened** in their record. Patterns emerge — you may discover that your ghost rate is concentrated at one stage or one hiring manager, which points to a fixable cause.
 - **A graceful let-go preserves the future relationship.** Pursue too hard and you lose them forever; let go cleanly and they often come back.
-- **Hiring-manager dragging is the silent ghost-cause.** When candidates ghost between Screened and Interviewed, the cause is more often a hiring manager who took 9 days to look at the shortlist than the candidate themselves losing interest. Track HM responsiveness as part of your weekly Recruitment Analytics review.
+- **Hiring-manager dragging is the silent ghost-cause.** When candidates ghost between Screened and Interviewed, the cause is more often a hiring manager who took 9 days to look at the shortlist than the candidate themselves losing interest. Check the **Feedback due** count in the Pipeline's **Needs attention** panel as part of your weekly review.
 
 ## Features referenced in this chapter
 
 | # | Feature | Tier | Used at step |
 |---|---------|------|--------------|
-| 1 | Candidate Engagement Scorer | Standard | Detection — Engagement Score |
-| 2 | Email Sequences | Premium | Prevention — status updates |
-| 3 | Workflow Automation | Premium | Prevention — auto-create follow-up tasks |
+| 1 | Predictive Hiring — Ghosting tab | Premium | Detection — per-candidate ghosting risk |
+| 2 | Unified Inbox conversation intelligence | — | Detection — sentiment and engagement |
+| 3 | Pipeline Auto-Pilot | — | Prevention — status updates and follow-up alerts |
 
 ## Checklist
 
-- [ ] You're using the Engagement Score as a leading indicator
+- [ ] You check Ghost Risk and the inbox's sentiment and engagement signals as leading indicators
 - [ ] You're applying the 30-second response rule across the TA team
 - [ ] Recruiters send status updates between stages, not just when they have news
 - [ ] You have a recovery sequence ready (Day 1 / Day 4 / Day 8)
 - [ ] You move ghosted candidates to the Talent CRM with a re-engagement tag, not delete them
 - [ ] You don't send guilt messages or pursue past Day 8
-- [ ] Hiring-manager responsiveness is tracked as part of TA leadership reporting
+- [ ] Hiring-manager responsiveness (feedback due) is tracked as part of TA leadership reporting
 
 ## Next chapter
 
@@ -206,9 +234,10 @@ The fact that you handled the ghost gracefully — without pressure, without gui
 
 ## References
 
-- [[01 How-To Documents/corporate/06-receiving-applications|Chapter 6 — Receiving applications (Pipeline + Engagement Score)]]
+- [[01 How-To Documents/corporate/06-receiving-applications|Chapter 6 — Receiving applications (Pipeline)]]
+- [[01 How-To Documents/corporate/09-making-offers|Chapter 9 — Making offers (Predictive Hiring)]]
 - [[01 How-To Documents/corporate/10-vendor-management-and-sourcing|Chapter 10 — Vendor management and sourcing (Talent CRM)]]
-- [[01 How-To Documents/corporate/11-communication-and-automation|Chapter 11 — Communication and automation (Sequences, Workflow)]]
+- [[01 How-To Documents/corporate/11-communication-and-automation|Chapter 11 — Communication and automation (Unified Inbox, Email Templates)]]
 - [[01 How-To Documents/corporate/14-analytics-and-reporting|Chapter 14 — Analytics and reporting]]
 - [[01 How-To Documents/corporate/16-time-to-fill-creeping-up|Chapter 16 — Time-to-fill creeping up]]
 - [[01 How-To Documents/corporate/18-hiring-managers-unhappy-with-calibre|Chapter 18 — Hiring managers unhappy with calibre]]

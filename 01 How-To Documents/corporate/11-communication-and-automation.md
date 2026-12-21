@@ -2,65 +2,84 @@
 title: "Chapter 11 — Communication and automation"
 type: concept
 created: 2026-04-26
-updated: 2026-04-28
-tags: [how-to, corporate, communication, unified-inbox, email-templates, sequences, chatbot, workflow-automation, brand-voice, approvals, ai]
+updated: 2026-12-21
+tags: [how-to, corporate, communication, unified-inbox, email-templates, brand-voice, content-repurpose, approvals, automation-rules, whatsapp]
 status: active
 user-types: [business]
 ---
 
 # Chapter 11 — Communication and automation
 
-The hiring conversation happens across email, WhatsApp, in-platform threads, and (for internal users) a separate set of approval threads on offers, hires, and high-stakes decisions. The **Communication & Automation** sidebar group has five pages that pull all of that into one place: a unified candidate inbox, a maintained library of email templates, the AI Brand Voice profile, the Content Repurpose tool that takes a JD and reshapes it for each distribution channel, and the platform's internal approvals routing.
+The hiring conversation happens across email, WhatsApp, SMS and in-platform threads, plus a separate set of internal approvals on jobs, hires and other high-stakes decisions. The **Communication & Automation** sidebar group pulls that into one place. This chapter covers five of its pages: a unified candidate inbox, a library of email templates, the AI Brand Voice profile, the Content Repurpose tool that reshapes a job post for each channel, and the internal approvals centre. The group also holds **Public Brand Page** and **Career Site**, which are covered in [[01 How-To Documents/corporate/03-setting-up-your-org|Chapter 3]].
 
-Two further automation layers sit on top of these pages — **Email Sequences** (multi-touch nurture) and **Workflow Automation** (rule engine). They're discussed in this chapter because they're how templates and approvals stop being one-off tools and become the operational fabric of the TA function.
+One further layer sits on top of these pages: **Automation Rules** in Settings, the "when X happens, do Y" engine. It's covered at the end of this chapter because it's how templates and approvals stop being one-off tools and become part of how the TA function runs.
 
 The pages you'll use:
 
 - **Unified Inbox** ([https://www.sebenzahub.co.za/dashboard/business/unified-inbox](https://www.sebenzahub.co.za/dashboard/business/unified-inbox)) — multi-channel candidate threads, all in one view.
-- **Email Templates** ([https://www.sebenzahub.co.za/dashboard/business/email-templates](https://www.sebenzahub.co.za/dashboard/business/email-templates)) — the canned messages your team sends out, plus the sequence builder.
-- **Brand Voice** ([https://www.sebenzahub.co.za/dashboard/business/brand-voice](https://www.sebenzahub.co.za/dashboard/business/brand-voice)) — the per-organisation voice profile the AI features write against.
-- **Content Repurpose** ([https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose)) — turns a published role into channel-shaped variants for distribution. Sits next to Brand Voice because it consumes the voice profile to keep social-channel posts on-brand.
-- **Approvals** ([https://www.sebenzahub.co.za/dashboard/business/approvals](https://www.sebenzahub.co.za/dashboard/business/approvals)) — in-platform approval routing for non-offer decisions.
+- **Email Templates** ([https://www.sebenzahub.co.za/dashboard/business/email-templates](https://www.sebenzahub.co.za/dashboard/business/email-templates)) — the canned messages your team sends out.
+- **Brand Voice** ([https://www.sebenzahub.co.za/dashboard/business/brand-voice](https://www.sebenzahub.co.za/dashboard/business/brand-voice)) — the voice profile the AI features write against.
+- **Content Repurpose** ([https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose)) — turns one of your job posts into channel-shaped text for WhatsApp, LinkedIn, email and SMS.
+- **Approvals** ([https://www.sebenzahub.co.za/dashboard/business/approvals](https://www.sebenzahub.co.za/dashboard/business/approvals)) — in-platform approval workflows.
+
+> [!screenshot] Screenshot needed: Communication & Automation sidebar group
+> **Screen:** /dashboard/business/unified-inbox (sidebar open)
+> **Show:** The Communication & Automation group expanded, listing Unified Inbox, Email Templates, Brand Voice, Public Brand Page, Career Site, Content Repurpose and Approvals
+> **Highlight:** The group heading
+> **Data:** demo data only
 
 ## Bring multi-channel candidate conversations together
 
-### Unified Inbox — _Tier: Premium · WhatsApp via Sebenza-managed bot_
+### Unified Inbox — _Tier: Premium_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/unified-inbox](https://www.sebenzahub.co.za/dashboard/business/unified-inbox), in the **Communication & Automation** sidebar group.
 
-**What it does.** Unified Inbox brings every candidate-facing channel — email, WhatsApp, and the platform-internal thread — into a single view, threaded against the candidate record. A recruiter replying in the inbox doesn't pick the channel; the system replies on whatever channel the candidate last used, and the conversation is captured against the candidate regardless.
+**What it does.** Unified Inbox brings candidate conversations from **Email**, **WhatsApp**, **SMS** and **Platform** messages into a single view. The left side has views for **Inbox**, **Needs Attention**, **SLA Tracker**, **Starred**, **Archived**, **Scheduled**, **Intelligence**, **Templates**, **Labels** and **Analytics**. You can filter by channel (including **Bot Chats**), status (Open, Pending, Resolved, Closed), priority and label, and search conversations. When you reply, the box says "Reply via" the thread's channel, so the answer goes back on the channel the conversation is on.
 
-**Why it matters.** SA candidates respond to WhatsApp at rates email simply cannot match — interview confirmations, offer reminders, and scheduling exchanges that would die in an inbox get answered on WhatsApp. Without a unified view, recruiters either pick a channel and miss responses on the other, or chase across three apps. The Unified Inbox fixes this and keeps the audit trail of the whole exchange in one place.
+**Why it matters.** SA candidates answer WhatsApp at rates email can't match. Interview confirmations, offer reminders and scheduling exchanges that would die in an inbox get answered on WhatsApp. Without a unified view, recruiters pick one channel and miss replies on the other. The Unified Inbox fixes this and keeps the whole exchange in one place.
 
 **How to use it.**
 
-1. WhatsApp itself is configured by your Sebenza account manager — they set up the Sebenza-managed sender, get the message templates approved on the WhatsApp Business API side, and configure the per-organisation routing rules. You don't provision a number yourself.
-2. Once enabled, candidate-facing WhatsApp messages flow through the Unified Inbox alongside email — recruiters reply from the same thread regardless of channel, and the conversation is captured against the candidate record.
+1. Connect WhatsApp in **Settings → Integrations** ([https://www.sebenzahub.co.za/dashboard/business/settings](https://www.sebenzahub.co.za/dashboard/business/settings)). The **WhatsApp Business** card connects your own WhatsApp number for candidate conversations: enter the **Phone Number ID** and **Access Token** from Meta (the **WABA ID** is optional), click **Connect**, then **Verify**. Pick a **Bot mode**: "Human inbox" (your team replies) or "Linda bot answers on your number".
+2. Once connected, candidate WhatsApp messages land in the Unified Inbox alongside email. Open a thread to read it, reply, add notes, assign it, star, snooze or archive it.
 
 ![[c-ch11-unified-inbox-multichannel.png]]
-3. From **Settings → Notifications**, tune which event classes route to which channel for internal users: routine events on email only, time-critical on email + SMS, urgent (interview cancelled, offer rejected) on all channels.
+
+> [!screenshot] Screenshot needed: Unified Inbox with threads (c-ch11-unified-inbox-multichannel.png)
+> **Screen:** /dashboard/business/unified-inbox
+> **Show:** The Unified Inbox with the view list (Inbox, Needs Attention, SLA Tracker and the rest), the channel/status/priority filters, a thread list mixing email and WhatsApp threads, and one open thread with the "Reply via" box
+> **Highlight:** The channel filter
+> **Data:** demo data only
+
+3. In **Settings → Notifications**, choose how your own team is told about events. Each event (new application, stage changed, interview scheduled, offer accepted, and so on) has **Email**, **Push** and **Slack** switches, and there are **Daily digest**, **Weekly report** and **Quiet hours** settings.
 
 ![[c-ch08-notification-channels-matrix.png]]
 
+> [!screenshot] Screenshot needed: Notification settings (c-ch08-notification-channels-matrix.png)
+> **Screen:** /dashboard/business/settings → Notifications tab
+> **Show:** The Application, Interview and Offer notification sections with the Email, Push and Slack columns, plus the Digest & Quiet Hours section
+> **Highlight:** The Email / Push / Slack columns
+> **Data:** demo data only
+
 4. Train recruiters and hiring managers on the channel rules so the noise level is predictable. Multi-channel done badly is just more spam; done well, it's the signal that gets through when it matters.
 
-**During the trial.** WhatsApp campaigns have a per-trial cap of **50 messages** to control external API spend. Plenty for a real evaluation; not enough to run a 5,000-candidate broadcast. After conversion, the cap is governed by your plan and consumption.
+**During the trial.** WhatsApp campaigns have a per-trial cap of **50 messages** to control external spend. Plenty for a real evaluation; not enough to run a 5,000-candidate broadcast.
 
-### Slack routing for WhatsApp events
+### Slack notifications
 
-If your team lives in Slack, WhatsApp conversation events can be routed there with full message context — not just a "you have a new message" ping but the actual candidate, role, and message body, so a teammate can pick up the thread without first opening Sebenza Hub. Configure the Slack integration once in your Settings (Account group) and pick the events you care about (new candidate WhatsApp, opt-out, escalation).
+If your team lives in Slack, connect it in **Settings → Integrations**. The **Slack** card takes a **Webhook URL** and sends hiring notifications (new applications, stage changes, interviews) to your Slack channel. Save the integration first, then send a test. You then choose per event in **Settings → Notifications** whether it goes to Slack.
 
 ## Maintain the email templates
 
-Templates are the foundation. Every other tool in this chapter — sequences, chatbot, workflow automation — uses templates as building blocks.
+Templates are the foundation. Automation rules (end of this chapter) can send them for you.
 
 ### Email Templates — _Tier: Standard_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/email-templates](https://www.sebenzahub.co.za/dashboard/business/email-templates), in the **Communication & Automation** sidebar group.
 
-**What it does.** Email Templates is the maintained library of canned messages the team sends — application acknowledgements, screening invitations, interview confirmations, rejections, offer-stage updates, follow-ups. Each template uses placeholders (candidate name, role, recruiter name, scheduling link) so a single template adapts to every candidate and requisition.
+**What it does.** Email Templates is the library of canned messages the team sends: application acknowledgements, interview invites, rejections, offer-stage updates, follow-ups and more. Each template uses variables (candidate name, job title, interview date, recruiter name) so one template adapts to every candidate and job. The page has five tabs: **Templates**, **A/B Testing**, **Snippets**, **AI Studio** and **Analytics**. The header has **Template Library** (ready-made professional templates) and **Create Template**.
 
-**Why it matters.** Without a template library, every recruiter writes their own version of the same message and the candidate experience becomes inconsistent — some candidates get a thoughtful rejection, others get nothing. Templates make the baseline experience consistent and free recruiter time for the messages that genuinely benefit from a custom touch.
+**Why it matters.** Without a template library, every recruiter writes their own version of the same message and the candidate experience becomes inconsistent. Templates make the baseline consistent and free recruiter time for the messages that need a personal touch.
 
 ### The 10 templates every TA team needs
 
@@ -68,7 +87,7 @@ Build these once and reuse forever:
 
 | # | Template | When you'll use it |
 |---|---|---|
-| 1 | **Application acknowledgement** | Sent automatically when a candidate applies; thank you, here's what happens next |
+| 1 | **Application acknowledgement** | When a candidate applies; thank you, here's what happens next |
 | 2 | **Initial screening invitation** | "Your CV looks promising — let's chat" |
 | 3 | **Interview invitation** | Confirmed interview details |
 | 4 | **Interview reminder** | 24 hours before |
@@ -79,236 +98,211 @@ Build these once and reuse forever:
 | 9 | **Reference request** | Asking the candidate for referees |
 | 10 | **Re-engagement (cold)** | Reaching out to a dormant CRM contact about a new role |
 
-These cover 80% of your TA team's daily messaging. The other 20% is genuinely personal and shouldn't be templated.
+These cover most of your TA team's daily messaging. The rest is genuinely personal and shouldn't be templated.
 
 ### Building a template
 
 1. Open [https://www.sebenzahub.co.za/dashboard/business/email-templates](https://www.sebenzahub.co.za/dashboard/business/email-templates).
-2. Click **+ New template**.
-3. Name the template (be descriptive — "Interview invite — Sandton office" beats "Template 7").
-4. Pick the channel (email, in-platform, WhatsApp).
-5. Write the subject line (for email).
-6. Write the body using **merge fields**:
-   - `{{candidate.firstName}}`
-   - `{{requisition.title}}`
-   - `{{hiringManager.name}}`
-   - `{{interview.date}}`, `{{interview.time}}`, `{{interview.location}}`
-   - `{{recruiter.firstName}}` (the TA team member sending the message)
-7. Pair the template with the **Brand Voice** profile (next section) so any AI-generated additions to the template stay on-brand.
+2. Click **Create Template** (or start from **Template Library**).
+3. Give it a **Template Name** (be descriptive: "Interview invite — Sandton office" beats "Template 7").
+4. Pick a **Category** (for example application received, interview invite, rejection, offer, follow up, reference check).
+5. Choose **Applies to**: "Both — Recruiter & Business", "Recruiter dashboard only" or "Business dashboard only".
+6. Write the **Subject Line** (use **AI Subject Ideas** if you're stuck).
+7. Write the **Email Body**, inserting variables from the variable list, for example:
+   - `{{candidate_first_name}}`, `{{candidate_name}}`
+   - `{{job_title}}`, `{{company_name}}`, `{{department}}`
+   - `{{interview_date}}`, `{{interview_time}}`, `{{interview_location}}`, `{{interviewer_name}}`
+   - `{{recruiter_name}}`, `{{recruiter_title}}`, `{{recruiter_phone}}`
+   - `{{calendar_link}}`, `{{application_link}}`
 
 ![[c-ch11-template-merge-fields-editor.png]]
 
-8. Save and tag the template (e.g. `screening`, `interview`, `rejection`) so it's findable.
+> [!screenshot] Screenshot needed: Create New Template dialog (c-ch11-template-merge-fields-editor.png)
+> **Screen:** /dashboard/business/email-templates → Create Template
+> **Show:** The Create New Template dialog with Template Name, Category, Applies to, Subject Line (with AI Subject Ideas), Email Body and the variable list beside it
+> **Highlight:** The variable list
+> **Data:** demo data only
+
+8. Before saving, click **Compliance** to get a compliance and inclusivity report, and preview the template on **Desktop** and **Mobile**. Then save.
 
 ### Template hygiene
 
-- **Sound human.** Templates that read like form letters are worse than no template. Add a personal touch placeholder line that the recruiter fills in before sending.
-- **Test the merge fields.** Before publishing, preview the template with a real candidate's data. Misspelled merge field names render as raw `{{candidate.firstName}}` on the recipient's side and look terrible.
-- **Audit quarterly.** Templates drift out of date as your processes change. Re-read all 10 every quarter and prune anything that no longer applies.
+- **Sound human.** Templates that read like form letters are worse than no template. Leave a line the recruiter fills in before sending.
+- **Test the variables.** Preview the template before you use it. A misspelled variable shows up as raw `{{...}}` text on the recipient's side.
+- **Audit quarterly.** Templates drift out of date as your processes change. Re-read them every quarter and prune anything that no longer applies.
 - **Don't have 50 templates.** Past 15–20, recruiters can't remember which one to use. Consolidate.
-- **Tone-check rejection templates more than any others.** Rejected candidates tell their friends about you. A generic, harsh rejection costs you more than you think — including in the candidate NPS reflected in your employer-brand score.
+- **Tone-check rejection templates more than any others.** Rejected candidates tell their friends about you.
 
-## Multi-touch outreach with sequences
+### A note on sequences
 
-### Email Sequences — _Tier: Premium_
-
-**Where it lives.** Inside the Email Templates surface — the sequence builder is the multi-step view of the templates page. Talk to your account manager if it isn't visible on your plan.
-
-**What this feature is.** Automated multi-touch email campaigns with conditional branches based on candidate response — Day 0 first touch, Day 4 follow-up, Day 10 final touch, branching on responded / opened-but-didn't-respond / cold.
-
-**Why it matters.** 60% of candidate responses happen after the third email. Sequences automate the multi-touch follow-ups recruiters know they should do but stop doing manually after the first week of a busy desk — which raises reply rates by 2–3×. For corporate TA teams chasing senior or scarce candidates from the Talent CRM, this is what makes the warm pool actually convert.
-
-**The anatomy of a sequence**
-
-```
-Day 0:  Email — "Noticed your background in X, wanted to connect about a role"
-Day 4:  In-platform message — "Following up on my email; 2 minutes for a chat?"
-Day 10: WhatsApp (if consent) — "Last touch — let me know either way"
-Exit:   Any reply pauses the sequence and routes to the inbox
-```
-
-The exit rule is crucial. A sequence that keeps sending after a candidate replies is the fastest way to torch your employer brand. **Always** set the exit rule.
-
-### Building a sequence
-
-1. Open the Email Templates page → **Sequences** tab.
-2. Click **+ New sequence**.
-3. Name the sequence (e.g. "Senior engineer — passive outreach Q3").
-4. Add steps. For each step:
-   - **Day** (relative to enrolment, e.g. Day 0, Day 4, Day 10)
-   - **Channel** (email / WhatsApp / in-platform)
-   - **Template** (pick from the template library)
-   - **Send window** (e.g. weekdays only, 09:00–17:00 candidate's local time)
-5. Set exit rules:
-   - **Exit on reply** (default: yes)
-   - **Exit on stage change** (e.g. exit when candidate moves to Interview)
-   - **Exit on opt-out** (mandatory under POPIA — see [[01 How-To Documents/corporate/12-compliance-and-audit-trail|Chapter 12]])
-
-![[c-ch11-sequence-builder-conditional-branches.png]]
-
-6. Save.
-
-### Enrolling candidates in a sequence
-
-Once a sequence exists, you enroll candidates in it from:
-
-- **Bulk enrollment** from the Pipeline (select multiple candidates → "Add to sequence")
-- **Workflow automation** (a rule like "when a candidate is added to the Senior-Devs CRM tag, enroll in Sequence Y" — see Workflow Automation below)
-- **Single enrollment** from a candidate's record
-
-### Sequence count is metered
-
-Active sequences count against your plan limit ([[01 How-To Documents/corporate/04-trial-and-billing-lifecycle|Chapter 4]]). Each plan caps how many sequences can be running concurrently. The right strategy for corporate TA: keep 3–5 always-on sequences for your common scenarios (passive outreach, post-interview follow-up, dormant CRM re-engagement) and rotate one-off sequences in and out as needed.
+The business dashboard's Email Templates page has no Sequences tab, so there is no multi-step sequence builder here. For a contact you want to keep warm on a schedule, use **Autopilot** on the contact's record in the Talent CRM ([[01 How-To Documents/corporate/10-vendor-management-and-sourcing|Chapter 10]]). For a follow-up that fires after a set number of silent days, use an Automation Rule (below).
 
 ## Keep AI text on-brand
 
 ### Brand Voice — _Tier: Premium_
 
-**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/brand-voice](https://www.sebenzahub.co.za/dashboard/business/brand-voice), in the **Communication & Automation** sidebar group.
+**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/brand-voice](https://www.sebenzahub.co.za/dashboard/business/brand-voice), in the **Communication & Automation** sidebar group. The page is titled **Brand Voice Enforcer**.
 
-**What it does.** Brand Voice is the per-organisation profile that shapes every AI text feature — tone, formality level, banned words, signature phrases, and example paragraphs. Once it's tuned, AI JD Writer (covered in [[01 How-To Documents/corporate/05-posting-jobs|Chapter 5]]), Content Repurpose (next section), AI Questions (covered in [[01 How-To Documents/corporate/08-interviewing|Chapter 8]]), and AI-generated candidate communication all sound like you wrote them.
+**What it does.** Brand Voice is your organisation's voice profile for AI-generated content: job descriptions, emails, offer letters and chatbot responses. The page has five tabs:
 
-**Why it matters.** AI features default to bland, generic prose. Without a voice profile, your AI-generated job descriptions sound like every other AI-generated job description; with one, they sound like your company. For brand-sensitive employers — financial services, professional services, anyone where the candidate experience is part of the value proposition — this is the difference between "use the AI" and "the AI saves real time".
+- **Voice Identity** — a **Profile Name**, and **Tone Dimensions** sliders for Formality, Warmth, Confidence, Innovation, Industry Jargon and Humor.
+- **Vocabulary** — **Sample Phrases**, **Preferred Words**, **Banned Words**, **Industry Terms** and **Custom Writing Rules**.
+- **Content Types** — per-content-type adjustments for Job Descriptions, Emails & Outreach, Offer Letters and Chatbot Responses.
+- **Live Preview** — **Generate Preview** shows sample content in your voice (save your profile first).
+- **Voice Score** — paste any content and click **Analyze Content** to get an overall score, violations and strengths.
 
-**When to use it.** Set it up once, in the first month. The first round produces output that feels close-but-off; the third round is where the model genuinely picks up your voice. Treat it as a small ongoing investment that you tune quarterly as your tone evolves, not as set-and-forget config.
+A switch at the top turns voice enforcement on or off. Click **Save Profile** to keep your changes.
+
+**Why it matters.** AI features default to bland, generic prose. With a voice profile, your AI-written job descriptions and emails sound like your company.
+
+**When to use it.** Set it up once, in the first month. The first round produces output that feels close-but-off; tune it over a few rounds. Revisit it quarterly as your tone evolves.
 
 ![[c-ch11-brand-voice-profile-editor.png]]
 
-While the AI is working you'll see a multi-phase **AI Progress Messaging** indicator — drafting, validating, scoring, finalising — so you know the model is progressing rather than wondering if the page has hung.
+> [!screenshot] Screenshot needed: Brand Voice Enforcer (c-ch11-brand-voice-profile-editor.png)
+> **Screen:** /dashboard/business/brand-voice → Voice Identity tab
+> **Show:** The Brand Voice Enforcer header with the enforcement switch and Save Profile button, the five tabs, Profile Name, and the six Tone Dimensions sliders
+> **Highlight:** The Tone Dimensions sliders
+> **Data:** demo data only
 
-## Reshape the JD for distribution
+## Reshape the job post for distribution
 
 ### Content Repurpose — _Tier: Premium_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose), in the **Communication & Automation** sidebar group.
 
-**What it does.** Content Repurpose takes a published requisition and produces channel-shaped variants for distribution — a short LinkedIn post, a longer career-page write-up, a tweet, a Slack channel announcement for internal mobility, a paragraph for an internal newsletter. Each variant is built off the source JD and tuned by the Brand Voice profile so the company's tone carries across channels.
+**What it does.** Content Repurpose auto-generates channel-specific content from one of your job postings: a WhatsApp text, a LinkedIn post, an email snippet and an SMS.
 
-**Why it matters.** Posting the same long JD on LinkedIn that you wrote for the careers page is how senior roles get ignored on social channels. Each channel has different conventions and different audiences; copying-and-pasting wastes either the channel or the JD. Content Repurpose closes that gap without adding a content writer to your TA team's headcount.
+**Why it matters.** Posting the same long job description on LinkedIn that you wrote for the careers page is how senior roles get ignored on social channels. Each channel has different conventions; Content Repurpose gives you a starting version for each without adding a content writer to the team.
 
 **How to use it.**
 
-1. From any published requisition, click **Repurpose**.
-2. Pick the channels you want variants for — LinkedIn (long), LinkedIn (short), Twitter / X, internal newsletter, Slack mobility post, careers-page micro-summary.
-3. Review the variants. The Brand Voice profile shapes the output; you can adjust per-channel tone if a channel needs to land differently from the default.
+1. Open Content Repurpose. Under **Generate Channel Content**, pick a job from **Select a job posting**.
+2. Click **Generate All**.
+3. Review the result on the **WhatsApp**, **LinkedIn**, **Email** and **SMS** tabs. Each tab shows a character count.
 
 ![[c-ch11-content-repurpose-channel-variants.png]]
 
-4. Publish from the Content Repurpose page directly to the integrated channels (LinkedIn) or copy-paste to the platforms that aren't directly integrated.
+> [!screenshot] Screenshot needed: Content Repurpose results (c-ch11-content-repurpose-channel-variants.png)
+> **Screen:** /dashboard/business/content-repurpose
+> **Show:** A job selected in Select a job posting, the Generate All button, and the generated content with the WhatsApp, LinkedIn, Email and SMS tabs, the character-count badge and the Copy button
+> **Highlight:** The Copy button
+> **Data:** demo data only
 
-### Linda — the agent layer behind the AI
+4. Click **Copy** on each tab and paste the text into the channel where you'll post it.
 
-Many of the AI features in this chapter — sequences that adapt language per recipient, the chatbot escalation logic, content variants that need cross-channel context — are powered by **Linda**, the platform's agent layer. Think of her as the operating system that the AI features run on top of. When Linda is engaged for a task, the AI moves from canned responses to adaptive multi-step handling — she can hold context across turns, reach for the right tool when the input requires looking at the candidate record, and hand off to a human cleanly when she's outside her remit.
-
-Two things to know:
-
-- **Linda engages where it adds value, not everywhere.** Simple template merges still resolve through the standard merge engine. Linda steps in when a task requires looking at a record, reasoning across two requisitions, or chaining several actions together.
-- **Every tool Linda invokes is logged.** Each tool call — the function name, the inputs, the outputs — lands in your Audit Trail (Chapter 12). When you review an AI-assisted decision later, you can see not just what was said but exactly what Linda did on the backend to produce the answer. That's how you defend AI-assisted decisions in a regulated context.
-
-You don't configure Linda directly — she's wired into the AI features by the platform team. What you configure is the Brand Voice profile, the templates, the sequence steps, and the escalation triggers. Linda then operates within those constraints.
-
-## Route the non-offer approvals
+## Route approvals
 
 ### Approvals — _Tier: Standard_
 
-**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/approvals](https://www.sebenzahub.co.za/dashboard/business/approvals), in the **Communication & Automation** sidebar group.
+**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/approvals](https://www.sebenzahub.co.za/dashboard/business/approvals), in the **Communication & Automation** sidebar group. The page is titled **Approval Governance Center**.
 
-**What it does.** Approvals is the in-platform routing for the non-offer decisions that need a sign-off — opening a requisition above-headcount, escalating a hire to executive review, approving a non-standard contract clause, releasing a candidate from a guarantee period. (Offer-letter approvals are handled separately on the Offer Approvals page, covered in [[01 How-To Documents/corporate/09-making-offers|Chapter 9]].)
+**What it does.** Approvals is the in-platform routing for decisions that need a sign-off. A workflow can be for an Offer Letter, Job Posting, Hiring Decision, Budget Request, Policy Exception, Contract, Promotion, Termination or Salary Change, and it moves through Pending, In Progress, Approved, Rejected or Cancelled. The page has tabs for **Job posts**, **My Queue**, **All**, **Intelligence**, **Templates**, **Policy Rules**, **Analytics**, **Compliance**, **Audit** and **Delegations**. (Offer-letter approvals also have their own Offer Approvals page, covered in [[01 How-To Documents/corporate/09-making-offers|Chapter 9]].)
 
-**Why it matters.** Without an approvals routing layer, sign-offs happen in email, get lost, and become "did anyone actually approve this?" forensic exercises. In-platform approvals keep the decision, the rationale, and the approver's identity attached to the underlying object permanently — which is exactly what audit and risk-and-compliance functions ask for.
+**Why it matters.** Without an approvals layer, sign-offs happen in email, get lost, and become "did anyone actually approve this?" investigations. In-platform approvals keep the decision, the reason and the approver attached to the workflow.
 
 **How to use it.**
 
-1. Configure the approval policies for the events that need them — typically requisition-open above-headcount, contract clause exceptions, special-case rehires, and any control your Risk and Audit committee has asked for.
-2. When a triggering event happens, the approval auto-routes to the configured approvers. They approve or reject from the Approvals page.
+1. To require sign-off on new job posts from your team, turn the workflow on in **Settings → Approvals**. New job posts then appear on the **Job posts** tab for approval.
+2. For other decisions, click **New Workflow** (or **From Template** once you have templates) and add the approval steps. Use **Policy Rules** to add rules based on things like salary amount, job level, department, headcount or budget.
+3. Approvers work from **My Queue**: approve, reject, comment or escalate. Use **Delegations** to hand your approvals to a colleague while you're away.
 
 ![[c-ch11-approvals-routing-config.png]]
 
-3. Decisions are captured against the underlying object (requisition, candidate, offer) for the audit trail covered in [[01 How-To Documents/corporate/12-compliance-and-audit-trail|Chapter 12]].
+> [!screenshot] Screenshot needed: Approval Governance Center (c-ch11-approvals-routing-config.png)
+> **Screen:** /dashboard/business/approvals → My Queue tab
+> **Show:** The Approval Governance Center header with From Template and New Workflow, the tab row (Job posts, My Queue, All, Intelligence, Templates, Policy Rules, Analytics, Compliance, Audit, Delegations), and a queue of workflows with Approve and Reject actions
+> **Highlight:** The New Workflow button
+> **Data:** demo data only
 
-## Workflow Automation — the rule engine
+4. Each workflow keeps its history (created, approved, rejected, escalated, delegated, commented) on the **Audit** tab.
 
-Workflow Automation is the glue that connects the surfaces in this chapter — and across the rest of the dashboard — into operational fabric. It's a rule engine: **when X happens, do Y.** It's available as a Premium feature and is configured by your Sebenza account manager during the first month of paid usage, after the templates and sequences are stable.
+## Automation Rules — the rule engine
 
-### Common rules
+Automation Rules connect the pages in this chapter, and the rest of the dashboard, into one system. It's a rule engine: **when X happens, do Y.** You'll find it in **Settings → Automations** ([https://www.sebenzahub.co.za/dashboard/business/settings](https://www.sebenzahub.co.za/dashboard/business/settings)).
 
-| When | Do |
-|---|---|
-| A candidate moves to **Interviewed** stage | Send Template "Interview confirmation" + create calendar invite + notify hiring manager |
-| A requisition is open **30+ days with <5 applicants** | Notify the recruiter and the TA leader; flag for Requirement Restriction Analyzer review |
-| An offer is **accepted** | Trigger onboarding checklist + send welcome message + add to "recently hired" CRM segment |
-| A candidate is **inactive 6 months** | Add to "Re-engagement" sequence |
-| A new candidate matches the **Senior-Engineering CRM tag** | Auto-enroll in "Senior engineering nurture" sequence |
-| A candidate **opens an offer letter but doesn't respond in 48 hours** | Send a gentle "any questions?" follow-up |
-| Vendor MSA expires in **30 days** | Notify TA leader and procurement; block new POs |
+**How to set one up.**
+
+1. Open **Settings → Automations** and click **Create Rule** (or pick one of the starter templates: "Auto-acknowledge new applications", "Follow up after 5 days silence", "Alert team on 90+ score candidate", "Auto-screen on application").
+2. Give it a **Rule Name**.
+3. Pick **When (Trigger)**: Application Received, Stage Changed, Interview Scheduled, Interview Completed, Offer Accepted, Offer Declined, Candidate Inactive, SLA Breached, Score Threshold Met or Time in Stage Exceeded. Some triggers ask for a number of days or a minimum score.
+4. Pick **Then do (Action)**: Send Email, Send Slack, Move Stage, Assign Reviewer, Create Task, Trigger AI Screening, Send NPS Survey, Notify Team or Fire Webhook.
+5. Click **Create Rule**. You can switch a rule on or off, or delete it, from the list.
 
 ![[c-ch11-workflow-automation-rule-builder.png]]
 
+> [!screenshot] Screenshot needed: Create Automation Rule (c-ch11-workflow-automation-rule-builder.png)
+> **Screen:** /dashboard/business/settings → Automations tab → Create Rule
+> **Show:** The Automation Rules list and the Create Automation Rule dialog with Rule Name, When (Trigger) and Then do (Action) filled in
+> **Highlight:** The trigger and action dropdowns
+> **Data:** demo data only
+
+### Example rules
+
+| When | Do |
+|---|---|
+| **Application Received** | Send Email (your acknowledgement template) |
+| **Candidate Inactive** for 5 days | Send Email (a follow-up nudge) |
+| **Score Threshold Met** (90+) | Notify Team |
+| **Offer Accepted** | Create Task (start onboarding) |
+| **Time in Stage Exceeded** | Send Slack to the recruiter |
+
 ### The right amount of automation
 
-There's a temptation to automate everything. Resist. Over-automation creates a feeling of impersonality that candidates and hiring managers can sense. The right balance:
+There's a temptation to automate everything. Resist. Over-automation feels impersonal, and candidates and hiring managers can sense it. The right balance:
 
 - **Automate the predictable** — confirmations, reminders, status changes, routine touches
 - **Don't automate the personal** — first outreach to a senior candidate, offer negotiations, sensitive conversations, anything that needs judgment
-- **Audit your automation monthly** — disable rules that aren't earning their keep
-- **Templates first, then sequences, then automation.** Each layer builds on the previous. Don't try to set up automation rules before you have good templates — the result is automated bad messages, which is worse than no automation.
+- **Audit your automation monthly** — switch off rules that aren't earning their keep
+- **Templates first, then automation.** Don't set up rules before you have good templates. The result is automated bad messages, which is worse than no automation.
 
-## Chatbots — career-site and screening
+## Chatbots
 
-Two chatbot surfaces ride on top of the platform:
+The **Screening Bot** (in the **Screen & Evaluate** sidebar group) is the conversational layer at the **Applied** stage; it's covered in [[01 How-To Documents/corporate/07-screening-and-evaluating|Chapter 7]]. On WhatsApp, the **Linda** bot mode in **Settings → Integrations** lets the bot answer on your connected number instead of your team.
 
-- **Career-site chatbot** — the conversational AI you can deploy on your careers page. Greets visitors, answers FAQs, helps them search jobs, captures applications, and routes complex queries to a recruiter. Set up by your Sebenza account manager during the first month of paid usage.
-- **Screening chatbot** — already covered in [[01 How-To Documents/corporate/07-screening-and-evaluating|Chapter 7]] as part of the Screening Bot. That's the conversational layer at the **Applied** stage; this is the conversational layer at the **Visiting your careers page** stage.
+### What a chatbot does well
 
-Both are powered by Linda (above) and both have their tool calls logged in the Audit Trail.
+- **24/7 availability** — candidates message at midnight; the bot is there
+- **FAQs at scale** — "Is this remote?" "How long is the application process?"
+- **Routing** — handing over to a human recruiter when the question gets specific
 
-### What the chatbot does well
-
-- **24/7 availability** — candidates browse career pages at midnight; the chatbot is there
-- **FAQs at scale** — "What's the salary range?" "Is this remote?" "How long is the application process?" — the chatbot handles 100 of these without the TA team ever seeing them
-- **Initial application capture** — guides the candidate through applying without making them fill a form
-- **Routing** — escalates to a human recruiter when the question gets specific or complex
-
-### What the chatbot doesn't do well
+### What a chatbot doesn't do well
 
 - **Selling on a specific role** — that's a hiring-manager or recruiter conversation
-- **Negotiating offers** — never let the chatbot anywhere near this
-- **Sensitive topics** — discrimination questions, accommodation requests, anything emotional; route to human immediately
+- **Negotiating offers** — never let a bot anywhere near this
+- **Sensitive topics** — discrimination questions, accommodation requests, anything emotional; route to a human immediately
 
 ## Pro tips
 
-- **Templates first, then sequences, then automation.** Each layer builds on the previous.
-- **A/B test your templates.** When acceptance rates are flat, try a different version of your most-used template for two weeks and compare. Small wording changes can move response rates 5–10%.
-- **Sequences need real subject lines.** "Job opportunity" gets filtered. "Re: your work on X" gets opened. The AI can help draft these, but the candidate-specific context has to be yours.
-- **Disable old automation rules.** Rules accumulate over time. Quarterly, prune anything that's not generating value. Stale rules are how candidates get spammed.
-- **Brand Voice is worth the investment.** A bland, generic AI output is a worse signal to candidates than no AI output at all. Tune the voice profile properly in the first month.
-- **Slack routing for the busy team.** If your TA team is in Slack 80% of the day, route WhatsApp events there. The Unified Inbox is still the system of record; Slack is the heads-up channel.
+- **Templates first, then automation.** Each layer builds on the previous.
+- **A/B test your templates.** When response rates are flat, use the **A/B Testing** tab to try a second version of your most-used template and compare.
+- **Subject lines matter.** "Job opportunity" gets filtered. "Re: your work on X" gets opened. **AI Subject Ideas** can help draft these, but the candidate-specific context has to be yours.
+- **Prune old automation rules.** Rules pile up. Quarterly, switch off anything that's not generating value.
+- **Brand Voice is worth the investment.** Tune the profile properly in the first month.
+- **Slack for the busy team.** If your TA team is in Slack most of the day, send key notifications there. The Unified Inbox is still where the conversation lives.
 
 ## Checklist
 
-- [ ] WhatsApp is enabled (via your Sebenza account manager) and the Unified Inbox is the recruiter's primary candidate-conversation surface
-- [ ] Notification routing is tuned: email for routine, SMS for time-critical, multi-channel for urgent
+- [ ] WhatsApp is connected in Settings → Integrations and the Unified Inbox is the recruiter's main candidate-conversation page
+- [ ] Notification settings are tuned per event (Email, Push, Slack)
 - [ ] The Email Templates library covers the 10 essentials: application acknowledgement, screening, interview, rejection (early/late), offer cover, follow-up, reference, re-engagement
 - [ ] Brand Voice has been set up and tuned at least once; AI features are producing on-brand output
-- [ ] Content Repurpose is in use for at least one role family — LinkedIn variant + careers-page variant minimum
-- [ ] At least one Email Sequence is active (Premium) with proper exit rules
-- [ ] Approvals routing covers the non-offer decisions your governance framework requires sign-off for
-- [ ] At least 2 Workflow Automation rules are active (Premium); the rules have been audited in the last quarter
-- [ ] Career-site and screening chatbots are configured for your common FAQs (where applicable)
+- [ ] Content Repurpose is in use for at least one role family
+- [ ] Approvals cover the decisions your governance framework requires sign-off for (and job-post approval is on in Settings if you need it)
+- [ ] At least 2 Automation Rules are active; the rules have been reviewed in the last quarter
 - [ ] You've not over-automated personal outreach
 
 ## Features covered in this chapter
 
 | # | Feature | Tier | Route |
 |---|---------|------|-------|
-| 1 | Unified Inbox | Premium · WhatsApp via Sebenza-managed bot | [https://www.sebenzahub.co.za/dashboard/business/unified-inbox](https://www.sebenzahub.co.za/dashboard/business/unified-inbox) |
+| 1 | Unified Inbox | Premium | [https://www.sebenzahub.co.za/dashboard/business/unified-inbox](https://www.sebenzahub.co.za/dashboard/business/unified-inbox) |
 | 2 | Email Templates | Standard | [https://www.sebenzahub.co.za/dashboard/business/email-templates](https://www.sebenzahub.co.za/dashboard/business/email-templates) |
-| 3 | Email Sequences | Premium · Metered | _Sequences tab on Email Templates_ |
-| 4 | Brand Voice | Premium | [https://www.sebenzahub.co.za/dashboard/business/brand-voice](https://www.sebenzahub.co.za/dashboard/business/brand-voice) |
-| 5 | Content Repurpose | Premium | [https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose) |
-| 6 | Approvals | Standard | [https://www.sebenzahub.co.za/dashboard/business/approvals](https://www.sebenzahub.co.za/dashboard/business/approvals) |
-| 7 | Workflow Automation | Premium · provisioned by Sebenza account manager | _account-manager configured_ |
-| 8 | Career-Site Chatbot | Premium · provisioned by Sebenza account manager | _embedded on careers page_ |
+| 3 | Brand Voice | Premium | [https://www.sebenzahub.co.za/dashboard/business/brand-voice](https://www.sebenzahub.co.za/dashboard/business/brand-voice) |
+| 4 | Content Repurpose | Premium | [https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose) |
+| 5 | Approvals | Standard | [https://www.sebenzahub.co.za/dashboard/business/approvals](https://www.sebenzahub.co.za/dashboard/business/approvals) |
+| 6 | Automation Rules | Premium | _Settings → Automations_ |
+| 7 | WhatsApp and Slack connections | — | _Settings → Integrations_ |
 
 ## Next chapter
 
@@ -317,7 +311,8 @@ Both are powered by Linda (above) and both have their tool calls logged in the A
 ## References
 
 - [[02-concepts/ai-features]] — AI tone analysis and template suggestions
-- [[02-concepts/compliance]] — POPIA opt-out requirements for sequences
+- [[02-concepts/compliance]] — POPIA opt-out requirements for candidate messaging
+- [[01 How-To Documents/corporate/03-setting-up-your-org|Chapter 3 — Setting up your org]]
 - [[01 How-To Documents/corporate/05-posting-jobs|Chapter 5 — Posting jobs]]
 - [[01 How-To Documents/corporate/07-screening-and-evaluating|Chapter 7 — Screening and evaluating]]
 - [[01 How-To Documents/corporate/08-interviewing|Chapter 8 — Interviewing]]

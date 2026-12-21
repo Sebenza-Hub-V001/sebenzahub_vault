@@ -2,58 +2,75 @@
 title: "Chapter 10 — Vendor management and sourcing"
 type: concept
 created: 2026-04-20
-updated: 2026-04-28
-tags: [how-to, corporate, vendor-management, agencies, sourcing, talent-crm, ai-search, hybrid-search, market-pulse, compliance]
+updated: 2026-12-21
+tags: [how-to, corporate, vendor-management, agencies, placements, sourcing, talent-crm, candidate-import, candidate-comparison]
 status: active
 user-types: [business]
 ---
 
 # Chapter 10 — Vendor management and sourcing
 
-You don't only hire from people who apply. The **Vendor & Sourcing** sidebar group covers the three places candidates come from outside the inbound flow: the recruitment agencies you contract, the long-running Talent CRM you're building from past applicants and outbound research, and the AI Search layer that lets you find specific candidates in either pool with natural language.
+You don't only hire from people who apply. The **Vendor & Sourcing** sidebar group covers the two places candidates come from outside the inbound flow: the recruitment agencies you contract, and the long-running Talent CRM you're building from past applicants and outbound research.
 
 The pages you'll use:
 
-- **Vendor Management** ([https://www.sebenzahub.co.za/dashboard/business/vendors](https://www.sebenzahub.co.za/dashboard/business/vendors)) — the agency registry, POs, performance, and compliance.
-- **Talent CRM** ([https://www.sebenzahub.co.za/dashboard/business/talent-crm](https://www.sebenzahub.co.za/dashboard/business/talent-crm)) — the durable database of candidates worth engaging with over time.
-- **AI Search** ([https://www.sebenzahub.co.za/dashboard/business/ai-search](https://www.sebenzahub.co.za/dashboard/business/ai-search)) — natural-language candidate search across pipelines, the CRM, and the platform's broader base.
+- **Vendor Management** ([https://www.sebenzahub.co.za/dashboard/business/vendors](https://www.sebenzahub.co.za/dashboard/business/vendors)) — your agency list, their SLA and fee terms, the placements each one made, and a performance score.
+- **Talent CRM** ([https://www.sebenzahub.co.za/dashboard/business/talent-crm](https://www.sebenzahub.co.za/dashboard/business/talent-crm)) — the durable database of contacts worth engaging with over time.
+
+> [!screenshot] Screenshot needed: Vendor & Sourcing sidebar group
+> **Screen:** /dashboard/business/vendors (sidebar open)
+> **Show:** The business sidebar with the Parallel Tracks section expanded and the Vendor & Sourcing group open, showing Vendor Management and Talent CRM
+> **Highlight:** The two items in the Vendor & Sourcing group
+> **Data:** demo data only
 
 ## Manage your external agencies
 
 ### Vendor Management — _Tier: Premium_
 
-**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/vendors](https://www.sebenzahub.co.za/dashboard/business/vendors), in the **Vendor & Sourcing** sidebar group.
+**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/vendors](https://www.sebenzahub.co.za/dashboard/business/vendors), in the **Vendor & Sourcing** sidebar group, labelled **Vendor Management**.
 
-**What this feature is.** Vendor Management is the central registry for every external recruitment agency you engage with. Each vendor record holds the engagement terms (fee structure, exclusivity, guarantee period), the active POs, the performance metrics (submissions, interview rate, placement rate, time-to-fill), the compliance status (POPIA agreement signed, B-BBEE certificate on file, MSA in date), and the payment history. When you publish a requisition to one or more agencies, this is where the work happens.
+**What this feature is.** Vendor Management is the list of every external recruitment agency you work with. The page header says what it does: track agencies, record placements, compute fees, and score vendor performance against SLAs. Each vendor card holds the vendor's terms (contract type, time-to-fill SLA, guarantee period, and fee) and a performance summary: **Score**, **Placements**, **Avg TTF** (average time to fill) and **Total fees**.
 
-**Why it matters.** The transparency alone typically recovers 5–10% of agency spend — when every agency knows that performance is being measured side-by-side, the duplicate submissions stop, the panic-fee invoices get questioned, and the agencies that genuinely deliver float to the top. Beyond cost, it gives you a single place to enforce POPIA terms across vendors (so candidate data isn't being passed around in unencrypted emails) and a defensible position when the next labour-broker / EE audit asks "show me your vendor governance".
+**Why it matters.** When every agency's results sit side by side, it's much easier to see which ones deliver and which ones don't. Fees are worked out from the terms you set, so the invoice amount for a placement is never a guess.
 
 **How to use it.**
 
-1. Go to **Vendors → Add new** for each agency you currently engage with. For each, capture:
-   - **Agency name**, primary contact, and corporate email (the one your invoices arrive from).
-   - **Master Services Agreement (MSA)** — upload the signed PDF and the expiry date. The system alerts when MSA renewal is due.
-   - **Engagement terms** — placement fee structure (% of first-year package, flat fee, retained), guarantee period (typical SA market: 90 days), exclusivity (none / sector-specific / role-specific), and payment terms (typical: 30 days from start date).
-   - **Compliance docs** — POPIA candidate-data-handling agreement (mandatory), B-BBEE certificate, tax clearance, professional indemnity insurance certificate.
-2. When publishing a requisition to agencies (see [[01 How-To Documents/corporate/05-posting-jobs|Chapter 5]]), choose which vendors get it. For each selected vendor, raise a **PO** (auto-generated from the engagement terms) so commercial expectations are explicit upfront.
+1. Click **Add Vendor** (top right) for each agency you currently engage with. The **Add Vendor** dialog asks for:
+   - **Vendor name** (required).
+   - **Contact email**.
+   - **Contract type** (a free-text field; it starts as "contingency").
+   - **SLA — Time to fill (days)** (starts at 30).
+   - **Guarantee period (days)** (starts at 90).
+   - **Fee % of annual salary** (starts at 18) **OR flat fee (ZAR)**. Fill in one or the other; typing a flat fee clears the percentage.
 
-![[c-ch07-po-creation-form.png]]
+   Click **Add vendor** to save. The terms you set here are used to price every placement for this vendor.
 
-3. Vendor submissions land in the requisition pipeline tagged with the source vendor. Each candidate is attributed back to the agency that sent them, which is what makes performance measurement work.
-4. The **Vendor Performance** dashboard shows per-vendor: submission volume, submit-to-interview rate, interview-to-offer rate, offer-acceptance rate, time-to-fill, and per-placement cost. Use this for the quarterly vendor review — the agencies in the bottom quartile either improve or get rotated out.
+> [!screenshot] Screenshot needed: Add Vendor dialog
+> **Screen:** /dashboard/business/vendors → Add Vendor
+> **Show:** The Add Vendor dialog with Vendor name, Contact email, Contract type, SLA — Time to fill (days), Guarantee period (days), Fee % of annual salary and OR flat fee (ZAR) filled in, and the Add vendor button
+> **Highlight:** The fee fields (percentage or flat fee)
+> **Data:** demo data only
+
+2. When an agency places someone, click **Record placement** on that vendor's card. The **Record Placement** dialog asks for **Candidate name** (required), **Job title**, **Sourced on** (required), **Placed on**, and **Annual salary (ZAR)**. The fee is computed automatically from the vendor's contract terms.
+3. Click **Show history** on a vendor card to see its placements. Each row shows the candidate, job title, placement status, invoice status, the sourced and placed dates, and the fee. Where a fee was computed, a download icon gives you the placement's invoice as a PDF.
 
 ![[c-ch07-agency-performance-comparison.png]]
 
-5. When a placement happens, the system links the placement record to the source vendor and the PO. Invoice approval becomes a one-click confirmation against a real placement, not a forensic exercise across email threads.
-6. The **Compliance Status** dashboard shows every vendor's MSA expiry, POPIA agreement status, B-BBEE certificate status, and tax clearance status with a red-yellow-green light. Vendors with expired compliance are blocked from new POs until they refresh.
+> [!screenshot] Screenshot needed: Vendor cards with performance summary (c-ch07-agency-performance-comparison.png)
+> **Screen:** /dashboard/business/vendors
+> **Show:** Two or three vendor cards, each with name, status and contract-type badges, the SLA / fee / guarantee line, and the four-column summary (Score, Placements, Avg TTF, Total fees); one card expanded with Show history so its placement rows are visible
+> **Highlight:** The Score column and the Record placement button
+> **Data:** demo data only
 
-![[c-ch07-vendor-compliance-status.png]]
+4. Use the four numbers on each card for your quarterly vendor review.
 
-**The duplicate-submission problem.** Two agencies submitting the same candidate is one of the most contentious issues in SA agency hiring. Vendor Management dedupes candidates across vendors at submission time and surfaces the conflict — the system records the first submission as authoritative, and the second agency is notified before they invest more effort. This single feature usually pays for the platform within the first quarter.
+**How the score works.** A vendor's score (out of 100) combines two things: how many placements stayed (retention) and how many were filled inside the SLA. The score only appears when there is enough data:
 
-**The exclusivity question.** Some enterprises run an agency rotation with no exclusivity; others give exclusivity per role to drive agency engagement. The system supports both. The honest tradeoff: open competition produces more submissions but lower per-agency engagement; per-role exclusivity produces deeper engagement but slower fills. Pick a policy, configure it once, and let the system enforce it consistently.
+- A vendor with no SLA shows **Not scored** ("A vendor needs an SLA to get a score").
+- A vendor with too few placements that have a final outcome shows **Not enough data**, with its retention and on-SLA rates listed underneath instead.
+- A vendor whose on-SLA rate drops below 80% gets a red **SLA breach** badge.
 
-**POPIA across vendors.** Every agency you engage is processing your candidate data on your behalf, which makes them an "Operator" under POPIA. The MSA needs to include the standard Operator obligations; without that signed agreement on file, you're carrying the regulatory risk yourself. Vendor Management makes this status visible and refuses POs against non-compliant vendors. See [[02-concepts/compliance]] for the underlying POPIA model.
+**POPIA across vendors.** Every agency you engage is processing your candidate data on your behalf, which makes them an "Operator" under POPIA. Your agreement with each agency needs to include the standard Operator obligations. Vendor Management does not store those agreements; keep them with your contracts (the POPIA page's **DPAs** tab in [[01 How-To Documents/corporate/12-compliance-and-audit-trail|Chapter 12]] is one place to record them). See [[02-concepts/compliance]] for the underlying POPIA model.
 
 ## Build a long-running talent CRM
 
@@ -61,194 +78,162 @@ The pages you'll use:
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/talent-crm](https://www.sebenzahub.co.za/dashboard/business/talent-crm), in the **Vendor & Sourcing** sidebar group.
 
-**What it does.** Talent CRM is the durable, cross-requisition database of candidates worth staying in touch with over time — silver-medalists from previous interview rounds, candidates from outbound research, referrals that didn't have an open role at the time, alumni you'd consider rehiring. Each contact has a record with the relationship history, tags, last interaction, status, and a pipeline state independent of any single requisition.
+**What it does.** Talent CRM is the durable database of people worth staying in touch with over time: silver-medallists from previous interview rounds, contacts from outbound research, referrals that didn't have an open role at the time, alumni you'd consider rehiring. The page has five tabs: **Overview**, **Contacts**, **Pipeline**, **Revenue** and **Network**.
 
-**Why it matters.** The application database (covered in [[01 How-To Documents/corporate/06-receiving-applications|Chapter 6]]) is reactive — it captures who shows up. The Talent CRM is the proactive layer where you maintain relationships with candidates worth the long game. For senior, scarce-skill, and executive roles, the CRM is where most of the actual hires come from over a 12-month horizon.
+**Why it matters.** The application database (covered in [[01 How-To Documents/corporate/06-receiving-applications|Chapter 6]]) is reactive: it captures who shows up. The Talent CRM is the proactive layer where you keep relationships with candidates worth the long game. For senior, scarce-skill and executive roles, this warm pool is often where the hire comes from.
 
-A CRM-style record holds:
+The buttons along the top of the page are **Smart Match**, **Enrich All**, **Import**, **Export** and **Add Contact**.
 
-- **Activity timeline** per candidate — every interaction, message, status change, application
-- **Notes** — your private observations, never visible to the candidate
-- **Tags** — searchable labels (skills, fit, sentiment)
-- **Status** — relationship status: active, passive, placed, paused, lost, do-not-contact
-- **Last contact** — when the TA team last reached out
-- **Next follow-up** — scheduled next action with a reminder
-- **Communication log** — every email, WhatsApp, and platform message sent
+> [!screenshot] Screenshot needed: Talent CRM overview
+> **Screen:** /dashboard/business/talent-crm → Overview tab
+> **Show:** The page header with Smart Match, Enrich All, Import, Export and Add Contact buttons, the five tabs, and the four stat cards (Total Contacts, Contacted (30d), Recently Contacted, Needs Attention)
+> **Highlight:** The Needs Attention card
+> **Data:** demo data only
+
+A contact record holds:
+
+- **Status** — one of Lead, Contacted, Engaged, Qualified, Nurturing, Client, Placed or Inactive
+- **Engagement** — Hot, Warm, Cooling, Cold or Not contacted
+- **Tags** — searchable labels (skills, fit, location)
+- **Notes** and **Custom Fields** — your private observations
+- **Pipeline Stage** — where the contact sits on the CRM's own pipeline
+- **Activity Timeline** — every call, email, meeting or note you log with **Log Activity** (types include Phone Call, Email, Meeting, Note, LinkedIn, SMS/WhatsApp, Interview, Referral, Follow-up and Offer Sent)
+- **Total Activities**, **Last Contact** and **Added** dates
+
+From a contact record you can also click **Edit**, **AI Insights**, **Enrich** and **Autopilot** (the Nurture Autopilot, which asks for a nurture goal, how often to make contact, channels, maximum touchpoints and duration).
 
 **How to use it.**
 
-1. Add candidates to the CRM from one of three places: silver-medalists from a closed requisition (one-click "add to talent CRM"), outbound contacts from sourcing research, and referrals from existing employees.
-2. Tag aggressively — role family, seniority, location, scarce-skill flags, "open to a chat" status. Tags are how you find the right people when a real role opens. Auto-Tag (next section) handles most of this for you.
-3. Maintain a regular touch cadence with the high-value contacts (typically a check-in every 6–12 months). The CRM tracks last interaction so the cadence doesn't slip.
-4. When a relevant requisition opens, query the CRM by tags first — that warm pool will produce a higher offer-acceptance rate than any fresh outbound.
-5. POPIA matters here: candidates in the CRM are still subject to POPIA retention and DSAR rules. See [[01 How-To Documents/corporate/12-compliance-and-audit-trail|Chapter 12]] for the controls. A "do not contact" flag in the CRM blocks any further outreach automatically.
+1. Add people with **Add Contact** (Full Name and Email are required; Phone, Source, Status, Tags, Notes and Custom Fields are optional), or bring in a spreadsheet with **Import** (see "Migrating data in and out" below).
+2. Tag consistently: role family, seniority, location, scarce-skill flags. Tags are how you find the right people when a real role opens. On the **Contacts** tab you can search by name, email, phone, tags or notes, and filter by **Status**, **Source** and **Engagement**.
+3. Keep a regular touch cadence with your high-value contacts. Log each touch with **Log Activity** so **Last Contact** stays accurate, or switch on **Autopilot** for a contact you want nurtured on a schedule.
+4. When a relevant job opens, click **Smart Match**, pick the job under **Select a Job to Match Against**, and click **Find Matches**. Each match shows a percentage match, so the warm pool comes first.
+5. POPIA still applies to everyone in the CRM. See [[01 How-To Documents/corporate/12-compliance-and-audit-trail|Chapter 12]] for consent and retention controls.
 
 ![[c-ch10-talent-crm-record-view.png]]
 
-### Auto-Tag Candidate — _Tier: Standard_
+> [!screenshot] Screenshot needed: Talent CRM contact record (c-ch10-talent-crm-record-view.png)
+> **Screen:** /dashboard/business/talent-crm → open a contact from the Contacts tab
+> **Show:** The contact header with status and engagement badges and tags, the Edit, AI Insights, Enrich and Autopilot buttons, the Total Activities / Last Contact / Added cards, Pipeline Stage, Notes, and the Activity Timeline with the Log Activity button
+> **Highlight:** The Log Activity button
+> **Data:** demo data only
 
-**What this feature is.** Auto-Tag Candidate runs on every new candidate ingested (CV upload, application, sourcing import, vendor submission) and applies skill, attribute, and role-fit tags automatically. Manual tagging on top is still possible; auto-tagging removes the chore work.
+### Auto-tag a candidate — _Tier: Standard_
 
-**Why it matters.** Manual tagging gets skipped by busy recruiters, which degrades search and CRM quality over time. Auto-tagging maintains a clean, searchable database without anyone doing the work — which means the CRM stays accurate even as the database grows past where humans can keep up.
+**What this feature is.** On the **Candidates** page ([https://www.sebenzahub.co.za/dashboard/business/candidates](https://www.sebenzahub.co.za/dashboard/business/candidates)), each row has an **Auto-tag…** quick action. It opens a sheet titled "Auto-tag" with the person's name; the AI reads that person's record and adds classification tags to it. It runs only when you ask it to, one candidate at a time, and it sits behind the AI consent check.
 
-**How to use it.** Runs automatically on every new candidate. Review the auto-applied tags on a candidate's profile if you want to verify or adjust; otherwise it just works. The tags Auto-Tag produces feed directly into your AI Search results — better tags mean better search.
+**Why it matters.** Manual tagging gets skipped by busy teams, which weakens search over time. Auto-tag does the first pass for you on the records that matter.
+
+**How to use it.** Open the Candidates page, click **Auto-tag…** on a candidate's row, confirm, and review what it found. Add or fix tags yourself afterwards if needed.
 
 ![[c-ch10-auto-tag-candidate.png]]
 
-### Side-by-Side Comparison — _Tier: Standard_
+> [!screenshot] Screenshot needed: Auto-tag sheet (c-ch10-auto-tag-candidate.png)
+> **Screen:** /dashboard/business/candidates → Database tab → Auto-tag… on a row
+> **Show:** The Auto-tag sheet for one candidate, after it has run, showing "What auto-tag found" and the tags added
+> **Highlight:** The Auto-tag… quick action on the row
+> **Data:** demo data only
 
-**What this feature is.** Side-by-Side Comparison puts 2–5 candidates next to each other across key attributes — skills, experience, scorecard scores, salary expectations, location risk, source — in a single printable view.
+### Side-by-side comparison — _Tier: Standard_
 
-**Why it matters.** Hiring managers need to defend their choice to panels and HR business partners. A printable comparison replaces a 30-minute "why him not her" debate with a 2-minute visual that shows the trade-offs explicitly. Same value internally when you're picking between three strong shortlist candidates and the decision needs to be auditable.
+**What this feature is.** The **Compare** page ([https://www.sebenzahub.co.za/dashboard/business/comparison](https://www.sebenzahub.co.za/dashboard/business/comparison), in the **Screen & Evaluate** sidebar group) is titled **Candidate Comparison**. It puts two to six candidates on one job side by side, weighted the way the decision is actually being made.
 
-**How to use it.** From the Talent CRM or any candidate list, multi-select 2–5 candidates and click **Compare**. The comparison renders side-by-side; export to PDF for hiring-manager debriefs, panel reviews, or HRBP escalations.
+**Why it matters.** Hiring managers need to defend their choice to panels and HR business partners. A shared comparison replaces a long debate with a view that shows the trade-offs explicitly, and the decision stays on record.
+
+**How to use it.** Open Compare and click **New Comparison**. The panel walks through **Candidates**, **Scoring weights**, **Purpose & notes**, **Decision setup**, **Share** and **Analysis on save**. Pick two to six candidates on one job, then review them side by side. See [[01 How-To Documents/corporate/07-screening-and-evaluating|Chapter 7]] for the full screening toolkit.
 
 ![[c-ch10-side-by-side-comparison.png]]
+
+> [!screenshot] Screenshot needed: Candidate Comparison (c-ch10-side-by-side-comparison.png)
+> **Screen:** /dashboard/business/comparison
+> **Show:** The Candidate Comparison page with its header, the New Comparison button, and a list of saved comparison cards; one comparison open showing candidates on one job side by side
+> **Highlight:** The New Comparison button
+> **Data:** demo data only
 
 ### A "candidate health" rhythm
 
 Weekly, run two CRM reviews:
 
-1. **High-value contacts health check** (10 minutes) — open the Talent CRM filtered to senior/scarce-skill candidates with no activity in 60+ days. Send a quick "anything change for you?" to anyone who hasn't moved.
-2. **Next-follow-up review** (10 minutes) — open the CRM filtered to "follow-ups due this week", action each one (send the message, log the call, or push the date forward with a reason).
+1. **Needs Attention check** (10 minutes) — on the Overview tab, the **Needs Attention** card counts contacts with no contact in 30+ days. Open the Contacts tab, sort by **Last Contact**, and send a quick "anything change for you?" to the high-value people at the top.
+2. **Activity review** (10 minutes) — go through the contacts you spoke to this week and make sure each touch is logged with **Log Activity**, with a note on what to do next.
 
-Twenty minutes per week. That's it. The corporate TA functions that compound their database into a hiring advantage are the ones that do this religiously instead of treating the CRM as a one-time-use tool.
+Twenty minutes per week. The TA teams that turn their database into a hiring advantage are the ones that do this steadily instead of treating the CRM as a one-time tool.
 
 ## How Vendor and CRM work together
 
 A typical workflow on a new senior requisition:
 
-1. **Open the Talent CRM**, filter by role family + senior level. The 12 candidates active in the last 90 days are your immediate outreach list — no agency fee, no cold conversation.
-2. **In parallel, raise vendor POs** with the agencies you trust for that role family. They'll source against the brief while you work the warm CRM list.
-3. **Use Side-by-Side Comparison** when shortlists from both sources converge — defensible decision, panel-ready output.
-
-This is hiring as a relationship-database business, not a job-board business. It's the difference between TA functions that hit fill rates predictably and TA functions that scramble per-requisition.
+1. **Open the Talent CRM** and run **Smart Match** against the new job, or filter the Contacts tab by tags. The contacts active recently are your immediate outreach list: no agency fee, no cold conversation.
+2. **In parallel, brief the agencies** you trust for that role family. When one of them places someone, record the placement on their vendor card so the fee and their score stay accurate.
+3. **Use Compare** when shortlists from both sources converge: a defensible decision, panel-ready.
 
 ## Find specific candidates fast
 
-### AI Search — _Tier: Premium_
+The business sidebar has no search page of its own. The old AI Search link ([https://www.sebenzahub.co.za/dashboard/business/ai-search](https://www.sebenzahub.co.za/dashboard/business/ai-search)) now opens the **Search** tab of the **Find Talent** page. That tab searches the people you already hold; nothing is fetched from LinkedIn or the open web. You can search by word match (free) or by meaning with AI, start from an open job, and keep **Saved searches**.
 
-**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/ai-search](https://www.sebenzahub.co.za/dashboard/business/ai-search), in the **Vendor & Sourcing** sidebar group.
-
-**What it does.** Natural-language search across your active pipelines, your Talent CRM, and the platform's broader candidate base. Type "senior backend engineer in Cape Town with payment-systems experience and Afrikaans" and get a ranked list with the rationale for each match. Filters layer on top — location, salary band, last activity, demographic for EE-aware sourcing — and each result links back to the candidate record.
-
-**Why it matters.** Hiring managers don't describe candidates in keywords; they describe them in scenarios. AI Search reads the description; keyword search forces you to translate it. For specialist or senior roles, the difference between AI Search and traditional Boolean is the difference between a five-minute shortlist and a two-day database trawl.
-
-**When to use it.**
-
-- When a hiring manager describes the candidate they want in conversation rather than in a structured list.
-- For scarce-skill roles where the relevant pool is hidden behind unusual experience combinations.
-- Use both: AI Search for the wide cast, traditional search to verify the model isn't missing literal matches.
-
-While the AI is working you'll see a multi-phase **AI Progress Messaging** indicator — drafting, validating, scoring, finalising — so you know the model is progressing rather than wondering if the page has hung.
+For day-to-day work inside the business dashboard, use the search and filters on the **Candidates** page and the **Contacts** tab of the Talent CRM.
 
 ![[c-ch10-ai-search-natural-language-results.png]]
 
-### AI Hybrid Search — _Tier: Standard_
-
-**What this feature is.** AI Hybrid Search combines AI semantic understanding with keyword matching — it finds candidates whose profiles use different words for the same concept ("Python dev" vs "backend engineer") while still respecting hard filters like location and seniority.
-
-**Why it matters.** Pure keyword search misses semantic matches; pure semantic search returns too-broad results. Hybrid gets the best of both — it's the default search mode any senior recruiter on the platform should be using. The corporate TA case is even more pronounced because internal job titles drift in ways the rest of the market doesn't follow.
-
-**How to use it.** Toggle **Hybrid** at the top of the AI Search page. The query box accepts natural language; the filter sidebar still applies hard constraints (location, salary band, demographics for EE-aware filters).
-
-### AI Job Search Parser — _Tier: Standard_
-
-**What this feature is.** AI Job Search Parser takes a natural-language query — *"senior Python dev in Cape Town open to hybrid"* — and translates it into structured filters automatically (skill: Python, seniority: senior, location: Cape Town, remote: hybrid).
-
-**Why it matters.** Junior recruiters never learn boolean syntax; senior recruiters forget which field is "location" vs "city". NL parsing removes the syntax tax and makes search faster for everyone — and surfaces a structured view of what the AI heard, so you can spot misinterpretations before you act on a wrong shortlist.
-
-**How to use it.** Type your request in plain English on AI Search. The parsed filters appear above the results. Adjust the filters if the AI got something wrong, then re-run.
-
-### Smart Search Suggestions — _Tier: Standard_
-
-**What this feature is.** Smart Search Suggestions surface AI-generated tweaks to improve a search — synonym additions, filter relaxations, alternative keywords — when the current query returns 0 or too few results.
-
-**Why it matters.** Most "0 results" searches are caused by one filter being too tight, but it's not always obvious which one. Suggestions tell you exactly which constraint to drop, converting dead-ends into live results without having to start the search over. For corporate TA teams under deadline pressure on a hard-to-fill role, this is the feature that turns frustration into a workable shortlist.
-
-**How to use it.** Suggestions appear automatically below the results panel when the result count is low. Click any suggestion to apply it and re-run the search.
-
-### Search Health Score — _Tier: Premium_
-
-**What this feature is.** Search Health Score grades each saved search on effectiveness — too narrow, too broad, missing common synonyms, gone stale — and prompts fixes so the same search keeps delivering good candidates as the database evolves.
-
-**Why it matters.** Recruiters set up a saved search once and never revisit it. Without scoring, the same search that returned 30 great candidates in January returns 5 mediocre ones by August and nobody notices. Health scoring catches the decay — especially valuable for the standing searches you keep on senior or recurring requisitions.
-
-**How to use it.** Open **Saved searches** on AI Search. Each saved search shows a health score; click into any one with a low score to see specific fixes (add synonym, broaden seniority, drop an outdated certification filter).
-
-### Search Market Pulse — _Tier: Premium_
-
-**What this feature is.** Search Market Pulse runs a market-pulse analysis on your saved-search criteria — candidate supply, demand pressure, median salary movement, geographic hotspots — over the last 30/90/180 days.
-
-**Why it matters.** TA functions miss fill rates because the market moved, not because their recruiters got worse at their jobs. Pulse surfaces those shifts early so you can pivot — a Cape Town fintech req seeing a 22% supply drop should know in week 2, not in month 4 when the hiring manager is asking why it isn't filled.
-
-**How to use it.** From any saved search, click **Market pulse**. The report shows trend lines and highlights material shifts. Set up a monthly pulse review for your top 3–5 saved searches as part of TA leadership reporting.
-
-![[c-ch10-search-market-pulse.png]]
-
-### Competitive Heat Map — _Tier: Premium_
-
-**What this feature is.** Competitive Heat Map shows the competitive landscape for a given search profile — which other employers are recruiting for similar candidates, in which locations, at what salary bands.
-
-**Why it matters.** You can't compete on offer if you don't know what competitors are offering. Heat mapping is the "market intelligence" that senior TA leaders currently buy separately from specialist vendors — having it inline with your search saves both the cost and the context-switch, and gives you live ammunition when hiring managers push back on salary band proposals.
-
-**How to use it.** From any AI Search result, click **Competitive heat map**. The map renders by location and shows competing employers, salary bands, and demand pressure. Use the insights when you advise a hiring manager on salary or when you're preparing the offer benchmarking conversation in [[01 How-To Documents/corporate/09-making-offers|Chapter 9]].
-
-![[c-ch10-competitive-heat-map.png]]
+> [!screenshot] Screenshot needed: Find Talent search (c-ch10-ai-search-natural-language-results.png)
+> **Screen:** /dashboard/business/ai-search (opens Find Talent → Search)
+> **Show:** The Search tab with a query typed, the "Word match · free" and "Search with AI" options, and a list of results
+> **Highlight:** The Search with AI button
+> **Data:** demo data only
 
 ## Migrating data in and out
 
-The platform has to handle both arrival (you've just signed up with 5,000 candidate records from your old ATS) and departure (a requisition closed, an audit needs an export, a candidate exercised their POPIA DSAR).
+The platform has to handle both arrival (you've just signed up with thousands of candidate records from your old system) and departure (an audit needs an export, or a candidate exercised their POPIA rights).
 
-### CSV Bulk Import — _Tier: Standard_
+### Bulk import — _Tier: Standard_
 
-**What this feature is.** CSV Bulk Import takes a spreadsheet of candidates with column mapping and deduplication and brings them into your Sebenza Hub database in one go. Supports the standard fields plus custom column mapping for non-standard CSVs.
+**What this feature is.** Bulk import takes a spreadsheet of candidates, lets you map its columns to Sebenza Hub fields, checks for duplicates, and brings the rows in one go. It accepts .csv, .xlsx and .xls files up to 10 MB or 10,000 rows.
 
-**Why it matters.** Corporate TA functions switching from another ATS arrive with a spreadsheet of thousands of candidates. Without bulk import, the migration becomes a manual re-keying project that nobody actually finishes — which is why this feature is a migration tool as much as a daily-use tool.
+**Why it matters.** Teams switching from another system arrive with a spreadsheet of thousands of candidates. Without bulk import, the migration becomes a manual re-keying project that nobody finishes.
 
 **How to use it.**
 
-1. Open [https://www.sebenzahub.co.za/dashboard/business/candidates](https://www.sebenzahub.co.za/dashboard/business/candidates) → **Import**.
-2. Upload the CSV.
-3. Map your columns to Sebenza Hub fields (the platform suggests mappings; review and adjust).
+1. Open [https://www.sebenzahub.co.za/dashboard/business/candidates](https://www.sebenzahub.co.za/dashboard/business/candidates) and click **Import…** (spreadsheet or bulk CVs). The Talent CRM has its own **Import** button for CRM contacts.
+2. Drop your CSV or Excel file on the upload area, or click to browse.
+3. Map each **Source column** to a Sebenza Hub field under **Maps to** (or **Ignore** it), then click **Next: Preview**.
 
 ![[c-ch10-csv-bulk-import-mapping.png]]
 
-4. Run the dedupe check. Decide whether duplicates merge or skip.
-5. Confirm and import. Auto-Tag runs on the imported records so they're searchable from the moment they land.
+> [!screenshot] Screenshot needed: Import column mapping (c-ch10-csv-bulk-import-mapping.png)
+> **Screen:** /dashboard/business/candidates → Import… → From spreadsheet
+> **Show:** The Import Candidates dialog on the mapping step, with the Source column, Sample value and Maps to columns, and the Next: Preview button
+> **Highlight:** The Maps to dropdowns
+> **Data:** demo data only
 
-### Bulk Export — _Tier: Standard_
+4. On the preview, check the duplicates and errors counts and choose what happens to duplicates: **Skip** (keep the existing record untouched, the safest), **Update** (merge the new values into the existing record) or **Create anyway**. Answer "Why may you hold these people's details?" so the reason for holding the data is on record.
+5. Confirm and import. The result step shows how many rows were created, updated and skipped.
 
-**What this feature is.** Bulk Export lets you export candidate and requisition data in CSV or XLSX format — for external reporting, board packs, audit responses, or POPIA data subject access requests.
+### Bulk export — _Tier: Standard_
 
-**Why it matters.** Auditors and DSAR-issuing candidates demand the data back, and EE reporting cycles need export-ready data. Without bulk export, Sebenza Hub feels like a data prison — which is the wrong feeling for an enterprise system. Bulk export is what makes the platform feel like a partner, not a hostage situation.
+**What this feature is.** **Export CSV** on the Candidates page downloads the candidate list as filtered. The Talent CRM's **Export** button does the same for CRM contacts.
 
-**How to use it.** From the candidate or requisition list, click **Export**, pick the columns and filters, choose CSV or XLSX. The file is generated and downloads (or emailed for very large exports). The Audit Trail (Chapter 12) records every export — which is what makes the export trail defensible during a POPIA enforcement notice.
+**Why it matters.** Auditors and candidates who make a POPIA access request want the data back, and EE reporting cycles need export-ready data.
+
+**How to use it.** Filter the list to what you need, then click **Export CSV** (Candidates) or **Export** (Talent CRM).
 
 ## Pro tips
 
-- **Tags are the foundation.** Without tags, CRM and AI Search are weak. Auto-Tag handles most of the work, but develop a consistent tag vocabulary (e.g. `tech_stack:python`, `level:senior`, `location:cpt`, `availability:active`) for the manual ones too — and use it religiously across the team.
-- **Notes should capture the why, not the what.** "Said no" is useless. "Said no — wants to stay another year for stock vesting, open after April 2027" is gold a year from now.
-- **Don't let CRM become busywork.** If you're spending more than 30 minutes a week in CRM hygiene, you're over-tracking. The point is to capture enough signal to make future searches productive, not to log every keystroke.
-- **Audit your tags every quarter.** Tag vocabulary drifts. "Cape Town" / "CPT" / "cape-town" all coexisting is normal but reduces search quality. Standardise periodically.
-- **AI Search isn't the only search.** Use it as the wide cast, then verify with traditional filters. Models can miss literal exact matches; humans can miss semantic matches. Combine.
+- **Tags are the foundation.** Without tags, CRM search is weak. Agree a consistent tag vocabulary (e.g. `tech_stack:python`, `level:senior`, `location:cpt`) and use it across the team.
+- **Notes should capture the why, not the what.** "Said no" is useless. "Said no, wants to stay another year for stock vesting, open after April" is gold a year from now.
+- **Don't let CRM become busywork.** If you're spending more than 30 minutes a week on CRM hygiene, you're over-tracking.
+- **Audit your tags every quarter.** "Cape Town" / "CPT" / "cape-town" all coexisting reduces search quality. Standardise periodically.
+- **Set an SLA for every vendor.** Without one, a vendor can never get a score.
 
 ## Checklist
 
-- [ ] Every active agency vendor is in the registry with engagement terms, MSA, and compliance docs
-- [ ] POs are raised automatically for every vendor-published requisition
-- [ ] Vendor submissions are deduped across vendors at submission time
-- [ ] Quarterly vendor review uses the Vendor Performance dashboard, not vibes
-- [ ] No vendor with expired POPIA / MSA / B-BBEE compliance can receive a new PO
-- [ ] Invoice approval is a one-click confirmation against a real placement record
+- [ ] Every active agency is on Vendor Management with its SLA, guarantee period and fee terms
+- [ ] Every agency placement is recorded on the vendor's card so fees and scores are accurate
+- [ ] Quarterly vendor review uses the Score, Placements, Avg TTF and Total fees on each card, not vibes
+- [ ] Operator agreements with each agency are on file (see Chapter 12)
 - [ ] Talent CRM has tags and a touch cadence for the senior / scarce-skill contacts you want to keep warm
-- [ ] Auto-Tag is reviewed weekly so tag drift doesn't degrade search quality
-- [ ] Side-by-Side Comparison is your default for shortlist-decision debriefs with hiring managers
-- [ ] AI Search is being used as the primary search layer for hiring-manager descriptions; keyword search backs it up
-- [ ] AI Hybrid Search is the default search mode (not pure keyword)
-- [ ] Saved searches have a Search Health Score above 70; ones below are fixed
-- [ ] Search Market Pulse is part of monthly TA leadership reporting
-- [ ] You know how to bulk import (CSV) and bulk export (CSV/XLSX) when you need to
+- [ ] The Needs Attention count is checked weekly
+- [ ] Compare is your default for shortlist-decision debriefs with hiring managers
+- [ ] You know how to bulk import (CSV or Excel) and export (CSV) when you need to
 
 ## Features covered in this chapter
 
@@ -256,17 +241,11 @@ The platform has to handle both arrival (you've just signed up with 5,000 candid
 |---|---------|------|-------|
 | 1 | Vendor Management | Premium | [https://www.sebenzahub.co.za/dashboard/business/vendors](https://www.sebenzahub.co.za/dashboard/business/vendors) |
 | 2 | Talent CRM | Premium | [https://www.sebenzahub.co.za/dashboard/business/talent-crm](https://www.sebenzahub.co.za/dashboard/business/talent-crm) |
-| 3 | Auto-Tag Candidate | Standard | _runs automatically on every candidate_ |
-| 4 | Side-by-Side Comparison | Standard | _multi-select on candidate list_ |
-| 5 | AI Search | Premium | [https://www.sebenzahub.co.za/dashboard/business/ai-search](https://www.sebenzahub.co.za/dashboard/business/ai-search) |
-| 6 | AI Hybrid Search | Standard | _toggle on AI Search_ |
-| 7 | AI Job Search Parser | Standard | _automatic on AI Search_ |
-| 8 | Smart Search Suggestions | Standard | _automatic on AI Search_ |
-| 9 | Search Health Score | Premium | _per saved search_ |
-| 10 | Search Market Pulse | Premium | _per saved search_ |
-| 11 | Competitive Heat Map | Premium | _from AI Search results_ |
-| 12 | CSV Bulk Import | Standard | _candidate list → Import_ |
-| 13 | Bulk Export | Standard | _candidate / requisition list → Export_ |
+| 3 | Auto-tag | Standard | _Auto-tag… on a Candidates row_ |
+| 4 | Candidate Comparison | Standard | [https://www.sebenzahub.co.za/dashboard/business/comparison](https://www.sebenzahub.co.za/dashboard/business/comparison) |
+| 5 | Find Talent search | — | _old link: [https://www.sebenzahub.co.za/dashboard/business/ai-search](https://www.sebenzahub.co.za/dashboard/business/ai-search)_ |
+| 6 | Bulk import | Standard | _Candidates → Import… · Talent CRM → Import_ |
+| 7 | Bulk export | Standard | _Candidates → Export CSV · Talent CRM → Export_ |
 
 ## Next chapter
 
@@ -278,6 +257,7 @@ The platform has to handle both arrival (you've just signed up with 5,000 candid
 - [[02-concepts/ai-features]] — AI capabilities behind these tools
 - [[01 How-To Documents/corporate/05-posting-jobs|Chapter 5 — Posting jobs]]
 - [[01 How-To Documents/corporate/06-receiving-applications|Chapter 6 — Receiving applications]]
+- [[01 How-To Documents/corporate/07-screening-and-evaluating|Chapter 7 — Screening and evaluating]]
 - [[01 How-To Documents/corporate/09-making-offers|Chapter 9 — Making offers]]
 - [[01 How-To Documents/corporate/11-communication-and-automation|Chapter 11 — Communication and automation]]
 - [[01 How-To Documents/corporate/12-compliance-and-audit-trail|Chapter 12 — Compliance and audit trail]]

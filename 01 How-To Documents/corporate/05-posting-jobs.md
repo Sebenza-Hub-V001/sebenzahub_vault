@@ -2,8 +2,8 @@
 title: "Chapter 5 — Posting jobs"
 type: concept
 created: 2026-04-26
-updated: 2026-04-26
-tags: [how-to, corporate, jobs, requisitions, ai, screening-roles]
+updated: 2026-12-21
+tags: [how-to, corporate, jobs, requisitions, ai-jd-writer, screening-roles, content-repurpose, pipeline-stages]
 status: active
 user-types: [business]
 ---
@@ -12,128 +12,170 @@ user-types: [business]
 
 A requisition is the unit of work in a corporate hiring system: one approved role, one budget, one pipeline, one hire (usually). This chapter is about getting that role drafted, configured, and published. The four pages you'll touch span three sidebar groups, because each tool lives where you'll use it day-to-day rather than only at posting time:
 
-- **Jobs** ([https://www.sebenzahub.co.za/dashboard/business/jobs](https://www.sebenzahub.co.za/dashboard/business/jobs)) — the requisition list and the create/edit form. _Post Jobs sidebar group._
-- **AI JD Writer** ([https://www.sebenzahub.co.za/dashboard/business/ai-writer](https://www.sebenzahub.co.za/dashboard/business/ai-writer)) — drafts the job description from a few seed inputs. _Post Jobs sidebar group._
-- **Screening Roles** ([https://www.sebenzahub.co.za/dashboard/business/screening-roles](https://www.sebenzahub.co.za/dashboard/business/screening-roles)) — defines the qualifying questions and screening criteria attached to the role. _Screen & Evaluate sidebar group_ — you'll configure it when you create the requisition, then return to it from the screening surface as criteria evolve.
-- **Content Repurpose** ([https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose)) — turns the published role into channel-shaped variants for distribution. _Communication & Automation sidebar group_ — sits next to Brand Voice because it's a content tool, not a posting tool.
+- **Jobs** ([https://www.sebenzahub.co.za/dashboard/business/jobs](https://www.sebenzahub.co.za/dashboard/business/jobs)) — your book of job postings and the create pane where each job is written. _Post Jobs sidebar group._
+- **AI JD Writer** ([https://www.sebenzahub.co.za/dashboard/business/ai-writer](https://www.sebenzahub.co.za/dashboard/business/ai-writer)) — drafts the job description from a brief. _Post Jobs sidebar group._
+- **Screening Roles** ([https://www.sebenzahub.co.za/dashboard/business/screening-roles](https://www.sebenzahub.co.za/dashboard/business/screening-roles)) — the criteria the AI ranks candidates against. _Screen & Evaluate sidebar group_ — you'll set it up around the time you post, then return to it as criteria evolve.
+- **Content Repurpose** ([https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose)) — turns a job posting into WhatsApp, LinkedIn, email and SMS versions. _Communication & Automation sidebar group_ — sits next to Brand Voice because it's a content tool, not a posting tool.
 
-Read end-to-end the first time. After that, treat each section as reference — most teams will draft a JD with the AI, configure screening, publish, and only then think about distribution.
+Read end-to-end the first time. After that, treat each section as reference — most teams will draft a JD with the AI, publish the job, set up a screening role, and only then think about distribution.
 
-## Decide which ATS tier you're on
+## Know what your plan allows
 
-Most Corporate customers start on **Standard** with Basic Applicant Tracking and upgrade to **Premium / Full Applicant Tracking** once they're running 50+ concurrent requisitions or need stage customisation per role family. There is no harm in starting on Basic — the data model is the same, so an upgrade later doesn't lose history.
+Every Business plan includes applicant tracking. What changes between plans is how many jobs you can post, how many pipeline stages you get, and how many automation rules you can run. The Pricing page lists the Business plans as follows:
 
-| If… | Use |
-|-----|-----|
-| You're running fewer than 20 concurrent requisitions and standard stages work | **Basic Applicant Tracking** |
-| You need custom stages per role family (engineering vs sales vs warehouse) | **Full Applicant Tracking** |
-| You need automation rules (auto-advance after 5 days, auto-reject after no response) | **Full Applicant Tracking** |
-| You report SLAs to a Talent Acquisition leader | **Full Applicant Tracking** |
-| You report cross-requisition metrics to your board | **Full Applicant Tracking** |
+| Plan | Job posts | Applicant tracking | Auto-Pilot rules |
+|------|-----------|--------------------|------------------|
+| **Free** | 5 live at the same time (live, held and paused jobs count; drafts don't) | Basic applicant tracking, 3 pipeline stages | None |
+| **Starter** | 75 new posts a month | Full ATS with custom stages | 5 rules |
+| **Growth and above** | Unlimited | Full ATS | Unlimited |
+
+There is no harm in starting small — the data model is the same, so an upgrade later doesn't lose history. The publish step tells you where you stand against your plan's limit each time you publish.
 
 ## Create a requisition
 
-### Jobs — _Tier: Standard (Basic ATS) · Premium (Full ATS)_
+### Jobs
 
-**What this feature is.** The Jobs page is the requisition register and the create / edit form. Each requisition holds the role details, the sourcing channels it's published to, the pipeline stages, the team responsible, and the audit trail for every action against it.
+**What this feature is.** The Jobs page is your book of job postings. Its tabs are **Postings**, **Board**, **Closing**, **Health**, **Reach**, **Held**, **Hygiene** and **Compliance**. Every job is written in the **create pane**, which holds the role details, pay, requirements, how candidates apply, compliance, publishing settings and a history of every change.
 
-**Why it matters.** Without a structured requisition, hiring lives in spreadsheets and email — which means no audit trail when EE reporting is due, no consistency across hiring managers, and no way to tell where the bottleneck is. The Jobs register is the floor: it's what makes any other corporate hiring feature possible. See [[02-concepts/application-lifecycle]] for the underlying model.
+**Why it matters.** Without a structured requisition, hiring lives in spreadsheets and email — which means no audit trail when EE reporting is due, no consistency across hiring managers, and no way to tell where the bottleneck is. The Jobs page is the floor: it's what makes any other corporate hiring feature possible. See [[02-concepts/application-lifecycle]] for the underlying model.
 
 **How to use it.**
 
-1. Go to **Jobs → Create new**.
+1. Go to **Jobs** and click **Create job**. The **Create a job posting** sheet offers five ways to start: **Blank**, **From a template**, **Paste text (AI)**, **Sebenza DOCX** (fill in the Word template, then import it) and **CSV / Excel** (many jobs at once, each landing as a draft). Every start except CSV / Excel ends in the create pane.
 
 ![[c-ch04-create-requisition-form.png]]
 
-2. Fill in the role details: title, department, location, employment type (permanent / contract — see [[01 How-To Documents/corporate/13-workforce-and-hr|Chapter 13]] for contract), salary band, hiring manager.
-3. Select sourcing channels — internal job board only (covered in [[01 How-To Documents/corporate/13-workforce-and-hr|Chapter 13]]), external job boards, or your engaged recruitment agencies (see [[01 How-To Documents/corporate/10-vendor-management-and-sourcing|Chapter 10]]).
-4. Publish the requisition. Candidates start landing in the **Applied** stage — what happens to them next is covered in [[01 How-To Documents/corporate/06-receiving-applications|Chapter 6]].
+> [!screenshot] Screenshot needed: Create pane on the Role tab (c-ch04-create-requisition-form.png)
+> **Screen:** /dashboard/business/jobs → Create job → Blank
+> **Show:** The create pane with the eyebrow starting "Business · Jobs", the tab strip (Role, Requirements, Pay & perks, Company & place, Getting there, Apply, Compliance, Publishing, Preview, History) and the Role tab filled in with a demo job title, department, employment type and work arrangement
+> **Highlight:** The tab strip and the **Save draft** button
+> **Data:** demo data only
 
-The default stages cover most office-based hiring. If you find them limiting (e.g., your sales hiring needs an extra "ride-along" stage, your engineering hiring needs separate "tech screen" and "system design" stages), that's the signal to move to Full ATS.
+2. Fill in the tabs. **Role** holds the title, department, employment type (permanent, contract and so on; see [[01 How-To Documents/corporate/13-workforce-and-hr|Chapter 13]] for contract workers), seniority and work arrangement. **Pay & perks** holds the salary range. **Apply** holds how candidates apply (**Sebenza Hub**, **WhatsApp** or **External site**), the closing date, screening questions and the hiring team. **Compliance** holds the EE fields and the POPIA consent wording.
+3. Click **Save draft**. Save only works when nothing required is missing; if something is, it shows you the list. Until you save, your work is kept as you type.
+4. Click **Publish…**. The publish sheet checks the job line by line: the compliance checks, your plan limit, and the reference number (save first to get one). If your team requires approval for job posts, the job goes for approval instead of going live. If your organisation's domain is not yet verified, a Sebenza administrator checks the posting before it goes live.
+5. Once the job is live, candidates start landing in the **New** stage — what happens to them next is covered in [[01 How-To Documents/corporate/06-receiving-applications|Chapter 6]]. Sourcing through your engaged recruitment agencies and the internal job board is covered in [[01 How-To Documents/corporate/10-vendor-management-and-sourcing|Chapter 10]] and [[01 How-To Documents/corporate/13-workforce-and-hr|Chapter 13]].
 
-## Scale up to Full ATS
+> [!screenshot] Screenshot needed: Publish sheet
+> **Screen:** /dashboard/business/jobs → a saved draft → Publish…
+> **Show:** The Publish sheet with its "Before Publish" rows: every form check passed, the plan row (for example "3 of 5 live" on Free) and the reference number, plus the Publish button
+> **Highlight:** The plan row and the **Publish** button
+> **Data:** demo data only
 
-### Full Applicant Tracking — _Tier: Premium_
+The default stages are **New**, **Screening**, **Interview**, **Offer**, **Hired**, **Rejected** and **Withdrawn**. They cover most office-based hiring. If you find them limiting (e.g., your sales hiring needs an extra "ride-along" stage, your engineering hiring needs separate "tech screen" and "system design" stages), that's the signal to customise them — next section.
 
-**What this feature is.** Full Applicant Tracking is the complete enterprise ATS: custom stages per role family, automation rules (auto-advance, auto-reject, auto-message based on signals), SLA tracking with alerts, and cross-requisition reporting. It's the feature set that replaces Greenhouse, Lever, or SmartRecruiters.
+## Customise stages and automation
 
-**Why it matters.** Enterprises running 100+ concurrent requisitions can't operate on a fixed five-stage pipeline. Engineering hiring is fundamentally different from sales hiring is fundamentally different from warehouse hiring. Full ATS lets each role family run the pipeline that fits, while preserving cross-requisition reporting so the TA leader still sees one consolidated view.
+### Pipeline stages, SLA timers and automation rules
+
+**What this feature is.** Three settings shape how your pipeline behaves across every job: the list of pipeline stages, the day targets (SLAs) for each stage, and "when X happens, do Y" automation rules. On top of that, each job's Pipeline has an **Auto-Pilot** tab for rules that act on that one requisition.
+
+**Why it matters.** Engineering hiring is different from sales hiring is different from warehouse hiring. Custom stages let the pipeline match how you actually hire, and SLA timers and automation rules stop candidates from sitting unnoticed.
 
 **How to use it.**
 
-1. Go to **Settings → Pipeline Templates**.
-2. Create a template per role family (Engineering, Sales, Warehouse, Executive, etc.). For each, define the stages in order: e.g., Engineering = Applied → Recruiter Screen → Tech Screen → System Design → Onsite → Offer → Hired.
+1. Go to **Settings → Pipeline** ([https://www.sebenzahub.co.za/dashboard/business/settings?tab=pipeline](https://www.sebenzahub.co.za/dashboard/business/settings?tab=pipeline)). If you have no custom stages yet, click **Create Default Stages** to start from the standard set, or **Add Stage** to add your own (for example, "Technical Interview"). Each stage has a name and a colour, and the **Pipeline Flow Preview** shows the order.
 
 ![[c-ch04-full-ats-custom-stages-editor.png]]
 
-3. For each stage, set the automation rules:
-   - **Auto-advance:** if no decision in N days and no scorecard logged, escalate to the hiring manager.
-   - **Auto-reject:** if candidate doesn't respond to scheduling within N days, move to Rejected with a templated message.
-   - **Auto-message:** when a candidate moves to a stage, send a templated update.
+> [!screenshot] Screenshot needed: Settings Pipeline Stages (c-ch04-full-ats-custom-stages-editor.png)
+> **Screen:** /dashboard/business/settings?tab=pipeline
+> **Show:** The Pipeline Stages card with the stage list (New, Screening, Interview, Offer, Hired, Rejected, Withdrawn plus one demo custom stage), the **Add Stage** button and the Pipeline Flow Preview underneath
+> **Highlight:** The **Add Stage** button
+> **Data:** demo data only
+
+2. Go to **Settings → Candidate XP** and set the **Stage SLA Timers**: the maximum number of days a candidate should stay in each stage. Breached SLAs trigger alerts, and the Pipeline's **Stages** tab shows who is past the target.
+3. Go to **Settings → Automations**. Under **Automation Rules**, click **Create Rule** (or start from a template). Give the rule a name, pick **When (Trigger)** (for example **Time in Stage Exceeded**, **Candidate Inactive**, **SLA Breached** or **Stage Changed**) and **Then do (Action)** (for example **Send Email**, **Move Stage**, **Notify Team** or **Trigger AI Screening**).
 
 ![[c-ch04-automation-rules-builder.png]]
 
-4. Set SLA targets per stage (e.g., Recruiter Screen ≤ 3 days, Tech Screen scheduled ≤ 5 days). The system will alert when SLAs slip.
-5. When you create a new requisition, choose the appropriate pipeline template. The stages, automation rules, and SLA targets all inherit.
-6. Cross-requisition metrics flow through to the analytics surface covered in [[01 How-To Documents/corporate/14-analytics-and-reporting|Chapter 14]].
+> [!screenshot] Screenshot needed: Create Automation Rule dialog (c-ch04-automation-rules-builder.png)
+> **Screen:** /dashboard/business/settings?tab=automations → Create Rule
+> **Show:** The Create Automation Rule dialog with Rule Name filled in, When (Trigger) set to Time in Stage Exceeded with "After how many days?" showing, and Then do (Action) set to Notify Team
+> **Highlight:** The trigger and action fields
+> **Data:** demo data only
 
-Don't go wild with custom stages on day one. Start with the default 5-stage template, find the actual gaps from a month of running real reqs, then add the stages you genuinely need. Pipeline templates are easy to over-engineer.
+4. For rules that apply to one requisition only, open that job's **Pipeline → Auto-Pilot** tab. Auto-Pilot rules act when a card enters a stage, sits too long, or gets scored.
+5. Cross-requisition metrics flow through to the analytics surface covered in [[01 How-To Documents/corporate/14-analytics-and-reporting|Chapter 14]].
+
+Don't go wild with custom stages on day one. Start with the default stages, find the actual gaps from a month of running real reqs, then add the stages you genuinely need. Stages are easy to over-engineer.
 
 ## Draft the job description with AI
 
-### AI JD Writer — _Tier: Premium_
+### AI JD Writer
 
-**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/ai-writer](https://www.sebenzahub.co.za/dashboard/business/ai-writer), in the **Post Jobs** sidebar group.
+**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/ai-writer](https://www.sebenzahub.co.za/dashboard/business/ai-writer), in the **Post Jobs** sidebar group. The page is called **AI Job Description Writer**.
 
-**What it does.** Given a role title, a department, and a few seed bullet points (responsibilities, must-have skills, level), the AI JD Writer produces a structured job description: summary, responsibilities, requirements, nice-to-haves, and a benefits block. Output respects your **Brand Voice** profile (covered in [[01 How-To Documents/corporate/11-communication-and-automation|Chapter 11]]) so the result reads like your company, not generic LLM prose.
+**What it does.** You fill in a brief (job title, seniority, department, industry, location, employment type, work arrangement, tone, audience, length and skills) and the AI writes the description. Three buttons at the top start a draft: **New JD**, **Import & enhance** (improve a description you already have) and **Three variations**. Each draft then has tabs to improve it: **Brief**, **Description**, **Scores & bias**, **Readability**, **Forecast**, **Personas & objections**, **Competitors & tone**, **Channels**, **Versions & compare**, **AI review & sections**, **Languages** and **Interview kit**. Your saved drafts are on **Drafts**. If your **Brand Voice** profile is active (covered in [[01 How-To Documents/corporate/11-communication-and-automation|Chapter 11]]), the AI writes in that voice.
+
+> [!screenshot] Screenshot needed: AI Job Description Writer with a draft open
+> **Screen:** /dashboard/business/ai-writer
+> **Show:** The page head with the eyebrow "Business · AI JD Writer" and the **New JD**, **Import & enhance** and **Three variations** buttons, with a demo draft open on the Description tab and the tab strip visible
+> **Highlight:** The **New JD** button and the tab strip
+> **Data:** demo data only
 
 **When to use it.** When you're spinning up a new requisition and don't have a maintained JD library — most corporates don't, even when they think they do. Treat the output as a strong first draft your hiring manager edits, not a final document.
 
-While the AI is working you'll see a multi-phase **AI Progress Messaging** indicator — drafting, validating, scoring, finalising — so you know the model is progressing rather than wondering if the page has hung.
+**Hand it to a job.** When the draft is ready, click **Use in a job** (on the Brief tab) or **Create the job from this draft**. The Jobs create pane opens with the title, sections and brief filled in. It's a copy: changing the draft afterwards doesn't change the job.
 
 ## Configure screening criteria
 
-### Screening Roles — _Tier: Standard_
+### Screening Roles
 
-**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/screening-roles](https://www.sebenzahub.co.za/dashboard/business/screening-roles), in the **Screen & Evaluate** sidebar group. You'll configure it during requisition setup, then revisit it from the screening surface as criteria evolve — see also [[01 How-To Documents/corporate/07-screening-and-evaluating|Chapter 7]].
+**Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/screening-roles](https://www.sebenzahub.co.za/dashboard/business/screening-roles), in the **Screen & Evaluate** sidebar group. See also [[01 How-To Documents/corporate/07-screening-and-evaluating|Chapter 7]].
 
-**What it does.** Screening Roles is where you define the qualifying questions and minimum criteria that attach to a role — work eligibility, notice period, salary expectation, must-have qualifications, location preferences. The criteria flow into the application form candidates fill out and into the screening tools in [[01 How-To Documents/corporate/07-screening-and-evaluating|Chapter 7]] (notably the Screening Bot).
+**What it does.** A screening role holds the criteria the AI ranks candidates against: must-have skills, nice-to-have skills, knockouts and scoring weights. Set one up per role, or per family of roles you fill often, so the whole team screens the same way. A screening role stands on its own; you add candidates to it and screen them there (Chapter 7).
 
-**When to use it.** Set this up before you publish the role. Every requisition you publish without screening criteria forces the recruiter to re-ask the same five questions on every first call — which is the time tax that screening is meant to remove. Even a minimal set (work eligibility, notice period, expected salary) saves real recruiter hours per role.
+**When to use it.** Set it up when you publish a role you expect a lot of applications for. Saving a role scores nobody and tells nobody; nothing happens until you add candidates.
 
 **How to use it.**
 
-1. Open Screening Roles and either pick a saved template or create one fresh.
-2. Add the qualifying questions: free-text, multi-choice, or numeric (e.g., notice period in days). Mark the must-haves so candidates that fail them are surfaced visibly in the pipeline rather than getting lost.
-3. Save the screening role and attach it to the requisition you're publishing. The same screening role can be reused across requisitions in the same role family.
+1. Open Screening Roles and click **Create Screening Role**.
+2. Fill in the **Job title**, **Urgency**, **Description**, **Department** and **Location**. Click **AI generate criteria** to have the AI suggest the criteria from the title and description.
+3. Review the **Must-have skills** (at least one is required), **Nice-to-have skills**, **Knockouts** and **Scoring weights** (**Must-have skills**, **Nice-to-have skills**, **Experience relevance** and **Overall quality**, which must total 100%). Click **Create role**.
+
+> [!screenshot] Screenshot needed: Create a screening role
+> **Screen:** /dashboard/business/screening-roles → Create Screening Role
+> **Show:** The "Create a screening role" slip with Job title, Urgency, Description, Department and Location filled in, the must-have and nice-to-have skills, and the **AI generate criteria** and **Create role** buttons
+> **Highlight:** The **AI generate criteria** button
+> **Data:** demo data only
+
+**Screening questions on the job.** Separately, the job's create pane has **Screening questions** on its **Apply** tab, where you can type yes/no questions and tick **Must answer Yes**. Today these are recorded on the posting only: applicants are not asked them yet, and nobody is knocked out automatically.
 
 ## Distribute the role
 
-### Content Repurpose — _Tier: Premium_
+### Content Repurpose
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose), in the **Communication & Automation** sidebar group, next to Brand Voice — see also [[01 How-To Documents/corporate/11-communication-and-automation|Chapter 11]].
 
-**What it does.** Takes a published job and produces channel-shaped variants: a LinkedIn post, a shorter X/Twitter version, a WhatsApp broadcast snippet, and an internal Slack message. Each variant respects the platform's character and formatting limits and your Brand Voice profile.
+**What it does.** Pick one of your job postings under **Generate Channel Content** and click **Generate All**. The AI writes four versions from the job's details: **WhatsApp**, **LinkedIn**, **Email** (subject and body) and **SMS**. Each tab has a copy button so you can paste the text where you need it.
 
-**When to use it.** Every time you publish a role you intend to push beyond the career page. Saves the recruiter an hour of reformatting and produces sharper, on-brand copy than most people write at 4pm.
+> [!screenshot] Screenshot needed: Content Repurpose results
+> **Screen:** /dashboard/business/content-repurpose
+> **Show:** A demo job picked in "Select a job posting", the **Generate All** button, and the generated content with the WhatsApp, LinkedIn, Email and SMS tabs, WhatsApp open
+> **Highlight:** The channel tabs and a copy button
+> **Data:** demo data only
+
+**When to use it.** Every time you publish a role you intend to push beyond the career page. Saves the recruiter an hour of reformatting. Read each version before you post it.
 
 ## Checklist
 
-- [ ] You've decided whether to start on Basic ATS or jump straight to Full ATS
-- [ ] You've created and published your first requisition with a sourcing channel mix that matches the role
-- [ ] The Brand Voice profile is set so AI JD Writer produces on-brand copy (configured in Chapter 11)
-- [ ] A screening role with at least the basic qualifying questions is attached to every published role
-- [ ] If on Full ATS: pipeline templates are defined per role family, with automation rules and SLA targets
+- [ ] You know your plan's job-post limit and how many pipeline stages and automation rules it includes
+- [ ] You've created, saved and published your first job
+- [ ] The Brand Voice profile is set so the AI JD Writer produces on-brand copy (configured in Chapter 11)
+- [ ] A screening role exists for each role family you fill often
+- [ ] Your pipeline stages, SLA timers and any automation rules are set in Settings
 - [ ] Content Repurpose has been used for any role distributed beyond the career page
 
 ## Features covered in this chapter
 
-| # | Feature | Tier | Route |
-|---|---------|------|-------|
-| 1 | Jobs (requisition register) | Standard (Basic) · Premium (Full ATS) | [https://www.sebenzahub.co.za/dashboard/business/jobs](https://www.sebenzahub.co.za/dashboard/business/jobs) |
-| 2 | AI JD Writer | Premium | [https://www.sebenzahub.co.za/dashboard/business/ai-writer](https://www.sebenzahub.co.za/dashboard/business/ai-writer) |
-| 3 | Screening Roles | Standard | [https://www.sebenzahub.co.za/dashboard/business/screening-roles](https://www.sebenzahub.co.za/dashboard/business/screening-roles) |
-| 4 | Content Repurpose | Premium | [https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose) |
+| # | Feature | Where |
+|---|---------|-------|
+| 1 | Jobs and the create pane | [https://www.sebenzahub.co.za/dashboard/business/jobs](https://www.sebenzahub.co.za/dashboard/business/jobs) |
+| 2 | Pipeline stages, SLA timers, automation rules | Settings → Pipeline, Candidate XP, Automations |
+| 3 | AI JD Writer | [https://www.sebenzahub.co.za/dashboard/business/ai-writer](https://www.sebenzahub.co.za/dashboard/business/ai-writer) |
+| 4 | Screening Roles | [https://www.sebenzahub.co.za/dashboard/business/screening-roles](https://www.sebenzahub.co.za/dashboard/business/screening-roles) |
+| 5 | Content Repurpose | [https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose) |
 
 ## Next chapter
 

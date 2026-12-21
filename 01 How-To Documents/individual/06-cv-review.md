@@ -2,8 +2,8 @@
 title: "Chapter 6 — Running CV Review"
 type: concept
 created: 2026-04-09
-updated: 2026-04-25
-tags: [how-to, individual, cv, ai, cv-review, ats, bullet-writer, recruiter-lens, action-plan]
+updated: 2026-12-21
+tags: [how-to, individual, cv, ai, cv-review, ats, bullet-transformer, recruiter-lens, action-plan]
 status: active
 user-types: [individual]
 ---
@@ -16,9 +16,15 @@ Plan on about 30 minutes the first time — most of that spent acting on the fee
 
 ![[i-ch06-cv-review-nav.png]]
 
+> [!screenshot] Retake i-ch06-cv-review-nav.png
+> **Screen:** /dashboard/individual/cv-review
+> **Show:** The sidebar with the Home & Profile group open (Profile, CVs & Letters, CV Templates, CV Review, Cover Letter, Skills & Credentials) and CV Review selected, next to the "AI CV Review & Intelligence" header and the Review Configuration card
+> **Highlight:** CV Review in the sidebar
+> **Data:** demo data only
+
 ## What CV Review actually is
 
-CV Review is not a single AI run. It's a **dashboard of fourteen analyses** that each look at your CV through a different lens — recruiter, ATS scanner, hiring manager, bias detector, interview coach. You run the ones that matter to you, in any order, and read the results in tabs that all sit in the same page.
+CV Review (the page is headed **AI CV Review & Intelligence**) is not a single AI run. It's a **dashboard of fourteen analyses** that each look at your CV through a different lens — recruiter, ATS scanner, hiring manager, bias detector, interview coach. One **Full Analysis** click runs most of them at once; you can also run any single tab on its own. The results sit in tabs on the same page.
 
 The fourteen lenses are:
 
@@ -26,43 +32,49 @@ The fourteen lenses are:
 |---|-----|-------------|
 | 1 | **Overview** | Section-by-section scoring (summary, experience, education, skills) with quick-win suggestions and a single overall score |
 | 2 | **ATS Scanner** | Simulates an Applicant Tracking System parse — flags formatting that breaks parsers, missing sections, keyword density |
-| 3 | **Keywords** | Compares your CV against role keywords for your target role; ranks each as critical, important, or nice-to-have |
+| 3 | **Keywords** | Compares your CV against role keywords for your target role; ranks each as Critical, Important, or Nice to Have |
 | 4 | **Achievements** | Identifies vague responsibility-statements and rewrites them as quantified impact bullets, with example metrics |
 | 5 | **Red Flags** | Surfaces what a sceptical recruiter notices: employment gaps, inconsistencies, length issues, common mistakes |
 | 6 | **Readability** | Scores how easily a recruiter can absorb the CV in a 6–15 second scan |
-| 7 | **Benchmark** | Compares your CV against industry averages and top performers in your target role; estimates salary impact |
+| 7 | **Benchmark** | Compares your CV against industry averages and top performers for your target role and industry; gives a salary impact estimate |
 | 8 | **Before/After** | Shows weak passages from your current CV next to AI-generated rewrites you can paste straight in |
-| 9 | **Recruiter Lens** | The six-second pile decision — would a recruiter strong-yes, strong-no, or maybe this CV, and why |
+| 9 | **Recruiter Lens** | The six-second pile decision — would a recruiter put this CV on the yes, maybe, or no pile, and why |
 | 10 | **JD Match** | Paste a real job description; see exactly which JD keywords your CV does and doesn't hit |
-| 11 | **Action Plan** | A weekly schedule of fixes with projected score gains — what to do this week, next week, week three |
+| 11 | **Action Plan** | A phased plan of fixes, each phase with tasks and time estimates, plus a week-by-week schedule |
 | 12 | **Narrative** | Scores the *story* the CV tells about your career path — does it look intentional or scattered? |
 | 13 | **Bias Shield** | Detects content that might trigger unconscious bias (age, gender, language) and suggests neutral phrasings |
-| 14 | **Interview Prep** | Predicts the questions a recruiter will ask based on what's on your CV; flags weak spots before the interview |
+| 14 | **Interview Prep** | Predicts the tough questions a recruiter will ask based on what's on your CV; flags weak spots before the interview |
 
-A **History** tab tracks every review run so you can see your score climb over time and confirm that yesterday's rewrites actually moved the needle.
+A **History** tab keeps **Saved Reports** (snapshots you save, with a score trend chart across them) and a **This Session** log, so you can see your score climb over time and confirm that yesterday's rewrites actually moved the needle.
 
-> **Re-running within a session window doesn't burn another credit.** If you re-open the same review tab on the same CV inside a session window, the platform reuses the cached result rather than calling the AI again. Credits are only consumed when you run a fresh analysis on a changed CV or after the session window has expired.
+> **How reviews are counted.** One **Full Analysis** click counts as one review, however many tabs it fills in. Running a single tab on its own also counts as one review. Opening a tab that already has results does not run it again.
 
 ## Step 1 — Open the dashboard and pick the CV
 
 ### AI CV Review — _Tier: see Pricing_
 
-**What this feature is.** AI CV Review is the multi-lens scoring suite above. Each tab is a separate AI call against your CV — they share results but you only spend a credit on the tabs you actually run. Each run produces structured feedback you can act on directly inside the page.
+**What this feature is.** AI CV Review is the multi-lens scoring suite above. **Full Analysis** runs the core analyses in one go; JD Match and Action Plan run from their own tabs. Each run produces structured feedback you can act on directly inside the page.
 
-**Why it matters.** Most candidates rewrite their CV before every senior application, and the metering matches that cadence. A focused rewrite cycle is usually 3–5 review runs across different tabs — paid tiers give you a monthly allowance that covers full rewrite passes, with the higher tier sized for people who tailor a fresh CV per application. See Pricing for the current per-month limits.
+**Why it matters.** Most candidates rewrite their CV before every senior application, and the metering matches that cadence. A focused rewrite cycle is usually a Full Analysis plus a few single-tab re-runs — paid tiers give you a monthly allowance that covers full rewrite passes, with the higher tiers sized for people who tailor a fresh CV per application. See Pricing for the current per-month limits.
 
 **How to use it.**
 
 1. Open **CV Review**: [https://www.sebenzahub.co.za/dashboard/individual/cv-review](https://www.sebenzahub.co.za/dashboard/individual/cv-review)
-2. Pick the CV you want reviewed from the dropdown. If you have more than one CV from Chapter 5, start with your default.
+2. In the **Review Configuration** card, pick the CV you want reviewed from **Select CV** (your default CV is marked with a star). If you have more than one CV from Chapter 5, start with your default.
 
 ![[i-ch06-cv-review-select-dialog.png]]
 
-3. Type in your **target role** (e.g. *Senior Product Manager*) and **target industry** (e.g. *FinTech*). A few of the tabs — Keywords, Benchmark, JD Match — won't do anything useful without these. Start with them filled in.
-4. Click **Run Overview** to generate the baseline section-by-section score. The AI takes about 30 seconds to a minute. The Overview tab populates first; the score ring at the top of the page shows your overall number.
-5. From there, click into any of the other 13 tabs. Each one runs its own analysis on demand — you don't pay for analyses you don't open.
+> [!screenshot] Retake i-ch06-cv-review-select-dialog.png
+> **Screen:** /dashboard/individual/cv-review → Review Configuration
+> **Show:** The Review Configuration card with a demo CV picked in Select CV, Target Role and Target Industry filled in, and the Full Analysis button
+> **Highlight:** Select CV and the Full Analysis button
+> **Data:** demo data only
 
-Free tier users can't run the review at all — the upgrade prompt appears when you click Run.
+3. Fill in **Target Role** (e.g. *Senior Product Manager*) and **Target Industry** (e.g. *FinTech*). Keywords needs a target role and Benchmark needs both, so start with them filled in. If you're reviewing for one specific job, open **Paste a job description for targeted analysis (optional)** and paste it in.
+4. Click **Full Analysis**. It runs the Overview and the other core analyses together (Keywords and Benchmark join in when role and industry are filled in). Each takes about 30 seconds to a minute; a counter shows how many analyses are complete. The overall score ring and the score bars appear above the tabs.
+5. From there, click into any tab to read its results. **JD Match** and **Action Plan** are not part of Full Analysis — run them from their own tabs when you need them.
+
+On the Free plan you get one review to try it out. Paid plans get a monthly allowance (see Pricing).
 
 ## Step 2 — Read the Overview properly
 
@@ -70,7 +82,13 @@ The instinct most people have when they see AI feedback is to skim, feel mildly 
 
 ![[i-ch06-cv-review-score-card.png]]
 
-The Overview tab leads with **Quick Wins** — a small list of changes you can make in 30 seconds that move the score immediately. Do those first. Then work through the per-section scores. For each piece of feedback, ask:
+> [!screenshot] Retake i-ch06-cv-review-score-card.png
+> **Screen:** /dashboard/individual/cv-review → Overview tab (after Full Analysis)
+> **Show:** The overall score ring with "N of M analyses complete", the score bars (Content Quality, ATS Compatibility, Keyword Optimization, Achievement Impact, Safety Score, Readability, Industry Match, Career Narrative, Bias Protection, Interview Readiness), the tab row, and the Quick Wins card
+> **Highlight:** The overall score ring and Quick Wins
+> **Data:** demo data only
+
+The Overview tab leads with **Quick Wins — Instant Improvements** — a small list of changes you can make in 30 seconds that move the score immediately. Do those first. Then work through the per-section scores. For each piece of feedback, ask:
 
 1. **Is the criticism accurate?** Re-read the bullet point or section it's flagging. Does the problem actually exist?
 2. **Is the suggested fix the right fix?** Sometimes the AI proposes a specific rewrite. Sometimes you'll have a better one. Use whichever is stronger.
@@ -90,43 +108,55 @@ You don't need to run all fourteen tabs every time. Pick the ones that match wha
 | You have interviews coming up | **Interview Prep**, **Red Flags**, **Achievements** |
 | You don't know where to start | **Overview** → **Action Plan** (it tells you what to do for the next three weeks) |
 
-The **Action Plan** tab is the one to bookmark. It takes your overview score and turns it into a weekly schedule of fixes with projected gains — week 1 these tasks, week 2 those, expected score after each week. It's the closest thing to a coach the platform has for CV work.
+The **Action Plan** tab is the one to bookmark. Click **Generate Action Plan** and it turns your overview results into a phased plan — each phase with tasks, priorities and time estimates — plus a week-by-week schedule. It's the closest thing to a coach the platform has for CV work.
 
 ## Step 4 — Make the changes
 
-Open My CVs in another tab (or the CV Builder if you want the live preview). Edit the CV directly. Common changes you'll make:
+Open My CVs in another tab (or the CV Templates page if you want the live preview). Edit the CV directly. Common changes you'll make:
 
 - **Tighten the summary.** The AI will almost always tell you your summary is generic. It probably is. Rewrite it to say *what role you want* and *one specific reason you're a good fit*.
 - **Quantify bullet points.** Where you wrote "Managed customer support team," add the team size, the volume of tickets, or the metric you owned. If you don't remember the exact number, use a defensible estimate.
 - **Add missing keywords.** If the Keywords tab says your CV is missing terms a recruiter would search for, work them in *naturally* — don't keyword-stuff. One mention each, in context.
-- **Fix the ATS-breaking formatting.** Tables, text boxes, headers/footers, columns, and fancy fonts can confuse ATS parsers. The ATS Scanner tab will tell you exactly which to remove. The Gallery and most Signatures in CV Builder are ATS-friendly by default — switching template often fixes a cluster of issues at once.
+- **Fix the ATS-breaking formatting.** Tables, text boxes, headers/footers, columns, and fancy fonts can confuse ATS parsers. The ATS Scanner tab will tell you exactly which to remove. Switching to a simpler Standard design on the CV Templates page (Chapter 5) often fixes a cluster of issues at once.
 - **Neutralise bias triggers.** If Bias Shield flags age-disclosing language ("over 20 years' experience"), school-elite signals, or gendered phrasings, swap to the suggested neutral version.
 
 The bullet-quantification step is the one most people fumble. There's a separate tool for that.
 
 ### Bullet Transformer — _Tier: see Pricing_
 
-**What this feature is.** Bullet Transformer rewrites vague experience bullets — "Managed social media" — into impact bullets — "Grew LinkedIn followers 340% in 6 months, driving 42 qualified inbound leads" — using your actual details. You feed it the weak bullet plus any context you have, and it returns a tighter, results-led version.
+**What this feature is.** Bullet Transformer (the **Resume Bullet Transformer**) rewrites vague experience bullets — "Managed social media" — into impact bullets — "Grew LinkedIn followers 340% in 6 months, driving 42 qualified inbound leads" — using your actual details. You feed it your weak bullets plus an optional target role and industry, and it returns tighter, results-led versions.
 
 **Why it matters.** The difference between a CV that gets interviews and one that doesn't is the bullets — specifically whether they show impact in numbers. Most candidates know their bullets are weak but freeze when asked to rewrite them. This tool unsticks that, transforming average CVs into ones that actually generate interviews.
 
 **How to use it.**
 
 1. The fastest path is the **Before/After** tab in CV Review — it pre-loads the bullets it identified as weak and proposes rewrites side-by-side. Pick the rewrites you like, copy them out.
-2. For one-off bullets, open **Coaching**: [https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching) — and switch to the **Bullet Transformer** tab. Paste the weak bullet, add any extra context the AI doesn't have (the actual numbers, the team size, the specific outcome). The more truth you give it, the better the rewrite.
-3. Pick from the suggested rewrites, or use one as a starting point and edit. Paste the final version into your CV in My CVs.
+2. For one-off bullets, open **Coaching**: [https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching) — and pick **Bullet Transformer** from the **Documents & Profile** group of tools. Paste your bullets into **Resume Bullets** (one per line), and add a **Target Role** and **Industry** if you have them (both optional). Put the real details in the bullets themselves (the actual numbers, the team size, the specific outcome). The more truth you give it, the better the rewrite.
+3. Read the before/after pairs and the overall improvement. Use a rewrite as-is or as a starting point and edit. Paste the final version into your CV in My CVs.
 4. Repeat for every weak bullet in the same review pass — don't switch contexts back and forth.
 
 ![[i-ch06-bullet-writer-before-after.png]]
 
+> [!screenshot] Retake i-ch06-bullet-writer-before-after.png
+> **Screen:** /dashboard/individual/cv-review → Before/After tab
+> **Show:** One Before/After card with a weak demo passage on the left and the AI rewrite on the right, with the copy button
+> **Highlight:** The After panel
+> **Data:** demo data only
+
+> [!screenshot] Screenshot needed: Bullet Transformer in Coaching
+> **Screen:** /dashboard/individual/coaching → Documents & Profile → Bullet Transformer
+> **Show:** The Resume Bullet Transformer with two demo bullets in Resume Bullets, a Target Role filled in, and the results showing Overall Improvement and before/after pairs
+> **Highlight:** The Resume Bullets box
+> **Data:** demo data only
+
 ## Step 5 — Re-run the review
 
-After you've made changes, run the **Overview** again on the same CV. Two reasons:
+After you've made changes, run **Full Analysis** again on the same CV (or re-run just the tabs you worked on). Two reasons:
 
 1. To confirm the issues you fixed are actually gone
 2. To catch any new issues introduced by your edits (it happens — a rewritten summary can introduce new problems)
 
-The **History** tab keeps the full timeline of your runs, so you can confirm your score actually went from 62 → 78 → 88 across three rewrites and not just feel like it did.
+Click **Save snapshot** after each round. The **History** tab's Saved Reports chart then shows your score trend across snapshots, so you can confirm your score actually went from 62 → 78 → 88 across three rewrites and not just feel like it did.
 
 You're done when the review either shows no major issues or only flags things you've made a deliberate decision to leave as they are.
 
@@ -152,21 +182,21 @@ Be aware of the limits:
 
 | Problem | What to do |
 |---------|------------|
-| Review didn't pick up changes I made | Re-save the CV in My CVs first, then re-run the Overview |
+| Review didn't pick up changes I made | Re-save the CV in My CVs first, then run Full Analysis again |
 | Review keeps suggesting the same thing I already addressed | Re-read your edit — the AI may be right that the underlying problem isn't fully fixed |
 | Review feels generic / unhelpful | Make sure target role and target industry are filled in — most tabs are noticeably better with them |
-| Review flags ATS issues I don't know how to fix | Switch to a Gallery or Signature layout in CV Builder (Chapter 5) — they're ATS-friendly by default |
-| I'm out of monthly credits | Each tab is a separate run; you can spread a rewrite cycle across the start and end of the month, or upgrade to Premium for 50/month |
-| Keywords / Benchmark / JD Match show empty results | These tabs need a target role + industry (Keywords, Benchmark) or a pasted JD (JD Match) before they have anything to analyse |
+| Review flags ATS issues I don't know how to fix | Switch to a simpler Standard design on the CV Templates page (Chapter 5) |
+| I'm out of monthly reviews | Use Full Analysis (one review for the whole set) instead of running tabs one by one, wait for next month, or upgrade to Growth for 50/month |
+| Keywords / Benchmark / JD Match show empty results | These tabs need a target role (Keywords), a target role and industry (Benchmark), or a pasted job description (JD Match) before they have anything to analyse |
 
 ## Checklist
 
-- [ ] Ran the Overview tab on at least one CV
+- [ ] Ran Full Analysis on at least one CV
 - [ ] Read the feedback properly, end to end
 - [ ] Ran at least three of the specialised tabs (ATS, Keywords, Achievements, Recruiter Lens, etc.)
 - [ ] Made at least three substantive edits based on the feedback
 - [ ] Used Bullet Transformer (or the Before/After tab) to rewrite at least two weak bullets
-- [ ] Re-ran the Overview and confirmed the score moved
+- [ ] Re-ran the review and confirmed the score moved
 - [ ] Looked at the Action Plan tab to plan the next round of changes
 - [ ] You feel comfortable that your CV would survive a 15-second recruiter scan
 
