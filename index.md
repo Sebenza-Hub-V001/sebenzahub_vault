@@ -9,7 +9,7 @@ status: active
 
 # Wiki Index
 
-> Last updated: 2026-12-18 (app changes merged since 2026-12-17, up to app commit `46123adf6`) | Pages: 92 | Sources: 16 (+11 raw docs) | Presentations: 0 | How-To's: 3 manuals + 3 quick-starts | AI Features: 152 | Endpoints: 3,741 | Tables: 820+ (delta pending re-count) | Migrations: 87 (was 37, +50 in 2026-04-21 → 2026-05-06 window)
+> Last updated: 2026-12-21 (app changes merged since 2026-12-18, up to app commit `fbb163f3c` on `main`; see [[Sync log]]) | Pages: 94 | Sources: 16 (+11 raw docs) | Presentations: 0 | How-To's: 3 manuals + 3 quick-starts | AI Features: 152 | Endpoints: 3,741 | Tables: 820+ (delta pending re-count) | Migrations: 87 (was 37, +50 in 2026-04-21 → 2026-05-06 window)
 
 ## Entities
 - [[01-entities/sebenza-hub]] — Multi-sided recruitment & career SaaS platform (South Africa)
@@ -35,6 +35,7 @@ status: active
 - [[02-concepts/whatsapp-integration]] — WhatsApp Business API: apply, campaigns, chatbots
 - [[02-concepts/tech-stack]] — React + Express + PostgreSQL + Railway
 - [[02-concepts/seo-strategy]] — SEO implementation (mature foundation) + content growth strategy
+- [[02-concepts/public-help-pages]] — Public Watch Videos page (portal picker) and Knowledge Base Articles page (added 2026-12-21)
 
 ## Workflows
 - [[03-workflows/individual-journey]] — Complete 57-feature journey: hiring + AI tools + learning + career dev + community

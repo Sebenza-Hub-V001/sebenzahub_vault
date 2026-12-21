@@ -2,7 +2,7 @@
 title: "Chapter 5 — Your agency profile"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-21
 tags: [how-to, recruiter, profile, agency-page, card, branding]
 status: draft
 user-types: [recruiter]
@@ -75,6 +75,8 @@ Upload your B-BBEE certificate here with **Upload the certificate**. The **B-BBE
 ### Settings
 
 - **Agency link** — the address you send clients and candidates. You can **Copy** it or **Change the link**. Your page lives at `sebenzahub.co.za/agency/<your-firm>`, and each recruiter's card sits under it.
+  - **No link yet?** If the firm has never saved a link, the field reads **No link yet** and the button reads **Choose the link**. The suggested link is made from the agency name, with accents folded (Café Talent becomes `cafe-talent`). The page and the cards on it open once a link is saved.
+  - **Link rules.** 3 to 60 lower-case letters, digits or dashes. A few reserved words (such as `admin`, `api`, `settings`, `new` and `edit`) are refused. The dialog warns you straight away if another agency or a colleague already uses the link.
 - **Who can open it** — one choice for the whole page: **Public** (anyone, including search engines), **Registered Users Only**, **Clients Only** or **Private** (nobody outside the firm).
 - **What the agency page shows** — switch each part of the page on or off, such as statistics, team, case studies, fees and B-BBEE.
 
@@ -87,27 +89,34 @@ Upload your B-BBEE certificate here with **Upload the certificate**. The **B-BBE
 - **Name**, **Email**, **Phone** and **Preferred contact**.
 - **Professional bio** — click **Write it with AI** for a first draft, then make it sound like you.
 - **Specialisations** and **Years of experience**.
-- **Capacity & availability** — your **Availability**, **Capacity signal**, **Most mandates at once** and **Capacity by sector**. Clients see whether you can take their search. Keep it honest.
+- **Capacity & availability** — your **Availability**, **Capacity signal**, **Most mandates at once** and **Capacity by sector**. It is kept on your profile; the public card does not print it. Keep it honest.
 - **WhatsApp Business** — your own **WhatsApp number**, verified with a code. It's yours, not the agency's, and WhatsApp sends are counted against it.
-- **Video introduction** — paste a **Video URL**. You can add a **Transcript** and run **Analyse the transcript** for AI feedback.
+- **Video introduction** — paste a **Video URL**. It is kept on your profile, but your card does not play it. You can add a **Transcript** and run **Analyse the transcript** for AI feedback.
 - **Scheduling link** and **Timezone**.
 
 ### Credentials
 
-- **Certifications** and **Awards & recognition**.
-- **Languages** — candidates look for theirs among the official languages.
-- **Client testimonials** — use **Ask a client** to send a request. A testimonial the client answers is marked as answered by them. One you type yourself is marked as your claim. Both show on your card.
+- **Certifications** — your card prints each one with its issuer and year, for example "Recruitment Practice · Issuing body · 2022".
+- **Awards & recognition** — kept on file. Your card does not print awards.
+- **Languages** — candidates look for theirs among the official languages. Your card prints them.
+- **Client testimonials** — use **Ask a client** to send a request. A testimonial the client answers is marked as answered by them. One you type yourself is marked as your claim. Your card prints neither; they count toward the **Client Endorsed** badge (Chapter 6).
 - **Success stories**.
 - **Tools & methods** (Tools, Recruitment methods, ATS integrations). These are not shown on your card, but the AI writers use them.
 - **Social proof summary** — click **Write it with AI** to turn your record into a short summary.
 
 ### Your card
 
-- **Your link** — your card's address, with **Copy** and **Change the link**.
-- **On your card** — choose what your card prints and how clients reach you, and **Set your hours** (working hours, SAST).
-- **Show me in the Team section** — list yourself on the agency page.
-- **POPIA** — tick **I adhere to the Protection of Personal Information Act** to show the POPIA Compliant badge. It's your own declaration.
+- **Show me in the Team section** — list yourself on the agency page. Off, and the agency page shows no card for you and your link opens nothing.
+- **Your link** — your card's address, with **Copy** and **Change the link**. Until the agency page has a link, it reads **No link yet**.
+- **On your card** — your bio and specialisations always show. **Credentials** (your certifications) is yours to switch on or off.
+- **How clients reach you** — pick the **Route**:
+  - **Directly** — your booking link (the **Scheduling link** from About). Switch on **Show my email and WhatsApp** to also print your account email and your verified WhatsApp number. It is off until you switch it on, because it is yours to publish (POPIA).
+  - **Through the agency** — the agency's email and phone.
+  The list under it marks each button **On your card** or **Off your card**, and says why one is off.
+- **POPIA** — tick **I adhere to the Protection of Personal Information Act**. It's your own declaration, saved with your profile. Nothing checks it, and clients don't see it on your card.
 - **Turn claims into checks** — your trust badges. Chapter 6 explains them.
+
+> **What your card prints.** Your bio, specialisations, years of experience, certifications (if Credentials is on), languages and the contact buttons of your route. It does not print working hours, capacity, your video, awards, testimonials, trust badges or the POPIA declaration. Working hours are no longer asked for on this page.
 
 ![[r-ch05-your-card.png]]
 

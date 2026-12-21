@@ -2,7 +2,7 @@
 title: "Chapter 20 — Making an offer"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-21
 tags: [how-to, recruiter, offers, approvals, negotiation, offer-letters, pay-bands, acceptance-predictor, salary-calculator, paye]
 status: draft
 user-types: [recruiter]
@@ -102,7 +102,7 @@ Rounds beyond three usually mean one side is unrealistic. Talk to the client abo
 
 ## Step 8 — The answer
 
-- **Accepted** — click **Create the placement** (Chapter 21). Accepted offers with no placement show under **Accepted, not placed**.
+- **Accepted** — click **Create the placement** (Chapter 21). It opens **Placements** with the record slip already filled from the offer: candidate, job, start date and package. Accepted offers with no placement show under **Accepted, not placed**. Once the placement is recorded, the offer reads **Placed**.
 - **Declined** — record the reason. It feeds **Analytics**.
 - **No answer** — an offer **Past the respond-by** date can be followed up, given a new date, or left to lapse (**Let it lapse**).
 - **Withdraw** — pull an offer that's no longer valid. Answered offers can't be withdrawn.

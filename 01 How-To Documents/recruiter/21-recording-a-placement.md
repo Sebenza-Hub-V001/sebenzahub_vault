@@ -2,7 +2,7 @@
 title: "Chapter 21 — Recording a placement and revenue"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-21
 tags: [how-to, recruiter, placement, revenue, invoices, guarantees, submissions, onboarding, kpi]
 status: draft
 user-types: [recruiter]
@@ -37,7 +37,9 @@ Open **Placements**: [https://www.sebenzahub.co.za/dashboard/recruiter/placement
 
 ## Step 1 — Record the placement
 
-When an offer is accepted, click **Create the placement** on the offer (Chapter 20), or **Record a placement** on this page. Accepted offers that haven't been recorded yet wait under **Accepted offers not recorded**. That's a fee nobody has booked, so clear it quickly.
+When an offer is accepted, click **Create the placement** on the offer (Chapter 20). Placements opens with the record slip filled from that offer. You can also click **Record a placement** on this page. Accepted offers that haven't been recorded yet wait under **Accepted offers not recorded**. That's a fee nobody has booked, so clear it quickly.
+
+An offer that isn't tied to a candidate record and a job can't be recorded from the slip. The slip says so.
 
 Check that the placement has:
 
@@ -63,6 +65,12 @@ On **Money**, raise the invoice from the placement and record payments as they c
 - Send a reminder to the client's billing contact when an invoice is late.
 - You can send a client **every open invoice on one page**, for month-end or clients who pay in batches.
 - To write off a balance the firm won't collect, record it. It stays in the ledger.
+
+### Recorded in error?
+
+If a placement was recorded by mistake (wrong candidate, wrong role, a test), open it and click **Recorded in error**. Say why in a few words, then click **Void placement**. The placement leaves the book, your placement count and your public figures. The row and your reason stay on its trail. There is no Undo.
+
+You can only void a placement that has no invoice and no payment, and that hasn't fallen off or been written off. If an invoice is raised on it, void the invoice first. Right after you record a placement, the **Undo** on the confirmation also voids it.
 
 **Connect Sage or Xero** in your agency settings to keep invoices in step with your accounting system.
 

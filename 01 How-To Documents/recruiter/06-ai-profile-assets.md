@@ -2,7 +2,7 @@
 title: "Chapter 6 — Trust badges and your public card"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-21
 tags: [how-to, recruiter, trust, badges, card, capacity, agency-page]
 status: draft
 user-types: [recruiter]
@@ -10,7 +10,7 @@ user-types: [recruiter]
 
 # Chapter 6 — Trust badges and your public card
 
-When a client opens your card, they don't read every word. They scan for signs they can trust you: badges, a trust tier, real placement numbers and whether you have room for their search. This chapter explains each one, what earns it, and what clients actually see.
+Clients look for signs they can trust you: checked records, real placement numbers and honest credentials. This chapter explains the trust badges and tier, what earns them, and what clients actually see. Today the badges and tier are worked out on your Profile page, but the public card does not print them yet.
 
 Everything here lives on **Profile → You → Your card**: [https://www.sebenzahub.co.za/dashboard/recruiter/profile?tab=personal&personalSection=card](https://www.sebenzahub.co.za/dashboard/recruiter/profile?tab=personal&personalSection=card).
 
@@ -41,7 +41,7 @@ Badges come from **records**, not from figures you type in. The **Turn claims in
 | 6 | **Retention Star** | 5 or more recorded placements past 90 days, with at least 85% still in the job. |
 | 7 | **Response Champion** | No rule earns this yet. |
 
-You'll also see a **POPIA Compliant** badge if you tick the POPIA declaration on your card. It's your own statement, and nothing checks it.
+The POPIA declaration on Your card is your own statement. Nothing checks it, and clients don't see it on your card.
 
 ### Checked or claimed
 
@@ -50,7 +50,7 @@ Sebenza Hub is honest about where each badge comes from. The **Checked or claime
 - **Checked** — backed by a record, such as an ID check, a client who answered, or recorded placements.
 - **Claimed** — something you typed or declared yourself.
 
-Clients see both, so the fastest way to look trustworthy is to turn claims into checks: ask clients for testimonials rather than typing them, and record placements on the platform.
+Testimonials, badges and your POPIA declaration are not on your card. Still, turn claims into checks: ask clients for testimonials rather than typing them, and record placements on the platform. Checked records earn the badges, and recorded placements feed the real numbers clients do see.
 
 ### The fastest path up
 
@@ -65,17 +65,17 @@ Platinum takes real volume on the platform. You can't buy it or type it in.
 
 ## 3. Capacity
 
-Under **You → About → Capacity & availability** you tell clients whether you can take their search:
+Under **You → About → Capacity & availability** you record whether you can take a new search:
 
 - **Availability** and **Capacity signal** — how open you are to new work.
 - **Most mandates at once** — your own limit.
 - **Capacity by sector** — room per sector.
 
-Clients see this on your card as **Current capacity**. Be honest. Clients respect a recruiter who says "full" when they are full, and it stops work landing that you can't serve well. A good habit is to check it at the start of every week.
+This is kept on your profile. The public card does not print it. Be honest anyway. Clients respect a recruiter who says "full" when they are full, and it stops work landing that you can't serve well. A good habit is to check it at the start of every week.
 
 ## 4. Real numbers, not typed ones
 
-Your card and the agency page show statistics that come from placements **recorded on Sebenza Hub**, such as **Working days to fill (median)** and **Still in the job at 90 days**. Until you record placements, these stay empty. That's deliberate: clients can trust numbers they know you didn't type in.
+The agency page shows statistics that come from placements **recorded on Sebenza Hub**, such as **Working days to fill (median)** and **Still in the job at 90 days**. Until you record placements, these stay empty. That's deliberate: clients can trust numbers they know you didn't type in.
 
 ## 5. Market intelligence and benchmark
 
@@ -91,11 +91,11 @@ Each shows when it was last run. Run them again every few months so they stay cu
 There are two public pages:
 
 - **The agency page** at `sebenzahub.co.za/agency/<your-firm>` — Agency Info, Statistics, Team, Success stories, Fees, B-BBEE, Credentials, Languages and Open roles, plus **Get in touch** buttons. You choose which parts show under **Agency → Settings**.
-- **Your card**, under the agency page — your bio, specialisations, trust tier and badges, capacity, credentials and how to reach you.
+- **Your card**, under the agency page — your bio, specialisations, years of experience, certifications (with issuer and year), languages and how to reach you. It does not print badges, trust tier, capacity, working hours, your video, awards or testimonials.
 
 Who can open them depends on **Who can open it** in Agency → Settings (Public, Registered Users Only, Clients Only or Private).
 
-> **Earn the badges first, polish the words second.** A well-written bio with no checks reads weaker than a short bio with three checked badges.
+> **Build the record first, polish the words second.** Recorded placements give the agency page real numbers, and checked records earn your badges. Words you type are claims.
 
 ## Want a full brand page?
 

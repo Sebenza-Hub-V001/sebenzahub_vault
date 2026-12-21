@@ -2,7 +2,7 @@
 title: "Chapter 27 — POPIA in practice"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-21
 tags: [how-to, recruiter, popia, privacy, compliance, dsar, consent, retention, breaches, information-officer]
 status: draft
 user-types: [recruiter]
@@ -32,7 +32,7 @@ Open **Compliance** in the side menu (Compliance & Governance): [https://www.seb
 | **Filings** | Filings with the Information Regulator |
 | **Audit Trail** | A record of every action on the platform (Chapter 28) |
 
-On the **Candidates** page, the **Consent** and **Retention** tabs show the same picture for your candidate database.
+On the **Candidates** page, the **Consent** and **Retention** tabs show the same picture for your candidate database. The **No confirmed reason** view lists records with no confirmed lawful reason; nothing can be sent to them. A record whose reason was stored but nobody has confirmed it yet names that reason and says **not confirmed yet**.
 
 ![[r-ch27-popia-consent-dashboard.png]]
 
@@ -70,6 +70,10 @@ Consent is recorded at the key moments, for example:
 Every consent is recorded with the date and kept as evidence, even if the record is later removed. **Consents** shows them all, active and revoked.
 
 You don't have to capture consent by hand, but you must honour it. No WhatsApp consent means no WhatsApp marketing messages.
+
+**Why they got the email.** Every non-transactional email has an unsubscribe line that says why the person is getting it. Someone with a Sebenza Hub account reads that they opted in on Sebenza Hub. A candidate your agency added (typed in, from a CV or from a spreadsheet) reads that your agency holds their details for recruitment and contacted them through Sebenza Hub.
+
+**Book imports.** When someone from a **Bring your book** import says no or asks to be removed, their record is blanked, and the notes and work history attached to it are deleted too. Erasing an import row clears the name, phone, email, employer and city.
 
 ## Handling a data subject access request (DSAR)
 

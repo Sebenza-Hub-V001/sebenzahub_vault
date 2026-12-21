@@ -2,7 +2,7 @@
 title: "Recruiter Journey: The Complete Agency Experience"
 type: concept
 created: 2026-04-07
-updated: 2026-12-18
+updated: 2026-12-21
 tags: [workflow, recruiter, journey, placement, revenue, analytics, compliance, brand]
 sources: [repo-audit-2026-04-07, recruitment-features-2026-04-07, recruiter-journey-gap-analysis, code-review-2026-12-17]
 status: active
@@ -82,6 +82,8 @@ The firm is the account: team, jobs, candidates and billing sit under it. See [[
 Profile (`profile`)
   ├─ Agency → Details, Sectors, Fees, Transformation (B-BBEE certificate)
   └─ You → About (capacity & availability), Your card
+       (the public card prints bio, specialisations, years, certifications,
+        languages and the contact route; email and WhatsApp only after opt-in)
     ↓
 Trust tier from 7 badges (records, not claims):
   Identity Verified · LinkedIn Verified · B-BBEE Certified · Client Endorsed ·
@@ -164,7 +166,7 @@ Offers (`offers`) → Offers, Approvals, Negotiations, Letters, Templates,
   ├─ Counters answered before the respond-by date
   └─ Pay: benchmarking, salary calculator (PAYE/UIF), predictor (AI consent)
     ↓
-Accepted → "Create the placement"
+Accepted → "Create the placement" (opens Placements with the record slip filled from the offer)
 ```
 
 ## Step 9: Placement and revenue
@@ -172,6 +174,7 @@ Accepted → "Create the placement"
 ```
 Placements (`placements`) → Today, Placements, Money, Guarantees, Billings, Submissions
   ├─ Record a placement (fee, guarantee, start date)
+  ├─ Recorded in error → Void placement (reason kept; leaves every count; only with no invoice or payment)
   ├─ Confirm the start → invoice is raised
   ├─ Guarantee: free replacement, full refund, pro-rata credit or refund
   ├─ Check-ins at day 7, 30 and 60; Mark the guarantee passed / Record a fall-off

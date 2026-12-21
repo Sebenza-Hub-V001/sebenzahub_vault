@@ -2,7 +2,7 @@
 title: "Chapter 16 — The Pipeline (Kanban)"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-21
 tags: [how-to, recruiter, pipeline, kanban, daily-workflow, team-votes, auto-pilot, equity]
 status: draft
 user-types: [recruiter]
@@ -66,7 +66,7 @@ The quick filters answer the questions you ask most:
 
 - **Who waits on me here?**
 - **Which cards are over the SLA?** (past the stage's day target)
-- **Whose scorecard is owed?**
+- **Whose scorecard is owed?** (a scorecard filed from **Scheduling** counts, as well as one filed on **Scorecards**)
 - **How does each stage pass by group?**
 
 You can also filter by score: **Excellent** (80% and up), **Good** (60 to 79%), **Fair** (40 to 59%), **Low** (under 40%) or **Not scored**. Search by name, email or skills.

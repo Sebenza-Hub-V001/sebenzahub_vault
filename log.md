@@ -801,3 +801,20 @@
   - [[03-workflows/recruiter-journey]], [[03-workflows/business-journey]]
 - Not written up: the public Watch Videos page (`/watch-videos`), live counts on the sign-up pages, the "Top of this list" label on the public job board, portal address redirects, and name escaping in emails. No manual page covers them.
 - New pages: none
+
+## [2026-12-21] docs | App changes since 2026-12-18 synced into the vault
+- Source of truth: `Sebenza_Hub_Claude_V2` `origin/main`, commits `46123adf6` to `fbb163f3c` (201 commits, about 70 merged PRs), read as code diffs. The local checkout was on `claude/build-sebenza-hub-website-559Nz` with local edits, so it was fetched and read, not pulled.
+- What changed:
+  - Profile → You: **Set your hours** is gone. The public card prints bio, specialisations, years, certifications (now with issuer and year), languages and the contact route. Email and WhatsApp print only after **Show my email and WhatsApp** is on. Awards, testimonials, video, capacity, badges, tier and the POPIA declaration are not printed.
+  - Link dialogs: 3 to 60 characters, reserved words refused, a taken link warned about while typing, accents folded. **No link yet** / **Choose the link** when the firm has no saved link.
+  - Home: **Bring your book** imports only what the slip now says, asks **Which list is this?** for mixed rows, keeps a client's contact person, and fills blanks from repeat rows. The band labels a **Stored read** and Refresh works after a server error. Stored reads and the offline queue are per user and cleared at sign-out.
+  - Clients: website, LinkedIn, VAT and registration number are checked before saving.
+  - Offers → Placements: **Create the placement** opens a prefilled record slip. A placement **Recorded in error** can be voided and leaves every count.
+  - Pipeline: scorecards filed in Scheduling count as interview feedback.
+  - POPIA: the email footer says the agency holds the details unless the person has an account. Book-import deletions take notes and work history; import-row erasure covers employer and city. Candidates names stored-but-unconfirmed reasons.
+  - Jobs: OFO 2021 titles are tagged to sub-industries.
+  - Public site: Watch Videos has a portal picker and two new topics; new **Knowledge Base Articles** page under the How-To Guide menu.
+- Correction: Ch 6 said clients see trust badges, tier and capacity on the card. The code has not printed them since the card was rebuilt (#8146, #8147); the chapter now says so.
+- Pages touched: [[01 How-To Documents/recruiter/index]], recruiter chapters 03, 04, 05, 06, 08, 11, 16, 20, 21, 27, 29, [[02-concepts/authentication]], [[02-concepts/seo-strategy]], [[03-workflows/recruiter-journey]], [[index]]
+- New pages: [[02-concepts/public-help-pages]], [[Sync log]]
+- Checks: cross-site lint clean on both layers. No broken wikilinks in the touched pages (old log entries keep their placeholder links). No real client data added. Frontmatter valid on every touched page.

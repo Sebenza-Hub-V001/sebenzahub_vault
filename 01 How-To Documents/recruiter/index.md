@@ -2,7 +2,7 @@
 title: "Recruiter Training Manual"
 type: concept
 created: 2026-04-09
-updated: 2026-12-18
+updated: 2026-12-21
 tags: [how-to, recruiter, index]
 status: active
 user-types: [recruiter]
@@ -12,7 +12,7 @@ user-types: [recruiter]
 
 A complete guide for recruitment agencies on Sebenza Hub. Read Parts 1–5 in order if you're new — they walk you from signup to your first placement. Use Parts 6–11 as references when you need a specific tool or when something starts going wrong.
 
-> **Status:** Updated 18 December 2026 to match the app. All 34 chapters plus the Quick Start (Chapter 3.5) follow the current side menu, the five plans (Free, Starter, Growth, Pro, Enterprise) and the pages that now hold the old separate tools as tabs. Each chapter ends with a table that names the page and tab for every feature it covers.
+> **Status:** Updated 21 December 2026 to match the app. All 34 chapters plus the Quick Start (Chapter 3.5) follow the current side menu, the five plans (Free, Starter, Growth, Pro, Enterprise) and the pages that now hold the old separate tools as tabs. Each chapter ends with a table that names the page and tab for every feature it covers.
 
 ## How to use this guide
 

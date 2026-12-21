@@ -2,7 +2,7 @@
 title: "Chapter 3 — Naming your firm and your first day on Home"
 type: concept
 created: 2026-04-09
-updated: 2026-12-18
+updated: 2026-12-21
 tags: [how-to, recruiter, onboarding, home]
 status: draft
 user-types: [recruiter]
@@ -63,7 +63,15 @@ On your first day, Home shows a **Launch path** with a count such as "1 of 5 don
 
 Under the steps, **Recommended** shows two more:
 
-- **Bring your book** — import candidates and clients from a spreadsheet or another system. Candidates are asked for consent first.
+- **Bring your book** — import candidates and clients from a CSV or Excel file. Candidates are asked for consent first.
+
+> **What Bring your book imports.** Click **Read the file** for a preview before anything is stored.
+> - **Candidates:** name, phone, email and city. Each needs a **WhatsApp number**, because the consent ask goes by WhatsApp only. Anyone with no WhatsApp number is left out, even with an email.
+> - **Clients:** rows with a client name and no candidate name. Each client is added to Clients with the one contact person the file names, with their phone and email. Nobody on a client list is messaged.
+> - **Both a company and a person on a row?** The preview asks **Which list is this?**: **A client list** (the person is your contact there) or **A candidate list** (the company is where the person works). If the file mixes the two, split it and bring each list on its own.
+> - **Repeats:** a person who repeats in the same file is not asked twice. The repeat only fills a blank name, email or city. Anyone already in your agency's records is left unchanged.
+> - Other columns, such as role or notes, are not imported.
+> - If a candidate says no or asks to be removed, their record is blanked and the notes and work history attached to it are deleted too.
 - **Connect calendar and email** — Home reads your calendar to draw today's line of interviews and calls, and counts your email reply times.
 
 A sentence at the top tells you what to do next, for example "Your desk opens in two steps." Two buttons sit beside it: **Open my profile** and **Post a role**.

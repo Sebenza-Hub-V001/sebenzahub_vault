@@ -2,7 +2,7 @@
 title: "Chapter 11 — Posting a job"
 type: concept
 created: 2026-04-09
-updated: 2026-12-18
+updated: 2026-12-21
 tags: [how-to, recruiter, jobs, posting, ai-jd-writer, bias-detection, compliance, seo, distribution, whatsapp, job-boards]
 status: draft
 user-types: [recruiter]
@@ -75,7 +75,7 @@ The create pane has these tabs. Fill in what's relevant and skip what isn't:
 | **History** | What changed on this draft. |
 | **Performance** | Appears once the job is live. How the posting is doing. |
 
-**Job titles.** Pick the industry first, then the title from the list. The list now includes the job titles from South Africa's official occupation list (OFO 2021). If yours isn't there, choose **Other — type your own job title…**.
+**Job titles.** Pick the industry first, then the title from the list. The list now includes the job titles from South Africa's official occupation list (OFO 2021). Every OFO title is tagged to a sub-industry, so filtering by sub-industry doesn't hide them. If yours isn't there, choose **Other — type your own job title…**.
 
 ### Saving your work
 

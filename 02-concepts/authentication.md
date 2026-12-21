@@ -2,7 +2,7 @@
 title: "Authentication System"
 type: concept
 created: 2026-04-07
-updated: 2026-12-18
+updated: 2026-12-21
 tags: [auth, security, magic-link, session]
 sources: [repo-audit-2026-04-07]
 status: active
@@ -50,6 +50,7 @@ Sebenza Hub uses **passwordless magic-link authentication**. Users enter their e
 - **Cookie:** `connect.sid` (httpOnly, secure in production, sameSite=lax)
 - **Timeout:** 24-hour rolling expiry based on inactivity
 - **Caching:** Redis with 60-second TTL for user lookups; `invalidateUserCache(userId)` on update
+- **Browser data at sign-out (added 2026-12-21):** the recruiter Home keeps its last read and its offline write queue in the browser under the user's id. Sign-out clears both, and the queue is checked against the signed-in user before each send, so a shared computer never shows or sends as the previous person.
 
 ## Rate Limiting
 

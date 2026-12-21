@@ -2,7 +2,7 @@
 title: "Chapter 8 — Adding corporate clients"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-21
 tags: [how-to, recruiter, clients, crm, client-management]
 status: draft
 user-types: [recruiter]
@@ -43,6 +43,16 @@ Click **Add client**. A panel opens with four sections. You can move between the
 - **Name** — the registered or trading name, for example "Polokwane Cold Storage (Pty) Ltd". This is the only field you must fill in.
 - **Website**, **Industry**, **Sub-industry**, **Company size**, and **City and province**.
 - **Company registration no.** and **VAT number**.
+
+These four fields are optional, but when you fill them in they must be in the right format, both here and on **Edit client**:
+
+| Field | Format |
+|---|---|
+| **Website** and **LinkedIn page** | A full link that starts with `https://` |
+| **VAT number** | 10 digits, starting with 4 (spaces are fine) |
+| **Company registration no.** | `YYYY/NNNNNN/NN`, like `2019/123456/07` |
+
+If one is wrong, nothing is saved. The panel jumps back to Company and marks the field to fix. A client saved before these checks keeps its old value until you change it.
 - **Source** and **Referred by** — where the client came from.
 - **Account manager** — you, or another consultant (assign them after saving).
 - **Status** — **Prospect**, **Qualified** or **Active** for a new client.

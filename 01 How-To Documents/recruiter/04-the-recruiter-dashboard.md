@@ -2,7 +2,7 @@
 title: "Chapter 4 — The recruiter dashboard"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-21
 tags: [how-to, recruiter, dashboard, navigation, home, billing, notifications]
 status: draft
 user-types: [recruiter]
@@ -95,6 +95,12 @@ When your first role is live, Home changes. From top to bottom:
   - *Where is my next client?* — clients who have gone quiet for 20 working days, with a button to draft a check-in.
   - *What do clients see on my card?* — your public card.
 - **Your desk in numbers.** Charts for the last 15 South African working days: Arrivals, When they apply, Source to stage, How far, First reply, Kept in touch and Coming in. Each chart says what it counts and when it was read.
+
+### When the figures were read
+
+The band shows when Home last read your desk, for example **Read 08:14 · Refresh**. Click it to read every figure again.
+
+If Home can't reach your desk (a server error or no connection), it shows the last read kept in this browser and says so: **Stored read.** with the time of that read, and the button reads **Last read …**. Press **Refresh** to try again. The stored read belongs to you only. Signing out clears it, so the next person on a shared computer never sees your queue or fees. When you switch to **My firm**, Home waits for the firm's figures instead of showing your own under the firm's heading.
 
 ### Morning summary
 

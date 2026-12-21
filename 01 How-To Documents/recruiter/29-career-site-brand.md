@@ -2,7 +2,7 @@
 title: "Chapter 29 — Career Site, Brand Page, and Job Boards"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-21
 tags: [how-to, recruiter, career-site, brand, job-boards, employer-brand, location-intel]
 status: draft
 user-types: [recruiter]
@@ -62,7 +62,7 @@ Open **Brand → Career Site**. Its tabs are **Dashboard**, **Pages**, **Jobs**,
 
 ### Plans
 
-A career site on a Sebenza Hub address is on Starter. A **custom domain**, such as careers.youragency.co.za, needs Growth or above.
+A career site on a Sebenza Hub address is on Starter. The address, and the company link the brand editor suggests, are made from your agency name with accents folded, so Café Talent becomes `cafe-talent`. A **custom domain**, such as careers.youragency.co.za, needs Growth or above.
 
 ![[r-ch29-custom-domain-settings.png]]
 
