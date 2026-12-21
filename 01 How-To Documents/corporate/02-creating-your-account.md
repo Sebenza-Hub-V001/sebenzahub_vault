@@ -27,11 +27,7 @@ Open the sign-up page directly: [https://www.sebenzahub.co.za/get-started-live](
 
 (The older address [https://www.sebenzahub.co.za/get-started](https://www.sebenzahub.co.za/get-started) takes you to the same page. If you type a new email on the **Log In** page at [https://www.sebenzahub.co.za/login](https://www.sebenzahub.co.za/login), it sends you to this sign-up page with your email already filled in.)
 
-> [!screenshot] Screenshot needed: Sign-up form
-> **Screen:** /get-started-live
-> **Show:** The sign-up form: First Name, Surname, "Enter your email address", the POPIA consent checkbox, and the **Get Started Free** button
-> **Highlight:** The POPIA consent checkbox and the Get Started Free button
-> **Data:** demo data only
+![[Getting Started Screen 2.png]]
 
 Fill in:
 

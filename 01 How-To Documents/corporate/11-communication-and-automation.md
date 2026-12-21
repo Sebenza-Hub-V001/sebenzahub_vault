@@ -30,7 +30,7 @@ The pages you'll use:
 
 ## Bring multi-channel candidate conversations together
 
-### Unified Inbox — _Tier: Premium_
+### Unified Inbox — _Tier: Starter_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/unified-inbox](https://www.sebenzahub.co.za/dashboard/business/unified-inbox), in the **Communication & Automation** sidebar group.
 
@@ -73,7 +73,7 @@ If your team lives in Slack, connect it in **Settings → Integrations**. The **
 
 Templates are the foundation. Automation rules (end of this chapter) can send them for you.
 
-### Email Templates — _Tier: Standard_
+### Email Templates — _Tier: Starter_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/email-templates](https://www.sebenzahub.co.za/dashboard/business/email-templates), in the **Communication & Automation** sidebar group.
 
@@ -139,7 +139,7 @@ The business dashboard's Email Templates page has no Sequences tab, so there is 
 
 ## Keep AI text on-brand
 
-### Brand Voice — _Tier: Premium_
+### Brand Voice
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/brand-voice](https://www.sebenzahub.co.za/dashboard/business/brand-voice), in the **Communication & Automation** sidebar group. The page is titled **Brand Voice Enforcer**.
 
@@ -167,7 +167,7 @@ A switch at the top turns voice enforcement on or off. Click **Save Profile** to
 
 ## Reshape the job post for distribution
 
-### Content Repurpose — _Tier: Premium_
+### Content Repurpose — _Tier: Starter_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose), in the **Communication & Automation** sidebar group.
 
@@ -193,7 +193,7 @@ A switch at the top turns voice enforcement on or off. Click **Save Profile** to
 
 ## Route approvals
 
-### Approvals — _Tier: Standard_
+### Approvals — _Tier: Starter_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/approvals](https://www.sebenzahub.co.za/dashboard/business/approvals), in the **Communication & Automation** sidebar group. The page is titled **Approval Governance Center**.
 
@@ -294,14 +294,14 @@ The **Screening Bot** (in the **Screen & Evaluate** sidebar group) is the conver
 
 ## Features covered in this chapter
 
-| # | Feature | Tier | Route |
+| # | Feature | Plan | Route |
 |---|---------|------|-------|
-| 1 | Unified Inbox | Premium | [https://www.sebenzahub.co.za/dashboard/business/unified-inbox](https://www.sebenzahub.co.za/dashboard/business/unified-inbox) |
-| 2 | Email Templates | Standard | [https://www.sebenzahub.co.za/dashboard/business/email-templates](https://www.sebenzahub.co.za/dashboard/business/email-templates) |
-| 3 | Brand Voice | Premium | [https://www.sebenzahub.co.za/dashboard/business/brand-voice](https://www.sebenzahub.co.za/dashboard/business/brand-voice) |
-| 4 | Content Repurpose | Premium | [https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose) |
-| 5 | Approvals | Standard | [https://www.sebenzahub.co.za/dashboard/business/approvals](https://www.sebenzahub.co.za/dashboard/business/approvals) |
-| 6 | Automation Rules | Premium | _Settings → Automations_ |
+| 1 | Unified Inbox | Starter | [https://www.sebenzahub.co.za/dashboard/business/unified-inbox](https://www.sebenzahub.co.za/dashboard/business/unified-inbox) |
+| 2 | Email Templates | Starter | [https://www.sebenzahub.co.za/dashboard/business/email-templates](https://www.sebenzahub.co.za/dashboard/business/email-templates) |
+| 3 | Brand Voice | — | [https://www.sebenzahub.co.za/dashboard/business/brand-voice](https://www.sebenzahub.co.za/dashboard/business/brand-voice) |
+| 4 | Content Repurpose | Starter | [https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose) |
+| 5 | Approvals | Starter | [https://www.sebenzahub.co.za/dashboard/business/approvals](https://www.sebenzahub.co.za/dashboard/business/approvals) |
+| 6 | Automation Rules | — | _Settings → Automations_ |
 | 7 | WhatsApp and Slack connections | — | _Settings → Integrations_ |
 
 ## Next chapter

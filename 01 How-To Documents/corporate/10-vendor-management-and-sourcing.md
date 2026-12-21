@@ -25,7 +25,7 @@ The pages you'll use:
 
 ## Manage your external agencies
 
-### Vendor Management — _Tier: Premium_
+### Vendor Management
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/vendors](https://www.sebenzahub.co.za/dashboard/business/vendors), in the **Vendor & Sourcing** sidebar group, labelled **Vendor Management**.
 
@@ -74,7 +74,7 @@ The pages you'll use:
 
 ## Build a long-running talent CRM
 
-### Talent CRM — _Tier: Premium_
+### Talent CRM
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/talent-crm](https://www.sebenzahub.co.za/dashboard/business/talent-crm), in the **Vendor & Sourcing** sidebar group.
 
@@ -118,7 +118,7 @@ From a contact record you can also click **Edit**, **AI Insights**, **Enrich** a
 > **Highlight:** The Log Activity button
 > **Data:** demo data only
 
-### Auto-tag a candidate — _Tier: Standard_
+### Auto-tag a candidate — _Tier: Starter_
 
 **What this feature is.** On the **Candidates** page ([https://www.sebenzahub.co.za/dashboard/business/candidates](https://www.sebenzahub.co.za/dashboard/business/candidates)), each row has an **Auto-tag…** quick action. It opens a sheet titled "Auto-tag" with the person's name; the AI reads that person's record and adds classification tags to it. It runs only when you ask it to, one candidate at a time, and it sits behind the AI consent check.
 
@@ -134,7 +134,7 @@ From a contact record you can also click **Edit**, **AI Insights**, **Enrich** a
 > **Highlight:** The Auto-tag… quick action on the row
 > **Data:** demo data only
 
-### Side-by-side comparison — _Tier: Standard_
+### Side-by-side comparison — _Tier: Starter_
 
 **What this feature is.** The **Compare** page ([https://www.sebenzahub.co.za/dashboard/business/comparison](https://www.sebenzahub.co.za/dashboard/business/comparison), in the **Screen & Evaluate** sidebar group) is titled **Candidate Comparison**. It puts two to six candidates on one job side by side, weighted the way the decision is actually being made.
 
@@ -185,7 +185,7 @@ For day-to-day work inside the business dashboard, use the search and filters on
 
 The platform has to handle both arrival (you've just signed up with thousands of candidate records from your old system) and departure (an audit needs an export, or a candidate exercised their POPIA rights).
 
-### Bulk import — _Tier: Standard_
+### Bulk import — _Tier: Starter_
 
 **What this feature is.** Bulk import takes a spreadsheet of candidates, lets you map its columns to Sebenza Hub fields, checks for duplicates, and brings the rows in one go. It accepts .csv, .xlsx and .xls files up to 10 MB or 10,000 rows.
 
@@ -208,7 +208,7 @@ The platform has to handle both arrival (you've just signed up with thousands of
 4. On the preview, check the duplicates and errors counts and choose what happens to duplicates: **Skip** (keep the existing record untouched, the safest), **Update** (merge the new values into the existing record) or **Create anyway**. Answer "Why may you hold these people's details?" so the reason for holding the data is on record.
 5. Confirm and import. The result step shows how many rows were created, updated and skipped.
 
-### Bulk export — _Tier: Standard_
+### Bulk export — _Tier: Starter_
 
 **What this feature is.** **Export CSV** on the Candidates page downloads the candidate list as filtered. The Talent CRM's **Export** button does the same for CRM contacts.
 
@@ -237,15 +237,15 @@ The platform has to handle both arrival (you've just signed up with thousands of
 
 ## Features covered in this chapter
 
-| # | Feature | Tier | Route |
+| # | Feature | Plan | Route |
 |---|---------|------|-------|
-| 1 | Vendor Management | Premium | [https://www.sebenzahub.co.za/dashboard/business/vendors](https://www.sebenzahub.co.za/dashboard/business/vendors) |
-| 2 | Talent CRM | Premium | [https://www.sebenzahub.co.za/dashboard/business/talent-crm](https://www.sebenzahub.co.za/dashboard/business/talent-crm) |
-| 3 | Auto-tag | Standard | _Auto-tag… on a Candidates row_ |
-| 4 | Candidate Comparison | Standard | [https://www.sebenzahub.co.za/dashboard/business/comparison](https://www.sebenzahub.co.za/dashboard/business/comparison) |
+| 1 | Vendor Management | — | [https://www.sebenzahub.co.za/dashboard/business/vendors](https://www.sebenzahub.co.za/dashboard/business/vendors) |
+| 2 | Talent CRM | — | [https://www.sebenzahub.co.za/dashboard/business/talent-crm](https://www.sebenzahub.co.za/dashboard/business/talent-crm) |
+| 3 | Auto-tag | Starter | _Auto-tag… on a Candidates row_ |
+| 4 | Candidate Comparison | Starter | [https://www.sebenzahub.co.za/dashboard/business/comparison](https://www.sebenzahub.co.za/dashboard/business/comparison) |
 | 5 | Find Talent search | — | _old link: [https://www.sebenzahub.co.za/dashboard/business/ai-search](https://www.sebenzahub.co.za/dashboard/business/ai-search)_ |
-| 6 | Bulk import | Standard | _Candidates → Import… · Talent CRM → Import_ |
-| 7 | Bulk export | Standard | _Candidates → Export CSV · Talent CRM → Export_ |
+| 6 | Bulk import | Starter | _Candidates → Import… · Talent CRM → Import_ |
+| 7 | Bulk export | Starter | _Candidates → Export CSV · Talent CRM → Export_ |
 
 ## Next chapter
 

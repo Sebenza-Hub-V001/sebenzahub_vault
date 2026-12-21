@@ -65,7 +65,7 @@ Predictive Hiring is a forecasting tool, not a crystal ball. The forecasts are A
 
 ## 2. Getting hiring managers in the loop
 
-### Hiring managers on your team — _Tier: Standard_
+### Hiring managers on your team
 
 **Where it lives.** **Team** in the sidebar ([https://www.sebenzahub.co.za/dashboard/business/team](https://www.sebenzahub.co.za/dashboard/business/team)). You invite each hiring manager yourself; nobody from Sebenza needs to set it up.
 
@@ -206,11 +206,11 @@ You now have everything you need to use the platform properly. The rest is execu
 
 ## Features covered in this chapter
 
-| # | Feature | Tier |
+| # | Feature | Plan |
 |---|---------|------|
-| 1 | Predictive Hiring — Workforce tab (forecasting) | Premium |
+| 1 | Predictive Hiring — Workforce tab (forecasting) | Growth |
 | 2 | Hiring-Demand Forecast report | — |
-| 3 | Hiring managers on your team (Team invite, Team votes) | Standard |
+| 3 | Hiring managers on your team (Team invite, Team votes) | — |
 | 4 | Pipeline Auto-Pilot | — |
 | 5 | Linda (WhatsApp assistant) | _run by Sebenza on the platform WhatsApp number_ |
 

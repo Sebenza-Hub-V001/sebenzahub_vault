@@ -43,7 +43,7 @@ Roughly two to three hours per month on analytics. The TA functions that hit the
 
 ## Start from the Reports hub
 
-### Reports — _Tier: Standard_
+### Reports
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/reports](https://www.sebenzahub.co.za/dashboard/business/reports), the first item in the **Analytics** sidebar group.
 
@@ -73,7 +73,7 @@ Reports built on the audit trail (such as the Processing & Disclosure Log) are o
 
 ## See your data live
 
-### Recruitment Analytics — _Tier: Standard_
+### Recruitment Analytics — _Tier: Starter_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/analytics](https://www.sebenzahub.co.za/dashboard/business/analytics), in the **Analytics** sidebar group, labelled **Recruitment**. The page is titled **Analytics Overview**.
 
@@ -152,7 +152,7 @@ If you can't answer one of these from the data, that's a sign your data hygiene 
 
 ## Predict where the pipeline is going
 
-### Predictive Analytics — _Tier: Premium_
+### Predictive Analytics — _Tier: Growth_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/predictive-analytics](https://www.sebenzahub.co.za/dashboard/business/predictive-analytics), in the **Analytics** sidebar group, labelled **Predictive**.
 
@@ -189,7 +189,7 @@ The predictions are probabilistic, not certainties. Use them as an early warning
 
 ## Track diversity and equity outcomes
 
-### Diversity Analytics — _Tier: Standard_
+### Diversity Analytics — _Tier: Growth_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/diversity-analytics](https://www.sebenzahub.co.za/dashboard/business/diversity-analytics), in the **Analytics** sidebar group, labelled **Diversity**. The page is titled **Diversity Pipeline Analytics**.
 
@@ -254,7 +254,7 @@ Set your targets on **Goals & Targets** so progress toward your Employment Equit
 
 ## Track spend by cost center
 
-### Cost Centers — _Tier: Premium_
+### Cost Centers
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/cost-centers](https://www.sebenzahub.co.za/dashboard/business/cost-centers), in the **Analytics** sidebar group.
 
@@ -275,7 +275,7 @@ Set your targets on **Goals & Targets** so progress toward your Employment Equit
 
 ## Save the reports you need
 
-### Custom Reports — _Tier: Premium_
+### Custom Reports
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/custom-reports](https://www.sebenzahub.co.za/dashboard/business/custom-reports), in the **Analytics** sidebar group.
 
@@ -333,14 +333,14 @@ The most powerful analysis you can run, and the one most teams ignore for too lo
 
 ## Features covered in this chapter
 
-| # | Feature | Tier | Route |
+| # | Feature | Plan | Route |
 |---|---------|------|-------|
-| 1 | Reports | Standard | [https://www.sebenzahub.co.za/dashboard/business/reports](https://www.sebenzahub.co.za/dashboard/business/reports) |
-| 2 | Recruitment Analytics | Standard | [https://www.sebenzahub.co.za/dashboard/business/analytics](https://www.sebenzahub.co.za/dashboard/business/analytics) |
-| 3 | Predictive Analytics | Premium | [https://www.sebenzahub.co.za/dashboard/business/predictive-analytics](https://www.sebenzahub.co.za/dashboard/business/predictive-analytics) |
-| 4 | Diversity Analytics | Standard | [https://www.sebenzahub.co.za/dashboard/business/diversity-analytics](https://www.sebenzahub.co.za/dashboard/business/diversity-analytics) |
-| 5 | Cost Centers | Premium | [https://www.sebenzahub.co.za/dashboard/business/cost-centers](https://www.sebenzahub.co.za/dashboard/business/cost-centers) |
-| 6 | Custom Reports | Premium | [https://www.sebenzahub.co.za/dashboard/business/custom-reports](https://www.sebenzahub.co.za/dashboard/business/custom-reports) |
+| 1 | Reports | — | [https://www.sebenzahub.co.za/dashboard/business/reports](https://www.sebenzahub.co.za/dashboard/business/reports) |
+| 2 | Recruitment Analytics | Starter | [https://www.sebenzahub.co.za/dashboard/business/analytics](https://www.sebenzahub.co.za/dashboard/business/analytics) |
+| 3 | Predictive Analytics | Growth | [https://www.sebenzahub.co.za/dashboard/business/predictive-analytics](https://www.sebenzahub.co.za/dashboard/business/predictive-analytics) |
+| 4 | Diversity Analytics | Growth | [https://www.sebenzahub.co.za/dashboard/business/diversity-analytics](https://www.sebenzahub.co.za/dashboard/business/diversity-analytics) |
+| 5 | Cost Centers | — | [https://www.sebenzahub.co.za/dashboard/business/cost-centers](https://www.sebenzahub.co.za/dashboard/business/cost-centers) |
+| 6 | Custom Reports | — | [https://www.sebenzahub.co.za/dashboard/business/custom-reports](https://www.sebenzahub.co.za/dashboard/business/custom-reports) |
 
 ## Next chapter
 

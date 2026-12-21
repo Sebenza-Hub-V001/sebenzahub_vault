@@ -14,7 +14,7 @@ Most corporate hiring teams have a quiet documentation problem: hiring managers 
 
 This chapter covers the three Knowledge Base screens — the **Knowledge Base** list (where you see and create wikis), the **wiki viewer** (where you add sources, browse pages, ask questions and run a health check), and the **page screen** (where you read and edit one page).
 
-### Knowledge Base — _Tier: Standard_
+### Knowledge Base — _Tier: Free_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/wiki](https://www.sebenzahub.co.za/dashboard/business/wiki). In the sidebar, open the **Knowledge Base** group and click **My Wikis**.
 
@@ -144,11 +144,11 @@ It also is not the place for documents that need to be filed, signed, or have a 
 
 ## Features covered in this chapter
 
-| # | Feature | Tier | Route |
+| # | Feature | Plan | Route |
 |---|---------|------|-------|
-| 1 | Knowledge Base (My Wikis) | Standard | [https://www.sebenzahub.co.za/dashboard/business/wiki](https://www.sebenzahub.co.za/dashboard/business/wiki) |
-| 2 | Wiki viewer (Pages, Sources, Chat, Log, Graph) | Standard | `/dashboard/business/wiki/:id` (per-wiki URL) |
-| 3 | Wiki page screen (read and edit) | Standard | `/dashboard/business/wiki/:id/page/:slug` (per-page URL) |
+| 1 | Knowledge Base (My Wikis) | Free | [https://www.sebenzahub.co.za/dashboard/business/wiki](https://www.sebenzahub.co.za/dashboard/business/wiki) |
+| 2 | Wiki viewer (Pages, Sources, Chat, Log, Graph) | Free | `/dashboard/business/wiki/:id` (per-wiki URL) |
+| 3 | Wiki page screen (read and edit) | Free | `/dashboard/business/wiki/:id/page/:slug` (per-page URL) |
 
 ## References
 

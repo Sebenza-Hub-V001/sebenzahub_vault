@@ -30,7 +30,7 @@ The pages you'll use:
 
 ## Wire to your HRIS
 
-### HRIS Integration — _Tier: Premium_
+### HRIS Integration — _Tier: Growth_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/hris-integration](https://www.sebenzahub.co.za/dashboard/business/hris-integration), in the **Workforce & HR** sidebar group, labelled **HRIS**. The page is titled **HRIS Integrations**.
 
@@ -56,7 +56,7 @@ The pages you'll use:
 
 ## Plan the workforce
 
-### Workforce Planning — _Tier: Premium_
+### Workforce Planning — _Tier: Growth_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/workforce-planning](https://www.sebenzahub.co.za/dashboard/business/workforce-planning), in the **Workforce & HR** sidebar group.
 
@@ -94,7 +94,7 @@ The pages you'll use:
 
 ## Run a real internal mobility programme
 
-### Internal Job Board — _Tier: Premium_
+### Internal Job Board
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/internal-job-board](https://www.sebenzahub.co.za/dashboard/business/internal-job-board), in the **Workforce & HR** sidebar group.
 
@@ -125,7 +125,7 @@ The pages you'll use:
 
 ## Record performance
 
-### Performance — _Tier: Premium_
+### Performance — _Tier: Growth_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/performance](https://www.sebenzahub.co.za/dashboard/business/performance), in the **Workforce & HR** sidebar group. The page is titled **Performance Management**.
 
@@ -152,7 +152,7 @@ The pages you'll use:
 
 ## Build a succession pipeline
 
-### Succession Planning — _Tier: Premium_
+### Succession Planning — _Tier: Growth_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/succession-planning](https://www.sebenzahub.co.za/dashboard/business/succession-planning), in the **Workforce & HR** sidebar group, labelled **Succession**.
 
@@ -181,7 +181,7 @@ The pages you'll use:
 
 ## Track contract workers
 
-### Contract Workers — _Tier: Premium_
+### Contract Workers
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/contract-workers](https://www.sebenzahub.co.za/dashboard/business/contract-workers), in the **Workforce & HR** sidebar group.
 
@@ -218,7 +218,7 @@ The pages you'll use:
 
 ## Profile a team
 
-### Team DNA — _Tier: Premium_
+### Team DNA — _Tier: Growth_
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/team-dna](https://www.sebenzahub.co.za/dashboard/business/team-dna), in the **Workforce & HR** sidebar group. The page is titled **Team DNA Intelligence Suite**: 18 AI tools to decode your team, match candidates, predict conflicts and make data-driven hiring decisions.
 
@@ -253,15 +253,15 @@ The pages you'll use:
 
 ## Features covered in this chapter
 
-| # | Feature | Tier | Route |
+| # | Feature | Plan | Route |
 |---|---------|------|-------|
-| 1 | HRIS Integration | Premium | [https://www.sebenzahub.co.za/dashboard/business/hris-integration](https://www.sebenzahub.co.za/dashboard/business/hris-integration) |
-| 2 | Workforce Planning | Premium | [https://www.sebenzahub.co.za/dashboard/business/workforce-planning](https://www.sebenzahub.co.za/dashboard/business/workforce-planning) |
-| 3 | Internal Job Board | Premium | [https://www.sebenzahub.co.za/dashboard/business/internal-job-board](https://www.sebenzahub.co.za/dashboard/business/internal-job-board) |
-| 4 | Performance | Premium | [https://www.sebenzahub.co.za/dashboard/business/performance](https://www.sebenzahub.co.za/dashboard/business/performance) |
-| 5 | Succession Planning | Premium | [https://www.sebenzahub.co.za/dashboard/business/succession-planning](https://www.sebenzahub.co.za/dashboard/business/succession-planning) |
-| 6 | Contract Workers | Premium | [https://www.sebenzahub.co.za/dashboard/business/contract-workers](https://www.sebenzahub.co.za/dashboard/business/contract-workers) |
-| 7 | Team DNA | Premium | [https://www.sebenzahub.co.za/dashboard/business/team-dna](https://www.sebenzahub.co.za/dashboard/business/team-dna) |
+| 1 | HRIS Integration | Growth | [https://www.sebenzahub.co.za/dashboard/business/hris-integration](https://www.sebenzahub.co.za/dashboard/business/hris-integration) |
+| 2 | Workforce Planning | Growth | [https://www.sebenzahub.co.za/dashboard/business/workforce-planning](https://www.sebenzahub.co.za/dashboard/business/workforce-planning) |
+| 3 | Internal Job Board | — | [https://www.sebenzahub.co.za/dashboard/business/internal-job-board](https://www.sebenzahub.co.za/dashboard/business/internal-job-board) |
+| 4 | Performance | Growth | [https://www.sebenzahub.co.za/dashboard/business/performance](https://www.sebenzahub.co.za/dashboard/business/performance) |
+| 5 | Succession Planning | Growth | [https://www.sebenzahub.co.za/dashboard/business/succession-planning](https://www.sebenzahub.co.za/dashboard/business/succession-planning) |
+| 6 | Contract Workers | — | [https://www.sebenzahub.co.za/dashboard/business/contract-workers](https://www.sebenzahub.co.za/dashboard/business/contract-workers) |
+| 7 | Team DNA | Growth | [https://www.sebenzahub.co.za/dashboard/business/team-dna](https://www.sebenzahub.co.za/dashboard/business/team-dna) |
 
 ## Next chapter
 

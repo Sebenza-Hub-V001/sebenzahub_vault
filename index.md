@@ -119,6 +119,7 @@ status: active
 _(No presentations yet.)_
 
 ## Questions
+- [[08-questions/how-to-full-review-2026-12-21]] — Open questions and app gaps from the full How-To review against app 442af88ec. Status: open
 - [[08-questions/recruiter-business-relationship]] — How is the vendor relationship established? Status: partially resolved (medium confidence)
 - [[08-questions/trust-tier-calculation]] — How are recruiter trust tiers calculated? Status: partially resolved (medium confidence)
 - [[08-questions/subscription-plans]] — What are the 18 plans and their pricing? Status: partially resolved (pricing hints found)
