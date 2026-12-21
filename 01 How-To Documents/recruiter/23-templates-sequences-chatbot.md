@@ -2,7 +2,7 @@
 title: "Chapter 23 — Email templates, sequences, and the chatbot"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-21
 tags: [how-to, recruiter, templates, sequences, automation, chatbot, snippets, ab-testing]
 status: draft
 user-types: [recruiter]
@@ -80,14 +80,15 @@ These are automatic email drips set off by a pipeline event:
 
 - **Application Received**
 - **Pipeline Stage Changed**
-- **Interview Scheduled**
 - **Offer Sent**
+
+**Interview Scheduled** is no longer offered, because nothing starts a sequence on it yet. A sequence already saved on it says that it never enrols anyone.
 
 To build one:
 
 1. Open **Templates → Sequences** and click **Create Sequence**.
 2. Name it and pick the **Trigger Event**.
-3. **Add Step** for each email: pick the **Email Template** and the **Delay** before it sends.
+3. **Add Step** for each email: pick the **Email Template** and the **Delay** before it sends. A negative delay is refused.
 4. Activate the sequence.
 
 The **Execution Log** shows who's in each sequence and where. You can pause or deactivate a sequence at any time.
@@ -154,19 +155,24 @@ Automation is a rule engine: **when X happens, do Y.** The tabs are **Automation
 ### Building a rule
 
 1. Start from a **Template** (Communication, Pipeline Management, Screening & Assessment, Onboarding, Compliance & Reporting or Engagement) or from scratch.
-2. Pick the trigger, such as a pipeline stage, an assessment score or the source channel.
+2. Pick the trigger. Only three triggers start an automation today: **a new application**, **a pipeline stage change** and **an offer sent**. The others are marked **Coming soon** and can't be picked, and templates built on them show **Coming soon** instead of **Use This Template**. An automation saved earlier on one of them shows **Never runs**, with a note to edit it and pick another trigger. For rules on time in stage or a score, use **Pipeline → Auto-Pilot** (Chapter 16).
 3. Add actions, such as **Send Email**, **Move Pipeline Stage**, **Add Tag**, **Add to Talent Pool**, **Assign Recruiter**, **Create Task**, **Notify Team Member**, **Schedule Interview** or **Request Feedback**.
 4. Use **Wait / Delay** and **If/Else Branch** for steps that depend on time or conditions.
 5. Save and turn it on. **History** shows every run and whether it worked.
+
+> [!screenshot] Screenshot needed: Automation trigger picker
+> **Screen:** /dashboard/recruiter/workflow-automation → **New Automation**
+> **Show:** The New Automation dialog with the trigger list open: the three live triggers selectable and the rest greyed out with a **Coming soon** badge. Optionally, an older automation card showing the red **Never runs** badge and its note.
+> **Highlight:** A **Coming soon** badge and one live trigger.
+> **Data:** demo data only
 
 ### Useful rules
 
 | When | Do |
 |---|---|
+| A new application arrives | Send the acknowledgement email |
 | A candidate moves to **Interview** | Send the interview invitation |
-| A job is open 30 days with few applicants | Notify the recruiter and flag it for review |
-| An offer is accepted | Create the onboarding checklist |
-| A candidate goes quiet for months | Tag them for re-engagement |
+| An offer is sent | Notify the team member and create a follow-up task |
 
 ### The right amount of automation
 

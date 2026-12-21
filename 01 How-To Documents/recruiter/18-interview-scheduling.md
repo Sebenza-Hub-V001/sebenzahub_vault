@@ -2,7 +2,7 @@
 title: "Chapter 18 — Interview scheduling and interview kits"
 type: concept
 created: 2026-04-09
-updated: 2026-12-18
+updated: 2026-12-21
 tags: [how-to, recruiter, interviews, scheduling, calendar, booking-links, scorecards, interview-kits, ai-questions]
 status: draft
 user-types: [recruiter]
@@ -67,7 +67,7 @@ You can add several interviewers to an interview. A loop of rounds can run back 
 
 ### Feedback
 
-Each interviewer writes their own scorecard after the interview. Use **Chase every scorecard owed** to nudge people. You can also send **a feedback link to the client**: a short version of the job's scorecard with the same criteria, no login needed. The client can't see your scores until theirs is in.
+Each interviewer writes their own scorecard after the interview. A scorecard filed from Scheduling or from the candidate's card in the Pipeline counts either way: it shows on the candidate card, and Scheduling and Home stop asking for it. A draft scorecard is dated when it is finished, not when it was started. Use **Chase every scorecard owed** to nudge people. You can also send **a feedback link to the client**: a short version of the job's scorecard with the same criteria, no login needed. The client can't see your scores until theirs is in.
 
 An interview whose time has passed with nothing recorded shows up so you can mark it held or a no-show. Feedback and no-shows wait on that choice.
 

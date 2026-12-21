@@ -2,7 +2,7 @@
 title: "Chapter 30 — Recruitment Marketing, Referrals, and Candidate NPS"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-21
 tags: [how-to, recruiter, marketing, referrals, nps, growth, candidate-coaching, references]
 status: draft
 user-types: [recruiter]
@@ -77,6 +77,8 @@ Referral links and reward rules are shown on the page but aren't switched on yet
 ## 3. Candidate NPS
 
 Open **Analytics → Candidate NPS** (Chapter 25).
+
+Click **Request Feedback** to email one candidate the survey link, or **Bulk Request** for several. The confirmation says whether each email went out. A candidate who turned off application-update emails isn't sent one, and the message says so.
 
 ![[r-ch30-nps-results-chart.png]]
 

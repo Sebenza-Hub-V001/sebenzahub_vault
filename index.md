@@ -2,14 +2,14 @@
 title: "Wiki Index"
 type: overview
 created: 2026-04-06
-updated: 2026-12-18
+updated: 2026-12-21
 tags: [index, navigation]
 status: active
 ---
 
 # Wiki Index
 
-> Last updated: 2026-12-21 (app changes merged since 2026-12-18, up to app commit `fbb163f3c` on `main`; see [[Sync log]]) | Pages: 94 | Sources: 16 (+11 raw docs) | Presentations: 0 | How-To's: 3 manuals + 3 quick-starts | AI Features: 152 | Endpoints: 3,741 | Tables: 820+ (delta pending re-count) | Migrations: 87 (was 37, +50 in 2026-04-21 → 2026-05-06 window)
+> Last updated: 2026-12-21 (synced to app commit `9df6bcf0f` on the default branch `claude/build-sebenza-hub-website-559Nz`; see [[Sync log]]) | Pages: 94 | Sources: 16 (+11 raw docs) | Presentations: 0 | How-To's: 3 manuals + 3 quick-starts | AI Features: 152 | Endpoints: 3,741 | Tables: 820+ (delta pending re-count) | Migrations: 87 (was 37, +50 in 2026-04-21 → 2026-05-06 window)
 
 ## Entities
 - [[01-entities/sebenza-hub]] — Multi-sided recruitment & career SaaS platform (South Africa)

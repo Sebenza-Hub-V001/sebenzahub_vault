@@ -2,7 +2,7 @@
 title: "Chapter 17 — Screening tools"
 type: concept
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-21
 tags: [how-to, recruiter, screening, applications, tests, assessments, references, blind-hiring, background-checks, predictive, culture-fit]
 status: draft
 user-types: [recruiter]
@@ -125,7 +125,7 @@ Open **Background Checks → References**: [https://www.sebenzahub.co.za/dashboa
 Its tabs are **Dashboard**, **Requests**, **Candidates**, **AI Questions**, **AI Insights**, **Analytics** and **Intelligence**.
 
 1. Click **New Request**.
-2. Add the candidate, the job and two or more referees. Referees get email invitations with a link to the reference form.
+2. Add the candidate, the job and two or more referees. Clicking **Send Request** emails each referee a link to the reference form, and **Send reminder** emails them again.
 3. Add anything to probe, for example "The candidate says they led a team of 15".
 4. Use **AI Questions** for role-specific questions.
 5. When answers arrive, read **AI Insights**. It cross-checks answers between referees, because inconsistencies can point to problems.

@@ -102,6 +102,12 @@ The band shows when Home last read your desk, for example **Read 08:14 · Refres
 
 If Home can't reach your desk (a server error or no connection), it shows the last read kept in this browser and says so: **Stored read.** with the time of that read, and the button reads **Last read …**. Press **Refresh** to try again. The stored read belongs to you only. Signing out clears it, so the next person on a shared computer never sees your queue or fees. When you switch to **My firm**, Home waits for the firm's figures instead of showing your own under the firm's heading.
 
+> [!screenshot] Screenshot needed: Home: stored read
+> **Screen:** /dashboard/recruiter/home (live desk)
+> **Show:** The band with the **Stored read.** strip showing ("Every figure is from your last read at …") and the refresh button reading **Last read … · Refresh**.
+> **Highlight:** The Stored read strip and the Last read button.
+> **Data:** demo data only
+
 ### Morning summary
 
 From Home you can switch on a **Morning summary**. It sends you a short summary of your desk each working morning on your verified WhatsApp number, at a time you choose. You choose what it includes: the summary sentence, your first three rows and the first thing on your line. You can stop it at any time.

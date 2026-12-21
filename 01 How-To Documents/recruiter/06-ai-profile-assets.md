@@ -90,10 +90,16 @@ Each shows when it was last run. Run them again every few months so they stay cu
 
 There are two public pages:
 
-- **The agency page** at `sebenzahub.co.za/agency/<your-firm>` — Agency Info, Statistics, Team, Success stories, Fees, B-BBEE, Credentials, Languages and Open roles, plus **Get in touch** buttons. You choose which parts show under **Agency → Settings**.
+- **The agency page** at `sebenzahub.co.za/agency/<your-firm>` — Agency Info (with your LinkedIn and social links), Statistics, Team, Success stories, Fees, B-BBEE, Credentials, Languages and Open roles, plus **Get in touch** buttons. You choose which parts show under **Agency → Settings**.
 - **Your card**, under the agency page — your bio, specialisations, years of experience, certifications (with issuer and year), languages and how to reach you. It does not print badges, trust tier, capacity, working hours, your video, awards or testimonials.
 
 Who can open them depends on **Who can open it** in Agency → Settings (Public, Registered Users Only, Clients Only or Private).
+
+> [!screenshot] Screenshot needed: Public card as clients see it
+> **Screen:** /agency/<your-firm>/<your-card> (signed out, page set to Public)
+> **Show:** A recruiter's public card: bio, specialisations, years of experience, certifications with issuer and year, languages, and the contact buttons (Book a meeting, plus Email and WhatsApp only if switched on). No badges, tier or capacity on the page.
+> **Highlight:** The certifications chips and the contact buttons.
+> **Data:** demo data only
 
 > **Build the record first, polish the words second.** Recorded placements give the agency page real numbers, and checked records earn your badges. Words you type are claims.
 

@@ -31,6 +31,12 @@ A **Watch Videos** link sits in the public site's top menu.
 
 There are no Business videos yet, so the **Businesses** choice shows the empty message.
 
+> [!screenshot] Screenshot needed: Watch Videos with the portal picker
+> **Screen:** /watch-videos?portal=recruiters
+> **Show:** The Watch Videos page with the portal picker set to **Recruiters**, the **Landscape Videos** / **Portrait Videos** toggle, and the Recruiter topics (Compare Candidates, Adding Clients).
+> **Highlight:** The portal picker and the format toggle.
+> **Data:** demo data only
+
 ## Knowledge Base Articles (`/knowledge-base`)
 
 The top menu's **How-To Guide** dropdown (desktop and mobile) has four options: **How-To Guide - Job Seeker**, **How-To Guide - Recruiter**, **How-To Guide - Corporate** (these three open the public how-to manual site) and **Knowledge Base Articles**, which opens a page on the app itself.
@@ -39,6 +45,12 @@ The top menu's **How-To Guide** dropdown (desktop and mobile) has four options: 
 - Each article opens at `/knowledge-base/<audience>/<slug>`, with its screenshots, an **On this page** list and links to the previous and next chapter.
 - The article page stays white in dark mode, and long links wrap on phones.
 - Articles are static HTML files kept in the app. First content (2026-12-20): two Recruiter chapters, **Create your account and name your agency** and **Find your way around**, both in Part 1.
+
+> [!screenshot] Screenshot needed: Knowledge Base Articles list
+> **Screen:** /knowledge-base (desktop, header **How-To Guide** menu open)
+> **Show:** The Knowledge Base page with the search box, the **Choose who the guides are for** and **Choose a part** filters, and the two Recruiter articles grouped under Part 1. In a second shot, the header's How-To Guide dropdown open with its four options, including **Knowledge Base Articles**.
+> **Highlight:** The search box and the Knowledge Base Articles menu item.
+> **Data:** demo data only
 
 ## Key Points
 

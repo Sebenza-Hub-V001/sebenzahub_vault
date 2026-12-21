@@ -1,3 +1,12 @@
+---
+title: "Activity Log"
+type: overview
+created: 2026-04-07
+updated: 2026-12-21
+tags: [log, maintenance]
+status: active
+---
+
 # Activity Log
 
 ## [2026-05-06] repo-sync | Product codebase 2026-04-20 → 2026-05-06 (325 commits, +50 migrations)
@@ -818,3 +827,12 @@
 - Pages touched: [[01 How-To Documents/recruiter/index]], recruiter chapters 03, 04, 05, 06, 08, 11, 16, 20, 21, 27, 29, [[02-concepts/authentication]], [[02-concepts/seo-strategy]], [[03-workflows/recruiter-journey]], [[index]]
 - New pages: [[02-concepts/public-help-pages]], [[Sync log]]
 - Checks: cross-site lint clean on both layers. No broken wikilinks in the touched pages (old log entries keep their placeholder links). No real client data added. Frontmatter valid on every touched page.
+
+## [2026-12-21] docs | Second sync, now from the app's default branch
+- Source of truth: `Sebenza_Hub_Claude_V2` `origin/claude/build-sebenza-hub-website-559Nz` (the GitHub default branch; Wes chose it for syncs from now on), commits `fbb163f3c` to `9df6bcf0f` (97 commits), read as code diffs. Fetched only; the local checkout was not touched.
+- What changed: Billing usage rows name the feature and show real caps, Free shows job posts as "Up to 5 at a time", Tax Hub opens on the current SARS tax year. One agency size list for Profile and Settings; the agency page now shows LinkedIn and social links. Client import checks links. Reference requests and reminders are really emailed. Scorecards filed from the candidate card or Scheduling count everywhere. Offers to online applicants can be recorded as placements; foreign-currency amounts stay in their currency. Automations and sequences offer only the three triggers the engine fires. Email footers no longer tell people with no account they opted in; Find Talent one-to-one emails get an unsubscribe link. A placeholder Information Officer no longer counts. Candidate NPS emails the survey link.
+- Pages touched: recruiter chapters 04.5, 05, 06, 08, 17, 18, 21, 23, 27, 30, [[index]], [[Sync log]], [[02-concepts/public-help-pages]]
+- Screenshot placeholders added (12, `[!screenshot]` callouts): Ch 3, 4, 4.5, 5, 6, 20, 21 (2), 23, 27 and [[02-concepts/public-help-pages]] (2). Listed in [[Sync log]].
+- Updated dates: every note changed today carries `updated: 2026-12-21`; [[index]] was bumped, and this log got frontmatter.
+- New pages: none
+- Checks: cross-site lint clean on both layers; no broken wikilinks in the touched pages; no real client data; frontmatter valid.

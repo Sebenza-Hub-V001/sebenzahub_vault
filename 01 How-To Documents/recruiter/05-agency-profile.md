@@ -42,9 +42,9 @@ Work down this list. It's the fastest way to a complete profile.
 
 The basics of the firm:
 
-- **Agency name** (required, it shows on every job you post), **Agency size**, **Founded year** and **Headquarters**.
+- **Agency name** (required, it shows on every job you post), **Agency size**, **Founded year** and **Headquarters**. Agency size uses the same list as **Settings → Organization** (1-10, 11-50, 51-200, 201-500, 501-1000, 1001-5000, 5000+), so a size saved in one place shows in the other.
 - **Agency email**, **Agency phone** and **Website**.
-- **LinkedIn page**, **Facebook**, **Instagram**, **X (Twitter)** and **YouTube**.
+- **LinkedIn page**, **Facebook**, **Instagram**, **X (Twitter)** and **YouTube**. The agency page shows LinkedIn under the firm's name and the others as labelled icon links. Only `http` or `https` links are saved.
 - **Agency description** — a short paragraph about what the firm does and for whom.
 
 You'll also see an **Import from the website** button. Importing a website is **not available yet**, so fill the fields in by hand for now.
@@ -103,6 +103,12 @@ Upload your B-BBEE certificate here with **Upload the certificate**. The **B-BBE
 - **Success stories**.
 - **Tools & methods** (Tools, Recruitment methods, ATS integrations). These are not shown on your card, but the AI writers use them.
 - **Social proof summary** — click **Write it with AI** to turn your record into a short summary.
+
+> [!screenshot] Screenshot needed: Profile: Credentials
+> **Screen:** /dashboard/recruiter/profile → **You** → **Credentials**
+> **Show:** The Credentials tab with one certification filled in (name, issuer, year), the **What clients see** preview printing it as "name · issuer · year", the **Awards & recognition** list with its hint "Kept on file — your card does not print them", and the **Client testimonials** list with its hint that the card prints neither.
+> **Highlight:** The certification line in the preview, and the two hints under Awards and Testimonials.
+> **Data:** demo data only
 
 ### Your card
 

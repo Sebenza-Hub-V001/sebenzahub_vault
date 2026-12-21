@@ -39,7 +39,15 @@ Open **Placements**: [https://www.sebenzahub.co.za/dashboard/recruiter/placement
 
 When an offer is accepted, click **Create the placement** on the offer (Chapter 20). Placements opens with the record slip filled from that offer. You can also click **Record a placement** on this page. Accepted offers that haven't been recorded yet wait under **Accepted offers not recorded**. That's a fee nobody has booked, so clear it quickly.
 
-An offer that isn't tied to a candidate record and a job can't be recorded from the slip. The slip says so.
+An offer to someone who applied online can be recorded too: their record in your candidates is found, or made if there is none. An offer that isn't tied to a candidate and a job can't be recorded from the slip, and the slip says so.
+
+An offer or placement in another currency shows in that currency. It is left out of the rand totals and named beside them. Nothing is converted.
+
+> [!screenshot] Screenshot needed: Record slip filled from an offer
+> **Screen:** /dashboard/recruiter/placements?offer=<offer id> (opened from Offers → Create the placement)
+> **Show:** The record slip open on the Placements page, with the accepted offer chosen and the candidate, job, start date and package already filled, plus the fee basis and guarantee fields.
+> **Highlight:** The offer picker and the prefilled start date and package.
+> **Data:** demo data only
 
 Check that the placement has:
 
@@ -71,6 +79,12 @@ On **Money**, raise the invoice from the placement and record payments as they c
 If a placement was recorded by mistake (wrong candidate, wrong role, a test), open it and click **Recorded in error**. Say why in a few words, then click **Void placement**. The placement leaves the book, your placement count and your public figures. The row and your reason stay on its trail. There is no Undo.
 
 You can only void a placement that has no invoice and no payment, and that hasn't fallen off or been written off. If an invoice is raised on it, void the invoice first. Right after you record a placement, the **Undo** on the confirmation also voids it.
+
+> [!screenshot] Screenshot needed: Void a placement recorded in error
+> **Screen:** /dashboard/recruiter/placements → open a placement → **Recorded in error**
+> **Show:** The **Void the placement** slip: its purpose line ("For a placement recorded in error…"), the summary line (Recorded … · fee … · nothing invoiced), the **Why** box with a reason typed, and the **Void placement** button.
+> **Highlight:** The **Recorded in error** action on the placement pane and the **Why** box.
+> **Data:** demo data only
 
 **Connect Sage or Xero** in your agency settings to keep invoices in step with your accounting system.
 

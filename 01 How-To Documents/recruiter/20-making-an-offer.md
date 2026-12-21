@@ -107,6 +107,12 @@ Rounds beyond three usually mean one side is unrealistic. Talk to the client abo
 - **No answer** — an offer **Past the respond-by** date can be followed up, given a new date, or left to lapse (**Let it lapse**).
 - **Withdraw** — pull an offer that's no longer valid. Answered offers can't be withdrawn.
 
+> [!screenshot] Screenshot needed: Accepted offer: Create the placement
+> **Screen:** /dashboard/recruiter/offers
+> **Show:** An accepted offer open in the offer pane, with the **Accepted …** line ("Starts … Create the placement so the fee invoices from the start date.") and the **Create the placement** button.
+> **Highlight:** The **Create the placement** button.
+> **Data:** demo data only
+
 **Analytics** shows acceptance rates by role, the median time in approval and why offers are declined. If "competing offer" is your top decline reason, you're too slow. If "pay" dominates, check your benchmarking.
 
 ## Pro tips

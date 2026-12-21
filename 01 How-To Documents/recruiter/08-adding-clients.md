@@ -52,7 +52,7 @@ These four fields are optional, but when you fill them in they must be in the ri
 | **VAT number** | 10 digits, starting with 4 (spaces are fine) |
 | **Company registration no.** | `YYYY/NNNNNN/NN`, like `2019/123456/07` |
 
-If one is wrong, nothing is saved. The panel jumps back to Company and marks the field to fix. A client saved before these checks keeps its old value until you change it.
+If one is wrong, nothing is saved. The panel jumps back to Company and marks the field to fix. A client saved before these checks keeps its old value until you change it. A client import checks the website and LinkedIn links the same way, and puts `https://` in front of a bare address such as `acme.co.za`.
 - **Source** and **Referred by** — where the client came from.
 - **Account manager** — you, or another consultant (assign them after saving).
 - **Status** — **Prospect**, **Qualified** or **Active** for a new client.

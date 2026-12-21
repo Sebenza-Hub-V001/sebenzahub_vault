@@ -72,6 +72,13 @@ Under the steps, **Recommended** shows two more:
 > - **Repeats:** a person who repeats in the same file is not asked twice. The repeat only fills a blank name, email or city. Anyone already in your agency's records is left unchanged.
 > - Other columns, such as role or notes, are not imported.
 > - If a candidate says no or asks to be removed, their record is blanked and the notes and work history attached to it are deleted too.
+
+> [!screenshot] Screenshot needed: Bring your book: which list is this?
+> **Screen:** /dashboard/recruiter/home → Recommended → **Bring your book** slip
+> **Show:** The Bring your book slip after **Read the file**, with the **Which list is this?** block showing the two choices **A client list** and **A candidate list**, and the **Your file** box with its CSV or Excel helper text.
+> **Highlight:** The **Which list is this?** block and its two radio choices.
+> **Data:** demo data only
+
 - **Connect calendar and email** — Home reads your calendar to draw today's line of interviews and calls, and counts your email reply times.
 
 A sentence at the top tells you what to do next, for example "Your desk opens in two steps." Two buttons sit beside it: **Open my profile** and **Post a role**.

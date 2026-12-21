@@ -71,7 +71,7 @@ Every consent is recorded with the date and kept as evidence, even if the record
 
 You don't have to capture consent by hand, but you must honour it. No WhatsApp consent means no WhatsApp marketing messages.
 
-**Why they got the email.** Every non-transactional email has an unsubscribe line that says why the person is getting it. Someone with a Sebenza Hub account reads that they opted in on Sebenza Hub. A candidate your agency added (typed in, from a CV or from a spreadsheet) reads that your agency holds their details for recruitment and contacted them through Sebenza Hub.
+**Why they got the email.** Every non-transactional email has an unsubscribe line that says why the person is getting it. Someone with a Sebenza Hub account reads that they opted in on Sebenza Hub. A candidate your agency added (typed in, from a CV or from a spreadsheet) reads that your agency holds their details for recruitment and contacted them through Sebenza Hub. Someone with no account who gets a testimonial request, reminder or referral invite reads that a Sebenza Hub user gave us their email address. A one-to-one email from **Find Talent** carries an unsubscribe link too.
 
 **Book imports.** When someone from a **Bring your book** import says no or asks to be removed, their record is blanked, and the notes and work history attached to it are deleted too. Erasing an import row clears the name, phone, email, employer and city.
 
@@ -110,7 +110,13 @@ If personal data is lost, stolen or exposed, record it on **Breaches** straight 
 
 ## Your Information Officer
 
-POPIA section 55 requires an **Information Officer**. On **Officers**, click **Appoint Information Officer** to record who it is, and any deputies. They handle DSARs, breaches and contact with the Information Regulator.
+POPIA section 55 requires an **Information Officer**. On **Officers**, click **Appoint Information Officer** to record who it is, and any deputies. They handle DSARs, breaches and contact with the Information Regulator. Until you appoint someone, the register shows no officer; a "To Be Designated" placeholder never counts as an appointment. Having no POPIA training records at all lowers your compliance score as much as overdue training does.
+
+> [!screenshot] Screenshot needed: Appoint Information Officer
+> **Screen:** /dashboard/recruiter/compliance → **Officers**
+> **Show:** The **Appoint Information Officer** dialog open over the Officers tab ("Appoint an Information Officer or Deputy IO as required by POPIA Section 55"), with a demo name filled in.
+> **Highlight:** The **Appoint Information Officer** button and dialog title.
+> **Data:** demo data only
 
 ## Common mistakes
 
