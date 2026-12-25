@@ -2,7 +2,7 @@
 title: "Chapter 7 — Adding skills, credentials, and a video intro"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, individual, skills, skill-verifications, credentials, certifications, competency-tests, credential-gap, video-profile, portfolio-builder]
 status: active
 user-types: [individual]
@@ -16,13 +16,8 @@ You don't have to do all of this in one sitting. Treat the chapter as a checklis
 
 Almost everything in this chapter lives on one page: **Skills & Credentials** in the sidebar (**Home & Profile → Skills & Credentials**), which opens [https://www.sebenzahub.co.za/dashboard/individual/skill-verifications](https://www.sebenzahub.co.za/dashboard/individual/skill-verifications). Its tabs include **My Skills**, **Challenges**, **Credentials**, **Certifications**, **Video Profile** and **Portfolio Builder**. Competency tests sit on the separate **Assessments** page.
 
-![[i-ch07-profile-skills-nav.png]]
-
-> [!screenshot] Screenshot needed: Skills & Credentials page (i-ch07-profile-skills-nav.png)
-> **Screen:** /dashboard/individual/skill-verifications
-> **Show:** The sidebar with Skills & Credentials selected, the "Skill Verifications" header with the Select, Import from CV, Import from JD and Add Skill buttons, and the tab row (Overview, My Skills, Requests, Challenges … Credentials, Certifications, Video Profile, Portfolio Builder)
-> **Highlight:** The Add Skill button and the tab row
-> **Data:** demo data only
+![[individual-07-01-skills-page.webp]]
+*The Skills & Credentials page. 1: Add Skill. 2: the tab row, which starts with Overview.*
 
 ## Why this matters
 
@@ -105,11 +100,8 @@ Verify skills that are:
 
 You can also ask someone to vouch for a skill: click **Verify** on the skill in **My Skills** to send a verification request by email. Track these in the **Requests** tab.
 
-> [!screenshot] Screenshot needed: Skill Challenges tab
-> **Screen:** /dashboard/individual/skill-verifications → Challenges
-> **Show:** The Skill Challenges tab with two or three challenge cards showing question count, minutes and pass mark, and the Take Challenge button
-> **Highlight:** The Take Challenge button
-> **Data:** demo data only
+![[individual-07-02-skill-challenges.webp]]
+*Three skill challenges, each with its number of questions, its time and its pass mark. 1: Take Challenge.*
 
 Verified badges are tamper-evident — once issued, they can't be edited or back-dated, which is what makes them worth more to recruiters than self-rated skills.
 
@@ -141,11 +133,8 @@ Each certification takes:
 
 The Add Certification form doesn't take a file. To keep the documents themselves on the platform, upload them on your Profile's **Documents** tab, or use **Smart Document Upload** (Skills & Credentials → **Credentials** → **Auto-Import**) to split one PDF holding your CV, ID and certificates into separate documents.
 
-> [!screenshot] Screenshot needed: Add Certification form
-> **Screen:** /dashboard/individual/skill-verifications?tab=certifications → Add Certification
-> **Show:** The Add Certification dialog with demo values in Certification Name, Issuing Organisation, Issue Date and Expiry Date, and the Visible on public profile tick box
-> **Highlight:** The Expiry Date field
-> **Data:** demo data only
+![[individual-07-03-add-certification.webp]]
+*The Add New Certification form filled in. 1: Expiry Date.*
 
 ### Step 2 — Set expiry dates
 
@@ -161,7 +150,7 @@ Once your existing credentials are loaded, the obvious next question is: *what s
 
 #### Credential Gap Analysis — _Tier: see Pricing_
 
-**What this feature is.** Credential Gap Analysis (**Your Credentials vs Market Demand**) compares your credentials against what the South African market is asking for in your target role. The output shows your **Market Coverage**, a **Credential Demand Map** (each credential marked High Demand, Growing or Stable), what's **Trending This Month in SA**, and **Quick-Earn Suggestions** for credentials you could add quickly.
+**What this feature is.** Credential Gap Analysis (**Your Credentials vs Market Demand**) compares your credentials against what the South African market is asking for in your target role. The output shows your **Role Coverage** (an AI estimate), what is missing and what you already have under **You and This Role**, and **How to Close the Gap**, where each step is marked High, Medium or Low Priority.
 
 **Why it matters.** SA hiring is credential-heavy, and many roles auto-reject on NQF level alone. This tells you whether a R30,000 certification is actually going to unlock the next tier of roles or whether it's vanity spend. The same analysis also reveals when your credentials *are* sufficient and the problem is somewhere else (CV, profile, network) — so you stop chasing certificates you don't need.
 
@@ -169,16 +158,11 @@ Once your existing credentials are loaded, the obvious next question is: *what s
 
 1. Open **Skills & Credentials** → **Credentials** tab: [https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=credentials](https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=credentials) — and switch to its **Match** tab. That's where the gap analysis lives.
 2. Fill in the **Target Role**, and the **Industry** and **Sub-Industry** if you want to narrow it.
-3. Click **Analyse My Gaps**. Read the coverage figure first, then the demand map and the quick-earn suggestions.
+3. Click **Analyse My Gaps**. Read the **Role Coverage** figure first, then **You and This Role** and **How to Close the Gap**.
 4. Cross-reference with your own market research — the AI doesn't know about regional nuances or specific employers' quirks.
 
-![[i-ch07-credential-gap-output.png]]
-
-> [!screenshot] Retake i-ch07-credential-gap-output.png
-> **Screen:** /dashboard/individual/skill-verifications?tab=credentials → Match
-> **Show:** The "Your Credentials vs Market Demand" card after Analyse My Gaps: Market Coverage, the Credential Demand Map with its High Demand / Growing / Stable legend, Trending This Month in SA, and Quick-Earn Suggestions
-> **Highlight:** Market Coverage
-> **Data:** demo data only
+![[individual-07-04-credential-gaps.webp]]
+*Your credentials next to what the role asks for. 1: Role Coverage. Below it are the gaps and how to close them.*
 
 ## Part D — Video Profile (optional but powerful)
 
@@ -236,11 +220,8 @@ Skip the portfolio if your value is mostly process-based, confidential, or relat
 3. Stuck for ideas? The **Templates** tab and the AI project idea generator suggest projects to build.
 4. Share the portfolio link from the **Portfolio Showcase** tab. You can paste it into applications and your video intro.
 
-> [!screenshot] Screenshot needed: Portfolio Builder new project
-> **Screen:** /dashboard/individual/skill-verifications?tab=portfolio-builder → New Project
-> **Show:** The new project form with demo values in Title, Description, GitHub URL and Live Demo URL, and the Visibility and Featured options
-> **Highlight:** The Visibility setting
-> **Data:** demo data only
+![[individual-07-05-new-project.webp]]
+*A new portfolio project filled in. 1: Visibility, which decides who can see the project.*
 
 ## What recruiters see when you're done
 

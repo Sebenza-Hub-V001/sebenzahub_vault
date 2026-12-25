@@ -2,7 +2,7 @@
 title: "Chapter 5 — Uploading or building a CV"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, individual, cv, resume-upload, ai-parsing, skill-inference, soft-skills, cv-builder, cv-templates, cv-insights, batch-tailor, job-radar, interview-prep, sa-readiness]
 status: active
 user-types: [individual]
@@ -58,11 +58,8 @@ Whichever route you take below, you'll land here either before or after. The pag
 - **Search, sort and filter** — under the **Your CVs** divider, with a grid or list view.
 - **CV cards** — every saved CV shown with a completeness score, key facts, a **Preview** button, an **AI Tools** button, and a "…" menu containing **Edit**, **Duplicate**, **Rename**, **Set as Default**, **Job Radar**, **Interview Prep**, **SA Readiness**, **Version History**, and **Delete**.
 
-> [!screenshot] Screenshot needed: My CVs page
-> **Screen:** /dashboard/individual/cvs
-> **Show:** The My CVs page with the four stat cards (Total CVs, Default CV, Avg. Completeness, Last Updated), the toolbar buttons (Upload Resume, Build CV, Compare CVs, Insights, Batch Tailor, Job Radar) and two CV cards below the Your CVs divider
-> **Highlight:** The toolbar buttons
-> **Data:** demo data only
+![[individual-05-01-my-cvs-page.webp]]
+*The My CVs page with two saved CVs. 1: the toolbar, which starts with Upload Resume.*
 
 Steps 1–3 below get a CV into the system. Step 4 is where the hub features earn their place.
 
@@ -79,11 +76,8 @@ Steps 1–3 below get a CV into the system. Step 4 is where the hub features ear
 1. Either click **Upload Resume** on My CVs, or open the **Upload Resume** page directly: [https://www.sebenzahub.co.za/dashboard/individual/resume-upload](https://www.sebenzahub.co.za/dashboard/individual/resume-upload) and click **Upload New Resume**.
 2. Before the upload box opens, the platform asks: *"Replace Profile Information?"* This is important — read the next paragraph before answering.
 
-> [!screenshot] Screenshot needed: Replace Profile Information prompt
-> **Screen:** /dashboard/individual/cvs → Upload Resume
-> **Show:** The "Replace Profile Information?" confirmation with its warning text and the two buttons "No, keep my current profile" and "Yes, replace my profile"
-> **Highlight:** Both buttons
-> **Data:** demo data only
+![[individual-05-02-replace-profile.webp]]
+*The question you see before an upload. 1: No, keep my current profile. 2: Yes, replace my profile.*
 
 3. Drag and drop your CV file, or click to browse. PDF, DOC and DOCX files up to 10 MB are supported. If you have one PDF that holds your CV, ID and certificates together, use the **Use Smart Document Upload** link in the upload box instead (Chapter 7).
 
@@ -114,11 +108,8 @@ Once the file lands and parsing completes, three AI features fire automatically 
 
 The results cards are read-only. Fix anything wrong straight away: edit the new CV from its card menu (**Edit**) in My CVs, and edit your Profile tabs if you chose to replace your profile. Catching mistakes now is much easier than finding them later.
 
-> [!screenshot] Screenshot needed: Parsed resume results
-> **Screen:** /dashboard/individual/resume-upload (after a successful upload)
-> **Show:** The "Resume parsed successfully" message and the results cards below it: Personal Information, Work Experience, Technical Skills, Soft Skills, Education
-> **Highlight:** The Personal Information and Work Experience cards
-> **Data:** demo data only
+![[individual-05-03-parsed-resume.webp]]
+*What the app read from an uploaded CV. 1: Personal Information. 2: Work Experience.*
 
 Re-uploading the exact same file reuses the earlier result, so if the parsing was poor, fix the fields by editing rather than uploading the same file again.
 
@@ -158,13 +149,10 @@ Re-uploading the exact same file reuses the earlier result, so if the parsing wa
    - **Content** — choose which sections show on this CV and in what order
    - **Favourites** — up to 5 saved looks you can reapply to any CV
 4. On the Design tab, pick the CV you're working on from the **CV** picker, then pick a design. Click **Tweaks** in the header to refine it (accent colour, font, layout). The preview updates live.
-5. Use the **Export** menu in the header when you're done: **PDF (A4)**, **Word (.docx)**, or **Print**.
+5. When you're done, click **Download** in the header and pick **PDF (A4)** or **Word (.docx)**, or click **Print**.
 
-> [!screenshot] Screenshot needed: CV Templates design tab
-> **Screen:** /dashboard/individual/cv-templates → Design
-> **Show:** The "Design your CV" header with the Tweaks and Export buttons, the Design / Content / Favourites tabs, the CV picker and the design picker showing the Standard and Role-specific groups, and the live CV preview
-> **Highlight:** The design picker groups and the Export button
-> **Data:** demo data only
+![[individual-05-04-cv-templates.webp]]
+*The Design tab with a live preview of your CV. 1: the Standard designs. 2: the Role-specific designs. 3: Download.*
 
 #### Standard designs — five safe choices
 
@@ -207,11 +195,8 @@ Click **Tweaks** in the header (on the Design tab) to open the Tweaks bar and pe
 
 Tweaks save automatically and follow the CV around, so the same CV always looks the same when you reopen it.
 
-> [!screenshot] Screenshot needed: Tweaks bar
-> **Screen:** /dashboard/individual/cv-templates → Design → Tweaks
-> **Show:** The open Tweaks bar with the Accent swatches, the Save Current Look button, the Font picker with Pair two, and the Layout controls (Density, Corners, Rules, Show photo, Dark header)
-> **Highlight:** The Save Current Look button
-> **Data:** demo data only
+![[individual-05-05-tweaks-bar.webp]]
+*The Tweaks bar with colours, fonts and layout. 1: Save Current Look.*
 
 #### Favourites — save a look once, reuse it
 
@@ -223,7 +208,7 @@ The Content tab (*"Tailor what's on this CV"*) controls which sections appear on
 
 #### Export
 
-The **Export** menu (in the page header) produces three outputs:
+The **Download** and **Print** buttons (in the page header) give you three outputs:
 
 - **PDF (A4)** — full-fidelity rendering. This is the file you attach to applications.
 - **Word (.docx)** — an editable Word document. Useful when a recruiter asks for "the Word version" or runs the CV through a system that prefers Word input.
@@ -269,11 +254,8 @@ Once you have at least one CV saved, the toolbar on [My CVs](https://www.sebenza
 
 **How to use it.** Click **Insights** in the toolbar. It analyses your default CV — set a different CV as default first if you want to check another one. Read the radar to see which sections are pulling your completeness down, glance at the skills chart to check the balance, and act on the top suggestion.
 
-> [!screenshot] Screenshot needed: CV Insights dialog
-> **Screen:** /dashboard/individual/cvs → Insights
-> **Show:** The CV Insights & Analytics dialog with the Section Completeness radar, Skills Distribution, Experience Timeline and Improvement Suggestions panels
-> **Highlight:** The Improvement Suggestions panel
-> **Data:** demo data only
+![[individual-05-06-cv-insights.webp]]
+*CV Insights & Analytics for your default CV. 1: Improvement Suggestions.*
 
 This is a 2-minute health check, not a full review — for a deeper analysis, that's what [CV Review](https://www.sebenzahub.co.za/dashboard/individual/cv-review) (next chapter) is for.
 
@@ -285,11 +267,8 @@ This is a 2-minute health check, not a full review — for a deeper analysis, th
 
 **How to use it.** Click **Batch Tailor** in the toolbar. The variants are built from your default CV, so set the right CV as default first. For each target (up to five), fill in **Job Title** and, ideally, paste the **Job Description** (optional, but it improves tailoring). Run it and watch each target's progress. Each variant lands as a new CV — review and adjust before applying.
 
-> [!screenshot] Screenshot needed: Batch Tailor (Smart CV Cloning)
-> **Screen:** /dashboard/individual/cvs → Batch Tailor
-> **Show:** The Smart CV Cloning dialog with two targets filled in (Job Title and Job Description fields)
-> **Highlight:** The Job Title field on Target 1
-> **Data:** demo data only
+![[individual-05-07-batch-tailor.webp]]
+*Smart CV Cloning with two jobs filled in. 1: the Job Title for Target 1.*
 
 **The variants are starting points, not finished CVs** — read them, fix the parts the AI got wrong, save. They count against your CV quota the same way any other CV does.
 
@@ -301,11 +280,8 @@ This is a 2-minute health check, not a full review — for a deeper analysis, th
 
 **How to use it.** Click **Job Radar** in the toolbar for your default CV, or choose **Job Radar** from a CV card's "…" menu to scan for that specific CV. The Radar opens as a side panel — click **Scan Matching Jobs**. It shows how many matches it found and how many jobs it scanned. Scan the missing keywords, then take that feedback back into Step 1B to tighten the CV, and find the jobs you like in All Jobs (Chapter 9) to apply.
 
-> [!screenshot] Screenshot needed: Job Radar panel
-> **Screen:** /dashboard/individual/cvs → Job Radar → Scan Matching Jobs
-> **Show:** The Job Radar side panel after a scan: the matches found / jobs scanned line and two match cards with score badge, salary, employment type, green matched keywords and red missing keywords
-> **Highlight:** The missing keywords on the first card
-> **Data:** demo data only
+![[individual-05-08-job-radar.webp]]
+*Job Radar after a scan, with two matches. 1: a word from the job advert that is missing from the CV.*
 
 ### Per-CV actions
 
@@ -318,11 +294,8 @@ Each CV card on the grid has a **Preview** button, an **AI Tools** button (tabs 
 - **Version History** — a list of saved versions of this CV. Open it to compare versions and restore an older one if a recent edit went wrong.
 - **Delete** — removes the CV after a confirmation. This cannot be undone.
 
-> [!screenshot] Screenshot needed: CV card menu
-> **Screen:** /dashboard/individual/cvs → CV card "…" menu
-> **Show:** One CV card with its "…" menu open, showing Edit, Duplicate, Rename, Set as Default, Job Radar, Interview Prep, SA Readiness, Version History and Delete
-> **Highlight:** Interview Prep and SA Readiness
-> **Data:** demo data only
+![[individual-05-09-cv-card-menu.webp]]
+*The menu that opens from the three dots on a CV card. 1: Interview Prep. 2: SA Readiness.*
 
 ## What the platform does for you behind the scenes
 

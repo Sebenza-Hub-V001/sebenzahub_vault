@@ -2,7 +2,7 @@
 title: "Chapter 6 — Running CV Review"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, individual, cv, ai, cv-review, ats, bullet-transformer, recruiter-lens, action-plan]
 status: active
 user-types: [individual]
@@ -14,13 +14,8 @@ You have a CV in the system. Before you start applying to jobs, run it through C
 
 Plan on about 30 minutes the first time — most of that spent acting on the feedback, which is the point.
 
-![[i-ch06-cv-review-nav.png]]
-
-> [!screenshot] Retake i-ch06-cv-review-nav.png
-> **Screen:** /dashboard/individual/cv-review
-> **Show:** The sidebar with the Home & Profile group open (Profile, CVs & Letters, CV Templates, CV Review, Cover Letter, Skills & Credentials) and CV Review selected, next to the "AI CV Review & Intelligence" header and the Review Configuration card
-> **Highlight:** CV Review in the sidebar
-> **Data:** demo data only
+![[individual-06-01-cv-review-menu.webp]]
+*The CV Review page. 1: CV Review in the side menu, under Home & Profile.*
 
 ## What CV Review actually is
 
@@ -62,13 +57,8 @@ A **History** tab keeps **Saved Reports** (snapshots you save, with a score tren
 1. Open **CV Review**: [https://www.sebenzahub.co.za/dashboard/individual/cv-review](https://www.sebenzahub.co.za/dashboard/individual/cv-review)
 2. In the **Review Configuration** card, pick the CV you want reviewed from **Select CV** (your default CV is marked with a star). If you have more than one CV from Chapter 5, start with your default.
 
-![[i-ch06-cv-review-select-dialog.png]]
-
-> [!screenshot] Retake i-ch06-cv-review-select-dialog.png
-> **Screen:** /dashboard/individual/cv-review → Review Configuration
-> **Show:** The Review Configuration card with a demo CV picked in Select CV, Target Role and Target Industry filled in, and the Full Analysis button
-> **Highlight:** Select CV and the Full Analysis button
-> **Data:** demo data only
+![[individual-06-02-review-setup.webp]]
+*The Review Configuration card. 1: Select CV. 2: Full Analysis.*
 
 3. Fill in **Target Role** (e.g. *Senior Product Manager*) and **Target Industry** (e.g. *FinTech*). Keywords needs a target role and Benchmark needs both, so start with them filled in. If you're reviewing for one specific job, open **Paste a job description for targeted analysis (optional)** and paste it in.
 4. Click **Full Analysis**. It runs the Overview and the other core analyses together (Keywords and Benchmark join in when role and industry are filled in). Each takes about 30 seconds to a minute; a counter shows how many analyses are complete. The overall score ring and the score bars appear above the tabs.
@@ -80,13 +70,8 @@ On the Free plan you get one review to try it out. Paid plans get a monthly allo
 
 The instinct most people have when they see AI feedback is to skim, feel mildly attacked, and close the tab. Don't do that. Read the feedback the way you'd read notes from a friend in HR who already gets paid to do this: assume the criticism is right unless you have a specific reason to disagree.
 
-![[i-ch06-cv-review-score-card.png]]
-
-> [!screenshot] Retake i-ch06-cv-review-score-card.png
-> **Screen:** /dashboard/individual/cv-review → Overview tab (after Full Analysis)
-> **Show:** The overall score ring with "N of M analyses complete", the score bars (Content Quality, ATS Compatibility, Keyword Optimization, Achievement Impact, Safety Score, Readability, Industry Match, Career Narrative, Bias Protection, Interview Readiness), the tab row, and the Quick Wins card
-> **Highlight:** The overall score ring and Quick Wins
-> **Data:** demo data only
+![[individual-06-03-review-scores.webp]]
+*Your scores after a Full Analysis. 1: the overall score. 2: Quick Wins, the easiest changes to make first.*
 
 The Overview tab leads with **Quick Wins — Instant Improvements** — a small list of changes you can make in 30 seconds that move the score immediately. Do those first. Then work through the per-section scores. For each piece of feedback, ask:
 
@@ -135,19 +120,11 @@ The bullet-quantification step is the one most people fumble. There's a separate
 3. Read the before/after pairs and the overall improvement. Use a rewrite as-is or as a starting point and edit. Paste the final version into your CV in My CVs.
 4. Repeat for every weak bullet in the same review pass — don't switch contexts back and forth.
 
-![[i-ch06-bullet-writer-before-after.png]]
+![[individual-06-04-before-after.webp]]
+*One rewrite on the Before/After tab. 1: the After side, with a copy button next to it.*
 
-> [!screenshot] Retake i-ch06-bullet-writer-before-after.png
-> **Screen:** /dashboard/individual/cv-review → Before/After tab
-> **Show:** One Before/After card with a weak demo passage on the left and the AI rewrite on the right, with the copy button
-> **Highlight:** The After panel
-> **Data:** demo data only
-
-> [!screenshot] Screenshot needed: Bullet Transformer in Coaching
-> **Screen:** /dashboard/individual/coaching → Documents & Profile → Bullet Transformer
-> **Show:** The Resume Bullet Transformer with two demo bullets in Resume Bullets, a Target Role filled in, and the results showing Overall Improvement and before/after pairs
-> **Highlight:** The Resume Bullets box
-> **Data:** demo data only
+![[individual-06-05-bullet-transformer.webp]]
+*The Bullet Transformer with two lines rewritten. 1: the Resume Bullets box, one line for each bullet.*
 
 ## Step 5 — Re-run the review
 

@@ -2,7 +2,7 @@
 title: "Chapter 9 — Browse vs Auto Match vs Manual Search"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, individual, job-search, all-jobs, manual-search, ai-search, auto-match, match-score, ghost-jobs]
 status: active
 user-types: [individual]
@@ -40,13 +40,8 @@ Use them roughly like this:
 
 **How to use it.** Open **All Jobs**: [https://www.sebenzahub.co.za/dashboard/individual/all-jobs](https://www.sebenzahub.co.za/dashboard/individual/all-jobs) — type a keyword (a role, a skill, a company) in the search bar, set the location, and scroll. The filters sit in a bar under the search box: **All Provinces**, **All Cities**, a radius, **All Industries**, sub-industry, **All Types**, and a sort (Newest, Closing Soon, Salary High to Low, Best Match, Best Odds). Click **More Filters** for the rest: Work Arrangement, Seniority Level, NQF Level, Posted Within, Driver's License, Language Required, Right to Work, Travel Requirement, Benefits, Company name, Closing Within, Featured, Verified, and Min/Max Salary (ZAR). You can switch between list, grid and Salary Radar views. If your search still returns hundreds of results, that's the cue to switch to Manual Search (below).
 
-![[i-ch09-all-jobs-results.png]]
-
-> [!screenshot] Retake i-ch09-all-jobs-results.png
-> **Screen:** /dashboard/individual/all-jobs
-> **Show:** The All Jobs page with the search bar, the filter bar (More Filters closed) and the first two job cards with their match score, salary and source badge
-> **Highlight:** The filter bar
-> **Data:** demo data only — no real company names
+![[individual-09-01-all-jobs.webp]]
+*The All Jobs page with your best match at the top. 1: the filter bar.*
 
 This is the full job listing on the platform — both jobs **posted directly** by Recruiters and Businesses on Sebenza Hub *and* jobs **aggregated externally** from sources like Adzuna and CareerJet. The mix is important to understand, because the two types behave differently:
 
@@ -91,13 +86,11 @@ What you get back, in the **Results** tab:
 
 The other tabs — **Skill Gaps**, **Market Pulse**, **Insights** and **Auto-Apply** — look across all your matches.
 
-![[i-ch09-auto-match-ranked-list.png]]
+![[individual-09-02-ranked-matches.webp]]
+*Your matches in order, best first. 1: the top match score.*
 
-> [!screenshot] Retake i-ch09-auto-match-ranked-list.png
-> **Screen:** /dashboard/individual/auto-match
-> **Show:** The Matching Preferences card (Import from Profile, Auto-matching active, Daily auto-run, Desired Job Titles) next to the Results tab with three ranked match cards
-> **Highlight:** The Run Matching button and the top match score
-> **Data:** demo data only — no real company names or real job titles from your own profile
+![[individual-09-03-run-matching.webp]]
+*The bottom of the Matching Preferences card. 1: Run Matching.*
 
 ### Why your profile quality matters here
 
@@ -129,13 +122,8 @@ The filters in the panel:
 
 Sort the results by newest, oldest, highest or lowest salary, or title. Click a job to open its details, with **Details**, **AI Match**, **AI Tools** and **Safety** tabs, and tick jobs to compare them side by side.
 
-![[i-ch09-manual-search-filters.png]]
-
-> [!screenshot] Retake i-ch09-manual-search-filters.png
-> **Screen:** /dashboard/individual/manual-search
-> **Show:** The Manual Search page with the Manual / AI Search switch, the search bar, the Filters panel (Location and Job Type & Industry open, a province picked) and two result cards with match scores
-> **Highlight:** The Filters panel and the Save button
-> **Data:** demo data only — no real company names
+![[individual-09-04-manual-search.webp]]
+*Manual Search with Limpopo picked as the province. 1: the Filters panel. 2: Save, to keep this search.*
 
 ### When to use Manual Search
 
@@ -167,13 +155,8 @@ The score's colour tells you its band:
 
 A low score isn't always a no. The AI doesn't know your context — that you're willing to change industry, that you have a referral, that you're prepared to take a step back. But a low score is a signal worth taking seriously, especially when you're choosing where to spend your effort.
 
-![[i-ch09-match-score-explanation.png]]
-
-> [!screenshot] Retake i-ch09-match-score-explanation.png
-> **Screen:** /dashboard/individual/auto-match → a match card → Show Score Breakdown
-> **Show:** One match card with its score and band label, the one-line reason, Matched Skills, and the open score breakdown (Job Title, Skills, Industry, Salary, Location, Seniority, Work Arrangement bars and the radar chart)
-> **Highlight:** The score breakdown bars
-> **Data:** demo data only — no real company names
+![[individual-09-05-score-breakdown.webp]]
+*One match with its score breakdown open. 1: the bars that make up the score.*
 
 ### Ghost job warnings
 

@@ -2,7 +2,7 @@
 title: "Chapter 11 — Researching a company"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, individual, interview, research, company-research, interview-prep, ai]
 status: active
 user-types: [individual]
@@ -14,13 +14,8 @@ There are two moments in a job hunt where company research pays off. The first i
 
 Sebenza Hub has two AI tools for this: **AI Company Research** for the company itself, and **Interview Prep by Role** (the **Interviewer** tab on the Interviews page) for the kind of interviewer you'll be sitting in front of. Use the company tool every time. Use the interviewer tool once interviews get serious.
 
-![[i-ch11-company-research-landing.png]]
-
-> [!screenshot] Screenshot needed: Company Intelligence Hub landing (i-ch11-company-research-landing.png)
-> **Screen:** /dashboard/individual/company-research
-> **Show:** The Company Intelligence Hub header with the AI Powered badge, the Recent Research button (if any history), and the Research a Company card with Company Name, Role, Company Industry, Company Sub-Industry, Your Experience, Key Skills and the Research Company button
-> **Highlight:** The Company Name and Role fields (both required) and the Research Company button
-> **Data:** demo data only
+![[individual-11-01-research-form.webp]]
+*The Research a Company card filled in. 1: Company Name. 2: Role. 3: Research Company.*
 
 ## When to do company research
 
@@ -57,13 +52,8 @@ You get a **Fit Score** banner (Culture Fit, Skills Match, Growth Potential, Com
 
 Each tab after Overview has a **Generate** button (for example **Generate Culture & People**) so you only spend time on the parts you need. **Export Prep Kit** prints the whole briefing. Past searches appear under **Recent Research**, where you can also **Compare Companies**.
 
-![[i-ch11-company-report.png]]
-
-> [!screenshot] Screenshot needed: Company research results (i-ch11-company-report.png)
-> **Screen:** /dashboard/individual/company-research → after Research Company
-> **Show:** The Fit Score banner with its four bars and the estimate note, and the seven tabs (Overview, Culture, Interview, Salary, Strategy, Market, Network) with the Overview tab open showing Mission & Values, Growth Trajectory and B-BBEE Status cards
-> **Highlight:** The tab strip
-> **Data:** demo data only
+![[individual-11-02-company-report.webp]]
+*The results for a made-up company. 1: the row of seven tabs, which starts with Overview.*
 
 Things to look for in 5 minutes:
 
@@ -113,13 +103,8 @@ If you know who will interview you — and you usually do once the interview is 
 
 You're not building a dossier. You're building enough context to ask one good question and to read the room.
 
-![[i-ch11-interviewer-intel-card.png]]
-
-> [!screenshot] Screenshot needed: Interview Prep by Role result (i-ch11-interviewer-intel-card.png)
-> **Screen:** /dashboard/individual/interview-scheduling → AI Prep tab → Interviewer sub-tab
-> **Show:** The Interview Prep by Role card with Interviewer Role/Seniority, Company and Position You're Interviewing For filled in, and the result panel with the "generic, role-based guidance" banner, Typical Background for This Role, Interview Style, Typical Priorities, Rapport Builders and Questions Typical for This Role
-> **Highlight:** The banner that says this is role-based guidance, not facts about a named person
-> **Data:** demo data only
+![[individual-11-03-interview-prep-role.webp]]
+*Interview Prep by Role. 1: the note that this is general guidance for the role, not facts about a real person.*
 
 ### Step 4 — Recent news and momentum
 
@@ -151,13 +136,8 @@ These questions:
 
 Write the two questions down before the interview. Memorise them. Use them. (If you generated questions using the **Q's to Ask** sub-tab under **AI Prep** on the Interviews page, or the **Smart Questions to Ask the Interviewer** card on Company Research's **Interview** tab, layer the company-specific intel on top of those.)
 
-![[i-ch11-talking-points.png]]
-
-> [!screenshot] Screenshot needed: Questions to ask (i-ch11-talking-points.png)
-> **Screen:** /dashboard/individual/company-research → Interview tab (after Generate Interview Intel)
-> **Show:** The Interview tab with the Smart Questions to Ask the Interviewer card and the Interview Process card visible
-> **Highlight:** The Smart Questions to Ask the Interviewer card
-> **Data:** demo data only
+![[individual-11-04-questions-to-ask.webp]]
+*The Interview tab in Company Research. 1: smart questions to ask the interviewer.*
 
 ## Using research during the interview
 

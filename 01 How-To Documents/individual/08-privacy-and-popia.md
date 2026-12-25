@@ -2,7 +2,7 @@
 title: "Chapter 8 — Privacy and POPIA"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, individual, privacy, popia, compliance, profile-visibility, data-export, account-deletion, notifications]
 status: active
 user-types: [individual]
@@ -25,13 +25,11 @@ Both are under your control. The defaults are sensible but worth reviewing rathe
 
 To set or change it, open **Settings → Privacy**: [https://www.sebenzahub.co.za/dashboard/individual/settings?tab=privacy](https://www.sebenzahub.co.za/dashboard/individual/settings?tab=privacy) — and find **Profile Visibility**. Click **Save Privacy** at the bottom of the tab when you're done.
 
-![[i-ch08-popia-consent-toggles.png]]
+![[individual-08-01-profile-visibility.webp]]
+*The Privacy tab in Settings. 1: Profile Visibility, where you pick who can see your profile.*
 
-> [!screenshot] Retake i-ch08-popia-consent-toggles.png
-> **Screen:** /dashboard/individual/settings?tab=privacy
-> **Show:** The Profile Visibility card (Public, Recruiters Only, Hidden), the Information Visibility toggles and the Recruiter Interactions toggles
-> **Highlight:** The Profile Visibility options
-> **Data:** demo data only
+![[individual-08-02-privacy-switches.webp]]
+*Lower on the same tab: what your profile shows, and how recruiters can reach you.*
 
 | Setting | What happens |
 |---------|--------------|
@@ -111,13 +109,8 @@ You have the right to:
 | **Withdraw consent (demographic data)** | Revoke your Employment Equity / demographic consent only — your account stays open | Settings → Privacy → **Employment Equity Demographics (Optional)** card → **Withdraw consent & delete** (deletes only the demographic record, straight away) |
 | **Deletion** | Permanently delete your account and all data | Settings → **Account → Danger Zone → Delete My Account** (or Profile → Data & consent → **Delete my account**). After you confirm, your profile is hidden straight away and your data is deleted within 90 days. |
 
-![[i-ch08-popia-data-rights-card.png]]
-
-> [!screenshot] Screenshot needed: Data & consent tab (i-ch08-popia-data-rights-card.png)
-> **Screen:** /dashboard/individual/profile?tab=data-consent
-> **Show:** The Data & consent tab with the Who has your details list, the AI-processing consent section with Withdraw AI-processing consent, and the Your data section with Download a copy of my data and Delete my account
-> **Highlight:** Download a copy of my data
-> **Data:** demo data only
+![[individual-08-03-data-and-consent.webp]]
+*The Data & consent tab on your profile. 1: Download a copy of my data.*
 
 > ℹ️ **There is no single "DSAR request form" in the product.** Each right has its own button, and they live in different tabs:
 >
@@ -156,11 +149,8 @@ Recommendations:
 
 Avoid turning *everything* on across all channels — you'll be exhausted within a week and start ignoring the channel that actually matters. Pick one channel as your primary and use the others sparingly.
 
-> [!screenshot] Screenshot needed: Notification settings
-> **Screen:** /dashboard/individual/settings?tab=notifications
-> **Show:** The Notifications tab with the Email Notifications, WhatsApp & SMS, Delivery Preferences (Frequency and Quiet Hours) and AI Smart Alerts groups
-> **Highlight:** The Frequency setting
-> **Data:** demo data only
+![[individual-08-04-notifications.webp]]
+*The Notifications tab in Settings. 1: Frequency, for how often we send you messages.*
 
 ## When to revisit this chapter
 

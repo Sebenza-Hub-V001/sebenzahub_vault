@@ -2,7 +2,7 @@
 title: "Chapter 10 — Saved searches and favourites"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, individual, search, jobs, notifications, saved-searches, favourites]
 status: active
 user-types: [individual]
@@ -25,13 +25,8 @@ In short: a saved search is a query that finds jobs in the future. A favourite i
 
 Use both. They serve different purposes.
 
-![[i-ch10-saved-searches-favourites-nav.png]]
-
-> [!screenshot] Screenshot needed: Retake i-ch10-saved-searches-favourites-nav.png
-> **Screen:** Side menu → Find Jobs group
-> **Show:** The Find Jobs group open, listing Jobs, Auto Match, Manual Search, Saved Searches, Favourites, Company Research and Job-Linked Learning (the current image shows the Saved Searches page instead of the menu)
-> **Highlight:** The Saved Searches and Favourites rows
-> **Data:** demo data only
+![[individual-10-01-find-jobs-menu.webp]]
+*The Find Jobs section of the side menu. 1: Saved Searches. 2: Favourites.*
 
 ## Saved Searches
 
@@ -50,13 +45,8 @@ There are two ways to create a saved search:
 
 Then open **Saved Searches**: [https://www.sebenzahub.co.za/dashboard/individual/saved-searches](https://www.sebenzahub.co.za/dashboard/individual/saved-searches) — to manage them. Each search card has a **Run** button (runs the search and counts matches), a **View** button (opens the matching jobs, once a run found some), an AI button for search optimisation suggestions, and a **⋮** menu with **Edit Search**, **Duplicate**, **Pin to Top**, **Enable Alerts** / **Disable Alerts**, **Pause Search** and **Delete**.
 
-![[i-ch10-saved-search-create-dialog.png]]
-
-> [!screenshot] Screenshot needed: Retake i-ch10-saved-search-create-dialog.png
-> **Screen:** /dashboard/individual/all-jobs → Save (with at least one filter set)
-> **Show:** The Save Search box: Search Name, Notes (optional), Color Tag, the "Email me when new matching jobs are posted" switch turned on, Alert Frequency set to Daily digest, and the Save with Alerts button (the current image shows the Saved Searches list, not this box)
-> **Highlight:** The alerts switch and the Alert Frequency picker
-> **Data:** demo data only
+![[individual-10-02-save-search.webp]]
+*The Save Search box. 1: the switch that emails you when new jobs match. 2: Alert Frequency.*
 
 ### Why saved searches are valuable
 
@@ -185,13 +175,8 @@ Whatever channels you have, the same restraint applies — don't turn everything
 | **SMS Job Alerts** | Off unless you need it |
 | **Newsletter & Career Tips** / **WhatsApp Marketing & Updates** | Your choice, low priority |
 
-![[i-ch10-notifications-settings.png]]
-
-> [!screenshot] Screenshot needed: Retake i-ch10-notifications-settings.png
-> **Screen:** /dashboard/individual/settings → Notifications tab
-> **Show:** The full tab strip (Preferences, Career DNA, Autopilot, Notifications, Appearance, Privacy, Security, Account, AI & Data), then the Email Notifications card, the WhatsApp & SMS card with WhatsApp Job Alerts, WhatsApp Marketing & Updates, the "Verify your WhatsApp number" row and SMS Job Alerts, the Delivery Preferences card, the AI Smart Alerts card, and the Save Delivery and Save Notifications buttons
-> **Highlight:** The WhatsApp & SMS card
-> **Data:** demo data only
+![[individual-10-03-notification-settings.webp]]
+*The Notifications tab in Settings. 1: the WhatsApp & SMS card, where you also verify your number.*
 
 ## Common mistakes
 

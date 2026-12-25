@@ -2,7 +2,7 @@
 title: "Chapter 3 — Onboarding"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, individual, onboarding, profile-setup]
 status: active
 user-types: [individual]
@@ -39,13 +39,8 @@ The Sebenza Hub mobile app has its own version of these screens. If you sign up 
 
 When you land on Home with an incomplete profile, a pop-up opens: **Let's build your profile, (your first name)**. At the top it shows which step you're on (for example *Step 1 of 4*) and a progress bar.
 
-![[ch03-onboarding-quick-start.png]]
-
-> [!screenshot] Screenshot needed: Retake ch03-onboarding-quick-start.png
-> **Screen:** /dashboard/individual/candidate-hub → profile setup wizard pop-up, first step
-> **Show:** the "Get started" step label, the "Let's build your profile" heading, and the two choices **Upload my CV** ("Auto-fill name, skills & experience · ~30 sec") and **Set up manually** ("Enter a few essentials to get started"), plus the **Skip for now** link and the "Do not show the wizard again" checkbox
-> **Highlight:** the Upload my CV choice
-> **Data:** demo data only
+![[individual-03-01-setup-start.webp]]
+*The first step of the setup pop-up. 1: Upload my CV, the fastest way to fill in your profile.*
 
 You have two ways through it.
 
@@ -66,21 +61,15 @@ Your CV is also saved to your CVs, so you won't need to upload it again in Chapt
 3. **What are you looking for?** — your **Target role**, **Industry** and **Employment type**. Pick the role you want *next*, not necessarily the one you have now — this powers your job matches. Click **Continue**.
 4. **Where are you based?** — your **Province** and **City / town**. Sebenza Hub puts jobs near you first. Put down where you live *today*. Click **Finish**.
 
-> [!screenshot] Screenshot needed: Profile setup wizard, manual essentials step
-> **Screen:** /dashboard/individual/candidate-hub → profile setup wizard → Set up manually → Your essentials
-> **Show:** the "The essentials" heading with the Full name, Email and Phone (mobile) fields filled in, the step counter, and the **Continue** button
-> **Highlight:** the Continue button
-> **Data:** demo data only
+![[individual-03-02-setup-essentials.webp]]
+*The essentials: your name, email and mobile number. 1: Continue, to go to the next step.*
 
 ### All done
 
 The last step says **You're all set, (your first name)!** and shows your profile **readiness** score with a short checklist — CV on file, Skills added, Verify a skill, Record a video intro. Click **Start exploring** to close the wizard.
 
-> [!screenshot] Screenshot needed: Profile setup wizard, All done step
-> **Screen:** /dashboard/individual/candidate-hub → profile setup wizard → All done
-> **Show:** the readiness score ring, the "You're all set" heading, the checklist (CV on file, Skills added, Verify a skill, Record a video intro) and the **Start exploring** button
-> **Highlight:** the readiness score
-> **Data:** demo data only
+![[individual-03-03-setup-done.webp]]
+*The last step, with your next things to do. 1: your readiness score.*
 
 ### If you skip it
 

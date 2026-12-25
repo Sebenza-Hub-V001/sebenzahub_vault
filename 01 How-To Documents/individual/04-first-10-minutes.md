@@ -2,7 +2,7 @@
 title: "Chapter 4 — Your first 10 minutes on the dashboard"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, individual, dashboard, orientation, plans]
 status: active
 user-types: [individual]
@@ -50,13 +50,8 @@ Where the platform stops being a job board and starts being a coach. **Interview
 
 If you only ever used these four sections, you would still get hired. Everything below is *support* for when these aren't enough.
 
-![[ch04-sidebar-hiring-path.png]]
-
-> [!screenshot] Screenshot needed: Retake ch04-sidebar-hiring-path.png
-> **Screen:** /dashboard/individual/candidate-hub → left sidebar, top half
-> **Show:** the **Hiring Path** header and the four sections opened: Home & Profile (Home, Profile, CVs & Letters, CV Templates, CV Review, Cover Letter, Skills & Credentials), Find Jobs (Jobs, Auto Match, Manual Search, Saved Searches, Favourites, Company Research, Job-Linked Learning), Applications (8 entries), Interview & Offer (Interviews, Salary)
-> **Highlight:** the Hiring Path header
-> **Data:** demo data only
+![[individual-04-01-hiring-path.webp]]
+*The top part of the side menu with all four sections open. 1: the Hiring Path heading.*
 
 ### Parallel Tracks — when the Hiring Path needs help
 
@@ -80,13 +75,8 @@ Community, Mentorship.
 
 **Community** opens the Community Forum, with tabs such as Feed, Trending, Leaderboard, Interviews, Badges, Mentors and Teach. Chapter 23.
 
-![[ch04-sidebar-parallel-tracks.png]]
-
-> [!screenshot] Screenshot needed: Retake ch04-sidebar-parallel-tracks.png
-> **Screen:** /dashboard/individual/candidate-hub → left sidebar, lower half
-> **Show:** the divider line, the **Parallel Tracks** header, and the Career Growth (Coaching, Career Path, Assessments), Learning (Learning, Learnerships) and Community (Community, Mentorship) sections opened
-> **Highlight:** the divider line and the Parallel Tracks header
-> **Data:** demo data only
+![[individual-04-02-parallel-tracks.webp]]
+*The lower part of the side menu with Career Growth, Learning and Community open. 1: the Parallel Tracks heading.*
 
 ### Account
 
@@ -94,13 +84,11 @@ Wikis, Billing, Settings.
 
 **Wikis** is your personal knowledge base. Optional. **Settings** is where the **Career DNA** and **Autopilot** tabs live (Autopilot also holds the Job Market Radar settings) — covered in Chapters 20, 21 and 22. Settings also has an **AI & Data** tab: it's where you can see how AI features use your data on your account. Read it once, then come back when you have a specific question.
 
-![[ch04-sidebar-supporting.png]]
+![[individual-04-03-account-menu.webp]]
+*The Account section at the bottom of the side menu. 1: Settings.*
 
-> [!screenshot] Screenshot needed: Retake ch04-sidebar-supporting.png
-> **Screen:** /dashboard/individual/settings → left sidebar bottom and the Settings tabs
-> **Show:** the Account section opened (Wikis, Billing, Settings) and the Settings tab row: Preferences, Career DNA, Autopilot, Notifications, Appearance, Privacy, Security, Account, AI & Data
-> **Highlight:** the Career DNA, Autopilot and AI & Data tabs
-> **Data:** demo data only
+![[individual-04-04-settings-tabs.webp]]
+*The tabs on the Settings page. 1: Career DNA. 2: Autopilot. 3: AI & Data.*
 
 ### Visual cue: the divider
 
@@ -119,11 +107,8 @@ Because you've just finished onboarding, your dashboard has:
 
 This is a deliberate empty state. Your job in the next few chapters is to fill it in.
 
-> [!screenshot] Screenshot needed: Home (Candidate Hub) for a new account
-> **Screen:** /dashboard/individual/candidate-hub → Overview tab
-> **Show:** the Candidate Hub header, the tab row (Overview, Intelligence, Applications, Practice Arena, Wellbeing, Skills, Profile & Docs, Achievements), the Free plan banner at the top, and the "Continue setting up your profile" banner if the profile is incomplete
-> **Highlight:** the tab row
-> **Data:** demo data only
+![[individual-04-05-new-account-home.webp]]
+*Home for a new account on the Free plan. 1: the tab row, which starts with Overview.*
 
 ## A 10-minute self-guided tour
 
@@ -137,13 +122,8 @@ Don't read this — *do* it. Open your dashboard in another tab and spend a lite
 6. **Messages** — [https://www.sebenzahub.co.za/dashboard/individual/inbox](https://www.sebenzahub.co.za/dashboard/individual/inbox) — empty; this is where recruiters reach you
 7. **Settings** — [https://www.sebenzahub.co.za/dashboard/individual/settings](https://www.sebenzahub.co.za/dashboard/individual/settings) — note where it lives, but don't change anything yet
 
-![[ch04-sidebar-tour-highlights.png]]
-
-> [!screenshot] Screenshot needed: Retake ch04-sidebar-tour-highlights.png
-> **Screen:** /dashboard/individual/candidate-hub → left sidebar with all sections opened
-> **Show:** the full sidebar with the seven tour stops visible: Profile, CVs & Letters, Jobs, Auto Match, My Applications, Messages, Settings
-> **Highlight:** circle the seven tour stops
-> **Data:** demo data only
+![[individual-04-06-menu-tour.webp]]
+*The full side menu with your seven tour stops. 1: Profile. 2: CVs & Letters. 3: Jobs. 4: Auto Match. 5: My Applications. 6: Messages. 7: Settings.*
 
 Do not touch:
 
