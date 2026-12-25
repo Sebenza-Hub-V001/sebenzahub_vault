@@ -2,7 +2,7 @@
 title: "Chapter 90 — Win back an unhappy client"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, troubleshooting, client-management, scenario, predictive-hiring, culture-fit, references]
 status: active
 user-types: [recruiter]
@@ -70,23 +70,13 @@ You thought "senior backend developer" meant a team lead. The client meant a han
 
 **Try: Tests → Culture fit.** A culture-fit check gives the panel something firmer than "gut feel", and can show fit gaps you missed at intake. Run it on the next round before you send the shortlist ([[01 How-To Documents/recruiter/36-send-a-test-and-read-the-results|Chapter 36 — Send a test and read the results]]).
 
-![[r-ch33-culture-fit-disagreement.png]]
-
-> [!screenshot] Screenshot needed: Culture fit check (r-ch33-culture-fit-disagreement.png)
-> **Screen:** /dashboard/recruiter/tests?tab=culture-fit
-> **Show:** The Tests tab strip with **Culture fit** selected, and a finished culture-fit result for one candidate against the client's culture.
-> **Highlight:** The **Culture fit** tab and the fit result.
-> **Data:** demo data only
+![[recruiter-90-01-culture-fit.webp]]
+*The Culture fit tab with demo answers. 1: Culture fit. 2: what one candidate shares with the firm, and what to talk about.*
 
 **Try: AI Workbench → Predictive Hiring.** It estimates each shortlisted candidate's likely success and retention risk, so you can talk about likely outcomes, not just CV match. Treat it as a guide, never a decision ([[01 How-To Documents/recruiter/71-use-predictions-and-candidate-feedback|Chapter 71 — Use predictions and candidate feedback]]).
 
-![[r-ch33-predictive-vs-actual-performance.png]]
-
-> [!screenshot] Screenshot needed: Predictive Hiring results (r-ch33-predictive-vs-actual-performance.png)
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=predictive-hiring → **Results**
-> **Show:** The Predictive Hiring Results tab after **Run Comprehensive Prediction**, with the likely success, retention risk and the reasons behind them, and the estimate notice.
-> **Highlight:** The retention risk.
-> **Data:** demo data only
+![[recruiter-90-02-predictive-hiring.webp]]
+*A demo prediction. 1: the retention risks.*
 
 ### Pattern 3 — The client wants the impossible
 
@@ -99,11 +89,8 @@ The client wants "a senior developer with 12 years' experience, R600k to R800k, 
 - **Pull Find Talent → Market** for pay and competitor activity ([[01 How-To Documents/recruiter/29-find-new-talent|Chapter 29 — Find new talent]]).
 - **Show the data, then make the choice clear:** "Here are the trade-offs. We can find someone in your budget if you relax X. Or we can find your ideal profile if the salary moves to Y. Which works for you?"
 
-> [!screenshot] Screenshot needed: Pay benchmark for the client
-> **Screen:** /dashboard/recruiter/offers?tab=pay
-> **Show:** The Offers tab strip with **Pay** selected, and a pay benchmark for one role and city with its range.
-> **Highlight:** The pay range.
-> **Data:** demo data only
+![[recruiter-90-03-pay-benchmark.webp]]
+*The Pay tab with demo offers. 1: the pay range for each job.*
 
 **Tip:** Don't soften the message. Clients respect recruiters who tell them the truth, backed by data. They don't respect recruiters who keep sending hopeful candidates against an impossible brief.
 

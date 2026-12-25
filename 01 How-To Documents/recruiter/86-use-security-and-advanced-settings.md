@@ -2,7 +2,7 @@
 title: "Chapter 86 — Use security and advanced settings"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, settings, security, popia, api-keys, webhooks, ai-autopilot, candidate-experience, white-label]
 status: active
 user-types: [recruiter]
@@ -33,11 +33,8 @@ The tabs run along the top. The five in this chapter each have their own link:
 
 Security, AI Autopilot, Candidate XP and White Label each end with a big **Save** button. Nothing you change on those tabs is kept until you click it. On the Developer tab, each key, webhook and signature saves when you finish its own form.
 
-> [!screenshot] Screenshot needed: Settings tab strip
-> **Screen:** /dashboard/recruiter/settings
-> **Show:** The Settings header and the full tab strip (Organization, Branding, Team & Roles, Notifications, Integrations, Interview, Pipeline, Job Form, Approvals, Security, Developer, AI Autopilot, Candidate XP, Automations, White Label, Performance).
-> **Highlight:** The Security, Developer, AI Autopilot, Candidate XP and White Label tabs.
-> **Data:** demo data only
+![[recruiter-86-01-settings-tabs.webp]]
+*The Settings tabs. 1: Security, the first of the tabs in this chapter. Developer, AI Autopilot, Candidate XP and White Label sit to its right.*
 
 The other tabs have their own chapters: Organization, Branding, Notifications, Interview, Pipeline and Job Form in [[01 How-To Documents/recruiter/08-set-your-firms-defaults|Chapter 8 — Set your firm's defaults]], Integrations in [[01 How-To Documents/recruiter/09-connect-your-calendar-and-tools|Chapter 9 — Connect your calendar and tools]], Team & Roles in [[01 How-To Documents/recruiter/07-invite-your-team|Chapter 7 — Invite your team]], and Approvals in [[01 How-To Documents/recruiter/21-set-up-and-run-approvals|Chapter 21 — Set up and run approvals]].
 
@@ -56,11 +53,8 @@ At the top is your **Compliance Score**, shown as a percentage and a bar. Each o
 
 Click **Save Security Settings** when you're done.
 
-> [!screenshot] Screenshot needed: Security tab
-> **Screen:** /dashboard/recruiter/settings?tab=security
-> **Show:** The POPIA Compliance card with the Compliance Score bar, the POPIA Compliant and Employment Equity Data Capture switches, the Data Retention Period picker and the Consent Text box filled in, then the Data Export card with the Team Activity row and its CSV and JSON buttons.
-> **Highlight:** The Compliance Score.
-> **Data:** demo data only
+![[recruiter-86-02-security.webp]]
+*The Security tab. 1: Compliance Score.*
 
 ### Data Export
 
@@ -82,11 +76,8 @@ An API key lets another system read your data. Only an owner or admin sees this 
 4. Click **Create Key**.
 5. A yellow box shows the full key: "Copy your API key now - it won't be shown again!" Click the copy button and store the key somewhere safe, then click **Dismiss**.
 
-> [!screenshot] Screenshot needed: Create API key
-> **Screen:** /dashboard/recruiter/settings?tab=developer → **Create Key**
-> **Show:** The Create API Key dialog with a Key Name typed in and the read:jobs and read:applications scopes ticked, and the Cancel and Create Key buttons.
-> **Highlight:** The Scopes.
-> **Data:** demo data only
+![[recruiter-86-03-api-key.webp]]
+*The Create API Key window, filled in. 1: Scopes.*
 
 Each key in the list shows its name, the first few characters, when it was last used (or "Never used") and whether it is active. The bin icon revokes a key **straight away**, with no second check, so only click it when you mean it.
 
@@ -102,11 +93,8 @@ A webhook sends a message to your own server the moment something happens, so yo
 
 Each webhook in the list shows its address, its events, whether the last delivery worked, whether it is active or paused, and a count of delivery failures if there were any. A rising failure count usually means the receiving server is down or the address has changed.
 
-> [!screenshot] Screenshot needed: Add webhook
-> **Screen:** /dashboard/recruiter/settings?tab=developer → **Add Webhook**
-> **Show:** The Add Webhook dialog with a Name, an Endpoint URL on an example domain, and three events ticked (application.stage_changed, offer.accepted, job.published).
-> **Highlight:** The Events list.
-> **Data:** demo data only
+![[recruiter-86-04-webhook.webp]]
+*The webhook window, filled in. 1: Events. Scroll the list for more.*
 
 ### Email Signatures
 
@@ -125,11 +113,8 @@ The last card shows two ready-made examples your developer can copy: one lists y
 
 The **AI Autopilot** tab is where you set your firm's preferences for AI: how much it may do on its own, how it weighs candidates, and how it talks to people.
 
-> [!screenshot] Screenshot needed: AI Autopilot tab
-> **Screen:** /dashboard/recruiter/settings?tab=ai-autopilot
-> **Show:** The AI Recruitment Autopilot card with the Autopilot Engine switch on and the three mode cards (Suggest Only selected), then the Candidate Scoring Engine card with its eight sliders and the "Current total: 100/100" note.
-> **Highlight:** The mode cards and the current total.
-> **Data:** demo data only
+![[recruiter-86-05-autopilot.webp]]
+*The AI Autopilot tab. 1: Suggest Only. 2: the current total.*
 
 ### Step 1 — Choose a mode
 
@@ -195,11 +180,8 @@ These timers set the most days a candidate should sit in each stage. The days yo
 
 If you see "Configure pipeline stages first in the Pipeline tab", set up your stages first ([[01 How-To Documents/recruiter/08-set-your-firms-defaults|Chapter 8 — Set your firm's defaults]]).
 
-> [!screenshot] Screenshot needed: Stage SLA timers
-> **Screen:** /dashboard/recruiter/settings?tab=candidate-exp
-> **Show:** The Stage SLA Timers card with Enable SLA Warnings on, Auto-Escalate SLA Breaches on with a demo manager email, and each pipeline stage with its coloured dot and a chosen number of days.
-> **Highlight:** The days picker next to one stage.
-> **Data:** demo data only
+![[recruiter-86-06-stage-sla-timers.webp]]
+*The Stage SLA Timers card. 1: the days for a stage.*
 
 ### Communication Templates
 
@@ -215,11 +197,8 @@ Click **Save Candidate Experience Settings**.
 
 **White Label** lets candidates and clients see your brand instead of Sebenza Hub's.
 
-> [!screenshot] Screenshot needed: White Label tab
-> **Screen:** /dashboard/recruiter/settings?tab=white-label
-> **Show:** The White Label Configuration card with Enable White Labelling on, the Brand Identity card with a demo brand name, logo address and two colours, the Brand Preview strip, and the Email Branding card with a From Name and From Email and the preview line under them.
-> **Highlight:** The Brand Preview and the email preview line.
-> **Data:** demo data only
+![[recruiter-86-07-white-label.webp]]
+*The White Label tab. 1: Brand Preview. 2: how your email sender will look.*
 
 ### Step 1 — Turn it on and set your brand
 
@@ -245,11 +224,8 @@ The **Send From Your Own Domain** card makes candidate email come from your From
 
 The status shows **Waiting for DNS**, **Verified** or **Verification failed** (with the reason). Once verified, candidate email sends from your From address. Your **From Email** must be on exactly the domain you verified, or email keeps coming from the Sebenza Hub address. To stop, click **Remove**; sending falls back to the Sebenza Hub address.
 
-> [!screenshot] Screenshot needed: Sending domain DNS records
-> **Screen:** /dashboard/recruiter/settings?tab=white-label → **Send From Your Own Domain**
-> **Show:** A demo domain with the amber **Waiting for DNS** chip, the table of DNS records (Purpose, Type, Name, Value, with copy buttons), and the Re-check now and Remove buttons. Below it, the reply-capture switch with its on text.
-> **Highlight:** The copy buttons and **Re-check now**.
-> **Data:** demo data only
+![[recruiter-86-08-sending-domain.webp]]
+*The records for a demo domain. 1: the copy buttons. 2: Re-check now.*
 
 ### Step 5 — Choose where candidate replies go
 

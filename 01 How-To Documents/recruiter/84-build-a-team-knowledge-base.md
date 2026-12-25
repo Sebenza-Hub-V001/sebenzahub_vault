@@ -2,7 +2,7 @@
 title: "Chapter 84 — Build a team knowledge base"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, knowledge-base, wiki, ai, market-intel]
 status: active
 user-types: [recruiter]
@@ -32,11 +32,11 @@ Each wiki you create is yours. Only you see it when you sign in.
 
 The wiki opens straight away. It starts with one page, **Index**, which lists your pages as the wiki grows.
 
-> [!screenshot] Screenshot needed: Create a wiki
-> **Screen:** /dashboard/recruiter/wiki → **Create Wiki**
-> **Show:** The Knowledge Base page with two demo wiki cards (pages and sources counts, Updated date), and the Create a New Wiki dialog open with Name and Description filled in.
-> **Highlight:** The **Create Wiki** button in the dialog.
-> **Data:** demo data only
+![[recruiter-84-01-wikis.webp]]
+*The list of wikis. 1: Create Wiki.*
+
+![[recruiter-84-02-create-wiki.webp]]
+*The window that opens, filled in. 2: Create Wiki.*
 
 Tip: make one wiki per subject rather than one for everything. "Client Intel" and "Market Research" stay easier to search than one big wiki.
 
@@ -54,11 +54,8 @@ On the left are five tabs, shown as icons:
 | **Log** | Everything that's happened in this wiki, in order |
 | **Graph** | Every page and how many links connect them |
 
-> [!screenshot] Screenshot needed: Inside a wiki
-> **Screen:** /dashboard/recruiter/wiki/{wiki} → **Pages**
-> **Show:** The wiki header with its name, **Back** button and pages and sources badges, the five icon tabs on the left with **Pages** open and pages grouped by type (index, client, role, market-intel), and one page open on the right with its type badge, linked page names and the "Referenced by" and "Links to" lists.
-> **Highlight:** The five icon tabs.
-> **Data:** demo data only
+![[recruiter-84-03-inside-wiki.webp]]
+*A demo wiki with its pages. 1: the five icon tabs.*
 
 ## 3. Add a source
 
@@ -70,11 +67,8 @@ Sources are what the wiki learns from: a client brief, a job spec, notes from a 
 4. Paste the content into the big box. For an article, paste the article's text itself, not only its link.
 5. Click **Add Source**. It shows in the list as **pending**.
 
-> [!screenshot] Screenshot needed: Add a source
-> **Screen:** /dashboard/recruiter/wiki/{wiki} → **Sources** → **Add Source**
-> **Show:** The Add Source dialog with a demo title ("Client Brief"), the type set to Text and demo text pasted in, and the Sources list behind it with one source marked pending and its **Ingest** button.
-> **Highlight:** The **Add Source** button in the dialog.
-> **Data:** demo data only
+![[recruiter-84-04-add-source.webp]]
+*The Add Source window, filled in. 1: Add Source.*
 
 Only add what you're allowed to keep. Leave out candidates' ID numbers, health details and anything else personal that the wiki doesn't need.
 
@@ -87,11 +81,8 @@ Only add what you're allowed to keep. Leave out candidates' ID numbers, health d
 
 If a source shows **error**, read the message under it and click **Retry**. Click the bin icon to remove a source you don't need.
 
-> [!screenshot] Screenshot needed: Ingested source
-> **Screen:** /dashboard/recruiter/wiki/{wiki} → **Sources**
-> **Show:** The Sources list with one source marked ingested, one marked pending with its **Ingest** button, and one marked error with its message and **Retry** button.
-> **Highlight:** The **Ingest** button.
-> **Data:** demo data only
+![[recruiter-84-05-sources.webp]]
+*The Sources tab. 1: Ingest.*
 
 Read the new pages. The AI does the filing, but you know your clients. If something is wrong, add a corrected source and ingest it.
 
@@ -102,11 +93,8 @@ Read the new pages. The AI does the filing, but you know your clients. If someth
 3. Click **Ask**. The **AI Answer** appears on the right, with **Citations** naming the pages it used. Click a citation to open that page.
 4. Want to keep the answer? Click the save button beside **Ask** instead. It asks your question and saves the answer as a new page.
 
-> [!screenshot] Screenshot needed: Ask the wiki
-> **Screen:** /dashboard/recruiter/wiki/{wiki} → **Chat**
-> **Show:** The Chat tab with a demo question typed in, the **Ask** button and the save button beside it, **Health Check** below, and the AI Answer card on the right with its Citations badges.
-> **Highlight:** The **Ask** button.
-> **Data:** demo data only
+![[recruiter-84-06-ask-wiki.webp]]
+*A question with a demo answer. 1: Ask.*
 
 ## 6. Keep it healthy
 

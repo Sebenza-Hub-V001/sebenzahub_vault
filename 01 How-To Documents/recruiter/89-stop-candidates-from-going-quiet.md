@@ -2,7 +2,7 @@
 title: "Chapter 89 — Stop candidates from going quiet"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, troubleshooting, ghosting, engagement, scenario, sequences, re-engagement]
 status: active
 user-types: [recruiter]
@@ -25,13 +25,10 @@ You'll use these pages:
 
 ## What ghosting looks like
 
-Open the **Pipeline** ([[01 How-To Documents/recruiter/33-move-candidates-through-the-pipeline|Chapter 33 — Move candidates through the pipeline]]) and use the quick filter **Which cards are over the SLA?** A card counts as over the SLA once it has waited longer than the days you set for its stage in **Settings → Candidate XP → Stage SLA Timers** ([[01 How-To Documents/recruiter/86-use-security-and-advanced-settings|Chapter 86 — Use security and advanced settings]]).
+Open the **Pipeline** ([[01 How-To Documents/recruiter/33-move-candidates-through-the-pipeline|Chapter 33 — Move candidates through the pipeline]]) and click the **Over SLA** number at the top. The board then shows only the late cards. A card counts as over the SLA once it has waited longer than the days you set for its stage in **Settings → Candidate XP → Stage SLA Timers** ([[01 How-To Documents/recruiter/86-use-security-and-advanced-settings|Chapter 86 — Use security and advanced settings]]).
 
-> [!screenshot] Screenshot needed: Cards over the SLA
-> **Screen:** /dashboard/recruiter/pipeline
-> **Show:** The Pipeline board with the quick filter **Which cards are over the SLA?** turned on, so only the late cards show in their stages.
-> **Highlight:** The **Which cards are over the SLA?** filter.
-> **Data:** demo data only
+![[recruiter-89-01-cards-over-sla.webp]]
+*The Pipeline showing only the late card. 1: Over SLA. Click it again to see every card.*
 
 The candidates who are ghosting usually share these signs:
 
@@ -98,27 +95,19 @@ Family, health or a sudden change. They didn't tell you because it's personal.
 
 **AI Workbench → Engagement** estimates a candidate's engagement and risk ([[01 How-To Documents/recruiter/73-use-the-advanced-ai-tools|Chapter 73 — Use the advanced AI tools]]). On the **Score** tab, type in their last activity, application history, how they usually reply and their current stage. **Bulk Score** does several at once. When risk rises, step in. A phone call beats another email.
 
-![[r-ch32-engagement-score-heatmap.png]]
-
-> [!screenshot] Screenshot needed: Engagement score (r-ch32-engagement-score-heatmap.png)
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=engagement → **Score**
-> **Show:** The Engagement tabs (Score, Bulk Score, Portfolio, Decay, Convo Intel, What-If, Message Lab, Coaching), the Score form filled in for one candidate, and the result with the engagement score, temperature and risk level.
-> **Highlight:** The risk level.
-> **Data:** demo data only
+![[recruiter-89-02-engagement-score.webp]]
+*A finished demo score. 1: Drop-off Risk.*
 
 ### The Inbox
 
 **Inbox → Needs Attention** and the **SLA Tracker** ([[01 How-To Documents/recruiter/58-use-your-inbox|Chapter 58 — Use your inbox]]) show conversations where a candidate is waiting on you. Read the message. It's often a small worry you can sort out quickly.
 
-> [!screenshot] Screenshot needed: Inbox SLA Tracker
-> **Screen:** /dashboard/recruiter/unified-inbox → **SLA Tracker**
-> **Show:** The Inbox side list (Inbox, Needs Attention, SLA Tracker, Starred, Archived, Scheduled, Intelligence) with **SLA Tracker** selected and conversations grouped by breaching, warning and on track.
-> **Highlight:** The **SLA Tracker** view and its count.
-> **Data:** demo data only
+![[recruiter-89-03-sla-tracker.webp]]
+*Demo conversations that waited too long. 1: SLA Tracker and its count.*
 
 ### Time in stage
 
-On the Pipeline, risk climbs sharply after five to seven days at any stage. Start each morning with the quick filters **Who waits on me here?** and **Which cards are over the SLA?**
+On the Pipeline, risk climbs sharply after five to seven days at any stage. Start each morning by clicking the **Waiting on me** and **Over SLA** numbers at the top.
 
 ## Ghosting by stage
 
@@ -134,13 +123,8 @@ On the Pipeline, risk climbs sharply after five to seven days at any stage. Star
 
 The cause changes by stage, so the fix does too. To see where candidates drop off, open **Analytics → Command Center** ([[01 How-To Documents/recruiter/69-read-your-analytics|Chapter 69 — Read your analytics]]).
 
-![[r-ch32-dropoff-funnel-stages.png]]
-
-> [!screenshot] Screenshot needed: Drop-off by stage (r-ch32-dropoff-funnel-stages.png)
-> **Screen:** /dashboard/recruiter/analytics → **Command Center**
-> **Show:** The **Stage Drop-off Waterfall** card, showing how many candidates leave at each stage.
-> **Highlight:** The stage with the biggest drop.
-> **Data:** demo data only
+![[recruiter-89-04-drop-off.webp]]
+*The Stage Drop-off Waterfall card with demo numbers. 1: the biggest drop.*
 
 ## Three habits that prevent most ghosting
 

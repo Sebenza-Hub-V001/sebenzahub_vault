@@ -2,7 +2,7 @@
 title: "Chapter 85 — Manage your billing"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, billing, plans, invoices, credits, expenses, tax]
 status: active
 user-types: [recruiter]
@@ -49,11 +49,8 @@ Your plan belongs to your firm. If someone else in your firm owns the plan, the 
 
 Check **Overview** weekly in your first month, so you learn which limits you actually use.
 
-> [!screenshot] Screenshot needed: Billing overview
-> **Screen:** /dashboard/recruiter/billing → **Overview**
-> **Show:** The Billing & Subscription header with the five figures (Current Plan, Credit Balance, Candidate Credits, This Period Spend, Feature Usage), the tab strip, and the Current Subscription card for a Starter plan with Current Period, Next Billing, Auto Renew, Payment Method and the **Pause** and **Cancel** buttons.
-> **Highlight:** The Current Subscription card.
-> **Data:** demo data only
+![[recruiter-85-01-overview.webp]]
+*The Billing page. 1: Current Subscription.*
 
 ## 2. Change your plan
 
@@ -68,11 +65,8 @@ If your firm's owner holds the plan, you'll see "You are covered by" your firm's
 
 In the Sebenza Hub phone app, plans are bought through the App Store or Google Play.
 
-> [!screenshot] Screenshot needed: Change your plan
-> **Screen:** /dashboard/recruiter/billing → **Plans**
-> **Show:** The Monthly / Annual switch with **Save 20%**, the recruiter plan cards with **Current Plan** on Starter and **Upgrade** on Growth and Pro, and the Subscription Actions card below.
-> **Highlight:** The **Upgrade** button on Growth.
-> **Data:** demo data only
+![[recruiter-85-02-plans.webp]]
+*The plans side by side. 1: Upgrade.*
 
 ## 3. Pause, resume or cancel
 
@@ -87,11 +81,8 @@ To cancel, click **Cancel** on Overview. The box explains what happens: you keep
 
 The Free plan can't be paused or cancelled, because there is nothing beneath it.
 
-> [!screenshot] Screenshot needed: Pause or cancel
-> **Screen:** /dashboard/recruiter/billing → **Overview** → **Cancel**
-> **Show:** The Cancel Subscription box with "What happens when you cancel" and its three points, and the **Keep My Plan**, **Pause Instead** and **Confirm Cancel** buttons.
-> **Highlight:** The **Pause Instead** button.
-> **Data:** demo data only
+![[recruiter-85-03-pause-or-cancel.webp]]
+*The window that opens when you cancel. 1: Pause Instead.*
 
 ## 4. Download your invoices
 
@@ -102,11 +93,8 @@ The Free plan can't be paused or cancelled, because there is nothing beneath it.
 
 Invoices are issued automatically and are SARS-compliant. Below the list, **Subscription History** shows every change to your plan, and **Usage Over Time** shows your past usage.
 
-> [!screenshot] Screenshot needed: Invoices
-> **Screen:** /dashboard/recruiter/billing → **Invoices**
-> **Show:** The Invoices table with three demo invoices (Invoice #, Date, Description, Amount, Status) and the view and download icons in each row, with the "Download PDF" tooltip showing.
-> **Highlight:** The download icon in one row.
-> **Data:** demo data only
+![[recruiter-85-04-invoices.webp]]
+*Demo invoices. 1: the download icon.*
 
 ## 5. Manage your payment details
 
@@ -118,11 +106,8 @@ Invoices are issued automatically and are SARS-compliant. Below the list, **Subs
 
 **Add Method** isn't shown in the phone app.
 
-> [!screenshot] Screenshot needed: Payment details
-> **Screen:** /dashboard/recruiter/billing → **Payments**
-> **Show:** The Payment Methods card with one demo card marked Default and the **Add Method** button, and the Billing Preferences card with billing name, email, address and the On/Off notification settings, and its **Edit** button.
-> **Highlight:** The **Add Method** button.
-> **Data:** demo data only
+![[recruiter-85-05-payment-details.webp]]
+*A demo card and the billing details. 1: Add Method.*
 
 ## 6. Buy credits
 
@@ -135,11 +120,8 @@ Invoices are issued automatically and are SARS-compliant. Below the list, **Subs
 
 Have a promo code? Open **Intelligence**, type it under **Redeem Promo Code**, click **Validate**, then **Redeem Now**.
 
-> [!screenshot] Screenshot needed: Credit packs
-> **Screen:** /dashboard/recruiter/billing → **Credits**
-> **Show:** The Credit Balance, Lifetime Earned and Lifetime Spent cards, the Credit Packs row with one pack marked **Most Popular** and the **Buy Now** buttons, and the Transaction History table.
-> **Highlight:** The **Buy Now** button on the Most Popular pack.
-> **Data:** demo data only
+![[recruiter-85-06-credit-packs.webp]]
+*The credit packs you can buy. 1: Buy Now.*
 
 ## 7. Track your other recruitment costs
 
@@ -155,11 +137,8 @@ Sebenza Hub isn't your only cost. Track the rest here, so you can see your full 
 
 The counters show **Total Expenses**, **This Month**, **Tax Deductible** and **Recurring**, and **Expense Breakdown** shows the split by category.
 
-> [!screenshot] Screenshot needed: Add an expense
-> **Screen:** /dashboard/recruiter/billing → **Expenses** → **Add Expense**
-> **Show:** The Add Expense box with Category (job boards), Date, Description, Amount (cents) showing 15000, the **Recurring** and **Tax Deductible** switches, and Notes, with the expense counters behind it.
-> **Highlight:** The **Amount (cents)** field.
-> **Data:** demo data only
+![[recruiter-85-07-add-expense.webp]]
+*The expense form, filled in. 1: Amount (cents).*
 
 ## 8. Pull your tax summary
 
@@ -171,11 +150,8 @@ The counters show **Total Expenses**, **This Month**, **Tax Deductible** and **R
 
 Share these figures with your accountant. They decide what you can claim.
 
-> [!screenshot] Screenshot needed: Tax Hub
-> **Screen:** /dashboard/recruiter/billing → **Tax Hub**
-> **Show:** The SARS Tax Summary header with the tax year, the Total Spend, Tax Deductible and Expenses Tracked figures, the SARS Deduction Categories table and the Monthly Breakdown chart.
-> **Highlight:** The tax year.
-> **Data:** demo data only
+![[recruiter-85-08-tax-hub.webp]]
+*The Tax Hub with demo expenses. 1: the tax year.*
 
 ## A note on payment
 

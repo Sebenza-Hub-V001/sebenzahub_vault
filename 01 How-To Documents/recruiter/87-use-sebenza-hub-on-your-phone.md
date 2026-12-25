@@ -2,7 +2,7 @@
 title: "Chapter 87 — Use Sebenza Hub on your phone"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, mobile, app, navigation]
 status: active
 user-types: [recruiter]
@@ -35,11 +35,8 @@ New to Sebenza Hub? Tap **Get started free**, type your first name, last name an
 
 The app may ask to send you notifications. Say yes if you want alerts on your phone.
 
-> [!screenshot] Screenshot needed: App sign-in
-> **Screen:** Sebenza Hub app → Welcome back
-> **Show:** The Welcome back screen with the Email field (demo address), the **Send magic link** button, the **Sign in with company SSO** button, the No password · POPIA compliant · Instant access line, and the **Get started free** link.
-> **Highlight:** **Send magic link**.
-> **Data:** demo data only
+![[recruiter-87-01-app-sign-in.webp]]
+*Signing in on the phone. 1: Send magic link.*
 
 ## Step 2 — Learn the five tabs
 
@@ -63,11 +60,8 @@ Home opens with a greeting and today's date, then:
 - **Quick actions** — **Pipeline**, **Candidates**, **AI JD Writer**, **AI Search**, **Scorecards** and **WhatsApp Bot**.
 - **Open requisitions** — up to five live roles. Tap **All** to see every job. If you have none yet, Home says "No open requisitions" and points you to the Jobs tab.
 
-> [!screenshot] Screenshot needed: App Home
-> **Screen:** Sebenza Hub app → Home tab
-> **Show:** The greeting, the Active pipeline card with its five-stage funnel, the four tiles (Open reqs, Candidates, Shortlist, Offers), the Needs your attention rows, the Quick actions grid and the bottom tab bar (Home, Jobs, Dashboard, Inbox, You).
-> **Highlight:** The Active pipeline card.
-> **Data:** demo data only
+![[recruiter-87-02-app-home.webp]]
+*The Home tab with demo data. 1: the Active pipeline card.*
 
 ### Jobs
 
@@ -76,11 +70,8 @@ The Jobs tab lists your postings. Search by job title, or filter with **All**, *
 - Tap **Post** to create a job. The form is the same one you use on the website, with every field and the AI help, so a job posted from your phone is complete. See [[01 How-To Documents/recruiter/18-create-and-publish-a-job|Chapter 18 — Create and publish a job]].
 - Tap a job to open its panel and manage it. See [[01 How-To Documents/recruiter/19-manage-your-live-jobs|Chapter 19 — Manage your live jobs]].
 
-> [!screenshot] Screenshot needed: App Jobs tab
-> **Screen:** Sebenza Hub app → Jobs tab
-> **Show:** The Jobs header with the **Post** button, the Search job title box, the All, Active, Draft and Closed chips, and a list of demo jobs.
-> **Highlight:** The **Post** button.
-> **Data:** demo data only
+![[recruiter-87-03-app-jobs.webp]]
+*The Jobs tab. 1: Post.*
 
 ### Dashboard
 
@@ -88,11 +79,8 @@ The Dashboard tab reads "Every page in your dashboard. Tap to open." It lists ev
 
 The groups are: **Agency Profile**, **Clients**, **Post Jobs**, **Source Candidates**, **Screen & Evaluate**, **Interview**, **Make Offer** and **Place & Retain** (under **Recruitment Path**), then **Communication & Automation**, **Analytics & Intelligence**, **Compliance & Governance** and **Brand & Growth** (under **Parallel Tracks**), and finally **Advanced (Optional)**, **Knowledge Base** and **Account**.
 
-> [!screenshot] Screenshot needed: App Dashboard menu
-> **Screen:** Sebenza Hub app → Dashboard tab
-> **Show:** The Dashboard title and subtitle, the Recruitment Path heading, and the groups with their page counts, with the Screen & Evaluate group opened to show its rows (Applications, Screening Roles, Pipeline, Compare and the rest).
-> **Highlight:** One group header and its count.
-> **Data:** demo data only
+![[recruiter-87-04-app-menu.webp]]
+*The Dashboard tab with one group open. 1: the group name, with its number of pages on the right.*
 
 ### Inbox
 
@@ -104,11 +92,8 @@ The Inbox tab has three tabs, each with a count:
 
 For your full email inbox, with labels, snoozing and the SLA Tracker, open **Dashboard → Communication & Automation → Unified Inbox**. See [[01 How-To Documents/recruiter/58-use-your-inbox|Chapter 58 — Use your inbox]].
 
-> [!screenshot] Screenshot needed: App Inbox tab
-> **Screen:** Sebenza Hub app → Inbox tab
-> **Show:** The Messages, New applications and Alerts tabs with their counts, and a list of demo conversations with the last message under each name.
-> **Highlight:** The three tabs.
-> **Data:** demo data only
+![[recruiter-87-05-app-inbox.webp]]
+*The Inbox tab with demo messages. 1: the Messages tab. New applications and Alerts sit next to it.*
 
 ### You
 
@@ -131,11 +116,11 @@ The pipeline is where the app earns its keep. Open it from the Home card, the **
 
 Your Auto-Pilot rules for the job are here too. For how stages and rules work, see [[01 How-To Documents/recruiter/33-move-candidates-through-the-pipeline|Chapter 33 — Move candidates through the pipeline]].
 
-> [!screenshot] Screenshot needed: Pipeline in the app
-> **Screen:** Sebenza Hub app → Pipeline
-> **Show:** The job picker at the top, the board with demo candidate cards in their stages and their days in stage, and the plus button for adding candidates.
-> **Highlight:** The job picker.
-> **Data:** demo data only
+![[recruiter-87-06-app-pipeline.webp]]
+*The pipeline for one job. 1: tap the job name to pick another job.*
+
+![[recruiter-87-07-app-pipeline-cards.webp]]
+*Scroll down for the candidate cards and your Auto-Pilot rules.*
 
 ## Step 4 — Know how the app differs from the website
 
@@ -165,11 +150,8 @@ If you can't find a tool, open the group that matches the step you're on. **Repo
 - **Branding** — your brand identity, email sender and sending domain. A custom web domain and custom CSS are only on the website.
 - **Preferences** — the **POPIA Compliant** switch, and **Export my data (POPIA)**, which saves your team activity log as a CSV file on your phone.
 
-> [!screenshot] Screenshot needed: App settings
-> **Screen:** Sebenza Hub app → You → App settings
-> **Show:** The Settings header ("Team, integrations, autopilot & preferences") and the tab row (Team, Integrations, AI Autopilot, Branding, Preferences), with Integrations open showing demo tools and their Connected or Connect labels, and the **Manage integrations on desktop** button.
-> **Highlight:** The tab row.
-> **Data:** demo data only
+![[recruiter-87-08-app-settings.webp]]
+*App settings with Integrations open. 1: the tab row. Swipe it for more tabs.*
 
 ### Do these on a computer
 

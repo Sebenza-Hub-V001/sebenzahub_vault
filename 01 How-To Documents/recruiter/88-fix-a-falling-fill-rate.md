@@ -2,7 +2,7 @@
 title: "Chapter 88 — Fix a falling fill rate"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, troubleshooting, fill-rate, scenario, requirement-check, analytics]
 status: active
 user-types: [recruiter]
@@ -33,11 +33,8 @@ Answer these questions in this order.
 
 Open **Analytics → KPIs**. Switch between **This Week**, **This Month** and **This Quarter**, and look at the trend against the period before, not one week. For the KPIs tab in full, see [[01 How-To Documents/recruiter/70-run-reports-and-track-kpis|Chapter 70 — Run reports and track KPIs]].
 
-> [!screenshot] Screenshot needed: KPIs trend
-> **Screen:** /dashboard/recruiter/analytics?tab=kpis
-> **Show:** The KPIs tab with the period switch (This Week, This Month, This Quarter), the KPI cards with their up or down trend badges, and the inner tabs (Overview, Activity, Funnel, Revenue, Team, Insights).
-> **Highlight:** The period switch and one trend badge.
-> **Data:** demo data only
+![[recruiter-88-01-kpis-trend.webp]]
+*The KPIs tab with demo numbers. 1: the period switch. 2: a trend badge.*
 
 - **One bad week** is noise. Don't react.
 - **Three weeks of decline** is a signal. Keep going.
@@ -58,13 +55,8 @@ Offer → Placed        85%     75%     slight drop
 
 Here the drop is between screening and interview. That's where to look, not at sourcing or offers. For the Pipeline tab in full, see [[01 How-To Documents/recruiter/69-read-your-analytics|Chapter 69 — Read your analytics]].
 
-![[r-ch31-fill-rate-trend-diagnostic.png]]
-
-> [!screenshot] Screenshot needed: Funnel by stage (r-ch31-fill-rate-trend-diagnostic.png)
-> **Screen:** /dashboard/recruiter/analytics?tab=pipeline
-> **Show:** The Analytics Pipeline tab with the **Recruitment Funnel** card and the **Stage Velocity (Avg Days)** and **Bottleneck Detection** cards below it.
-> **Highlight:** The drop between two funnel stages.
-> **Data:** demo data only
+![[recruiter-88-02-funnel-by-stage.webp]]
+*The Pipeline tab in Analytics, with demo numbers. 1: the share that moves from one stage to the next. The drop here is between New and Screening.*
 
 ### Step 3 — Check the stuck jobs
 
@@ -75,23 +67,15 @@ For each job that's open longer than your usual time to fill:
 
 Look for patterns across several jobs. If three jobs all lose most applicants at the same knock-out, that knock-out is the problem, not the sourcing.
 
-![[r-ch31-requirement-restriction-flags.png]]
-
-> [!screenshot] Screenshot needed: Requirement Check results (r-ch31-requirement-restriction-flags.png)
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=requirement-check
-> **Show:** The Job Requirement Analyzer after a run, with the result tabs (Overview, Bias, Compliance, Benchmark, Funnel and the rest) and the requirements that shrink the pool most flagged.
-> **Highlight:** The most restrictive requirement.
-> **Data:** demo data only
+![[recruiter-88-03-requirement-check.webp]]
+*A finished demo check. 1: Flagged Requirements.*
 
 ### Step 4 — Check your sources
 
 Open **Analytics → Reports** and click **Source Effectiveness**. It shows applications, qualified candidates and placements for each channel. Compare last quarter with this quarter. If your top source has gone quiet, that may be the cause.
 
-> [!screenshot] Screenshot needed: Source Effectiveness report
-> **Screen:** /dashboard/recruiter/reports/velocity?tab=sources
-> **Show:** The report with the **Source Effectiveness** tab selected, the period picker, and the table of channels with their applications, qualified and placed counts and rates.
-> **Highlight:** The top source row.
-> **Data:** demo data only
+![[recruiter-88-04-source-effectiveness.webp]]
+*The report with demo numbers. 1: the top source.*
 
 **Find Talent → Market** shows what's happening in the market for the role, such as pay and competitor activity. See [[01 How-To Documents/recruiter/29-find-new-talent|Chapter 29 — Find new talent]].
 
