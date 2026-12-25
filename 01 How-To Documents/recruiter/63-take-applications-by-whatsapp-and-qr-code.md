@@ -2,7 +2,7 @@
 title: "Chapter 63 — Take applications by WhatsApp and QR code"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, whatsapp, whatsapp-apply, qr-code, high-volume]
 status: active
 user-types: [recruiter]
@@ -32,18 +32,15 @@ With no links yet, the tab says **Nothing yet** and explains how a link works, w
 
 ## Step 1 — Make a link
 
-1. On **Apply & QR**, click **New link**.
+1. On **Apply & QR**, click **New link**. If you already have links, the button says **Make another link**.
 2. Pick the **Job**. Only your own jobs are offered, and closed jobs can't be picked.
 3. Pick the **Language** the chat should start in: English, isiZulu, isiXhosa, Afrikaans, Sesotho or Setswana.
 4. Optionally set when it **Stops working**, such as the closing date of the role.
 5. Optionally change **What they send**, the first message typed for them (for example "Hi, I'd like to apply for this role."). The code is added for you.
 6. Click **Make the link**.
 
-> [!screenshot] Screenshot needed: New apply link
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Apply & QR** → **New link**
-> **Show:** The New apply link form with Job, Language, Stops working and What they send filled in with demo data, and the **Make the link** button.
-> **Highlight:** The **Job** and **Language** fields.
-> **Data:** demo data only
+![[recruiter-63-01-new-apply-link.webp]]
+*The New apply link form. 1: Job. 2: Language.*
 
 ## Step 2 — Share it
 
@@ -53,19 +50,17 @@ Your links are listed in a table with three columns: **Link**, **Points to** (th
 - Click the link's name to open its panel, with **Funnel**, **Message** and **QR**.
 - On **QR**, click **Save the QR** to download the code as an image. Print it on a poster, a flyer or a notice board. The code is drawn on your own device from the link's address.
 
-![[r-ch24-whatsapp-apply-6-languages.png]]
+![[recruiter-63-02-apply-links.webp]]
+*Three apply links in different languages. 1: Make another link. 2: Copy link.*
 
-> [!screenshot] Screenshot needed: Apply & QR links (r-ch24-whatsapp-apply-6-languages.png)
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Apply & QR**
-> **Show:** The links table (Link, Points to, Scans → wrote → applications) with a few demo links in different languages, and the **New link** button.
-> **Highlight:** The **New link** button and a row's **Copy link**.
-> **Data:** demo data only
+![[recruiter-63-03-link-funnel.webp]]
+*A link's panel on the Funnel tab.*
 
-> [!screenshot] Screenshot needed: Apply link panel with QR
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Apply & QR** → open a link
-> **Show:** A demo link's panel with the **Funnel** card (scans, wrote, applications), the **Message** card (what their WhatsApp opens with), the **QR** card with the code and **Save the QR**, and the **Actions** card.
-> **Highlight:** The **Save the QR** button.
-> **Data:** demo data only
+![[recruiter-63-04-link-message.webp]]
+*The Message tab shows what their WhatsApp opens with.*
+
+![[recruiter-63-05-link-qr-code.webp]]
+*The QR tab. 1: Save the QR.*
 
 ## Step 3 — Look after your links
 

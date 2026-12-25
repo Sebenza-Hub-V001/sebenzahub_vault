@@ -2,7 +2,7 @@
 title: "Chapter 61 — Set up WhatsApp"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, whatsapp, popia, consent, linda, whatsapp-templates]
 status: active
 user-types: [recruiter]
@@ -39,13 +39,8 @@ This chapter uses **Setup**, **Templates** and **Compliance**. Chatting and send
 
 A few WhatsApp jobs are still on the older WhatsApp page. A note at the top of this page lists them, with an **Open the old WhatsApp page** link.
 
-![[r-ch24-whatsapp-command-center.png]]
-
-> [!screenshot] Screenshot needed: WhatsApp page and tabs (r-ch24-whatsapp-command-center.png)
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Today**
-> **Show:** The WhatsApp page header with **New broadcast** and **Send a message**, the note with the **Open the old WhatsApp page** link, and the full tab strip (Today, Conversations, Outbound, Apply & QR, Templates, Automation, Mind Map, Insights, Results, Compliance, Setup).
-> **Highlight:** The tab strip.
-> **Data:** demo data only
+![[recruiter-61-01-whatsapp-page.webp]]
+*The WhatsApp page. 1: the tabs. Scroll them sideways to reach Setup.*
 
 ## Before anything else: the rules
 
@@ -75,11 +70,8 @@ Your token is kept encrypted and never shown again. If your number's access expi
 
 To stop using the number, click **Disconnect** and type DISCONNECT to confirm. Messages to that number then go to Sebenza's inbox instead of this page, and this page sends nothing until you connect a number again. Conversations already here stay yours.
 
-> [!screenshot] Screenshot needed: Connect your number
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Setup** → **Connect your number**
-> **Show:** The Connect your number form with the **How** choice (Embedded Signup or Manual credentials), the Phone number id, WABA id and Permanent token fields, and the **Who answers** choice (Inbox or Linda).
-> **Highlight:** The **Who answers** choice.
-> **Data:** demo data only
+![[recruiter-61-02-connect-your-number.webp]]
+*The Connect your number form. 1: Who answers.*
 
 ## Step 2 — Choose who answers
 
@@ -92,11 +84,8 @@ The **Who answers** card on Setup shows which one is on. Linda's greeting, after
 
 The rest of the Setup tab shows **Number health** (Meta lowers a number's rating when people block or report it, so only message people who opted in), **Your team**, **Opening hours**, **Your notifications** and **Your plan**, which shows what your plan meters for WhatsApp.
 
-> [!screenshot] Screenshot needed: Setup tab cards
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Setup**
-> **Show:** The Setup tab with a connected demo number: the **Your number** card (verified), **Number health**, **Who answers** and **Your plan** cards.
-> **Highlight:** The **Who answers** card.
-> **Data:** demo data only
+![[recruiter-61-03-setup-tab.webp]]
+*The Setup tab with a connected demo number. 1: Who answers.*
 
 ## Step 3 — Prepare your templates
 
@@ -113,11 +102,11 @@ To get your words ready, click **New draft**:
 
 A draft keeps the words here. It is not a Meta template and sends nothing.
 
-> [!screenshot] Screenshot needed: WhatsApp templates and drafts
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Templates**
-> **Show:** The Templates tab with its status segments (Your templates, Sendable now, In review, Rejected), a demo draft in the list, and the **New draft** form with Name, Category, Language and Words.
-> **Highlight:** The **New draft** button.
-> **Data:** demo data only
+![[recruiter-61-04-templates-tab.webp]]
+*The Templates tab with one draft. 1: New draft.*
+
+![[recruiter-61-05-new-draft.webp]]
+*The New draft form, filled in.*
 
 ## Step 4 — Check your compliance
 
@@ -131,11 +120,11 @@ Open the **Compliance** tab. It shows what an auditor would look for:
 
 Check it every month. Fewer STOP replies is better.
 
-> [!screenshot] Screenshot needed: WhatsApp Compliance
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Compliance**
-> **Show:** The Compliance tab with the **In place** and **Missing** groups and the **Who replied STOP, and when** card with a couple of demo entries.
-> **Highlight:** The **Who replied STOP, and when** card.
-> **Data:** demo data only
+![[recruiter-61-06-compliance-tab.webp]]
+*What is missing and what is in place on the Compliance tab.*
+
+![[recruiter-61-07-who-replied-stop.webp]]
+*Further down the Compliance tab. 1: Who replied STOP, and when.*
 
 ## Plans
 

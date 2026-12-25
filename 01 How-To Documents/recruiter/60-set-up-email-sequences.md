@@ -2,7 +2,7 @@
 title: "Chapter 60 — Set up email sequences"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, sequences, email, automation, templates]
 status: active
 user-types: [recruiter]
@@ -53,13 +53,8 @@ The steps show in order, each with "Send:" and the template's name, and "After" 
 
 **AI Optimize** looks at your steps and suggests better timing. Read the suggestions, then change the delays yourself if they make sense.
 
-![[r-ch23-email-sequences-builder.png]]
-
-> [!screenshot] Screenshot needed: Sequence builder (r-ch23-email-sequences-builder.png)
-> **Screen:** /dashboard/recruiter/email-templates → **Sequences**
-> **Show:** The sequences list on the left with each sequence's trigger badge and on/off switch, and the selected sequence's **Steps** and **Execution Log** tabs with the Active badge, **AI Optimize** and **Add Step**, and three demo steps with their delays.
-> **Highlight:** The **Add Step** button and a sequence's switch.
-> **Data:** demo data only
+![[recruiter-60-01-sequence-builder.webp]]
+*A sequence with three steps. 1: Add Step. 2: the switch that turns the sequence on or off.*
 
 ### A simple first sequence
 
@@ -83,11 +78,8 @@ Open the **Execution Log** tab. It lists each **Candidate** in the sequence, the
 
 To see how the emails themselves perform, open the **Analytics** tab on the Templates page ([[01 How-To Documents/recruiter/59-create-email-templates|Chapter 59]]).
 
-> [!screenshot] Screenshot needed: Execution Log
-> **Screen:** /dashboard/recruiter/email-templates → **Sequences** → a sequence → **Execution Log**
-> **Show:** The Execution Log table with a few demo candidates, their step, status and start date.
-> **Highlight:** The **Status** column.
-> **Data:** demo data only
+![[recruiter-60-02-execution-log.webp]]
+*The Execution Log of a sequence. 1: Status.*
 
 ## Outreach sequences are different
 

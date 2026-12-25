@@ -2,7 +2,7 @@
 title: "Chapter 58 — Use your inbox"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, inbox, communication, sla, labels, scheduled-messages]
 status: active
 user-types: [recruiter]
@@ -45,13 +45,8 @@ Filter by channel: **Email**, **SMS**, **WhatsApp**, **Bot Chats** (conversation
 
 Each conversation shows the person's details and, for candidates, their pipeline status and interviews in the **Context Panel** beside the thread. You're never replying to a faceless message.
 
-![[r-ch22-unified-inbox-multichannel.png]]
-
-> [!screenshot] Screenshot needed: Unified Inbox (r-ch22-unified-inbox-multichannel.png)
-> **Screen:** /dashboard/recruiter/unified-inbox
-> **Show:** The Unified Inbox on the **Inbox** view: the view strip (Inbox to Analytics, then Platform), the thread list with Email, WhatsApp and SMS channel badges, one thread open, and the Context Panel showing Pipeline Status and Interviews.
-> **Highlight:** The channel badges and the Context Panel.
-> **Data:** demo data only
+![[recruiter-58-01-unified-inbox.webp]]
+*The Inbox view with one conversation open. 1: the channel badge under each person. 2: the Context Panel, headed Contact Info.*
 
 ## Step 1 — Reply to a conversation
 
@@ -77,11 +72,8 @@ At the top right of the thread you can **Star** it, **Archive** it or **Snooze**
 
 **Analyze Conversation Intelligence** gives the conversation a health score, its tone and the person's engagement, with a suggested next step.
 
-> [!screenshot] Screenshot needed: Conversation tools
-> **Screen:** /dashboard/recruiter/unified-inbox → open a conversation
-> **Show:** An open conversation with the reply box and its tool buttons (Suggested replies, Quick Templates, Add Note, Schedule Send), the Star, Archive and Snooze buttons in the thread header, and the priority, status, Assign, Labels, Summarize, Schedule Interview and Translate controls.
-> **Highlight:** The **Suggested replies** and **Add Note** buttons.
-> **Data:** demo data only
+![[recruiter-58-02-conversation-tools.webp]]
+*An open conversation and its buttons. 1: Suggested replies. 2: Add Note.*
 
 ### Start a new message
 
@@ -98,26 +90,23 @@ In the **Schedule Message** window, check the **Candidate Name**, **Email/Phone*
 
 The **Scheduled** view lists every message waiting to go. With none, it says **No scheduled messages** and offers **Schedule a Message**.
 
-> [!screenshot] Screenshot needed: Schedule Message window
-> **Screen:** /dashboard/recruiter/unified-inbox → Schedule
-> **Show:** The **Schedule Message** window with Candidate Name, Email/Phone, Channel, Send At, Subject and Message filled in with demo data, and the **Schedule** button.
-> **Highlight:** The **Send At** field.
-> **Data:** demo data only
+![[recruiter-58-03-schedule-a-message.webp]]
+*The Schedule Message window. 1: Send At.*
 
 ## Step 3 — Sort conversations with labels
 
 Labels let you group conversations your way, such as "Follow up", "Client query" or "Offer stage".
 
-1. Open the **Labels** view and click **Create Label**.
+1. Open the **Labels** view and click **New Label**.
 2. Give it a **Name** (for example "Follow Up") and pick a **Color**. Click **Create**.
 3. In any conversation, click **Labels** and tick the labels that fit.
 4. Use the filter button beside the search box to filter by **Label**, as well as by **Channel**, **Status** and **Priority**.
 
-> [!screenshot] Screenshot needed: Labels
-> **Screen:** /dashboard/recruiter/unified-inbox → Labels
-> **Show:** The Labels view with a few coloured demo labels, and the **Create Label** window open with Name and Color.
-> **Highlight:** The **Create Label** button.
-> **Data:** demo data only
+![[recruiter-58-04-labels.webp]]
+*The Labels view. 1: New Label.*
+
+![[recruiter-58-05-create-a-label.webp]]
+*The Create Label window, with a name and a colour.*
 
 ### Quick reply templates
 
@@ -129,21 +118,15 @@ For full email templates with merge fields and AI help, use the **Templates** pa
 
 SLA rules set how quickly conversations should get a reply. Once your firm has them, the **SLA Tracker** shows how many conversations are **Breaching SLA**, at **Warning** and **On Track**, and lists the breached ones so you can open them. With no rules yet, it says **No SLA rules configured**. Quick replies matter: candidates who wait go elsewhere.
 
-> [!screenshot] Screenshot needed: SLA Tracker
-> **Screen:** /dashboard/recruiter/unified-inbox → SLA Tracker
-> **Show:** The **Response SLA Tracker** with its three cards (Breaching SLA, Warning, On Track) and the **SLA Breached** list below.
-> **Highlight:** The **Breaching SLA** card.
-> **Data:** demo data only
+![[recruiter-58-06-sla-tracker.webp]]
+*The Response SLA Tracker. 1: Breaching SLA, the people who waited too long.*
 
 ### Smart filters and saved views
 
 The **Intelligence** view gives you one-click lists: **Unanswered Inbound**, **SLA Breaching**, **High Priority Open**, **Stale > 3 Days**, **Unassigned Open** and **Positive Sentiment**. Set up the filters you like, then click **Save Current View** to keep them as a saved view. **Needs Attention** and **SLA Tracker** are your "do this first" lists.
 
-> [!screenshot] Screenshot needed: Intelligence view
-> **Screen:** /dashboard/recruiter/unified-inbox → Intelligence
-> **Show:** The **Conversation Intelligence** view with the Smart Filters cards (Unanswered Inbound, SLA Breaching, High Priority Open, Stale > 3 Days, Unassigned Open, Positive Sentiment) and the **Save Current View** button.
-> **Highlight:** The **Save Current View** button.
-> **Data:** demo data only
+![[recruiter-58-07-intelligence-view.webp]]
+*The Smart Filters on the Intelligence view. 1: Save Current View.*
 
 ## Team handoff
 

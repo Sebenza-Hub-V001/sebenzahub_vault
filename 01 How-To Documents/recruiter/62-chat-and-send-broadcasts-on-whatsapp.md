@@ -2,7 +2,7 @@
 title: "Chapter 62 — Chat and send broadcasts on WhatsApp"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, whatsapp, conversations, broadcasts, campaigns, linda]
 status: active
 user-types: [recruiter]
@@ -47,11 +47,11 @@ Each row shows who or what it is about, a clock, one main action, and an **If it
 
 Under the queue, **Coming up · next 10 working days** lists campaign dates, broadcasts, follow-ups and your number's access renewal. What you finish today shows at the top of the tab, so you can undo a step if you need to.
 
-> [!screenshot] Screenshot needed: WhatsApp Today queue
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Today**
-> **Show:** The three tiles (Waiting on your team, Failed in 24 h, Your number), the queue with a demo row in **Waiting on your team** and one in **Failed or stuck**, each with its clock and **If it waits:** line, and the **Coming up · next 10 working days** card.
-> **Highlight:** The **Waiting on your team** tile.
-> **Data:** demo data only
+![[recruiter-62-01-today-tiles.webp]]
+*The three tiles at the top of the page. 1: Waiting on your team.*
+
+![[recruiter-62-02-today-queue.webp]]
+*The Today tab, with who is waiting, what failed and what is coming up.*
 
 ## Step 2 — Work your conversations
 
@@ -71,11 +71,8 @@ Quick actions on each row:
 
 Tick several rows to **Take over**, **Tag** or **Export CSV** for all of them at once.
 
-> [!screenshot] Screenshot needed: WhatsApp Conversations list
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Conversations**
-> **Show:** The conversation list grouped by who holds each chat, with demo rows showing job, holder, window clock and consent, the filter row (Job, Language, Window, Consent, Sort), **Save this view**, and a row's **Take over** button.
-> **Highlight:** A row's **Take over** button.
-> **Data:** demo data only
+![[recruiter-62-03-conversations-list.webp]]
+*The Conversations tab. 1: Take over.*
 
 ### Inside a conversation
 
@@ -92,11 +89,8 @@ When the 24-hour window has closed, the reply box locks and only an approved tem
 
 If you haven't asked the person for consent, the **Person** tab shows **Consent not asked — ask** with their name. Click it to send **Ask for consent**. When Linda answers your number, she asks every new number herself.
 
-> [!screenshot] Screenshot needed: WhatsApp conversation panel
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Conversations** → **Open**
-> **Show:** An open demo conversation with the six panel tabs (Thread, Person, Journey, Notes & tags, Sends, Record), the thread, the **Reply to** and **Note to your team** buttons, and the slash command list open in the reply box.
-> **Highlight:** The **Reply to** and **Note to your team** buttons.
-> **Data:** demo data only
+![[recruiter-62-04-conversation-panel.webp]]
+*An open conversation, with the commands you get when you type a slash. 1: Reply to. 2: Note to your team.*
 
 ### WhatsApp elsewhere in Sebenza Hub
 
@@ -127,11 +121,8 @@ To build a contact list for broadcasts, click **New list** on **Outbound**, give
 
 A few WhatsApp jobs, including some template and broadcast work, are still on the older WhatsApp page. The note at the top of the page lists them, with an **Open the old WhatsApp page** link.
 
-> [!screenshot] Screenshot needed: New broadcast
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **New broadcast**
-> **Show:** The New broadcast form with Name, Template, Audience (opted-in choices and a demo list) and the **When** choice (Save as a draft, or Schedule).
-> **Highlight:** The **Audience** field.
-> **Data:** demo data only
+![[recruiter-62-05-new-broadcast.webp]]
+*The New broadcast form, before your own templates are connected. 1: Audience.*
 
 ## Step 5 — Run a re-engagement campaign
 
@@ -147,23 +138,15 @@ A campaign wakes up applicants who have gone quiet and have WhatsApp job alerts 
 
 A running campaign can be paused with **Pause**; that stops what hasn't gone yet. When it's finished, **Open results** shows how many were sent and replied, and **Duplicate** copies it for next time. A person outside their 24-hour window only gets the message if it's an approved template.
 
-![[r-ch24-whatsapp-campaign-builder.png]]
-
-> [!screenshot] Screenshot needed: New campaign (r-ch24-whatsapp-campaign-builder.png)
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Outbound** → **New campaign**
-> **Show:** The campaign form with Name, Targets (Quiet 14+, 30+ or 60+ days), Launch (Keep as a draft or Give it a date), Message A and Message B.
-> **Highlight:** The **Targets** choice and Message B.
-> **Data:** demo data only
+![[recruiter-62-06-new-campaign.webp]]
+*The New campaign form. 1: Targets. 2: Message B, which makes it a test of two messages.*
 
 ### Reading the Outbound list
 
 **Outbound** lists every broadcast, campaign and scheduled message, with failed ones first, then those going now, due, drafts, paused and done. Filter by **Kind** and **State**, or search by name, template or who made it. Each row shows the template's name, the audience and the counts (recipients, accepted, read rate and failed for a broadcast; targets, sent, replied and reply rate for a campaign).
 
-> [!screenshot] Screenshot needed: Outbound list
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Outbound**
-> **Show:** The Outbound tab with the Kind and State filters, the **Schedule a message**, **New campaign** and **New list** buttons, and demo broadcast and campaign rows grouped by state.
-> **Highlight:** The **New campaign** button.
-> **Data:** demo data only
+![[recruiter-62-07-outbound-list.webp]]
+*The Outbound tab. 1: New campaign.*
 
 ## Pro tips
 

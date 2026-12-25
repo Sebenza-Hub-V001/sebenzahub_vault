@@ -2,7 +2,7 @@
 title: "Chapter 54 — Record a placement and track your fee"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, placements, invoices, payments, billings, revenue]
 status: active
 user-types: [recruiter]
@@ -40,11 +40,11 @@ An offer to someone who applied online can be recorded too: their record in your
 
 An offer or placement in another currency shows in that currency. It is left out of the rand totals and named beside them. Nothing is converted.
 
-> [!screenshot] Screenshot needed: Record slip filled from an offer
-> **Screen:** /dashboard/recruiter/placements?offer=<offer id> (opened from Offers → Create the placement)
-> **Show:** The record slip open on the Placements page, with the accepted offer chosen and the candidate, job, start date and package already filled, plus the fee basis and guarantee fields.
-> **Highlight:** The offer picker and the prefilled start date and package.
-> **Data:** demo data only
+![[recruiter-54-01-record-a-placement.webp]]
+*The slip filled from an accepted offer. 1: Accepted offer. 2: Start date. 3: Payment terms.*
+
+![[recruiter-54-02-guarantee-and-invoicing.webp]]
+*The lower half of the same slip. 1: Guarantee. 2: Invoicing.*
 
 Check that the placement has:
 
@@ -62,11 +62,8 @@ On or after the start day, click **Confirm the start**. If they didn't start, ma
 
 **An invoice is raised from a placement once the candidate starts.** If the candidate has already started when you record the placement, the first invoice is due straight away.
 
-> [!screenshot] Screenshot needed: Placements list
-> **Screen:** /dashboard/recruiter/placements?tab=placements
-> **Show:** The **Placements** tab with demo placements, the ones needing you first, each with its fee ring, and one placement due to start showing **Confirm the start**.
-> **Highlight:** The **Confirm the start** action and a fee ring.
-> **Data:** demo data only
+![[recruiter-54-03-placements-list.webp]]
+*The Placements tab, with what needs you first. 1: the ring shows the share of the fee paid.*
 
 ## Step 3 — Invoice and get paid
 
@@ -76,11 +73,11 @@ On **Money**, raise the invoice from the placement and record payments as they c
 - Send a reminder to the client's billing contact when an invoice is late, as a friendly reminder, a firm reminder or a final notice. By email you can attach the statement of every open invoice for that client.
 - To write off a balance the firm won't collect, record it. It stays in the ledger.
 
-> [!screenshot] Screenshot needed: Placements Money tab
-> **Screen:** /dashboard/recruiter/placements?tab=money
-> **Show:** The **Money** tab: the ledger card ("What was invoiced, what was paid, what is owed?") and the "Who owes us?" card, client by client.
-> **Highlight:** The "Who owes us?" card.
-> **Data:** demo data only
+![[recruiter-54-04-money-tab.webp]]
+*The Money tab, with what to invoice and what is overdue.*
+
+![[recruiter-54-05-who-owes-us.webp]]
+*The side of the Money tab. 1: Who owes us?*
 
 ### Recorded in error?
 
@@ -88,11 +85,11 @@ If a placement was recorded by mistake (wrong candidate, wrong role, a test), op
 
 You can only void a placement that has no invoice and no payment, and that hasn't fallen off or been written off. If an invoice is raised on it, void the invoice first. Right after you record a placement, the **Undo** on the confirmation also voids it.
 
-> [!screenshot] Screenshot needed: Void a placement recorded in error
-> **Screen:** /dashboard/recruiter/placements → open a placement → **Recorded in error**
-> **Show:** The **Void the placement** slip: its purpose line ("For a placement recorded in error…"), the summary line (Recorded … · fee … · nothing invoiced), the **Why** box with a reason typed, and the **Void placement** button.
-> **Highlight:** The **Recorded in error** action on the placement pane and the **Why** box.
-> **Data:** demo data only
+![[recruiter-54-06-recorded-in-error.webp]]
+*A placement's panel. 1: Recorded in error.*
+
+![[recruiter-54-07-void-the-placement.webp]]
+*The Void the placement slip. 1: Why, the reason that stays on the record.*
 
 ## Step 4 — Follow your billings
 
@@ -112,11 +109,11 @@ A "Placed" month is the month the person **starts**. A dash (—) means not meas
 
 To see commission on **Who earned it?**, set the rate on **Manager Portal → Targets**.
 
-> [!screenshot] Screenshot needed: Placements Billings tab
-> **Screen:** /dashboard/recruiter/placements?tab=billings
-> **Show:** The **Billings** tab: the **Are we billing what we planned?** card with demo months (placed, invoiced, collected, ahead or behind), and the **Which clients does the money come from?** card below.
-> **Highlight:** The ahead / behind column.
-> **Data:** demo data only
+![[recruiter-54-08-billings-tab.webp]]
+*The Billings tab. 1: the Collected column.*
+
+![[recruiter-54-09-clients-by-money.webp]]
+*The Billings tab also shows which clients the money comes from.*
 
 ## What happens next
 
@@ -129,13 +126,8 @@ To see commission on **Who earned it?**, set the rate on **Manager Portal → Ta
 
 Placements are what earn the **Placement Proven** and **Retention Star** trust badges (Chapter 6). For your headline numbers, such as placements, revenue and median time to fill, open **Analytics → KPIs** (Chapter 70).
 
-![[r-ch21-placement-analytics-dashboard.png]]
-
-> [!screenshot] Screenshot needed: Analytics KPIs (r-ch21-placement-analytics-dashboard.png)
-> **Screen:** /dashboard/recruiter/analytics?tab=kpis
-> **Show:** The Analytics page on the **KPIs** tab with the headline numbers: placements, revenue and median time-to-fill, against targets.
-> **Highlight:** The placements and revenue figures.
-> **Data:** demo data only
+![[recruiter-54-10-analytics-kpis.webp]]
+*The KPI Dashboard for this month. 1: Revenue. 2: Placements.*
 
 ## Pro tips
 

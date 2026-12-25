@@ -2,7 +2,7 @@
 title: "Chapter 55 — Manage guarantee periods"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, placements, guarantees, fall-offs, check-ins, retention]
 status: active
 user-types: [recruiter]
@@ -42,11 +42,8 @@ The **Guarantees** tab opens with **Who is inside a window, and what would a fal
 
 **What could still come back?** adds it up: if every open window ended today, by each client's own terms, how much in refunds, credit notes and free re-searches you could owe.
 
-> [!screenshot] Screenshot needed: Placements Guarantees tab
-> **Screen:** /dashboard/recruiter/placements?tab=guarantees
-> **Show:** The **Guarantees** tab: every open guarantee window, its type and days left, and what could come back if a placement fell off today.
-> **Highlight:** A window close to its end.
-> **Data:** demo data only
+![[recruiter-55-01-guarantees-tab.webp]]
+*The Guarantees tab. 1: a guarantee close to its end.*
 
 ## Step 3 — Check in at day 7, 30 and 60
 
@@ -62,11 +59,8 @@ Click **Check in with [name]**. In the **Check in** slip:
 
 A check-in records the conversation. It reaches nobody and changes nothing else.
 
-> [!screenshot] Screenshot needed: Check in slip
-> **Screen:** /dashboard/recruiter/placements?tab=guarantees → Check in with [name]
-> **Show:** The **Check in** slip for a demo placement: the day of the window, **How they are** with **Settled in** picked, the **In their words** note, and **Record the check-in**.
-> **Highlight:** **How they are**.
-> **Data:** demo data only
+![[recruiter-55-02-check-in-slip.webp]]
+*The Check in slip. 1: How they are.*
 
 ## Step 4 — Close a window that passed
 
@@ -83,11 +77,8 @@ If the person leaves inside the window, click **Record a fall-off**. Nothing end
 
 The slip tells you what the client's terms now owe: a replacement by a set date, or an amount back. The guarantee's remedy starts from there. **Fall-offs and what the terms owe** lists each one, with **Record the replacement** when you've filled the role again.
 
-> [!screenshot] Screenshot needed: Record a fall-off slip
-> **Screen:** /dashboard/recruiter/placements?tab=guarantees → Record a fall-off
-> **Show:** The **Record a fall-off** slip for a demo placement: **Left on**, **Ended by**, **Reason** and the line saying what the client's terms owe.
-> **Highlight:** The line with what the terms owe.
-> **Data:** demo data only
+![[recruiter-55-03-record-a-fall-off.webp]]
+*The Record a fall-off slip. 1: what the client's terms say you owe back.*
 
 ## Step 6 — Learn from your guarantees
 

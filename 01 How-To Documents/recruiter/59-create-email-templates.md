@@ -2,7 +2,7 @@
 title: "Chapter 59 — Create email templates"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, templates, email, snippets, ab-testing, ai-studio]
 status: active
 user-types: [recruiter]
@@ -23,13 +23,8 @@ At the top right are **Template Library** (ready-made templates) and **Create Te
 
 The tabs are **Templates**, **A/B Testing**, **Snippets**, **AI Studio**, **Analytics** and **Sequences**. Sequences are covered in [[01 How-To Documents/recruiter/60-set-up-email-sequences|Chapter 60 — Set up email sequences]].
 
-![[r-ch22-email-templates-library.png]]
-
-> [!screenshot] Screenshot needed: Email Templates page (r-ch22-email-templates-library.png)
-> **Screen:** /dashboard/recruiter/email-templates → **Templates**
-> **Show:** The Email Templates header with **Template Library** and **Create Template**, the four counters (Templates, Categories in use, Favorites, A/B tests), the tab strip (Templates, A/B Testing, Snippets, AI Studio, Analytics, Sequences) and a few templates in the library.
-> **Highlight:** The **Create Template** button and the tab strip.
-> **Data:** demo data only
+![[recruiter-59-01-email-templates-page.webp]]
+*The Email Templates page with a few templates. 1: Create Template. 2: the tabs.*
 
 ## The 10 templates every recruiter needs
 
@@ -59,13 +54,8 @@ These cover about 80% of your messages. The rest is personal and shouldn't be te
 7. Before saving, click **Compliance** to check the wording for fair, inclusive language, or **Persona Fit** for writing tips.
 8. Click **Create Template** at the bottom of the window to save it.
 
-![[r-ch23-template-variable-editor.png]]
-
-> [!screenshot] Screenshot needed: Create New Template editor (r-ch23-template-variable-editor.png)
-> **Screen:** /dashboard/recruiter/email-templates → **Create Template**
-> **Show:** The **Create New Template** window with Template Name, Category, Applies to, Subject Line (with **AI Subject Ideas**), Email Body (with **AI Generate**, **AI Rewrite**, **IF/ELSE Block** and **Snippet**), and the list of merge fields beside the body.
-> **Highlight:** The merge-field list and the **AI Subject Ideas** button.
-> **Data:** demo data only
+![[recruiter-59-02-create-a-template.webp]]
+*The Create New Template window. 1: Variables, the list of merge fields. 2: AI Subject Ideas.*
 
 ### Look after your templates
 
@@ -88,11 +78,8 @@ Snippets are short blocks of text you reuse inside many templates: a greeting, y
 
 Snippets are kept in the browser you made them in, so they won't show on another computer or for your colleagues. Put text the whole team needs into a template instead.
 
-> [!screenshot] Screenshot needed: Snippet Library
-> **Screen:** /dashboard/recruiter/email-templates → **Snippets**
-> **Show:** The Snippet Library with a few demo snippets in different categories, the search box, the **All Types** filter and the **New Snippet** button.
-> **Highlight:** The **New Snippet** button.
-> **Data:** demo data only
+![[recruiter-59-03-snippet-library.webp]]
+*The Snippet Library. 1: New Snippet.*
 
 ## Step 3 — Let AI Studio help
 
@@ -106,11 +93,8 @@ Open the **AI Studio** tab:
 
 Always read AI wording before you save it. It's a first draft, not the final word.
 
-> [!screenshot] Screenshot needed: AI Studio
-> **Screen:** /dashboard/recruiter/email-templates → **AI Studio**
-> **Show:** The AI Template Generator card with a demo description, the Tone picker and **Generate Template**, and the AI Quick Tools card beside it.
-> **Highlight:** The **Generate Template** button.
-> **Data:** demo data only
+![[recruiter-59-04-ai-studio.webp]]
+*The AI Studio tab with a description typed in. 1: Generate Template.*
 
 ## Step 4 — Test two versions with A/B Testing
 
@@ -124,11 +108,8 @@ Not sure which subject line works better? Test it.
 
 The page won't call a winner too early: until both versions have at least 30 sends, it says there aren't enough sends yet.
 
-> [!screenshot] Screenshot needed: A/B test results
-> **Screen:** /dashboard/recruiter/email-templates → **A/B Testing**
-> **Show:** A running demo A/B test with Version A and Version B side by side, each with its traffic share and Sent, Opened and Clicked figures, and the **Stop test and keep this one** button.
-> **Highlight:** The **Stop test and keep this one** button.
-> **Data:** demo data only
+![[recruiter-59-05-ab-test-results.webp]]
+*A running A/B test. 1: Stop test and keep this one.*
 
 ## Step 5 — Check the Analytics tab
 

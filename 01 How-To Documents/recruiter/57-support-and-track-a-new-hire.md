@@ -2,7 +2,7 @@
 title: "Chapter 57 — Support and track a new hire"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, onboarding, check-ins, onboarding-buddies, onboarding-surveys, sentiment-pulse, onboarding-risk, onboarding-roi]
 status: active
 user-types: [recruiter]
@@ -41,21 +41,15 @@ Open the **Check-ins** tab. The cards at the top count **Upcoming**, **Completed
 4. List the **Participants** (for example the HR manager and the direct manager) and add agenda items under **Notes**.
 5. Click **Schedule Check-in**.
 
-> [!screenshot] Screenshot needed: Schedule Check-in
-> **Screen:** /dashboard/recruiter/onboarding?tab=check-ins → Schedule
-> **Show:** The **Schedule Check-in** window with a demo new hire, the **30-Day Review** milestone, a date, **Video Call** as the type, participants and an agenda note.
-> **Highlight:** The **Milestone** picker.
-> **Data:** demo data only
+![[recruiter-57-01-schedule-a-check-in.webp]]
+*The Schedule Check-in window. 1: Milestone.*
 
 Upcoming check-ins are listed by date, with "Today", "Tomorrow" or the days left. Click one to see its details: date, length, type, participants and notes. **Recent Check-ins** lists the completed ones, with their satisfaction and any action items.
 
 The **Milestone Journey Map** at the bottom shows each milestone from Day 1 to Day 90, and how many of its check-ins are done.
 
-> [!screenshot] Screenshot needed: Check-ins tab
-> **Screen:** /dashboard/recruiter/onboarding?tab=check-ins
-> **Show:** The **Check-ins** tab: the four summary cards, **Upcoming Check-ins** with two demo entries, **Recent Check-ins**, and the **Milestone Journey Map**.
-> **Highlight:** The **Milestone Journey Map**.
-> **Data:** demo data only
+![[recruiter-57-02-check-ins-tab.webp]]
+*Upcoming and recent check-ins. 1: the Milestone Journey Map.*
 
 These onboarding check-ins sit alongside the day 7, 30 and 60 guarantee check-ins on Placements (Chapter 55).
 
@@ -69,11 +63,8 @@ A buddy is a colleague at the client who helps the new hire find their feet. Ope
 4. Click the **Expertise Areas** that fit, such as Technical Mentoring, Culture Guide or Tools & Systems.
 5. Add any **Notes** and click **Assign Buddy**.
 
-> [!screenshot] Screenshot needed: Assign Onboarding Buddy
-> **Screen:** /dashboard/recruiter/onboarding?tab=buddies → Assign Buddy
-> **Show:** The **Assign Onboarding Buddy** window with a demo new hire, a demo buddy name and email, a department, two expertise areas selected and a note.
-> **Highlight:** The **Expertise Areas** chips.
-> **Data:** demo data only
+![[recruiter-57-03-assign-a-buddy.webp]]
+*The Assign Onboarding Buddy window. 1: Expertise Areas.*
 
 Each pair shows under **Active Buddy Pairs** with the buddy's expertise and meetings done. Click a pair to open **Buddy Pair Details**: meetings done, meetings remaining and the rating. The **Buddy Program Best Practices** card is a handy reminder: match by department, meet weekly for 30 minutes for the first 90 days, and collect feedback after 30 and 90 days.
 
@@ -94,11 +85,8 @@ Ask the new hire the survey's questions, then record their answers:
 5. Note what they shared under **Comments**, and pick **Yes** or **No** for **Would Recommend?**.
 6. Click **Record Response**.
 
-> [!screenshot] Screenshot needed: Record Survey Response
-> **Screen:** /dashboard/recruiter/onboarding?tab=surveys → Send Survey
-> **Show:** The **Record Survey Response** window with a demo new hire, the **30-Day Deep Dive** template, an overall score of 4, a few category ratings, a comment and **Yes** for Would Recommend.
-> **Highlight:** The **Overall Score** buttons.
-> **Data:** demo data only
+![[recruiter-57-04-record-a-survey.webp]]
+*The Record Survey Response window. 1: Overall Score.*
 
 Once responses come in, the tab shows the **Avg Score**, **eNPS**, **Would Recommend**, **Responses** and **Response Rate**, a **Category Breakdown**, the **Score Distribution** and the split of promoters, passives and detractors. Click a response under **Recent Responses** to see it in full.
 
@@ -112,11 +100,8 @@ Open the **Pulse** tab (**Sentiment Pulse Tracker**). It shows the satisfaction 
 
 When a new hire's mood drops, a box says what to do: **Immediate action recommended** (schedule an urgent one-on-one) or **Monitor closely** (a casual check-in).
 
-> [!screenshot] Screenshot needed: Sentiment Pulse Tracker
-> **Screen:** /dashboard/recruiter/onboarding?tab=sentiment
-> **Show:** The **Pulse** tab: the four summary cards, **New Hire Sentiment** with three demo hires, and one selected showing its **Sentiment Timeline** and recent responses.
-> **Highlight:** A hire with a declining trend.
-> **Data:** demo data only
+![[recruiter-57-05-sentiment-pulse.webp]]
+*The Pulse tab with one new hire open. 1: a new hire whose mood is declining.*
 
 ## Step 5 — Spot risks early
 
@@ -127,11 +112,8 @@ Open the **Risk Insights** tab (**Onboarding Risk Insights**). Its scores are ca
 - **Smart Insights** lists warnings, suggestions, predictions and achievements. Filter them with **All**, **Warning**, **Suggestion**, **Prediction** and **Achievement**.
 - The panel at the bottom gives a recommendation for each hire who isn't low risk, such as "Schedule a check-in within 48 hours".
 
-> [!screenshot] Screenshot needed: Onboarding Risk Insights
-> **Screen:** /dashboard/recruiter/onboarding?tab=ai-copilot
-> **Show:** The **Risk Insights** tab with the **Calculated** badge, the four summary cards, **Flight Risk Assessment** with demo hires at different risk levels and their reasons, and the **Smart Insights** list.
-> **Highlight:** A hire marked **High Risk** and its reasons.
-> **Data:** demo data only
+![[recruiter-57-06-risk-insights.webp]]
+*The Risk Insights tab. 1: a new hire marked High Risk, with the reasons below the name.*
 
 ## Step 6 — Measure what onboarding is worth
 
@@ -143,11 +125,8 @@ Open the **ROI** tab.
 - **Monthly Completion Trend** shows the last six months.
 - **Template Effectiveness** ranks your templates by use, average days and success rate.
 
-> [!screenshot] Screenshot needed: Onboarding ROI
-> **Screen:** /dashboard/recruiter/onboarding?tab=roi
-> **Show:** The **ROI** tab: the four top cards, the **Cost Breakdown per Hire** with its sample-assumptions note, **Completion Speed** and **Template Effectiveness** with two demo templates.
-> **Highlight:** **Template Effectiveness**.
-> **Data:** demo data only
+![[recruiter-57-07-onboarding-roi.webp]]
+*The ROI tab. 1: Template Effectiveness.*
 
 ## The big picture
 
@@ -157,11 +136,8 @@ Three more tabs help you track everyone at once:
 - **Completed** — everyone who finished, with how many tasks and how many days it took.
 - **Pipeline** — every new hire as a card on a board: **Pre-boarding**, **Day 1**, **Week 1**, **Month 1**, **Month 2-3** and **Graduated**. Stages follow the start date. Drag a card to **Graduated** to mark the onboarding complete, or drag it back to reopen it.
 
-> [!screenshot] Screenshot needed: Onboarding Pipeline
-> **Screen:** /dashboard/recruiter/onboarding?tab=kanban
-> **Show:** The **Pipeline** tab with demo new hires spread across Pre-boarding, Week 1, Month 1 and Graduated.
-> **Highlight:** The **Graduated** column.
-> **Data:** demo data only
+![[recruiter-57-08-onboarding-pipeline.webp]]
+*The last three stages of the Pipeline board. 1: Graduated.*
 
 ## Pro tips
 

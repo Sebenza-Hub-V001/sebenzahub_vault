@@ -2,7 +2,7 @@
 title: "Chapter 56 — Start onboarding a new hire"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, onboarding, onboarding-templates, onboarding-documents, welcome-kit, pre-boarding]
 status: active
 user-types: [recruiter]
@@ -23,11 +23,8 @@ Open **Onboarding** in the side menu (Offer & Place): [https://www.sebenzahub.co
 
 The page is called **Onboarding Hub**. At the top are four quick stats: **Active**, **Completed**, **Overdue Tasks** and **Templates**. The **Launch Onboarding** button sits top right.
 
-> [!screenshot] Screenshot needed: Onboarding Hub
-> **Screen:** /dashboard/recruiter/onboarding
-> **Show:** The **Onboarding Hub** page: the **Launch Onboarding** button, the four quick stats (Active, Completed, Overdue Tasks, Templates) and the tab strip below.
-> **Highlight:** The **Launch Onboarding** button.
-> **Data:** demo data only
+![[recruiter-56-01-onboarding-hub.webp]]
+*The Onboarding Hub, with its quick stats and tabs. 1: Launch Onboarding.*
 
 The page has many tabs. This chapter covers the ones you need to get started:
 
@@ -51,11 +48,8 @@ Start from a template so every placement gets the same care.
 4. Click **Add Task** for each new task.
 5. Click **Create Template**.
 
-> [!screenshot] Screenshot needed: Create Onboarding Template
-> **Screen:** /dashboard/recruiter/onboarding?tab=templates → Create Template
-> **Show:** The **Create Onboarding Template** window with a demo name and department, and three tasks in different categories with their days after start.
-> **Highlight:** The **Days** field on a task.
-> **Data:** demo data only
+![[recruiter-56-02-create-onboarding-template.webp]]
+*A template with three tasks. 1: Days, counted from the start date.*
 
 Each template card shows its department, how many tasks it has, how many times it's been used, and its tasks by category. Use the pencil to edit it, the bin to delete it, or **Use Template** to launch onboarding with it.
 
@@ -69,11 +63,8 @@ Each template card shows its department, how many tasks it has, how many times i
 
 The name and the start date are required. Each task's due date is worked out from the start date and the task's days.
 
-> [!screenshot] Screenshot needed: Launch Onboarding
-> **Screen:** /dashboard/recruiter/onboarding → Launch Onboarding
-> **Show:** The **Launch Onboarding** window with a demo new hire's name and email, a template picked with its "tasks will be created from this template" line, and a start date.
-> **Highlight:** The template line showing how many tasks will be created.
-> **Data:** demo data only
+![[recruiter-56-03-launch-onboarding.webp]]
+*The Launch Onboarding window. 1: the number of tasks the template will create.*
 
 To pair the new hire with a buddy, use the **Buddies** tab (Chapter 57).
 
@@ -88,11 +79,8 @@ Open the **Active** tab. Each new hire has a card with their name, email, the da
 
 When every task is ticked, the onboarding moves to **Completed** by itself.
 
-> [!screenshot] Screenshot needed: Active onboarding checklist
-> **Screen:** /dashboard/recruiter/onboarding?tab=active
-> **Show:** The **Active** tab with one demo new hire's card opened: the progress bar, tasks grouped by category with some ticked, one task marked **Overdue**, and the **Timeline View** and **Cancel** buttons.
-> **Highlight:** A task's tick circle.
-> **Data:** demo data only
+![[recruiter-56-04-active-checklist.webp]]
+*One new hire's checklist on the Active tab. 1: click the circle to tick off a task.*
 
 ## Step 4 — Collect their documents
 
@@ -107,11 +95,8 @@ Each document shows its status: **Pending**, **Uploaded**, **Verified**, **Rejec
 
 The **Compliance Summary** at the bottom shows how many documents are verified in each category.
 
-> [!screenshot] Screenshot needed: Onboarding documents
-> **Screen:** /dashboard/recruiter/onboarding?tab=documents
-> **Show:** The **Documents** tab with a demo new hire picked: their document list with statuses (one Uploaded with the Verify and Reject buttons, one Verified, one Pending with a deadline) and the **Add Document** button.
-> **Highlight:** The Verify and Reject buttons on the uploaded document.
-> **Data:** demo data only
+![[recruiter-56-05-onboarding-documents.webp]]
+*A new hire's documents. 1: an Uploaded document, with the tick to verify it and the cross to reject it.*
 
 ## Step 5 — Get the welcome kit ready
 
@@ -124,11 +109,8 @@ Open the **Welcome Kit** tab. The cards at the top count **Total Items**, **Setu
 
 As each item moves along, change its status: **Pending**, **Ordered**, **Shipped**, **Delivered** or **Ready**. The kit is a manual checklist: you update each status yourself. Click the bin to remove an item.
 
-> [!screenshot] Screenshot needed: Welcome Kit
-> **Screen:** /dashboard/recruiter/onboarding?tab=welcome-kit
-> **Show:** The **Welcome Kit** tab with a demo new hire picked: items grouped by category, each with its status picker (Ordered, Shipped, Ready), and the **Add Item** button.
-> **Highlight:** An item's status picker.
-> **Data:** demo data only
+![[recruiter-56-06-welcome-kit.webp]]
+*A new hire's welcome kit. 1: the row's status picker, here set to Shipped.*
 
 ## Step 6 — Pre-board before day one
 
@@ -140,11 +122,8 @@ Open the **Pre-boarding** tab (**Pre-boarding Hub**). It covers the window betwe
 
 Pick a person to see how many days are left until Day 1, how ready they are, and their tasks grouped as **Welcome**, **Documents**, **Logistics**, **Team Intro** and **Engagement**. Three quick checks show whether the welcome, the team introduction and the logistics are done. They light up when a ticked task's title mentions "welcome", "team" or "intro", or "logistics", so name those tasks clearly in your template.
 
-> [!screenshot] Screenshot needed: Pre-boarding Hub
-> **Screen:** /dashboard/recruiter/onboarding?tab=pre-boarding
-> **Show:** The **Pre-boarding** tab with two demo incoming hires: one selected showing the days until Day 1, the readiness %, the three quick checks and tasks grouped by Welcome, Documents and Logistics.
-> **Highlight:** The days-until-Day-1 countdown.
-> **Data:** demo data only
+![[recruiter-56-07-pre-boarding-hub.webp]]
+*The Pre-boarding tab with one new hire open. 1: the days until Day 1.*
 
 ## Pro tips
 
