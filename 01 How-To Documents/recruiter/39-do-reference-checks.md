@@ -2,7 +2,7 @@
 title: "Chapter 39 — Do reference checks"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, references, reference-checks, ai]
 status: active
 user-types: [recruiter]
@@ -23,11 +23,8 @@ Its tabs are **Dashboard**, **Requests**, **Candidates**, **AI Questions**, **AI
 
 Reference checks are on Starter and above.
 
-> [!screenshot] Screenshot needed: Reference checks
-> **Screen:** /dashboard/recruiter/background-checks?tab=references
-> **Show:** The Background Checks tab strip with **References** selected, the reference tabs (Dashboard, Requests, Candidates, AI Questions, AI Insights, Analytics, Intelligence) and the **New Request** button.
-> **Highlight:** The **New Request** button.
-> **Data:** demo data only
+![[recruiter-39-01-reference-checks.webp]]
+*The References tab. 1: New Request.*
 
 ## When to check references
 
@@ -50,11 +47,8 @@ If an email can't go, use **Copy Link** to share the link yourself. To nudge a r
 
 Aim for a mix of relationships: a manager, a peer and someone who reported to the candidate.
 
-> [!screenshot] Screenshot needed: New reference request
-> **Screen:** /dashboard/recruiter/background-checks?tab=references → New Request
-> **Show:** The **New Reference Request** dialog with demo Candidate Name, Job Title, Referee Name, Referee Email, Relationship to Candidate set to "Direct Manager", the Urgency choice, and the **Send Request** button
-> **Highlight:** The **Relationship to Candidate** field
-> **Data:** demo data only
+![[recruiter-39-02-new-reference-request.webp]]
+*A new reference request. 1: Relationship to Candidate. 2: Send Request.*
 
 ## 2. Write better questions with AI
 
@@ -96,13 +90,11 @@ Open **AI Insights** once answers arrive:
 
 Read the AI summary as a starting point. The referees' own words are the evidence.
 
-![[r-ch17-reference-check-summary.png]]
+![[recruiter-39-03-ai-reference-summary.webp]]
+*The AI Reference Summary for one candidate. 1: Generate Analysis.*
 
-> [!screenshot] Screenshot needed: Reference summary (r-ch17-reference-check-summary.png)
-> **Screen:** /dashboard/recruiter/background-checks?tab=references → AI Insights
-> **Show:** The References tab on its **AI Insights** sub-tab: the **AI Reference Summary** card with a candidate picked and a generated summary, and the reference quality signals below it.
-> **Highlight:** The **AI Reference Summary** card and the **Consistency Check** signal.
-> **Data:** demo data only
+![[recruiter-39-04-credibility-signals.webp]]
+*The Referee Credibility Signals card. 1: Consistency Check.*
 
 The **Analytics** and **Intelligence** tabs show trends across all your reference checks, such as response turnaround and response rate by relationship.
 

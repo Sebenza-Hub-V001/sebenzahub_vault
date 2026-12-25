@@ -2,7 +2,7 @@
 title: "Chapter 37 — Run a background check"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, background-checks, vetting, popia, consent, packages]
 status: active
 user-types: [recruiter]
@@ -41,11 +41,8 @@ The band at the top has three tiles. Click one to filter the list:
 | **Overdue** | Checks past their deadline |
 | **Failed at supplier** | Checks a supplier couldn't run |
 
-> [!screenshot] Screenshot needed: Background checks list
-> **Screen:** /dashboard/recruiter/background-checks
-> **Show:** The Background Checks page on the **Checks** tab: the band with the "Held for consent", "Overdue" and "Failed at supplier" tiles, the **New check** button, the tab strip (Checks to Campaigns, then References) and a few candidates being vetted.
-> **Highlight:** The **New check** button and the "Held for consent" tile.
-> **Data:** demo data only
+![[recruiter-37-01-background-checks-list.webp]]
+*The Checks tab. 1: New check. 2: the Held for consent tile.*
 
 ## 1. Check the providers
 
@@ -58,11 +55,8 @@ The **Suppliers** card lists each supplier, such as Managed Integrity Evaluation
 
 If a supplier is down or not configured, the checks it runs show that on the New check slip before you order. The **Settings** tab also has a read-only table, **Set by the platform**, showing which supplier runs each check type and its price.
 
-> [!screenshot] Screenshot needed: Background check providers
-> **Screen:** /dashboard/recruiter/background-checks?tab=providers
-> **Show:** The **Providers** tab with the **Suppliers** card listing several suppliers, their state pills (Configured, Manual only) and health pills (OK, Degraded), and the **Health check** button
-> **Highlight:** The state and health pills on one supplier
-> **Data:** demo data only
+![[recruiter-37-02-providers.webp]]
+*The Suppliers card on the Providers tab. 1: the supplier's state. 2: its health.*
 
 ## 2. Set up packages
 
@@ -95,11 +89,8 @@ The check types are grouped like this:
 
 **Credit checks need a reason per role.** The National Credit Act only allows a credit check when the role justifies it. Don't put a credit check in your default package. The page warns you if you do.
 
-> [!screenshot] Screenshot needed: Create a background check package
-> **Screen:** /dashboard/recruiter/background-checks?tab=packages → Create a package
-> **Show:** The **Create a package** sheet with a Name, Estimated turnaround, a few ticked checks with their prices, the default-package tick box and the **Create the package** button, with the **From the platform** packages behind it
-> **Highlight:** The **Checks** list
-> **Data:** demo data only
+![[recruiter-37-03-create-a-package.webp]]
+*The Create a package slip. 1: the Checks in the package. 2: Create the package.*
 
 ## 3. Set your defaults
 
@@ -128,11 +119,11 @@ Click **Save settings**.
 
 A held check shows as **Awaiting consent** and appears under the **Held for consent** tile.
 
-> [!screenshot] Screenshot needed: Start a background check
-> **Screen:** /dashboard/recruiter/background-checks → New check
-> **Show:** The **Start a background check** slip with a demo candidate picked, the SA ID number field, the **Standard hire** package chip selected, the ticked checks with supplier, price and turnaround, the **POPIA consent** choice on "Hold for the candidate's consent", and the **Start N checks · R…** button
-> **Highlight:** The **POPIA consent** choice and the estimate
-> **Data:** demo data only
+![[recruiter-37-04-start-a-check.webp]]
+*The Start a background check slip. 1: a platform package. 2: the Checks it ticks for you.*
+
+![[recruiter-37-05-hold-for-consent.webp]]
+*Further down the same slip. 1: POPIA consent, set to hold the checks until consent is recorded.*
 
 ## 5. Record the candidate's consent
 
@@ -146,11 +137,8 @@ Sebenza Hub doesn't contact the candidate for you. Collect their consent yoursel
 
 Recording consent means you're confirming that the candidate really gave it. Keep the signed form or email.
 
-> [!screenshot] Screenshot needed: Record consent
-> **Screen:** /dashboard/recruiter/background-checks → a candidate → Record consent
-> **Show:** The **Record consent** sheet with the Method set to "Manual (paper form)", the Expires date, the Consent text and the **POPIA s18 attestation** tick box
-> **Highlight:** The **POPIA s18 attestation**
-> **Data:** demo data only
+![[recruiter-37-06-record-consent.webp]]
+*The Record consent slip. 1: the POPIA s18 attestation.*
 
 ## 6. Follow the check
 

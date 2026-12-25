@@ -2,7 +2,7 @@
 title: "Chapter 34 — Compare candidates and vote as a team"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, pipeline, comparison, team-votes, equity, employment-equity]
 status: active
 user-types: [recruiter]
@@ -34,13 +34,11 @@ Compare and Team votes both work on the cards you select on the **Board**. Selec
 
 If fewer than two cards are selected, the tab tells you to go back to the board and select them.
 
-![[r-ch14-side-by-side-comparison.png]]
+![[recruiter-34-01-compare-candidates.webp]]
+*Three candidates side by side on the Compare tab. 1: Advance and Reject. 2: the Saved comparisons tab.*
 
-> [!screenshot] Screenshot needed: Side-by-side comparison (r-ch14-side-by-side-comparison.png)
-> **Screen:** /dashboard/recruiter/pipeline → Compare
-> **Show:** Three candidates in the **Candidate Comparison** card with their AI Score, Matched Skills and Missing Skills, the **Advance** and **Reject** buttons, and the Radar Comparison below
-> **Highlight:** The Saved comparisons tab
-> **Data:** demo data only
+![[recruiter-34-02-radar-comparison.webp]]
+*The Radar Comparison, further down the same card.*
 
 ## 2. Vote as a team
 
@@ -64,11 +62,11 @@ The **Team Consensus** card shows:
 
 When you vote, **Blind mode on** is the default: your name is hidden on your vote, so people judge the candidate, not each other. Click it to switch to **Identity visible** before you submit. Under **Individual Votes**, click **Reveal Identities** to see who cast the blind votes, and **Hide Identities** to hide them again.
 
-> [!screenshot] Screenshot needed: Team votes
-> **Screen:** /dashboard/recruiter/pipeline → Team votes
-> **Show:** The Team votes tab for two selected candidates, with the **Rate** card (vote options, Reasoning, Criteria Scoring, **Submit Vote**) and the **Team Consensus** card showing the team's read, average score and Team alignment
-> **Highlight:** The team's read
-> **Data:** demo data only
+![[recruiter-34-03-rate-a-candidate.webp]]
+*The Rate card on Team votes. 1: Reasoning (optional). 2: Submit Vote.*
+
+![[recruiter-34-04-team-consensus.webp]]
+*The Team Consensus card. 1: the team's read, with the Average score. 2: Team alignment.*
 
 Use votes to see where the team agrees and where it needs to talk. A split vote is a reason for a conversation, not a tie-breaker.
 
@@ -83,11 +81,8 @@ Use votes to see where the team agrees and where it needs to talk. A split vote 
 
 Use it to spot a stage where one group drops off sharply. That stage needs a closer look: the requirements, the questions asked, or who's doing the screening.
 
-> [!screenshot] Screenshot needed: Equity by stage
-> **Screen:** /dashboard/recruiter/pipeline → Equity
-> **Show:** The Equity tab with each stage's "% designated" share and "declared" count, and one stage showing "Withheld: fewer than … declarations"
-> **Highlight:** A withheld stage
-> **Data:** demo data only
+![[recruiter-34-05-equity-by-stage.webp]]
+*The Equity tab. 1: a stage that is withheld because too few people have declared.*
 
 Chapters 77 and 78 cover employment equity in depth.
 
@@ -108,11 +103,11 @@ When a decision matters, save a fuller comparison so the team can come back to i
 
 Open a saved comparison to see its tabs: **Overview**, **Rankings**, **Side-by-Side**, **Skills**, **Experience**, **Assessment**, **AI & flags**, **Cost & ROI**, **Team Fit** and **Decisions**. The old Comparison page now opens here.
 
-> [!screenshot] Screenshot needed: Saved comparisons
-> **Screen:** /dashboard/recruiter/pipeline?tab=saved
-> **Show:** The **Saved comparisons** tab with the Candidate Comparison list, the **New Comparison** button, and one saved comparison open on its **Rankings** tab
-> **Highlight:** The **New Comparison** button
-> **Data:** demo data only
+![[recruiter-34-06-saved-comparisons.webp]]
+*The Saved comparisons tab. 1: New Comparison.*
+
+![[recruiter-34-07-saved-comparison-rankings.webp]]
+*A saved comparison, open on its Rankings tab.*
 
 ## Pro tips
 

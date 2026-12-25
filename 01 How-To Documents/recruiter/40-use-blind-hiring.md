@@ -2,7 +2,7 @@
 title: "Chapter 40 — Use blind hiring"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, blind-hiring, bias, employment-equity, popia, compliance]
 status: active
 user-types: [recruiter]
@@ -59,11 +59,8 @@ To reuse your choices, click **Save as Preset**, give it a **Name** and **Descri
 
 The **Live Note Debiaser** switch, under **Session Settings**, flags biased language as reviewers type their notes.
 
-> [!screenshot] Screenshot needed: Blind hiring configuration
-> **Screen:** /dashboard/recruiter/blind-hiring → Config
-> **Show:** The Config tab with the **Quick Apply Preset** buttons, **Configuration Scope** set to Organization-wide, the Personal Information and Demographics groups with several fields marked **Hidden**, and the **Active** switch and **Save** button at the top
-> **Highlight:** The **Active** switch and the **Save** button
-> **Data:** demo data only
+![[recruiter-40-01-config-tab.webp]]
+*The Config tab. 1: the Active switch. 2: Save.*
 
 ## 2. Preview what reviewers see
 
@@ -76,13 +73,8 @@ You can also test any text with the **Resume Anonymizer**:
 3. Read the **Anonymized Output** and the counts of **Names Removed**, **Locations Hidden** and **Companies Masked**.
 4. Click **Copy** to copy the result, or **Clear** to start again.
 
-![[r-ch17-blind-hiring-before-after.png]]
-
-> [!screenshot] Screenshot needed: Blind hiring preview (r-ch17-blind-hiring-before-after.png)
-> **Screen:** /dashboard/recruiter/blind-hiring → Preview
-> **Show:** Blind Hiring on the **Preview** tab, showing the Original and Anonymized sample profiles side by side with personal details hidden, and the tab strip (Config, Preview, Reviews, AI Lab, Analytics, Comply, Audit).
-> **Highlight:** The hidden fields on the anonymized profile.
-> **Data:** demo data only
+![[recruiter-40-02-preview-tab.webp]]
+*The Preview tab, with the app's own sample profile. 1: the Anonymized side, as a reviewer sees it.*
 
 ## 3. Review fairly
 
@@ -106,11 +98,8 @@ Open the **Reviews** tab.
 
 Use **Compare** to see the scored candidates side by side.
 
-> [!screenshot] Screenshot needed: Blind review
-> **Screen:** /dashboard/recruiter/blind-hiring → Reviews → Review
-> **Show:** The **Blind Review** dialog for an anonymous candidate: the five rubric criteria with 1 to 5 scores, the Weighted Score, the Recommendation choice and the Notes box with the **Live Debiaser ON** badge
-> **Highlight:** The **Weighted Score**
-> **Data:** demo data only
+![[recruiter-40-03-blind-review.webp]]
+*Scoring a candidate blind. 1: the Weighted Score.*
 
 ### Reveal an identity
 
@@ -140,11 +129,8 @@ Open the **Comply** tab.
 - **Candidate Fairness Certificate** — click **Download PDF** to issue a **Fair Evaluation Certificate**, or **Copy Summary**.
 - **Detailed Checklist** — what's in place for the SA Employment Equity Act, POPIA and B-BBEE.
 
-> [!screenshot] Screenshot needed: Blind hiring compliance
-> **Screen:** /dashboard/recruiter/blind-hiring → Comply
-> **Show:** The Comply tab with the **Compliance Dashboard** ring, the **Adverse Impact Calculator (4/5ths Rule)** with demo rates and its result, and the **Candidate Fairness Certificate** preview with **Download PDF**
-> **Highlight:** The calculator's result
-> **Data:** demo data only
+![[recruiter-40-04-comply-tab.webp]]
+*The Comply tab. 1: the 4/5ths rule result.*
 
 ## 6. Read the audit
 
@@ -155,11 +141,8 @@ Open the **Audit** tab. The **Activity Log** records every change and reveal, wi
 3. Entries load 50 at a time. Click **Load more** for older ones. Search covers the entries loaded so far.
 4. Click **CSV** to download the log.
 
-> [!screenshot] Screenshot needed: Blind hiring audit log
-> **Screen:** /dashboard/recruiter/blind-hiring → Audit
-> **Show:** The Audit tab with the Filter set to **Identity Revealed**, the Date Range set to 30 Days, and the Activity Log showing a few entries with their action badge, "by" a demo email and the date
-> **Highlight:** The **Filter** and **CSV** button
-> **Data:** demo data only
+![[recruiter-40-05-audit-tab.webp]]
+*The Audit tab. 1: the Filter. 2: CSV.*
 
 ## Where blind hiring shows up
 

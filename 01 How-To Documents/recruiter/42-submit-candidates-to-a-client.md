@@ -2,7 +2,7 @@
 title: "Chapter 42 — Submit candidates to a client"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, submissions, introductions, consent, client-feedback, placements]
 status: active
 user-types: [recruiter]
@@ -32,11 +32,8 @@ Old links to the Submissions page still work and open this tab.
 
 The tab asks one question at the top: **Whose move is it on each introduction?**
 
-> [!screenshot] Screenshot needed: Submissions tab
-> **Screen:** /dashboard/recruiter/placements?tab=submissions
-> **Show:** The Placements page on the **Submissions** tab: the "Whose move is it on each introduction?" card with its verdict line, the segment chips (Live, Us, The client, The candidate, Settled, Everything) with counts, the search and filter row, and the list grouped under "Waiting on us" and "Waiting on the client".
-> **Highlight:** The segment chips.
-> **Data:** demo data only
+![[recruiter-42-01-submissions-tab.webp]]
+*The Submissions tab. 1: the chips that filter by whose move it is.*
 
 ## Before your first introduction
 
@@ -72,11 +69,11 @@ Click **Send introduction** (or **Save as preparing**).
 
 > **Important:** Sending dates the introduction. That date is your proof of introduction. Nothing is delivered from Sebenza Hub yet: send the CV and the note from your own email. Use **Copy the message** to copy the cover note. To send a branded, watermarked CV, build a CV pack first ([[01 How-To Documents/recruiter/41-build-a-branded-cv-pack|Chapter 41 — Build a branded CV pack]]).
 
-> [!screenshot] Screenshot needed: Put a candidate forward slip
-> **Screen:** /dashboard/recruiter/placements?tab=submissions → Put a candidate forward
-> **Show:** The **Put a candidate forward** slip with a demo candidate and job chosen, the "Goes to" line with the hiring contact and answer target, the cover note, the Withheld line, Consent set to "Agreed — record it now", and Now set to "Send now".
-> **Highlight:** The Consent choice and the proof-of-introduction note.
-> **Data:** demo data only
+![[recruiter-42-02-put-a-candidate-forward.webp]]
+*The Put a candidate forward slip: who, where, and what goes to the client.*
+
+![[recruiter-42-03-consent-and-sending.webp]]
+*Further down the same slip. 1: the candidate's consent. 2: the proof of introduction note.*
 
 ## Step 2 — Get the candidate's consent
 
@@ -123,11 +120,8 @@ Click it. One message covers every candidate of yours waiting on that client. Pi
 
 After a chase, the client isn't offered another until the next-chase date. After three reminders, call the hiring contact instead.
 
-> [!screenshot] Screenshot needed: Chase the client slip
-> **Screen:** /dashboard/recruiter/placements?tab=submissions → a client's block → Chase
-> **Show:** The **Chase the client** slip with "Waiting on" a demo client, the Step choice (Friendly, Firm, Close the loop) and the message box with **Copy the message**.
-> **Highlight:** The Step choice.
-> **Data:** demo data only
+![[recruiter-42-04-chase-the-client.webp]]
+*The Chase the client slip. 1: the Step.*
 
 ## Step 6 — Record the client's answer
 
@@ -169,11 +163,8 @@ Below the list, **How do introductions convert?** shows your last 12 months, cou
 - **What the live introductions could still bring** — based on your own past rates.
 - **Where each desk loses introductions** — for each recruiter.
 
-> [!screenshot] Screenshot needed: How do introductions convert
-> **Screen:** /dashboard/recruiter/placements?tab=submissions (scrolled to the second card)
-> **Show:** The "How do introductions convert?" card with the funnel table, each client's answer time, and fees in sight.
-> **Highlight:** The funnel table.
-> **Data:** demo data only
+![[recruiter-42-05-how-introductions-convert.webp]]
+*The How do introductions convert? card. 1: the funnel.*
 
 ## Pro tips
 

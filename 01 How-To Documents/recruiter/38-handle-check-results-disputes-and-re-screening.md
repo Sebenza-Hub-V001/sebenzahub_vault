@@ -2,7 +2,7 @@
 title: "Chapter 38 — Handle check results, disputes and re-screening"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, background-checks, decisions, disputes, re-screening, popia]
 status: active
 user-types: [recruiter]
@@ -50,11 +50,8 @@ Decided checks move to the **Decided** list.
 
 **Decide blind** is on by default. It hides names and photos on the Decisions tab and in the decision sheet, so the findings decide, not who the person is. Leave it on while you decide.
 
-> [!screenshot] Screenshot needed: Decide on a background check result
-> **Screen:** /dashboard/recruiter/background-checks?tab=decisions → Decide
-> **Show:** The Decisions tab with the "decisions wait on you" band and the In work order list, and the **Decide on the result** sheet open with What came back (Findings, Supplier, Came back), the five decision options, a reason for one Consider item, and the **Submit decision** button
-> **Highlight:** The decision options
-> **Data:** demo data only
+![[recruiter-38-01-decide-on-a-result.webp]]
+*The Decide on the result sheet, with names hidden. 1: the Decision.*
 
 ### Decide fairly
 
@@ -79,11 +76,8 @@ Open a dispute to work it through three steps:
 
 You can also **Change status**, **Dismiss** the dispute, or **Resolve in the candidate's favour**. A dispute's status is **Submitted**, **Under review**, **Awaiting response**, **Resolved**, **Dismissed** or **Escalated**.
 
-> [!screenshot] Screenshot needed: Background check dispute
-> **Screen:** /dashboard/recruiter/background-checks?tab=disputes
-> **Show:** The Disputes tab with one open dispute showing its three steps (Pre-adverse action notice, Candidate response period, Final adverse action) and the **Resolve in the candidate's favour** button, plus the **File a dispute** button
-> **Highlight:** The three steps
-> **Data:** demo data only
+![[recruiter-38-02-dispute.webp]]
+*An open dispute. 1: the three steps, starting with the pre-adverse action notice. 2: Resolve in the candidate's favour.*
 
 ## 4. Check your compliance
 
@@ -94,11 +88,11 @@ Open the **Compliance** tab to see whether your checks are on a sound footing un
 - **POPIA, as this page keeps it** — the rules the page follows: consent before processing, purpose limitation, retention, the right to correction, the right to be told, the right of access, and credit checks under the National Credit Act.
 - **Audit trail** — when, which candidate, and what happened.
 
-> [!screenshot] Screenshot needed: Background check compliance
-> **Screen:** /dashboard/recruiter/background-checks?tab=compliance
-> **Show:** The Compliance tab with the **Coverage** card (Checks with consent, Held for consent, Expired consents, Revoked, By method), the **POPIA, as this page keeps it** card and the **Audit trail** table
-> **Highlight:** The **Coverage** card
-> **Data:** demo data only
+![[recruiter-38-03-compliance-coverage.webp]]
+*The Compliance tab. 1: Coverage, with Issues below it.*
+
+![[recruiter-38-04-audit-trail.webp]]
+*The Audit trail on the Compliance tab.*
 
 ## 5. Manage documents
 
@@ -128,11 +122,11 @@ A result doesn't stay valid forever. The **Validity period** you set in **Settin
 
 Reasons include Expiring check, Periodic review, Role change, Incident triggered, Regulatory requirement, Client request and Random audit. Booked re-screens appear under **Scheduled re-screens**, with a **Start** button when it's time.
 
-> [!screenshot] Screenshot needed: Schedule a re-screen
-> **Screen:** /dashboard/recruiter/background-checks?tab=rescreening
-> **Show:** The Re-screening tab with the **Expiring within 60 days** card and its **Schedule** buttons, and the **Schedule a re-screen** sheet open with Candidate, Check type, Reason, Scheduled date and Role sensitivity
-> **Highlight:** The **Role sensitivity** choice
-> **Data:** demo data only
+![[recruiter-38-05-expiring-results.webp]]
+*Results that are about to expire, on the Re-screening tab. 1: Schedule.*
+
+![[recruiter-38-06-schedule-a-re-screen.webp]]
+*The Schedule a re-screen slip. 1: Role sensitivity, which suggests how often to re-screen.*
 
 ## Insights and Campaigns
 

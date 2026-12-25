@@ -2,7 +2,7 @@
 title: "Chapter 35 — Build a test"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, tests, assessments, test-library, ai-test-generation]
 status: active
 user-types: [recruiter]
@@ -34,11 +34,8 @@ Open **Tests** in the side menu (Screen & Evaluate): [https://www.sebenzahub.co.
 
 The band at the top shows how many tests you have, how many candidates were invited and completed, and three tiles: **Awaiting grading**, **Integrity to review** and **Never sent**. The **Firm** / **Mine** switch shows the whole firm's results or only your own invitations.
 
-> [!screenshot] Screenshot needed: Tests page
-> **Screen:** /dashboard/recruiter/tests → Tests
-> **Show:** The Tests page on the **Tests** tab: the band with the three tiles (Awaiting grading, Integrity to review, Never sent), the **Invite candidates** and **Create a test** buttons, the tab strip, and a few tests with their Active and Draft status pills
-> **Highlight:** The **Create a test** button
-> **Data:** demo data only
+![[recruiter-35-01-tests-page.webp]]
+*The Tests page. 1: Create a test.*
 
 ## Tests and your plan
 
@@ -73,11 +70,8 @@ When you use AI, the page shows how many AI runs you've used. If AI test generat
    - **Anti-cheat on**, which also randomises the question order
 4. Click **Create the draft** (or **Generate and create the draft** for AI). The new test opens on its **Questions** tab, ready to edit.
 
-> [!screenshot] Screenshot needed: New competency test
-> **Screen:** /dashboard/recruiter/tests → Create a test
-> **Show:** The **New competency test** pane with the **Start** rail (Blank, AI generate, Library, Template, Duplicate), the Title, Category, Duration and Pass bar fields, and the **Create the draft** button
-> **Highlight:** The **Start** rail
-> **Data:** demo data only
+![[recruiter-35-02-new-competency-test.webp]]
+*The New competency test pane. 1: the Start rail. 2: Create the draft.*
 
 ### Generate questions with AI
 
@@ -102,13 +96,11 @@ The **Library** holds ready-made tests. Many are marked **SA-curated**.
 
 The test is copied into your book and opens on its **Questions** tab. Every question can be edited in the builder before you invite anyone. A test you've already copied shows **In your book**.
 
-![[r-ch17-test-templates-library.png]]
+![[recruiter-35-03-tests-library.webp]]
+*Ready-made tests. 1: the Library tab.*
 
-> [!screenshot] Screenshot needed: Tests library (r-ch17-test-templates-library.png)
-> **Screen:** /dashboard/recruiter/tests?tab=library
-> **Show:** The Tests page on the **Library** tab with ready-made tests listed (some marked SA-curated), the Preview slip open on one test with **Use this test**, and the tab strip (Today, Tests, Results, Insights, Library, Templates, Compare, Culture fit) above
-> **Highlight:** The **Library** tab and the **Use this test** button
-> **Data:** demo data only
+![[recruiter-35-04-library-preview.webp]]
+*The Preview of a library test. 1: Use this test.*
 
 ## 3. Start from a Template
 
@@ -118,11 +110,8 @@ A **template** is a question set's shape: the mix of answer formats, how many qu
 2. Each card shows the mix of answer formats as a bar, plus the number of questions, formats and minutes. If the library has a ready test in the same category, the card says so.
 3. Click **Use this template**. A copy opens on its **Questions** tab, ready for you to edit.
 
-> [!screenshot] Screenshot needed: Test templates
-> **Screen:** /dashboard/recruiter/tests?tab=templates
-> **Show:** The **Templates** tab with several template cards, each showing its answer-format bar and the **Use this template** button
-> **Highlight:** One card's answer-format bar
-> **Data:** demo data only
+![[recruiter-35-05-test-templates.webp]]
+*The Templates tab. 1: the bar that shows the mix of answer formats.*
 
 ## 4. Write and edit questions in the builder
 
@@ -135,11 +124,8 @@ Open a test and click **Open the builder** (or **Builder** on its row). The buil
 5. Check **Preview** to see the test as a candidate will, and **Checks** for any problems.
 6. Click **Save the questions**.
 
-> [!screenshot] Screenshot needed: Test builder
-> **Screen:** /dashboard/recruiter/tests → a test → Open the builder
-> **Show:** The builder on its **Edit** view: the summary (Questions, Points, Minutes, Sections), one multiple-choice question open in the editor, and the actions rail (Generate with AI, Question bank, Import, Export JSON)
-> **Highlight:** The **Add a question** button
-> **Data:** demo data only
+![[recruiter-35-06-test-builder.webp]]
+*The builder on its Edit view. 1: Add a question.*
 
 ## 5. Activate the test
 

@@ -2,7 +2,7 @@
 title: "Chapter 36 — Send a test and read the results"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, tests, assessments, grading, integrity, culture-fit]
 status: active
 user-types: [recruiter]
@@ -37,11 +37,8 @@ Open **Tests** in the side menu (Screen & Evaluate): [https://www.sebenzahub.co.
 
 Each candidate gets one invitation by email, and each link opens one attempt.
 
-> [!screenshot] Screenshot needed: Invite candidates to a test
-> **Screen:** /dashboard/recruiter/tests → Invite candidates
-> **Show:** The **Invite candidates** pane with the **How** rail (One candidate, Paste a list, From a posting's shortlist), a pasted list of three demo candidates, the Deadline field, the **What the candidate receives** preview and the **Send N invitations** button
-> **Highlight:** The **How** rail
-> **Data:** demo data only
+![[recruiter-36-01-invite-candidates.webp]]
+*The Invite candidates pane with a pasted list. 1: the How rail. 2: the Send button.*
 
 ### Invite automatically from a pipeline stage
 
@@ -71,26 +68,20 @@ Multiple choice and true / false questions are marked automatically. Essays and 
 
 Graded answers are listed under **Graded here**. Click **Change** to fix a grade.
 
-> [!screenshot] Screenshot needed: Grading an essay answer
-> **Screen:** /dashboard/recruiter/tests → a test → Grading
-> **Show:** The **Grading** tab with the Queue, **Mark by** set to Question, **Names** set to Hidden, and the Marking desk showing an essay answer with its rubric lines and the **Save and next** button
-> **Highlight:** The **Names: Hidden** switch
-> **Data:** demo data only
+![[recruiter-36-02-grade-an-essay.webp]]
+*The Grading tab. 1: Names set to Hidden. 2: Save and next.*
 
 ## 3. Read the results
 
 Open the **Results** tab for every finished attempt, across all your tests.
 
 1. Filter by **Test**, **Result** (Every result, Passed, Below the bar, Grading pending, Integrity to review) and **Score**. Sort by most recent, highest or lowest score, lowest integrity, or name.
-2. Each row shows a result pill (**Pass**, **Below the bar** or **Grading pending**), an integrity level (**No events**, **Low**, **Review** or **Review · high**), the score against the pass bar, the time taken and when they finished.
+2. Each row shows a result pill (**Pass**, **Below the bar** or **Grading pending**), an integrity level (**Clean**, **Low**, **Review** or **Review · high**), the score against the pass bar, the time taken and when they finished.
 3. Click **Detail** to see everything about the attempt: who invited them, the posting, the integrity events and every answer. From there you can **Grade**, **Review**, **Decide**, **Tell them**, **Advance** or **Offer a retake**.
 4. Select several rows to **Advance** them, **Add to a pool**, **Tell** them the outcome, **Compare** them or **Export** the results.
 
-> [!screenshot] Screenshot needed: Test results
-> **Screen:** /dashboard/recruiter/tests?tab=results
-> **Show:** The **Results** tab with the **Finished attempts** card, the Test, Result, Score and Sort filters, and several rows with Pass and Below the bar pills, integrity levels and scores
-> **Highlight:** One row's integrity level
-> **Data:** demo data only
+![[recruiter-36-03-test-results.webp]]
+*Finished attempts on the Results tab. 1: an attempt with integrity events to review.*
 
 ### Integrity events
 
@@ -116,11 +107,11 @@ The **Insights** tab shows how your tests perform across the firm:
 
 A test that almost everyone passes, or almost everyone fails, isn't telling you much. Use **Compare** to put two to four tests side by side.
 
-> [!screenshot] Screenshot needed: Test insights
-> **Screen:** /dashboard/recruiter/tests?tab=insights
-> **Show:** The **Insights** tab with the **Every test, read four ways** table and the **Where candidates drop** card
-> **Highlight:** The Completion column
-> **Data:** demo data only
+![[recruiter-36-04-test-insights.webp]]
+*Every test, read four ways. 1: the Completion column.*
+
+![[recruiter-36-05-where-candidates-drop.webp]]
+*The Where candidates drop card.*
 
 ## 5. Send a culture fit questionnaire
 
@@ -135,11 +126,8 @@ If your firm has no values questionnaire yet, the sheet tells you so.
 
 When answers come in, the **Responses** card shows each one as a conversation guide: **Shares** chips for values you have in common, **Talk about** chips for things to discuss, and **To ask in the interview** with questions to raise. There's no score, on purpose. Answering is optional and never affects an application.
 
-> [!screenshot] Screenshot needed: Culture fit responses
-> **Screen:** /dashboard/recruiter/tests?tab=culture-fit
-> **Show:** The **Culture fit** tab with the **Send a questionnaire** button, The firm's declared values card, and one response card showing Shares and Talk about chips and the **To ask in the interview** list
-> **Highlight:** The **To ask in the interview** list
-> **Data:** demo data only
+![[recruiter-36-06-culture-fit-responses.webp]]
+*The Culture fit tab. 1: Send a questionnaire. 2: To ask in the interview.*
 
 ## Pro tips
 

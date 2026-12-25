@@ -2,7 +2,7 @@
 title: "Chapter 43 — Schedule interviews"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, interviews, scheduling, calendar, booking-links, feedback]
 status: active
 user-types: [recruiter]
@@ -43,11 +43,8 @@ Open **Setup** before your first interview:
 
 > **Note:** **Settings → Interview** also has hours, a usual duration and preferred calendar and video providers. Those are kept on record only. They don't limit or change your bookings.
 
-> [!screenshot] Screenshot needed: Scheduling Setup overview
-> **Screen:** /dashboard/recruiter/scheduling?tab=setup
-> **Show:** The Setup tab's overview: the "What booking depends on" card (Interview hours, Formats, Pools, Calendars) and the section picker (Overview, Interview plans, Interviewers, Pools, Formats and the rest).
-> **Highlight:** The **Set my hours** and **New format** actions.
-> **Data:** demo data only
+![[recruiter-43-01-setup-overview.webp]]
+*The Setup overview. 1: New format. Set my hours shows here too until you have set your hours.*
 
 ## Step 1 — Find a time
 
@@ -59,11 +56,8 @@ Click **Find a time**. It reads your interview hours, less the interviews you al
    - **Send these times** — pick the times to offer, then click **Send these times**. Send a booking link opens with them.
 3. Today it checks your own calendar only, not the rest of the panel's.
 
-> [!screenshot] Screenshot needed: Find a time slip
-> **Screen:** /dashboard/recruiter/scheduling → Find a time
-> **Show:** The **Find a time** slip with Length set to 30 minutes, **Book a candidate** chosen, and the free times grouped by day as pills, one picked.
-> **Highlight:** The picked time and the **Book** button.
-> **Data:** demo data only
+![[recruiter-43-02-find-a-time.webp]]
+*The Find a time slip. 1: the time you picked. 2: Book.*
 
 ## Step 2 — Book an interview
 
@@ -73,21 +67,18 @@ Sebenza Hub itself sends the candidate nothing when you book. If your calendar i
 
 If a candidate with a booking link phones or writes with a time, you can book it for them from their link. The link is then marked booked.
 
-> [!screenshot] Screenshot needed: Book an interview slip
-> **Screen:** /dashboard/recruiter/scheduling → Book an interview
-> **Show:** The **Book an interview** slip with Job, Name, Email, Day, Starts, Length and Kind filled, the effect line ("you are the interviewer · your calendar, if it is connected, sends … its invitation") and the **Book the interview** button.
-> **Highlight:** The effect line saying who is told.
-> **Data:** demo data only
+![[recruiter-43-03-book-an-interview.webp]]
+*The Book an interview slip. 1: the lines that say who is told. 2: Book the interview.*
 
 ## Step 3 — Send a booking link
 
 Booking links let the candidate pick their own time. Click **Send a booking link**, then pick the candidate, the job, the kind, the length, how many working days the link stays open (3, 5 or 10) and the times to offer. The times come from your interview hours, less your interviews. Sebenza Hub emails the candidate the link, and the slip shows the exact email before it goes. **A new link** closes their old one.
 
-> [!screenshot] Screenshot needed: Send a booking link slip
-> **Screen:** /dashboard/recruiter/scheduling → Send a booking link
-> **Show:** The **Send a booking link** slip with Name, Email, Job, Kind, Length and **Open for** set, the free times picked, and the email preview.
-> **Highlight:** The picked times and the email preview.
-> **Data:** demo data only
+![[recruiter-43-04-send-a-booking-link.webp]]
+*The Send a booking link slip. 1: the times the candidate can pick from. 2: Send the link.*
+
+![[recruiter-43-05-booking-link-email.webp]]
+*Further down the same slip: the exact email the candidate gets.*
 
 **Booking links remove most scheduling email.** Put one in every invite to interview.
 
@@ -109,19 +100,14 @@ Each interviewer writes their own scorecard after the interview with **Write my 
 
 Open the **Feedback** tab to see who still owes one. **Feedback owed** lists each interviewer with what they owe and when they last wrote. Remind anyone who is late yourself. **Ready to decide** lists the loops where every round is held and its feedback is in. Then decide on the Pipeline.
 
-![[r-ch18-scorecard-rubric-filled.png]]
+![[recruiter-43-06-write-my-scorecard.webp]]
+*The Write my scorecard slip. 1: your recommendation. 2: the Overall score.*
 
-> [!screenshot] Screenshot needed: Write my scorecard (r-ch18-scorecard-rubric-filled.png)
-> **Screen:** /dashboard/recruiter/scheduling → an interview → Feedback → Write my scorecard
-> **Show:** The **Write my scorecard** slip filled in: Technical, Communication and Culture fit ratings (1 to 5), the overall score, a recommendation, strengths and concerns.
-> **Highlight:** The recommendation and the overall score.
-> **Data:** demo data only
+![[recruiter-43-07-feedback-tab.webp]]
+*The Feedback tab. 1: the scorecards that are still owed.*
 
-> [!screenshot] Screenshot needed: Scheduling Feedback tab
-> **Screen:** /dashboard/recruiter/scheduling?tab=feedback
-> **Show:** The **Feedback** tab with the "Feedback owed" card (Interviewer, Owed, Writes within, Last wrote) and the "Ready to decide" card listing a candidate and their rounds.
-> **Highlight:** The "Feedback owed" card.
-> **Data:** demo data only
+![[recruiter-43-08-feedback-by-interviewer.webp]]
+*The Interviewers view of the Feedback tab.*
 
 When a client's hiring manager wants to review candidates too, see [[01 How-To Documents/recruiter/16-work-with-clients-in-the-manager-portal|Chapter 16 — Work with clients in the Manager Portal]].
 

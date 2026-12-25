@@ -2,7 +2,7 @@
 title: "Chapter 41 — Build a branded CV pack"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, cv-exports, cv-pack, branding, privacy, client-links, popia]
 status: active
 user-types: [recruiter]
@@ -38,11 +38,8 @@ You can also start a pack from the places where you pick candidates:
 | **Pipeline** (a card's menu) | **Quick send CV** |
 | A saved comparison | **Export CVs** |
 
-> [!screenshot] Screenshot needed: CV Exports tab
-> **Screen:** /dashboard/recruiter/candidates?tab=exports
-> **Show:** The Candidates page on the **Exports** tab: the "CV Exports" heading, the **New export** button, the **Find a reference code** box, and the list of exports with the CVs, Status, Delivery and Created columns.
-> **Highlight:** The **New export** button.
-> **Data:** demo data only
+![[recruiter-41-01-cv-exports-tab.webp]]
+*The Exports tab. 1: New export. 2: Find a reference code.*
 
 ## Before you start: set your agency look once
 
@@ -63,11 +60,11 @@ Only people who applied to one of your jobs can be exported for now. Exports of 
 
 If you started from Applications, the Pipeline or a comparison, your selection is already filled in.
 
-> [!screenshot] Screenshot needed: Choose candidates for a CV export
-> **Screen:** /dashboard/recruiter/cv-exports/new (step 1 Candidates)
-> **Show:** The **New CV export** page on **1 Candidates**: the search, the job, stage and match filters, a list of applicants with three ticked, and the selected bar ("3 selected · Limit … per export").
-> **Highlight:** The selected bar and the **Next** button.
-> **Data:** demo data only
+![[recruiter-41-02-choose-candidates.webp]]
+*Step 1, with three candidates ticked. 1: how many you have picked, and your limit.*
+
+![[recruiter-41-03-choose-next.webp]]
+*The bar at the bottom of step 1. 1: Next.*
 
 ## Step 2 — Customise the look
 
@@ -105,17 +102,14 @@ Candidates' own privacy choices always win. If a candidate hid something on thei
 
 People who can change your firm's settings can **Lock these privacy settings** on a saved favourite, so nobody shows more than the agency allows.
 
-> [!screenshot] Screenshot needed: Customise the CV pack
-> **Screen:** /dashboard/recruiter/cv-exports/new?step=customise
-> **Show:** Step **2 Customise** with the Favourite bar at the top, the six tabs (Design, Accents, Fonts, Content, Branding, Privacy) on the **Branding** tab, and the live preview of one demo CV with the logo, watermark and footer visible.
-> **Highlight:** The watermark settings and the preview footer.
-> **Data:** demo data only
+![[recruiter-41-04-branding-tab.webp]]
+*The Branding tab in step 2. 1: the Watermark. 2: the Footer.*
 
-> [!screenshot] Screenshot needed: CV pack privacy presets
-> **Screen:** /dashboard/recruiter/cv-exports/new?step=customise&tab=privacy
-> **Show:** The **Privacy** tab with the presets (Client pack (recommended), Blind shortlist, Hide everything) and the grouped list of details with their switches.
-> **Highlight:** The **Client pack (recommended)** preset.
-> **Data:** demo data only
+![[recruiter-41-05-live-preview.webp]]
+*The live preview of one CV, with the watermark across the page.*
+
+![[recruiter-41-06-privacy-tab.webp]]
+*The Privacy tab. 1: the Client pack (recommended) preset.*
 
 ### Save it as a favourite
 
@@ -133,11 +127,8 @@ On **3 Review & export**:
 
 If the client has no data processing agreement on file, a warning says so. You can still export. To record one, see [[01 How-To Documents/recruiter/12-record-agreements-fees-and-documents|Chapter 12 — Record agreements, fees and documents]].
 
-> [!screenshot] Screenshot needed: Review the CV pack
-> **Screen:** /dashboard/recruiter/cv-exports/new?step=review
-> **Show:** Step **3 Review & export** with a demo client chosen, the tiles (Ready, Ready with details the candidate hid, Left out), the candidate list with CV used, completeness and status, and the **Recruiter's note** box.
-> **Highlight:** The status tiles and the **Continue to export** button.
-> **Data:** demo data only
+![[recruiter-41-07-review-and-export.webp]]
+*Step 3. 1: the status tiles. 2: Continue to export.*
 
 ### The Export CVs dialog
 
@@ -148,11 +139,8 @@ If the client has no data processing agreement on file, a warning says so. You c
 
 Click **Export**. Small packs are ready in a few seconds. Bigger ones run in the background. Packs of more than 100 CVs are split into parts of up to 100.
 
-> [!screenshot] Screenshot needed: Export CVs dialog
-> **Screen:** /dashboard/recruiter/cv-exports/new → Continue to export
-> **Show:** The **Export CVs** dialog with the export name, purpose, the badges (Watermarked, Footer on every page, Reference codes), **Client link (recommended)** chosen, a demo contact, "Link works for" and "Maximum opens".
-> **Highlight:** The **Delivery** choice.
-> **Data:** demo data only
+![[recruiter-41-08-export-cvs-dialog.webp]]
+*The Export CVs dialog. 1: the Delivery choice.*
 
 ## Quick send one CV
 
@@ -173,11 +161,8 @@ A finished pack also shows up on the client's **Documents** tab as a CV pack ([[
 
 You can switch a link off at any time. Files already downloaded can't be recalled.
 
-> [!screenshot] Screenshot needed: CV pack Links tab
-> **Screen:** /dashboard/recruiter/cv-exports/<export id>?tab=links
-> **Show:** An export's page on the **Links** tab: one link row with recipient, Works until, Opens (for example "3 of 50"), Password and status Active, with **Extend** and **Revoke**.
-> **Highlight:** The **Opens** count.
-> **Data:** demo data only
+![[recruiter-41-09-links-tab.webp]]
+*The Links tab of an export. 1: how many times the link was opened, out of the maximum.*
 
 ### What the client sees
 
