@@ -2,7 +2,7 @@
 title: "Chapter 9 — Connect your calendar and tools"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, settings, integrations, calendar, scheduling, linkedin, slack, whatsapp]
 status: active
 user-types: [recruiter]
@@ -33,11 +33,11 @@ The tab is a column of cards. From top to bottom:
 | **Job Boards** | A link to the Job Boards page | The whole firm |
 | **HRIS / Payroll** | Your HR or payroll system | The whole firm |
 
-> [!screenshot] Screenshot needed: Settings: Integrations
-> **Screen:** /dashboard/recruiter/settings?tab=integrations
-> **Show:** The top of the Integrations tab: the **Where an interview takes place** block with its place cards, then the **LinkedIn** and **Slack** cards below it.
-> **Highlight:** The Integrations tab in the tab strip.
-> **Data:** demo data only
+![[recruiter-09-01-integrations-tab.webp]]
+*Where to find it. 1: Settings in the side menu. 2: the Integrations tab. 3: the first block on the tab, Where an interview takes place.*
+
+![[recruiter-09-02-linkedin-card.webp]]
+*The LinkedIn card, lower on the same tab. 1: Connect LinkedIn.*
 
 ## Step 1 — Connect your calendar
 
@@ -63,11 +63,11 @@ If a card says **Not available yet**, Sebenza Hub has not switched that calendar
 
 > **Your calendar is yours.** Each person in the firm connects their own calendar. Connecting yours doesn't connect your colleagues'.
 
-> [!screenshot] Screenshot needed: Calendar connected
-> **Screen:** /dashboard/recruiter/settings?tab=integrations → Calendar
-> **Show:** The **Calendar** heading and its two cards: Google Calendar connected (Account, Last sync, the **Auto-create events for new interviews** and **Use calendar for conflict detection** switches, and **Sync now**, **Reconnect** and **Disconnect**), and Microsoft 365 / Outlook not connected, with its **Connect** button.
-> **Highlight:** The two switches and **Sync now**.
-> **Data:** demo data only
+![[recruiter-09-03-calendar-before.webp]]
+*The two Calendar cards before you connect. 1: Connect Google Calendar. 2: Connect Microsoft 365 / Outlook.*
+
+![[recruiter-09-04-calendar-connected.webp]]
+*Google Calendar when it is connected. 1: the account and the last sync. 2: Auto-create events for new interviews. 3: Use calendar for conflict detection. 4: Sync now. 5: Reconnect. 6: Disconnect.*
 
 ### Or connect from Home
 
@@ -98,11 +98,8 @@ Only an owner or an admin of the firm can turn a place on or off. Everyone else 
 
 Chapters 43 and 46 show how the places appear when you book an interview.
 
-> [!screenshot] Screenshot needed: Where an interview takes place
-> **Screen:** /dashboard/recruiter/settings?tab=integrations → Where an interview takes place
-> **Show:** The **Scheduling** eyebrow and **Where an interview takes place** heading, and the seven place cards with their state (Connected or Not available yet) and **On for this firm** or **Off for this firm**, with **Turn on** or **Switch off** buttons and a reason line on a greyed-out card.
-> **Highlight:** One **Switch off** button and its On for this firm line.
-> **Data:** demo data only
+![[recruiter-09-05-interview-places.webp]]
+*The seven places. 1: whether the place is connected. 2: whether it is on for your firm. 3: Switch off. 4: the reason a place cannot be used yet.*
 
 ## Step 3 — Connect LinkedIn
 
@@ -127,11 +124,8 @@ The **Slack** card sends hiring notifications, such as new applications, stage c
 
 Each person then chooses which events also go to Slack in **Settings → Notifications** (Chapter 8).
 
-> [!screenshot] Screenshot needed: Slack card
-> **Screen:** /dashboard/recruiter/settings?tab=integrations → Slack
-> **Show:** The **Slack** card with a webhook link pasted into **Webhook URL**, the instruction line under it, and the **Send test message** button.
-> **Highlight:** The **Send test message** button.
-> **Data:** demo data only
+![[recruiter-09-06-slack-card.webp]]
+*The Slack card with a made-up link. 1: Webhook URL. 2: Send test message. 3: the Connected label.*
 
 ## Step 5 — The other cards
 

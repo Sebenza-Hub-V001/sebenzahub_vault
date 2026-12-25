@@ -2,7 +2,7 @@
 title: "Chapter 13 — Keep your client book healthy"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, clients, client-health, renewals, receivables, relationships]
 status: active
 user-types: [recruiter]
@@ -53,11 +53,11 @@ Before you open a tab, the top of the page already tells you a lot.
 
 Down the right-hand side, **Needs attention** shows the top three flags and **Gone quiet** shows who you haven't spoken to for longest, each with an **Open** button.
 
-> [!screenshot] Screenshot needed: Clients book health at a glance
-> **Screen:** /dashboard/recruiter/clients → **Clients** tab
-> **Show:** The top of the Clients page: the Revenue YTD, Outstanding and Attention tiles, the "What moved in the book" strip (Placed in this month, Renewals · 60 days, Going quiet, Open jobs), the tab row with counts and dots on Attention and Receivables, the "clients need you" line above the list with its **Open** button, and the Needs attention and Gone quiet cards on the right.
-> **Highlight:** The three tiles and the dots on the tabs.
-> **Data:** demo data only
+![[recruiter-13-01-book-at-a-glance.webp]]
+*The top of the Clients page. 1: the Revenue YTD, Outstanding and Attention tiles. 2: what moved in the book. 3: Mine only. 4: the tabs, with a dot where something needs you. 5: Ask. 6: how many clients need you.*
+
+![[recruiter-13-02-needs-attention-cards.webp]]
+*The two cards on the right of the Clients tab. 1: open all the flags. 2: Gone quiet.*
 
 Every row on the Attention, Renewals, Receivables and Quiet tabs carries an **If it waits:** line. It says, in one sentence, what it will cost you to leave that row alone, for example that an agreement lapses on a certain date and you'll have no terms to place against.
 
@@ -80,11 +80,14 @@ On each flag you can:
 
 Snoozed and resolved flags move to the **Snoozed and resolved** card at the bottom, with a **Wake** button to bring one back. Both are saved, so reloading the page doesn't bring them back.
 
-> [!screenshot] Screenshot needed: Attention tab
-> **Screen:** /dashboard/recruiter/clients → **Attention** tab
-> **Show:** The Critical, Warnings and Watch cards with demo flags (an agreement expiring in 5 days, a client with no contact for 50 days, a prospect waiting 20 days), each row with its "If it waits:" line and the **Snooze 7d**, **Resolve** and **Open** buttons, and the Snoozed and resolved card below.
-> **Highlight:** The **Snooze 7d** and **Resolve** buttons on one flag.
-> **Data:** demo data only
+![[recruiter-13-03-attention-critical.webp]]
+*Critical flags on the Attention tab. 1: the group. 2: the "If it waits" line. 3: Snooze 7d. 4: Resolve. 5: Open.*
+
+![[recruiter-13-04-attention-warnings-and-watch.webp]]
+*Lower on the same tab. 6: Warnings. 7: Watch.*
+
+![[recruiter-13-05-snoozed-and-resolved.webp]]
+*3: Snoozed and resolved. 4: Wake, which brings a flag back.*
 
 ## 3. Leaderboard: your best clients
 
@@ -92,11 +95,8 @@ The **Leaderboard** tab, headed **Revenue, all time**, ranks your clients by eve
 
 A client that has never billed in Rand isn't ranked. Remember that the **Revenue YTD** tile counts this calendar year only, while the Leaderboard counts all time.
 
-> [!screenshot] Screenshot needed: Leaderboard tab
-> **Screen:** /dashboard/recruiter/clients → **Leaderboard** tab
-> **Show:** The "Revenue, all time" card with the total across clients, and five demo clients ranked with a crown on the first, their status pill, revenue bar, Rand total and number of placements.
-> **Highlight:** The top-ranked client.
-> **Data:** demo data only
+![[recruiter-13-06-leaderboard.webp]]
+*The Leaderboard tab. 1: the total across clients. 2: the crown on the top client. 3: the fees and the number of placements.*
 
 ## 4. Breakdown: your book by segment
 
@@ -104,11 +104,11 @@ The **Breakdown** tab splits your book three ways: **By industry**, **By status*
 
 Tap any bar to filter the client list to that group. For example, tap **Dormant** under By status to get your re-engagement list, or tap your biggest industry to see how much of your book depends on it.
 
-> [!screenshot] Screenshot needed: Breakdown tab
-> **Screen:** /dashboard/recruiter/clients → **Breakdown** tab
-> **Show:** The By industry, By status and By tier cards, each with demo bars, counts and percentages, and the "tap a bar to filter" hint.
-> **Highlight:** One bar under By status.
-> **Data:** demo data only
+![[recruiter-13-07-breakdown-industry.webp]]
+*The Breakdown tab. 1: By industry. Select a bar to see only those clients.*
+
+![[recruiter-13-08-breakdown-status-and-tier.webp]]
+*2: By status. 3: By tier.*
 
 ## 5. Renewals: agreements about to lapse
 
@@ -123,11 +123,11 @@ An agreement is valid through its end date. Lost clients are left out.
 
 Start renewal conversations early. The best time to renegotiate is when you've just placed someone well.
 
-> [!screenshot] Screenshot needed: Renewals tab
-> **Screen:** /dashboard/recruiter/clients → **Renewals** tab
-> **Show:** The "Due or lapsed within 90 days" card with demo agreements (one "In 12 days", one "In 60 days", one "Lapsed 5d ago"), each with agreement type, end date, status and revenue this year, and the "No end date on the record" card below.
-> **Highlight:** The pill on the agreement ending soonest.
-> **Data:** demo data only
+![[recruiter-13-09-renewals-due.webp]]
+*The Renewals tab. 1: agreements due or lapsed within 90 days. 2: the days left. 3: the "If it waits" line. 4: Open.*
+
+![[recruiter-13-10-renewals-other-lists.webp]]
+*Lower on the same tab. 5: lapsed more than 90 days ago. 6: later this year and beyond. 7: no end date on the record.*
 
 ## 6. Receivables: who owes you, and how late
 
@@ -138,11 +138,11 @@ The **Receivables** tab lists placement fees that haven't been paid yet.
 
 A fee's due date is its invoice date plus the client's payment terms. A fee with no invoice date sits in **Not yet invoiced**. Only Rand fees are counted here.
 
-> [!screenshot] Screenshot needed: Receivables tab
-> **Screen:** /dashboard/recruiter/clients → **Receivables** tab
-> **Show:** The Ageing card with demo amounts in several buckets and the total open, and the By client card with two demo clients: one overdue (job, amount, invoiced date, due date, days overdue) and one inside terms.
-> **Highlight:** The 61–90 and 90+ days buckets.
-> **Data:** demo data only
+![[recruiter-13-11-receivables-ageing.webp]]
+*The Ageing card. 1: the total open. 2: the 90+ days group, the first one to chase.*
+
+![[recruiter-13-12-receivables-by-client.webp]]
+*The By client card. 3: Overdue or Inside terms. 4: one line for each placement. 5: the amount. 6: Open.*
 
 ## 7. Quiet: clients you've lost touch with
 
@@ -150,11 +150,8 @@ The **Quiet** tab, headed **No contact in 30 days or more**, lists clients by da
 
 Below it, **Never contacted** lists records with no call, email or meeting at all. A client added less than 30 days ago is new, not quiet.
 
-> [!screenshot] Screenshot needed: Quiet tab
-> **Screen:** /dashboard/recruiter/clients → **Quiet** tab
-> **Show:** The "No contact in 30 days or more" card with demo clients in the 30–59, 60–89 and 90+ day bands, each showing days, status and account manager, and the Never contacted card below.
-> **Highlight:** A client in the 90+ days band.
-> **Data:** demo data only
+![[recruiter-13-13-quiet.webp]]
+*The Quiet tab. 1: how long it has been. 2: Open. 3: clients nobody has contacted yet.*
 
 Home has the same warning: the **Where is my next client?** card lists clients who haven't heard from you, each with a **Draft a check-in** button.
 

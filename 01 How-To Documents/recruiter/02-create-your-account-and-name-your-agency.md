@@ -2,7 +2,7 @@
 title: "Chapter 2 — Create your account and name your agency"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, signup, login, magic-link, onboarding, firm-name]
 status: active
 user-types: [recruiter]
@@ -129,21 +129,15 @@ As you type, Sebenza Hub checks whether a firm with that name already exists. If
 
 If none of the cards is your firm (two companies can share a name), click **No — mine is a different company**. To fix a typo, click **Change the name**.
 
-> [!screenshot] Screenshot needed: Is this your team?
-> **Screen:** /onboarding → firm name → **Continue** when a firm with that name exists
-> **Show:** The "Is this your team?" heading, one match card with the firm name, member count and city, the **Same email domain as their team** badge, the **Ask to join this team** button with "An owner or admin has to approve you before you get access." under it, then **No — mine is a different company** and **Change the name**.
-> **Highlight:** The **Ask to join this team** button.
-> **Data:** demo data only
+![[recruiter-02-01-is-this-your-team.webp]]
+*Is this your team? 1: Ask to join this team. 2: No, mine is a different company.*
 
 ### Waiting for approval
 
 If you asked to join, you see **Waiting for approval**. Sebenza Hub emails the firm's owners and admins. You get access as soon as one of them approves you. If you would rather not wait, click **Cancel and set up my own instead**.
 
-> [!screenshot] Screenshot needed: Waiting for approval
-> **Screen:** /onboarding → **Ask to join this team**
-> **Show:** The **Waiting for approval** card with "You asked to join" and the firm's name, the sentence that an owner or admin has to let you in and has been emailed, and the **Cancel and set up my own instead** button.
-> **Highlight:** The **Cancel and set up my own instead** button.
-> **Data:** demo data only
+![[recruiter-02-02-waiting-for-approval.webp]]
+*Waiting for approval. 1: Cancel and set up my own instead.*
 
 ### If you were invited
 

@@ -2,7 +2,7 @@
 title: "Chapter 7 — Invite your team"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, team, invitations, roles, permissions, seats]
 status: active
 user-types: [recruiter]
@@ -45,13 +45,8 @@ You can also invite from **Settings → Team & Roles** with **Invite Member**. T
 
 When they accept, they join your firm and land on Home. Their Launch path is different from yours: **Accept the invitation**, **Take over your roles**, **Set up your card** and **Connect calendar and email**.
 
-![[r-ch07-team-invite-form.png]]
-
-> [!screenshot] Screenshot needed: Invite a team member (r-ch07-team-invite-form.png)
-> **Screen:** /dashboard/recruiter/team → **Invite Member**
-> **Show:** The **Invite Team Member** dialog over the Team page, with **Email address** filled in and the **Role** list open (Member, Recruiter, Hiring Manager, Admin), and the **Send Invite** button. Behind it, the **Team Members** card with its seats chip.
-> **Highlight:** The **Role** list and the seats chip.
-> **Data:** demo data only
+![[recruiter-07-01-invite-team-member.webp]]
+*The Invite Team Member box, with the email address, the Role list and Send Invite.*
 
 ## Step 3 — Approve requests to join your team
 
@@ -65,11 +60,8 @@ The firm has one bill. The **Who pays for this account** card on the Team page s
 
 Click **Change** to pick someone else from your team. The list marks who **Pays now**, who **Has a card** and who has **No card**. If the person paying has **No card on file**, a renewal would fail, so add a card or pick someone who has one.
 
-> [!screenshot] Screenshot needed: Team page
-> **Screen:** /dashboard/recruiter/team
-> **Show:** The Team page with the **Team Members** card (seats chip, **Invite Member**, a few members with role badges and the owner's crown), the **Who pays for this account** card with **Change**, and the **Pending invitations** card with one invite and its resend and revoke buttons.
-> **Highlight:** The **Who pays for this account** card.
-> **Data:** demo data only
+![[recruiter-07-02-team-page.webp]]
+*The Team page. 1: seats used. 2: your team. 3: Invite Member. 4: Pending invitations. 5: Requests to join your team. 6: Who pays for this account.*
 
 ## Step 5 — Set roles and permissions
 
@@ -85,11 +77,8 @@ Click the edit button (**Edit role**) on a member's row to open **Edit Role & Pe
 
 Click the bin (**Remove member**) to take someone out of the firm. Sebenza Hub asks you to confirm first: they lose access straight away. The owner's row has no buttons, because the owner can't be edited or removed here. Only an owner or admin can invite, remove or change roles; other members see the table read-only.
 
-> [!screenshot] Screenshot needed: Edit role and permissions
-> **Screen:** /dashboard/recruiter/settings?tab=team → edit button on a member's row
-> **Show:** The **Edit Role & Permissions** dialog with the **Role** set to Member and the **Granular Permissions** checkboxes grouped by Jobs, Candidates, Pipeline, Interviews, Offers, Reports and Settings, and the **Save Permissions** button.
-> **Highlight:** The **Role** field and the **Granular Permissions** checkboxes.
-> **Data:** demo data only
+![[recruiter-07-03-edit-role-and-permissions.webp]]
+*Edit Role & Permissions. 1: Role. 2: Granular Permissions. Scroll inside the box for Interviews, Offers, Reports and Settings. 3: Save Permissions.*
 
 > **Only owners and admins edit the firm's profile.** Other members see the firm's page read-only and can **Suggest a change** (Chapter 5).
 

@@ -2,7 +2,7 @@
 title: "Chapter 10 — Add and import clients"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, clients, client-import, crm]
 status: active
 user-types: [recruiter]
@@ -23,13 +23,8 @@ Open **Clients** in the side menu (**Agency & Clients**): [https://www.sebenzahu
 
 The Clients page is your client **book**. The two buttons you need for this chapter sit at the top right: **Import** and **Add client**.
 
-![[r-ch08-client-list-view.png]]
-
-> [!screenshot] Screenshot needed: Clients book (r-ch08-client-list-view.png)
-> **Screen:** /dashboard/recruiter/clients → **Clients** tab
-> **Show:** The Clients page with the Revenue YTD, Outstanding and Attention tiles, the status chips, the **Import** and **Add client** buttons, the tab row (Clients, Attention, Leaderboard, Breakdown, Renewals, Receivables, Quiet, Board, Calls), the search box, the tier chips (All tiers, Enterprise, Premium, Standard), and a list of demo clients.
-> **Highlight:** The **Import** and **Add client** buttons.
-> **Data:** demo data only
+![[recruiter-10-01-clients-page.webp]]
+*The Clients page. 1: Import. 2: Add client.*
 
 ## Add one client
 
@@ -89,13 +84,8 @@ Tick **Open a role on save** to create the client's first job at the same time: 
 
 Click **Save client**. The top of the panel shows the client's **Account health** score as you fill in more, so you can see what's still missing.
 
-![[r-ch08-add-client-form.png]]
-
-> [!screenshot] Screenshot needed: Add client panel (r-ch08-add-client-form.png)
-> **Screen:** /dashboard/recruiter/clients → **Add client**
-> **Show:** The new client panel with the **Status** row (Prospect, Qualified, Active, then the greyed-out Key account, Dormant and Lost), the **Account health** tile, the seven section tabs, and the **Company** section filled in with a demo company name, industry, city and website.
-> **Highlight:** The section tabs and the **Save client** button.
-> **Data:** demo data only
+![[recruiter-10-02-add-client-panel.webp]]
+*The new client panel. 1: Status. 2: Company. 3: Contacts. 4: Agreement & terms. 5: Compliance. 6: Billing. 7: First requisition. 8: Source & notes. 9: Save client.*
 
 ## Import a list of clients
 
@@ -108,11 +98,8 @@ Have your clients in a spreadsheet? Click **Import** next to **Add client**. The
 
 The import checks website and LinkedIn links the same way the form does, and puts `https://` in front of a bare address such as `acme.co.za`.
 
-> [!screenshot] Screenshot needed: Import clients preview
-> **Screen:** /dashboard/recruiter/clients → **Import** → step 3, Preview
-> **Show:** The **Import Clients** dialog on the Preview step, with the Total, Valid, Duplicates and Errors counts and the three choices for existing clients (Skip, Update, Create anyway).
-> **Highlight:** The duplicate choices.
-> **Data:** demo data only
+![[recruiter-10-03-import-preview.webp]]
+*The Preview step, with the four counts and the three choices for a client you already have: Skip, Update or Create anyway.*
 
 ## What comes next
 

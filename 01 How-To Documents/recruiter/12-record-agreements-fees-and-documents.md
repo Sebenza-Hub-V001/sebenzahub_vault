@@ -2,7 +2,7 @@
 title: "Chapter 12 — Record agreements, fees and documents"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, clients, engagements, fees, contracts, compliance]
 status: active
 user-types: [recruiter]
@@ -29,13 +29,8 @@ Open **Clients** ([https://www.sebenzahub.co.za/dashboard/recruiter/clients](htt
 - To keep a list of **documents**, open the **Documents** tab and click **Add document**.
 - To check the client's **paperwork**, open the **Compliance** tab.
 
-![[r-ch09-engagement-terms-form.png]]
-
-> [!screenshot] Screenshot needed: Commercial terms on Edit (r-ch09-engagement-terms-form.png)
-> **Screen:** /dashboard/recruiter/clients → click a client → **Edit**
-> **Show:** The **Edit** sheet for a demo client, scrolled to **Payment terms**, the **Billing** group (Billing email, Billing contact, Invoice cadence, Billing address, Purchase order required before invoicing) and the **Fee terms** group (Basis, Rate, Exclusivity).
-> **Highlight:** The **Fee terms** group.
-> **Data:** demo data only
+![[recruiter-12-01-commercial-terms.webp]]
+*The Edit window, scrolled to the commercial terms. 1: Payment terms. 2: Billing. 3: Fee terms, with Basis, Rate and Exclusivity.*
 
 ## 1. Commercial terms
 
@@ -90,13 +85,11 @@ Each signed engagement is its own record. On the **Engagements** tab, click **Ad
 
 Click **Add agreement** to save it. Use the pencil on an agreement to edit it later. The end date is what the **Renewals** tab on the Clients page counts down to ([[01 How-To Documents/recruiter/13-keep-your-client-book-healthy|Chapter 13 — Keep your client book healthy]]).
 
-![[r-ch09-signed-agreement-view.png]]
+![[recruiter-12-02-add-agreement.webp]]
+*The Add agreement window. 1: Agreement type. 2: Status. 3: Fee %. 4: Retainer, for a retained agreement. 5: Start date. 6: End date. 7: Currency. 8: Add agreement.*
 
-> [!screenshot] Screenshot needed: Add agreement (r-ch09-signed-agreement-view.png)
-> **Screen:** /dashboard/recruiter/clients → click a client → **Engagements** → **Add agreement**
-> **Show:** The **Add agreement** sheet with Agreement type set to Exclusive, Status Active, Fee % 18.5, Start date and End date filled in and Currency ZAR. Behind it, the Engagements tab with one older agreement marked Expired.
-> **Highlight:** The **End date** field.
-> **Data:** demo data only
+![[recruiter-12-03-agreements-list.webp]]
+*The Agreements list on the Engagements tab. 1: Add agreement. 2: change an agreement. 3: remove it.*
 
 ### Many agreements per client
 
@@ -120,13 +113,11 @@ The client's **Documents** tab keeps a list of contracts and paperwork. Click **
 
 Add your **signed engagement contract** as soon as you have it. It's your record if a fee is ever disputed.
 
-![[r-ch08-client-detail-requisitions.png]]
+![[recruiter-12-04-documents-list.webp]]
+*The Documents tab. 1: Add document. 2: open the document. 3: take it off the record.*
 
-> [!screenshot] Screenshot needed: Client documents (r-ch08-client-detail-requisitions.png)
-> **Screen:** /dashboard/recruiter/clients → click a client → **Documents** tab
-> **Show:** The client record on the Documents tab with one or two demo documents listed (type, status, expiry date) and the **Add document** button; or the **Add document** sheet open with Document type, Status, Title, Description, File name, Expires and Link.
-> **Highlight:** The **Add document** button and the **Link** field.
-> **Data:** demo data only
+![[recruiter-12-05-add-document.webp]]
+*The Add document window. 1: Document type. 2: Status. 3: Title. 4: Description. 5: File name. 6: Expires. 7: Link. 8: Record document.*
 
 ## 4. Compliance papers
 
@@ -147,11 +138,11 @@ Each row shows the date it was recorded and when it expires. To update a row, cl
 
 A **Partial** row is not a pass. The signed documents themselves are the record; the tab is a plain-language summary.
 
-> [!screenshot] Screenshot needed: Client compliance tab
-> **Screen:** /dashboard/recruiter/clients → click a client → **Compliance** tab
-> **Show:** The **Paperwork and compliance** card with the five rows (Master services agreement, Data processing agreement (POPIA), B-BBEE certificate, Employment Equity co-operation, Tax clearance and VAT number), a mix of Current, Partial and Not on file pills, and the **Request the certificate** button on the B-BBEE row.
-> **Highlight:** The outstanding count at the top and the **Request the certificate** button.
-> **Data:** demo data only
+![[recruiter-12-06-compliance-tab.webp]]
+*The Compliance tab with its five rows. 1: how many items are outstanding.*
+
+![[recruiter-12-07-request-certificate.webp]]
+*The B-BBEE row when nothing is on file. 1: Request the certificate.*
 
 ## The guarantee period
 

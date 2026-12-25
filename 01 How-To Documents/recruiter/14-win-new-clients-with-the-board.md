@@ -2,7 +2,7 @@
 title: "Chapter 14 — Win new clients with the Board"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, clients, client-pipeline, business-development, forecast]
 status: active
 user-types: [recruiter]
@@ -25,13 +25,11 @@ Open **Clients** in the side menu (**Agency & Clients**) and click the **Board**
 
 The Board opens as the **Client Pipeline**, with the **Add to Pipeline** button at the top and five tabs: **Pipeline**, **Insights**, **Forecast**, **Analytics** and **Tasks**.
 
-![[r-ch10-client-crm-view.png]]
+![[recruiter-14-01-find-the-board.webp]]
+*Where to find it. 1: Clients in the side menu. 2: the Board tab. 3: Add to Pipeline.*
 
-> [!screenshot] Screenshot needed: Client Board (r-ch10-client-crm-view.png)
-> **Screen:** /dashboard/recruiter/clients → **Board** tab
-> **Show:** The Client Pipeline with the Pipeline, Insights, Forecast, Analytics and Tasks tabs, the **Add to Pipeline** button, the metrics bar (Pipeline Value, Weighted Value, Win Rate, Avg Days to Close, Overdue, Stale Deals), and demo deals spread across the Lead, Qualified, Proposal, Signed, Active and Churned columns.
-> **Highlight:** The **Add to Pipeline** button and the stage columns.
-> **Data:** demo data only
+![[recruiter-14-02-client-pipeline.webp]]
+*The Client Pipeline. 1: the five tabs. 2: the six totals. 3: search. 4: the stage filter. 5: the three views. 6: the columns, from Lead to Churned.*
 
 ## The stages
 
@@ -60,11 +58,8 @@ You can also add deals from the Clients list:
 
 A brand-new Board shows **No deals in your pipeline yet** with an **Add your first client** button.
 
-> [!screenshot] Screenshot needed: Add a client to the pipeline
-> **Screen:** /dashboard/recruiter/clients → **Board** → **Add to Pipeline**
-> **Show:** The "Add a client to the pipeline" panel with a demo client chosen, Stage set to Lead, Probability 20, Expected revenue 50 000, a Next action date, Next action "Schedule an intro call" and a short note.
-> **Highlight:** The **Add to pipeline** button.
-> **Data:** demo data only
+![[recruiter-14-03-add-a-deal.webp]]
+*Adding a client to the pipeline. 1: Client. 2: Stage. 3: Probability. 4: Expected revenue. 5: Next action date. 6: Next action. 7: Notes. 8: Add to pipeline.*
 
 ## 2. Move the deal along
 
@@ -86,11 +81,8 @@ Click a deal to open it. The deal shows its **Revenue**, **Probability**, **Weig
 
 Use the quick-log buttons (**Phone call**, **Email**, **Note** and **Meeting**) to record each touch. To change the numbers or the next action, use the pencil on the deal's card to open **Edit Pipeline Entry**.
 
-> [!screenshot] Screenshot needed: Deal panel
-> **Screen:** /dashboard/recruiter/clients → **Board** → click a deal
-> **Show:** The deal panel for a demo client: Revenue, Probability and Weighted value, the Stage row (Lead, Qualified, Proposal, Signed, Active, Churned) with the current stage marked, the quick-log buttons, and the Overview, Tasks, Activity, Comms and History tabs.
-> **Highlight:** The Stage row.
-> **Data:** demo data only
+![[recruiter-14-04-deal-panel.webp]]
+*An open deal. 1: the client. 2: revenue, probability and weighted value. 3: Stage. 4: the quick-log buttons. 5: the tabs. 6: deal health. 7: Next best action. 8: the next action. 9: Edit deal and Remove. 10: the arrows to the next deal.*
 
 ## 4. Choose your view
 
@@ -111,11 +103,8 @@ The metrics bar at the top shows **Pipeline Value**, **Weighted Value**, **Win R
 
 Watch the forecast weekly. If it's flat or falling for a month, you have a business development problem before you have a recruitment problem.
 
-> [!screenshot] Screenshot needed: Pipeline forecast
-> **Screen:** /dashboard/recruiter/clients → **Board** → **Forecast** tab
-> **Show:** The Committed Revenue, Expected Revenue and Best Case tiles with demo Rand amounts, and the month-by-month forecast below.
-> **Highlight:** The three revenue tiles.
-> **Data:** demo data only
+![[recruiter-14-05-forecast.webp]]
+*The Forecast tab. 1: the revenue tiles, Committed, Expected, Best Case and Revenue at Risk. 2: the month-by-month forecast. 3: Pipeline Coverage Ratio. 4: Win vs Loss Comparison.*
 
 You can also see a client's open deals on its record: the **Engagements** tab has an **Open deals** card with an **Open pipeline** button.
 

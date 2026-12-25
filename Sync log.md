@@ -17,6 +17,7 @@ One entry per vault sync against the Sebenza Hub app code (`Sebenza_Hub_Claude_V
 
 - **What this is:** the screenshot placeholders in the three manuals are being replaced by real pictures, taken in a local copy of the app with made-up demo data. There were 739 placeholders at the start.
 - **Recruiter chapter 5** ([[01 How-To Documents/recruiter/05-build-your-agency-profile]]): 5 placeholders replaced by 13 pictures. "Clients Only" removed from the note, because the app no longer offers it.
+- **Recruiter chapters 2 to 4 and 6 to 14:** 62 placeholders replaced by 91 pictures. Text fixes: chapter 6 no longer lists "Clients Only"; in chapter 3 the **Create a job posting** window no longer asks for the title, client and town, so those are now filled in on the create pane. The Desk Agent answer in chapter 3 is a sample answer on demo data.
 
 ## 2026-12-21 (third sync, full chapter review) — branch `claude/build-sebenza-hub-website-559Nz`, app commit `442af88ec`
 

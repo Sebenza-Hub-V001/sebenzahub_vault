@@ -2,7 +2,7 @@
 title: "Chapter 6 — Complete your own profile and get verified"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, profile, card, trust, badges, identity-check, capacity]
 status: active
 user-types: [recruiter]
@@ -47,11 +47,14 @@ The **Capacity & availability** card records whether you can take a new search:
 
 Capacity is kept on your profile. The public card does not print it. Be honest anyway. Clients respect a recruiter who says "full" when they are full, and it stops work landing that you can't serve well. A good habit is to check it at the start of every week.
 
-> [!screenshot] Screenshot needed: Profile: About
-> **Screen:** /dashboard/recruiter/profile → **You** → **About**
-> **Show:** The About tab with the **What clients see** preview, the read-only Name and Email, the **Professional bio** with **Write it with AI**, the **WhatsApp Business** card with **Verify the number** and the **Use this number for candidate conversations** switch, and the **Capacity & availability** card.
-> **Highlight:** **Write it with AI** and **Verify the number**.
-> **Data:** demo data only
+![[recruiter-06-01-about-what-they-see.webp]]
+*About, from the top. 1: the summary, with the first thing to add. 2: What they see. 3: To fix here, the gaps in the order to close them.*
+
+![[recruiter-06-02-about-you.webp]]
+*The About you card. Name and Email are read-only. Under the Professional bio sits the link Write it with AI. 4: the whole card.*
+
+![[recruiter-06-03-whatsapp-and-capacity.webp]]
+*The lower part of About. 5: WhatsApp Business, here with a number that is already verified, so the button reads Verify again. 6: Capacity & availability.*
 
 ## Step 2 — Credentials
 
@@ -63,11 +66,17 @@ Capacity is kept on your profile. The public card does not print it. Be honest a
 - **Tools & methods** (Tools, Recruitment methods, ATS integrations). These are not shown on your card, but the AI writers use them.
 - **Social proof summary** — click **Write it with AI** to turn your record into a short summary.
 
-> [!screenshot] Screenshot needed: Profile: Credentials
-> **Screen:** /dashboard/recruiter/profile → **You** → **Credentials**
-> **Show:** The Credentials tab with one certification filled in (name, issuer, year), the **What clients see** preview printing it as "name · issuer · year", the **Awards & recognition** list with its hint "Kept on file — your card does not print them", and the **Client testimonials** list with its hint that the card prints neither.
-> **Highlight:** The certification line in the preview, and the two hints under Awards and Testimonials.
-> **Data:** demo data only
+![[recruiter-06-04-credentials-what-clients-see.webp]]
+*Credentials, from the top. 1: the summary. 2: What clients see, with each certification as name, issuer and year. 3: To fix here, with one certificate that has expired.*
+
+![[recruiter-06-05-certifications-and-languages.webp]]
+*4: Certifications, with their expiry year. 5: Languages.*
+
+![[recruiter-06-06-awards-and-tools.webp]]
+*6: Awards & recognition, kept on file and not printed on your card. 7: Tools & methods.*
+
+![[recruiter-06-07-testimonials-and-stories.webp]]
+*8: Client testimonials, which your card does not print. 9: Success stories, shown on the agency page.*
 
 ## Step 3 — Your card
 
@@ -82,13 +91,11 @@ Capacity is kept on your profile. The public card does not print it. Be honest a
 
 > **What your card prints.** Your bio, specialisations, years of experience, certifications (if Credentials is on), languages and the contact buttons of your route, under **Get in touch**. It does not print working hours, capacity, availability, your video, awards, testimonials, trust badges or the POPIA declaration.
 
-![[r-ch05-your-card.png]]
+![[recruiter-06-08-your-card-what-clients-see.webp]]
+*Your card, from the top. 1: the summary. 2: What clients see, with your bio, credentials, languages and contact buttons. 3: To fix here.*
 
-> [!screenshot] Screenshot needed: Your card (r-ch05-your-card.png)
-> **Screen:** /dashboard/recruiter/profile → **You** → **Your card**
-> **Show:** The **What clients see** card preview (name, bio, specialisations, Credentials, Languages, Get in touch buttons), the **Shown in Team** card with **Show me in the Team section** on and **Your link** with **Copy** and **Change the link**, and the **How clients reach you** card with Route set to Directly and the buttons marked On your card or Off your card.
-> **Highlight:** The **Route** choice and the **Show my email and WhatsApp** switch.
-> **Data:** demo data only
+![[recruiter-06-09-your-card-switches.webp]]
+*4: Shown in Team, with your link and the Copy and Change the link buttons. 5: On your card. 6: How clients reach you, with the Route choice and the Show my email and WhatsApp switch.*
 
 ## Step 4 — Get verified: the trust cards
 
@@ -133,13 +140,14 @@ Under it, **Turn claims into checks** lists each claim and the button that would
 
 Testimonials, badges and your POPIA declaration are not on your card. Still, turn claims into checks: ask clients for testimonials rather than typing them, and record placements on the platform. Checked records earn the badges, and recorded placements feed the real numbers clients do see on the agency page.
 
-![[r-ch06-trust-badges.png]]
+![[recruiter-06-10-checked-or-claimed.webp]]
+*7: Checked or claimed, which shows what Sebenza Hub has checked and what is your own word. 8: Turn claims into checks, with a button for each claim.*
 
-> [!screenshot] Screenshot needed: Trust badges (r-ch06-trust-badges.png)
-> **Screen:** /dashboard/recruiter/profile → **You** → **Your card**, scrolled to the trust cards
-> **Show:** The **Checked or claimed** card with its Checked, Claimed and Not yet columns, the **Identity check** card (Not started, with **Verify your identity**), and the **Badges** card with its title (for example "2 badges earned · Bronze") and the badges listed with Earned or Locked chips.
-> **Highlight:** The Badges card title with the tier, and one **Locked** badge with its button.
-> **Data:** demo data only
+![[recruiter-06-11-identity-check.webp]]
+*9: the Identity check card. Here Sebenza Hub has paused the check. When it is open, this card shows Not started and the Verify your identity button.*
+
+![[recruiter-06-12-badges.webp]]
+*10: the Badges card. The title shows how many you have and your tier. Each badge reads Earned or Locked.*
 
 ### The path to Platinum
 
@@ -154,13 +162,10 @@ There are no shortcuts. You can't buy Platinum or type it in. You earn it by fil
 
 Your card sits under the agency page, at `sebenzahub.co.za/agency/<your-firm>/<your-card>`. It shows your bio, specialisations, years of experience, **Credentials** (certifications with issuer and year), **Languages**, **Get in touch** buttons, and your open roles. It does not print badges, trust tier, capacity, availability, working hours, your video, awards or testimonials.
 
-Who can open it depends on **Who can open it** in Agency → Settings (Public, Registered Users Only, Clients Only or Private). To check it without leaving your profile, click **As clients see it** at the top of the Profile page.
+Who can open it depends on **Who can open it** in Agency → Settings (Public, Registered Users Only or Private). To check it without leaving your profile, click **As clients see it** at the top of the Profile page.
 
-> [!screenshot] Screenshot needed: Public card as clients see it
-> **Screen:** /agency/<your-firm>/<your-card> (signed out, page set to Public)
-> **Show:** A recruiter's public card: bio, specialisations, years of experience, the Credentials section (certifications with issuer and year), Languages, and the Get in touch buttons (Book a meeting, plus Email and WhatsApp only if switched on). No badges, tier or capacity on the page.
-> **Highlight:** The certifications chips and the contact buttons.
-> **Data:** demo data only
+![[recruiter-06-13-public-card.webp]]
+*Your card as a client sees it in a browser that is not signed in. There are no badges, tier or capacity on it.*
 
 > **Build the record first, polish the words second.** Recorded placements give the agency page real numbers, and checked records earn your badges. Words you type are claims.
 

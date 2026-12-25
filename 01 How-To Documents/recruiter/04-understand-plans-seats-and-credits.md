@@ -2,7 +2,7 @@
 title: "Chapter 4 — Understand plans, seats and credits"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, billing, plans, seats, credits, usage, support]
 status: active
 user-types: [recruiter]
@@ -94,29 +94,24 @@ The row of figures at the top of the Billing page includes your **Credit Balance
 
 Check **Overview** weekly in your first month, so you learn which limits you actually use.
 
-![[r-ch04-billing-usage-page.png]]
+![[recruiter-04-01-billing-overview.webp]]
+*Billing. 1: Billing in the side menu. 2: the row of figures. 3: the Overview tab. 4: Credits. 5: Plans.*
 
-> [!screenshot] Screenshot needed: Billing Overview (r-ch04-billing-usage-page.png)
-> **Screen:** /dashboard/recruiter/billing → **Overview**
-> **Show:** The row of figures at the top (including Credit Balance, Candidate Credits and Feature Usage), the tab strip (Overview to Plans), the **Current Subscription** card with the plan name, price and period, and the **Feature Usage This Period** card with a few named rows.
-> **Highlight:** The tab strip and the Feature Usage This Period card.
-> **Data:** demo data only
+![[recruiter-04-02-billing-figures.webp]]
+*The figures at the top. 1: Current Plan. 2: Credit Balance. 3: Candidate Credits. 4: This Period Spend. 5: Feature Usage.*
 
-> [!screenshot] Screenshot needed: Billing Overview: Feature Usage on Free
-> **Screen:** /dashboard/recruiter/billing → **Overview**
-> **Show:** A firm on the Free plan. The **Current Subscription** card with **Current Period** reading "Calendar month: …", and the **Feature Usage This Period** card with named rows, including **Job Postings** reading, for example, 2 / 5.
-> **Highlight:** The Current Period line and the Job Postings row.
-> **Data:** demo data only
+![[recruiter-04-03-current-subscription.webp]]
+*Current Subscription on Free. 1: plan name and price. 2: who holds the plan. 3: Current Period, a calendar month. 4: Auto Renew. 5: Payment Method. 6: AI Recommendation.*
+
+![[recruiter-04-04-feature-usage.webp]]
+*Feature Usage This Period. Job Postings here reads 3 / 5. 1: the average use. 2: used and limit. 3: a warning triangle marks a row that is almost full.*
 
 ### The usage meter
 
 The usage meter in the top bar (the gauge beside the notification bell, with your plan's badge) shows the same rows on every page. Each bar turns amber as you near a limit and red when you are almost out. On Free, it spells out the job-post limit: **Up to 5 at a time**, counting paused jobs and jobs in review.
 
-> [!screenshot] Screenshot needed: Usage meter on Free
-> **Screen:** Top bar on any /dashboard/recruiter page → the usage meter (gauge with the **Free** badge)
-> **Show:** The open usage meter: **Current plan**, "This month's usage" with the **Job Postings** row reading, for example, "2 / 5 live" and the line "Up to 5 at a time, counting paused jobs and jobs in review. Close one to free its place.", and the **Upgrade** button.
-> **Highlight:** The "Up to 5 at a time" line.
-> **Data:** demo data only
+![[recruiter-04-05-usage-meter.webp]]
+*The usage meter. 1: the gauge in the top bar. 2: your current plan. 3: this month's usage, with Up to 5 at a time under Job Postings. 4: Upgrade. 5: Details.*
 
 ### The Free plan strip
 
@@ -180,21 +175,14 @@ Support improves with the plan, and that matters when something breaks at month-
 
 **How to use it.** Your account manager introduces themselves once your Growth plan starts. Use them for plan reviews, integration help, and anything the normal queue isn't moving fast enough on.
 
-![[r-ch04-5-support-tier-comparison.png]]
+![[recruiter-04-06-support-rows.webp]]
+*The Support rows on the plan cards. 1: Free. 2: Starter. 3: Growth.*
 
-> [!screenshot] Screenshot needed: Support by plan (r-ch04-5-support-tier-comparison.png)
-> **Screen:** /dashboard/recruiter/billing → **Plans** (or /pricing → recruiter plans)
-> **Show:** The recruiter plan cards with their **Support** rows: Email support on Free, Priority email & chat support and an Onboarding session on Starter, and Dedicated account manager, Priority support (Mon–Fri, 8AM–5PM SAST) and Custom onboarding & training on Growth.
-> **Highlight:** The Support rows on each plan.
-> **Data:** demo data only
+![[recruiter-04-07-contact-form.webp]]
+*The Send us a message form. 1: Send message.*
 
-![[r-ch04-5-support-contact-form.png]]
-
-> [!screenshot] Screenshot needed: Contact form (r-ch04-5-support-contact-form.png)
-> **Screen:** /contact
-> **Show:** The **Send us a message** form with **Name**, **Email**, **Subject** and **Message** and the **Send Message** button, and the **Business Hours** box (Monday to Friday, 8:00 AM - 5:00 PM SAST).
-> **Highlight:** The **Send Message** button.
-> **Data:** demo data only
+![[recruiter-04-08-business-hours.webp]]
+*The business hours, next to the form.*
 
 ## Checklist
 

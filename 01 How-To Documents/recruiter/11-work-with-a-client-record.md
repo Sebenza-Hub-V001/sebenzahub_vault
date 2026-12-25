@@ -2,7 +2,7 @@
 title: "Chapter 11 — Work with a client record"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, clients, crm, client-management, activity-log]
 status: active
 user-types: [recruiter]
@@ -35,11 +35,14 @@ The **Overview** tab is the client at a glance:
 - **Diarised**: the next action you've committed to, marked **Scheduled** or **Overdue**.
 - **Record**: industry, how long they've been on your books, account manager and payment terms.
 
-> [!screenshot] Screenshot needed: Client record
-> **Screen:** /dashboard/recruiter/clients → click a client → **Overview**
-> **Show:** The client panel open over the Clients page: the client's name, the **Status** row, the **Log call**, **Log email** and **Log meeting** buttons, **Edit**, the nine tabs, and the Overview tab with the Account health tile, the **Next best action** card (with **Set as next action** and **Dismiss**) and the **Diarised** card showing a demo action marked Scheduled.
-> **Highlight:** The Status row and the **Next best action** card.
-> **Data:** demo data only
+![[recruiter-11-01-client-record.webp]]
+*A client record. 1: the name and main contact. 2: account health, live roles and billings. 3: Status. 4: Actions, such as Log call, Log email and Log meeting. 5: the nine tabs. 6: the buttons at the bottom, with Edit.*
+
+![[recruiter-11-02-client-overview.webp]]
+*The Overview tab. 1: Account health. 2: Next best action, with Set as next action and Dismiss. 3: Record.*
+
+![[recruiter-11-03-diarised.webp]]
+*The Diarised card on Overview, with an action marked Scheduled.*
 
 ## 2. Diarise the next action
 
@@ -94,11 +97,8 @@ Aim for at least:
 - The **hiring manager** for each live role.
 - A **back-up contact** for when the primary is away.
 
-> [!screenshot] Screenshot needed: Client contacts
-> **Screen:** /dashboard/recruiter/clients → click a client → **Contacts** tab
-> **Show:** The Contacts tab with three demo contacts (one marked primary), each with role, email, direct line and preferred channel, and the **Add contact** button.
-> **Highlight:** The **Make primary** control and the **Add contact** button.
-> **Data:** demo data only
+![[recruiter-11-04-client-contacts.webp]]
+*The Contacts tab with three contacts. The star makes a contact the primary one. Add contact is at the top right.*
 
 ## 6. Link jobs to the client
 
@@ -119,13 +119,8 @@ Nothing is sent to the client. A logged call, email or meeting counts as contact
 
 Open the **Activity** tab to see everything logged, newest first. Pin a note to keep it at the top, or remove one you no longer need.
 
-![[r-ch10-activity-timeline.png]]
-
-> [!screenshot] Screenshot needed: Client activity timeline (r-ch10-activity-timeline.png)
-> **Screen:** /dashboard/recruiter/clients → click a client → **Activity** tab
-> **Show:** The client record on the Activity tab, with a few demo entries (a call, an email, a meeting and a pinned note) in date order, the count of entries logged, and the **Add note** button.
-> **Highlight:** The pinned note.
-> **Data:** demo data only
+![[recruiter-11-05-client-activity.webp]]
+*The Activity tab. The pinned note stays at the top, and the count beside the title is the number of entries logged.*
 
 To log calls in more detail (outcome, duration, follow-up), see [[01 How-To Documents/recruiter/15-log-client-calls|Chapter 15 — Log client calls]].
 

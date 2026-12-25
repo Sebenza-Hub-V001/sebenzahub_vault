@@ -2,7 +2,7 @@
 title: "Chapter 8 — Set your firm's defaults"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, settings, organization, branding, notifications, interview-settings, pipeline-stages, job-form]
 status: active
 user-types: [recruiter]
@@ -34,11 +34,14 @@ The strip holds more tabs than this chapter covers. The others are explained els
 
 The strip also has **Automations** and **Performance** tabs.
 
-> [!screenshot] Screenshot needed: Settings tab strip and Organization
-> **Screen:** /dashboard/recruiter/settings (Organization tab)
-> **Show:** The Settings header ("Manage your organization, team, integrations, and preferences."), the full tab strip (Organization, Branding, Team & Roles, Notifications, Integrations, Interview, Pipeline, Job Form, Approvals, Security, Developer, AI Autopilot, Candidate XP, Automations, White Label, Performance), and the top of the **Organization Details** card with Organization Name, Type and Company Industry Focus filled in.
-> **Highlight:** The six tabs this chapter covers: Organization, Branding, Notifications, Interview, Pipeline and Job Form.
-> **Data:** demo data only
+![[recruiter-08-01-settings-tabs.webp]]
+*The Settings page. The circles show the six tabs in this chapter. 1: Organization. 2: Branding. 3: Notifications. 4: Interview. 5: Pipeline. 6: Job Form.*
+
+![[recruiter-08-02-organization-details.webp]]
+*Organization Details. 1: name and type. 2: industry and size. 3: website and email. 4: the company logo. 5: phone and description.*
+
+![[recruiter-08-03-organization-address.webp]]
+*Lower on the same tab. 6: address. 7: SA Compliance. 8: Save Organization.*
 
 ## 1. Organization — your firm's official details
 
@@ -71,11 +74,11 @@ The **Branding** tab sets your firm's look. Sebenza Hub uses your **primary colo
 
 Your public employer brand page and career site have their own editor on the **Brand** page. See [[01 How-To Documents/recruiter/80-build-your-employer-brand-page|Chapter 80]] and [[01 How-To Documents/recruiter/81-build-your-career-site|Chapter 81]].
 
-> [!screenshot] Screenshot needed: Settings: Branding
-> **Screen:** /dashboard/recruiter/settings?tab=branding
-> **Show:** The **Brand Identity** card with a tagline, the three colour pickers with their hex codes, the **Font Family** choice and the **Preview** box (name, tagline and **Apply Now** button in the chosen colours), and the top of the **Social & Career Links** card.
-> **Highlight:** The three colour pickers and the Preview box.
-> **Data:** demo data only
+![[recruiter-08-04-brand-identity.webp]]
+*Brand Identity. 1: the tagline and About Us. 2: the three colour pickers with their codes. 3: Font Family. 4: the Preview box.*
+
+![[recruiter-08-05-social-and-career-links.webp]]
+*5: Social & Career Links. Paste the full link to each page.*
 
 ## 3. Notifications — set them once, on day one
 
@@ -96,13 +99,8 @@ Click **Save Notification Preferences** at the bottom.
 
 > **Personal Communications.** The last card, **WhatsApp Marketing & Updates**, is about Sebenza Hub's own product news on your personal WhatsApp number, not your work alerts. It saves the moment you flip it. You can also reply STOP to any of those messages.
 
-![[r-ch04-notifications-settings.png]]
-
-> [!screenshot] Screenshot needed: Notification settings (r-ch04-notifications-settings.png)
-> **Screen:** /dashboard/recruiter/settings → **Notifications**
-> **Show:** The Email, Push and Slack channel key at the top, the **Application Notifications** card (New application received with all three switches, the other rows with Email only), and the **Interview Notifications** card with the **Remind me** choice.
-> **Highlight:** The switches on **New application received**.
-> **Data:** demo data only
+![[recruiter-08-06-notifications.webp]]
+*Notifications. 1: the three channels, Email, Push and Slack. 2: Application Notifications. Only New application received has all three switches. 3: Interview Notifications, with the Remind me choice.*
 
 ## 4. Interview — your usual interview hours
 
@@ -113,11 +111,8 @@ The **Interview** tab records how your firm usually interviews. The page says pl
 3. **Interview Preferences** — your **Default Calendar Provider** (Google Calendar or Microsoft Outlook) and **Default Video Provider** (Zoom, Microsoft Teams, Google Meet, Cisco Webex, or In-Person (No Video)).
 4. Click **Save Interview Settings**.
 
-> [!screenshot] Screenshot needed: Settings: Interview
-> **Screen:** /dashboard/recruiter/settings?tab=interview
-> **Show:** The **Default Interview Settings** card (Default Duration, Buffer Time Between Interviews, Timezone) with its description, the **Working Hours** card with start and end times and the Mon to Sun buttons (Mon to Fri on), and the **Interview Preferences** card.
-> **Highlight:** The Working Days buttons.
-> **Data:** demo data only
+![[recruiter-08-07-interview-defaults.webp]]
+*The Interview tab. 1: Default Interview Settings. 2: Working Hours, with the working days in amber. 3: Interview Preferences. 4: Save Interview Settings.*
 
 ## 5. Pipeline — the stages candidates move through
 
@@ -137,11 +132,8 @@ The **Pipeline** tab sets the stages every pipeline board in your firm uses. You
 
 Under the list, **Pipeline Flow Preview** shows your stages in order, as coloured pills joined by arrows. Chapter 33 shows how the stages work on the board.
 
-> [!screenshot] Screenshot needed: Settings: Pipeline
-> **Screen:** /dashboard/recruiter/settings?tab=pipeline
-> **Show:** The **Pipeline Stages** card with **Add Stage** and the seven stages (New to Withdrawn), each with its colour dot, "Stage n · slug" line and Default badge, plus one added stage; then the **Pipeline Flow Preview** pills.
-> **Highlight:** The **Add Stage** button and the Pipeline Flow Preview.
-> **Data:** demo data only
+![[recruiter-08-08-pipeline-stages.webp]]
+*The Pipeline tab with one added stage, Technical Interview. 1: Add Stage. 2: a stage. 3: change it. 4: remove it. 5: Pipeline Flow Preview.*
 
 ## 6. Job Form — how complete a job must be
 
@@ -160,11 +152,8 @@ When you save a job, Sebenza Hub checks that it has enough detail. The **Job For
 
 These are the minimums you see as **blockers** when you create a job. Chapter 18 walks through the job form.
 
-> [!screenshot] Screenshot needed: Settings: Job Form
-> **Screen:** /dashboard/recruiter/settings?tab=job-form
-> **Show:** The **Job-form requirements** card with the **Enforce minimum-field requirements** switch on, the four number fields with their defaults (5, 5, 1, 1) and hints, the amber note "POPIA & background-checks consent are always required", and the **Save Job-form Rules** button.
-> **Highlight:** The switch and the amber consent note.
-> **Data:** demo data only
+![[recruiter-08-09-job-form-rules.webp]]
+*The Job Form tab. 1: the main switch. 2: the four minimums. 3: the consents that are always required. 4: Save Job-form Rules.*
 
 ## Pro tips
 

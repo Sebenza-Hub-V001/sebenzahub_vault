@@ -2,7 +2,7 @@
 title: "Chapter 3 — Find your way around"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, home, navigation, side-menu, search, notifications, launch-path, desk-agent, quick-start]
 status: active
 user-types: [recruiter]
@@ -21,13 +21,8 @@ After you name your firm, you land on **Home**. Before you start clicking around
 - **Search, the usage meter and the notification bell:** the top bar of every recruiter page.
 - **The side menu:** the left edge of every recruiter page.
 
-![[r-ch04-dashboard-full-view.png]]
-
-> [!screenshot] Screenshot needed: Home and the side menu (r-ch04-dashboard-full-view.png)
-> **Screen:** /dashboard/recruiter/home (live desk)
-> **Show:** The whole window: the side menu on the left with its groups, the top bar (search, the usage meter and the notification bell), and Home with the band, the Desk Agent bar and the three tiles.
-> **Highlight:** The side menu, the band and the tiles.
-> **Data:** demo data only
+![[recruiter-03-01-home-window.webp]]
+*Home in the full window. 1: the side menu. 2: the band with the greeting. 3: the three tiles.*
 
 ## 1. The top bar
 
@@ -74,13 +69,8 @@ Several of these pages hold more tools as tabs. The big ones:
 - **Offers** holds Approvals, Negotiations, Letters, Templates, Compliance, Analytics, Activity, Compare and Pay (benchmarking, the salary calculator and the offer predictor).
 - **Placements** holds Submissions.
 
-![[r-ch04-recruitment-path-sidebar.png]]
-
-> [!screenshot] Screenshot needed: Recruitment Path in the side menu (r-ch04-recruitment-path-sidebar.png)
-> **Screen:** Side menu on any /dashboard/recruiter page
-> **Show:** The **How-To Guide** button, the **Recruitment Path** heading and its five open groups: Agency & Clients (Home, Profile, Team, Clients, Manager Portal), Jobs & Sourcing (Jobs, Candidates, Talent Pools, Find Talent), Screen & Evaluate (Applications, Pipeline, Tests, Background Checks), Interview (Scheduling, Interview Kits, Video Interviews, Scorecards) and Offer & Place (Offers, Placements, Onboarding).
-> **Highlight:** The five group names.
-> **Data:** demo data only
+![[recruiter-03-02-recruitment-path.webp]]
+*The five Recruitment Path groups. 1: Agency & Clients. 2: Jobs & Sourcing. 3: Screen & Evaluate. 4: Interview. 5: Offer & Place.*
 
 ### The four Parallel Tracks
 
@@ -93,13 +83,8 @@ Below the divider you'll find:
 
 The Parallel Tracks are not optional, but they don't need attention every day. They matter at specific moments: when you're drowning in messages, when fill rates drop, when an audit lands, when you're trying to win a new client.
 
-![[r-ch04-parallel-tracks-sidebar.png]]
-
-> [!screenshot] Screenshot needed: Parallel Tracks in the side menu (r-ch04-parallel-tracks-sidebar.png)
-> **Screen:** Side menu on any /dashboard/recruiter page, scrolled down
-> **Show:** The divider and the **Parallel Tracks** heading, with Communication & Automation (Inbox, Templates, WhatsApp, Chatbot, Automation), Analytics & AI (Analytics, AI Workbench), Compliance & Governance (Compliance, Equity, Blind Hiring, Approvals) and Brand & Growth (Brand, Job Boards, Marketing), then the Account group (Wikis, Billing, Settings).
-> **Highlight:** The divider and the four track names.
-> **Data:** demo data only
+![[recruiter-03-03-parallel-tracks.webp]]
+*The Parallel Tracks. 1: Communication & Automation. 2: Analytics & AI. 3: Compliance & Governance. 4: Brand & Growth. 5: the Account group under them.*
 
 > **Old links still work.** Many pages that used to have their own menu row are now tabs. If you have an old bookmark, such as `/dashboard/recruiter/offer-letters`, it opens the right tab on the new page (here, Offers → Letters).
 
@@ -123,11 +108,8 @@ On every page except Home, a small **Getting Started** card sits near the top of
 
 Click the cross on the card to hide it. It comes back the next time you open Sebenza Hub.
 
-> [!screenshot] Screenshot needed: Getting Started card
-> **Screen:** Side menu on any /dashboard/recruiter page except Home (new firm)
-> **Show:** The **Getting Started** card with "1 of 3 steps complete", its progress bar, and the three items (Complete company profile, Post your first job, Explore AI tools), with the done item struck through.
-> **Highlight:** The step count and the dismiss cross.
-> **Data:** demo data only
+![[recruiter-03-04-getting-started-card.webp]]
+*The Getting Started card. 1: the step count. 2: the cross that hides the card.*
 
 ## 3. Search
 
@@ -139,11 +121,8 @@ Click **Search…** in the top bar, or press **⌘K** on a Mac (**Ctrl+K** on Wi
 
 Press **Enter** or click a result to go there. Press **⌘K** or **Ctrl+K** again to close it. The shortcut doesn't fire while you're typing in a field.
 
-> [!screenshot] Screenshot needed: Search box
-> **Screen:** Any /dashboard/recruiter page → **Search…** (or ⌘K)
-> **Show:** The open search box with a word typed, a group of matching records at the top, then the **Actions**, **Pages** and **Sections** groups, and the **Search all jobs for "…"** row at the bottom.
-> **Highlight:** The records group and the Sections group.
-> **Data:** demo data only
+![[recruiter-03-05-search-box.webp]]
+*The search box after typing "pay". Matching records come first, then Actions, Pages and Sections, with Search all jobs at the bottom.*
 
 ## 4. Notifications
 
@@ -153,11 +132,8 @@ The bell checks for new notifications every two minutes. The first time you open
 
 To choose which events reach you, and by email, push or Slack, open **Settings → Notifications**. Chapter 8 covers it.
 
-> [!screenshot] Screenshot needed: Notification bell
-> **Screen:** Any /dashboard/recruiter page → the bell in the top bar
-> **Show:** The bell with a red unread count, and the open **Notifications** list with **Mark all read** at the top and a few notifications, one unread with its dot.
-> **Highlight:** The unread count and **Mark all read**.
-> **Data:** demo data only
+![[recruiter-03-06-notification-bell.webp]]
+*The Notifications list. 1: the bell with its unread count. 2: Mark all read.*
 
 ## 5. Home on your first day: the launch steps
 
@@ -173,17 +149,11 @@ Home is the first row in the menu and the page you land on after you sign in. Un
 
 A sentence at the top tells you what to do next, for example "Your desk opens in two steps." Two buttons sit beside it: **Open my profile** and **Post a role**.
 
-> [!screenshot] Screenshot needed: Home on day one: Launch path
-> **Screen:** /dashboard/recruiter/home (new firm, no live role yet)
-> **Show:** The band with the greeting, the sentence "Your desk opens in … steps", the **Open my profile** and **Post a role** buttons, the **Launch path** with "1 of 5 done" and its five steps, and the **Recommended** row with **Bring your book** and **Connect calendar and email**.
-> **Highlight:** The Launch path count and the next step.
-> **Data:** demo data only
+![[recruiter-03-07-launch-path.webp]]
+*Home for a new firm. 1: the Launch path count, here 3 of 5 done. 2: the next step. 3: the Recommended row.*
 
-> [!screenshot] Screenshot needed: Verify your WhatsApp number panel
-> **Screen:** /dashboard/recruiter/home → Launch path → **Verify your WhatsApp number**
-> **Show:** The panel with the **WhatsApp number** field (helper: "An SA mobile that receives WhatsApp. Confirming the code saves it to your profile.") and the **Send the code** button.
-> **Highlight:** The **Send the code** button.
-> **Data:** demo data only
+![[recruiter-03-08-verify-whatsapp.webp]]
+*Verify your WhatsApp number. 1: type your number. 2: Send the code.*
 
 Under the steps, **Recommended** shows two more:
 
@@ -197,11 +167,8 @@ Under the steps, **Recommended** shows two more:
 > - Other columns, such as role or notes, are not imported.
 > - If a candidate says no or asks to be removed, their record is blanked and the notes and work history attached to it are deleted too. Anyone who does not answer the consent ask within 30 days is deleted too.
 
-> [!screenshot] Screenshot needed: Bring your book: which list is this?
-> **Screen:** /dashboard/recruiter/home → Recommended → **Bring your book** slip
-> **Show:** The Bring your book slip after **Read the file**, with the **Which list is this?** block showing the two choices **A client list** and **A candidate list**, and the **Your file** box with its CSV or Excel helper text.
-> **Highlight:** The **Which list is this?** block and its two radio choices.
-> **Data:** demo data only
+![[recruiter-03-09-bring-your-book.webp]]
+*Bring your book. 1: Which list is this? Choose A client list or A candidate list.*
 
 - **Connect calendar and email** — opens **Connect your calendar**, so Home can draw today's line of interviews and calls. Chapter 9 walks through it.
 
@@ -223,13 +190,11 @@ When your first role is live, Home changes. If you still owe a Launch path step,
   - *What do clients see on my card?* — your public card.
 - **Your desk in numbers.** Charts for the last 15 South African working days: Arrivals, When they apply, Source to stage, How far, First reply, Kept in touch and Coming in. Each chart says what it counts and when it was read.
 
-![[r-ch04-home-live-desk.png]]
+![[recruiter-03-10-home-live-desk.webp]]
+*Home with a live desk. 1: the Desk Agent bar. 2: the three tiles.*
 
-> [!screenshot] Screenshot needed: Home with a live desk (r-ch04-home-live-desk.png)
-> **Screen:** /dashboard/recruiter/home (live desk)
-> **Show:** The band with the greeting, **Morning summary**, **Read … · Refresh**, **Log a call** and **Post a role**; the Desk Agent bar; the three tiles (Yours to move, Waiting on others, On today's line); the first desk cards; and the top of **Your desk in numbers** with its five figures (Applications, Past Applied, First reply · median, Kept in touch, Fees placed).
-> **Highlight:** The three tiles and the Desk Agent bar.
-> **Data:** demo data only
+![[recruiter-03-11-desk-in-numbers.webp]]
+*Lower down on Home: Your desk in numbers, with its five figures.*
 
 ### When the figures were read
 
@@ -237,11 +202,8 @@ The band shows when Home last read your desk, for example **Read 08:14 · Refres
 
 If Home can't reach your desk (a server error or no connection), it shows the last read kept in this browser and says so: **Stored read.** with the time of that read, and the button reads **Last read …**. Press **Refresh** to try again. The stored read belongs to you only. Signing out clears it, so the next person on a shared computer never sees your queue or fees. When you switch to **My firm**, Home waits for the firm's figures instead of showing your own under the firm's heading.
 
-> [!screenshot] Screenshot needed: Home: stored read
-> **Screen:** /dashboard/recruiter/home (live desk)
-> **Show:** The band with the **Stored read.** strip showing ("Every figure is from your last read at …") and the refresh button reading **Last read … · Refresh**.
-> **Highlight:** The Stored read strip and the Last read button.
-> **Data:** demo data only
+![[recruiter-03-12-stored-read.webp]]
+*When Home cannot be read again. 1: the Stored read strip. 2: the Last read button.*
 
 ### Morning summary
 
@@ -265,11 +227,8 @@ The answer appears under the bar:
 
 **What it costs.** An answer phrased by the AI uses **1 AI credit**, and the note under the bar shows how many you have left this month. Opening a draft or building a new view is free. If you are offline, or out of credits, the Desk Agent still answers from the page's own reads and says so, with no credit used.
 
-> [!screenshot] Screenshot needed: Desk Agent answer on Home
-> **Screen:** /dashboard/recruiter/home (live desk) → Desk Agent bar
-> **Show:** A question typed in the Desk Agent bar, the answer under it with the **Read from** chips and the line confirming the numbers appear in those reads, the **Show me** and **Clear** buttons, and the note under the bar with the credits left this month.
-> **Highlight:** The Read from chips and the credit note.
-> **Data:** demo data only
+![[recruiter-03-13-desk-agent-answer.webp]]
+*A Desk Agent answer (sample answer on demo data). 1: the Read from chips. 2: the note with your credits left.*
 
 ### On other pages
 
@@ -277,11 +236,8 @@ Many other pages, such as Jobs, Clients, Candidates, Offers and Placements, have
 
 On these pages the Desk Agent answers from that page's own figures first, for free. If you want the answer in smoother words, click **Phrase it with AI · 1 credit**. The first time in a visit it asks first: it sends only the answer's figures, such as rand amounts, counts and days, with no names or contact details. Click **Allow and phrase**, or **Not now**. **Close Desk Agent** puts it away.
 
-> [!screenshot] Screenshot needed: Ask Desk Agent on a page
-> **Screen:** /dashboard/recruiter/clients → **Ask Desk Agent**
-> **Show:** The open Desk Agent card at the top of the page with a question, the page's own answer, the **Phrase it with AI · 1 credit** button and **Close Desk Agent**, and the **Ask Desk Agent** button at the end of the tab strip.
-> **Highlight:** The **Phrase it with AI · 1 credit** button.
-> **Data:** demo data only
+![[recruiter-03-14-ask-desk-agent.webp]]
+*Desk Agent on the Clients page, with the page's own answer. 1: Phrase it with AI, which uses 1 credit.*
 
 ## 8. AI progress messages
 
@@ -311,11 +267,8 @@ Click **Add client**. A pane opens on the right. Fill in at least:
 
 Everything else (Agreement & terms, Compliance, Billing, First requisition, Source & notes) can wait. Click **Save client**.
 
-> [!screenshot] Screenshot needed: Add client pane
-> **Screen:** /dashboard/recruiter/clients → **Add client**
-> **Show:** The new-client pane open on the right, with its sections listed (Company, Contacts, Agreement & terms, Compliance, Billing, First requisition, Source & notes), the company name and one contact filled in, and the **Save client** button.
-> **Highlight:** The Company and Contacts sections and **Save client**.
-> **Data:** demo data only
+![[recruiter-03-15-add-client-pane.webp]]
+*The new client pane. 1: the Company section. 2: the Contacts section. 3: Save client.*
 
 If you're a solo agency doing direct hires for yourself, add your own firm as the client. Every job sits under a client. Chapter 10 covers adding and importing clients properly.
 
@@ -323,19 +276,12 @@ If you're a solo agency doing direct hires for yourself, add your own firm as th
 
 Open the Jobs page: [https://www.sebenzahub.co.za/dashboard/recruiter/jobs](https://www.sebenzahub.co.za/dashboard/recruiter/jobs) (side menu → **Jobs & Sourcing** → **Jobs**). The **Post a role** button on Home goes to the same page.
 
-Click **Create job**. The **Create a job posting** window offers five ways to start: **Blank**, **From a template**, **Paste text (AI)**, **Sebenza DOCX** and **CSV / Excel**. For your first job, pick **Blank**, then fill in:
+Click **Create job**. The **Create a job posting** window offers five ways to start: **Blank**, **From a template**, **Paste text (AI)**, **Sebenza DOCX** and **CSV / Excel**. For your first job, pick **Blank** and click **Create the draft**.
 
-- **Title**
-- **Client** — the client you just added
-- **Town, province**
+![[recruiter-03-16-create-job-window.webp]]
+*The Create a job posting window. 1: Blank. Then click Create the draft at the bottom right.*
 
-> [!screenshot] Screenshot needed: Create a job posting window
-> **Screen:** /dashboard/recruiter/jobs → **Create job**
-> **Show:** The **Create a job posting** window with the five starts (**Blank**, **From a template**, **Paste text (AI)**, **Sebenza DOCX**, **CSV / Excel**), **Blank** selected, the **Title**, **Client** and **Town, province** fields filled in, and the **Create the draft** button.
-> **Highlight:** **Blank** and **Create the draft**.
-> **Data:** demo data only
-
-Click **Create the draft**. The create pane opens with those details filled in. The job isn't saved yet. The pane lists what is still missing as **blockers**, such as key responsibilities, required skills and the two consent boxes on the **Compliance** tab. Clear them, then click **Save draft**. Don't publish it yet.
+The create pane opens on a blank draft. Type the job title, choose the client you just added, and fill in the town and province. The job isn't saved yet. The pane lists what is still missing as **blockers**, such as key responsibilities, required skills and the two consent boxes on the **Compliance** tab. Clear them, then click **Save draft**. Don't publish it yet.
 
 Short on time? Your work is kept as you type and comes back when you open **Create job** again. Come back within 24 hours, because untouched work is deleted after that. Chapter 18 walks through the whole job form.
 
@@ -345,11 +291,8 @@ Open the Pipeline: [https://www.sebenzahub.co.za/dashboard/recruiter/pipeline](h
 
 It will be empty. That's fine. Once candidates flow in, this is where you spend most of your day: a board with every candidate at every stage. Bookmark it now. Chapter 33 explains it.
 
-> [!screenshot] Screenshot needed: Empty Pipeline
-> **Screen:** /dashboard/recruiter/pipeline (new firm, no candidates yet)
-> **Show:** The Pipeline page in its empty state, with **Pipeline** highlighted in the side menu under **Screen & Evaluate**.
-> **Highlight:** The Pipeline row in the side menu.
-> **Data:** demo data only
+![[recruiter-03-17-empty-pipeline.webp]]
+*The Pipeline before you have any jobs. 1: the Pipeline row in the side menu.*
 
 ### Stop here
 
