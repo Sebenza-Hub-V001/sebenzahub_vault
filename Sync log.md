@@ -2,7 +2,7 @@
 title: "Sync log"
 type: overview
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [sync, maintenance]
 status: active
 ---
@@ -12,6 +12,11 @@ status: active
 One entry per vault sync against the Sebenza Hub app code (`Sebenza_Hub_Claude_V2`). The newest entry is at the top. The **app commit** is the last commit read; the next sync starts from it. Full details of each sync are in the activity log (`log.md`).
 
 > **Branch tracked:** from 2026-12-21 syncs read the app's **GitHub default branch**, `claude/build-sebenza-hub-website-559Nz` (Wes's choice). Earlier entries read `main`.
+
+## 2026-12-25 (real screenshots, started): app commit `87e716a85`
+
+- **What this is:** the screenshot placeholders in the three manuals are being replaced by real pictures, taken in a local copy of the app with made-up demo data. There were 739 placeholders at the start.
+- **Recruiter chapter 5** ([[01 How-To Documents/recruiter/05-build-your-agency-profile]]): 5 placeholders replaced by 13 pictures. "Clients Only" removed from the note, because the app no longer offers it.
 
 ## 2026-12-21 (third sync, full chapter review) — branch `claude/build-sebenza-hub-website-559Nz`, app commit `442af88ec`
 

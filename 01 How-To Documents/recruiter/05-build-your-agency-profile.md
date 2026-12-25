@@ -2,7 +2,7 @@
 title: "Chapter 5 — Build your agency profile"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, profile, agency-page, readiness, fees, bbbee, sectors]
 status: active
 user-types: [recruiter]
@@ -33,19 +33,20 @@ The top of the page shows three tiles — **Agency**, **You** and **Trust** — 
 
 > **Owners and admins edit the Agency view.** A team member sees one read-only section, **The firm**, with a **Suggest a change** button. Suggestions show up for the owner on the Readiness view under **Suggested by your team**.
 
-![[r-ch05-profile-overview.png]]
-
-> [!screenshot] Screenshot needed: Profile page overview (r-ch05-profile-overview.png)
-> **Screen:** /dashboard/recruiter/profile → **Readiness**
-> **Show:** The top of the Profile page: agency name, the Agency, You and Trust tiles, the Availability row, the Actions row (Verify WhatsApp, Ask for a testimonial, As clients see it, Next: …), then the Readiness · Agency · You switch with the Readiness view open, showing the "Is the agency page ready?" and "Is your card ready?" cards.
-> **Highlight:** The Readiness · Agency · You switch.
-> **Data:** demo data only
+![[recruiter-05-01-profile-overview.webp]]
+*The top of the Profile page. 1: the Readiness, Agency and You views. 2: the Agency, You and Trust tiles. 3: the Availability row. 4: the quick buttons. 5: As clients see it, next to the amber Next button.*
 
 ## Step 1 — Start with Readiness
 
 The Readiness view answers two questions: **"Is the agency page ready?"** and **"Is your card ready?"**. It lists the checks still open, in the order to do them, with a button that takes you straight to the right field. **Waiting on others** shows things you've asked for but not had back yet, such as a client testimonial.
 
 Work down this list. It's the fastest way to a complete profile. The agency page counts **nine** details; the **Complete company profile** step in the side menu's Getting Started card ticks only when all nine are filled in.
+
+![[recruiter-05-02-agency-page-ready.webp]]
+*The "Is the agency page ready?" card. 1: the button that takes you to the first fix. 2: Open, which goes to that section.*
+
+![[recruiter-05-03-your-card-ready.webp]]
+*The "Is your card ready?" card, for your own card (Chapter 6). 1: the first fix. 2: Open.*
 
 ## Step 2 — Details
 
@@ -60,11 +61,14 @@ The basics of the firm:
 
 You'll also see an **Import from the website** button. Importing a website is **not available yet**, so fill the fields in by hand for now.
 
-> [!screenshot] Screenshot needed: Agency Details
-> **Screen:** /dashboard/recruiter/profile → **Agency** → **Details**
-> **Show:** The **What clients see** preview of the agency header, then the Details fields (Agency name, Agency size, Founded year, Headquarters, Agency email, Agency phone, Website, the social links and the Agency description), the logo with **Add a logo**, and the Verification state.
-> **Highlight:** The **Agency name** field and the preview above it.
-> **Data:** demo data only
+![[recruiter-05-04-details-preview-and-identity.webp]]
+*Agency → Details. 1: the What clients see preview. 2: Agency name. 3: Agency size. 4: Headquarters. 5: Founded year. 6: Agency description.*
+
+![[recruiter-05-05-details-contact-and-social.webp]]
+*Further down Details. 1: Agency email. 2: Agency phone. 3: Website. 4: LinkedIn page. 5: More social pages, which opens the other four links.*
+
+![[recruiter-05-06-details-logo-and-verification.webp]]
+*The end of Details. 1: Add a logo. 2: the verification state.*
 
 ## Step 3 — Sectors
 
@@ -92,11 +96,11 @@ Your commercial terms. The agency page shows the fee model, fee range, payment t
 
 This section also holds **Registration & B-BBEE**: **Registration number**, **VAT number**, **B-BBEE level**, **B-BBEE expiry date** and the **Certificate** (**Upload the certificate**). Registration and VAT are never shown publicly.
 
-> [!screenshot] Screenshot needed: Agency Fees
-> **Screen:** /dashboard/recruiter/profile → **Agency** → **Fees**
-> **Show:** The **What clients see** Fees preview, the **Fee model** choice, **Lowest fee** and **Highest fee** with the worked example, **Payment terms** and **Guarantee period**, and the **Registration & B-BBEE** block with **Upload the certificate**.
-> **Highlight:** The fee range and its worked example.
-> **Data:** demo data only
+![[recruiter-05-07-fees-terms.webp]]
+*Agency → Fees. 1: Fee model. 2: Lowest fee. 3: Highest fee. 4: the worked example, which follows the fees you type. 5: Payment terms. 6: Guarantee period.*
+
+![[recruiter-05-08-fees-registration-and-bbbee.webp]]
+*Registration & B-BBEE, further down Fees. 1: Registration number. 2: VAT number. 3: B-BBEE level. 4: B-BBEE expiry date. 5: Upload the certificate.*
 
 ## Step 5 — Transformation
 
@@ -107,16 +111,17 @@ Upload your B-BBEE certificate here too, with **Upload the certificate**. The **
 - **Agency link** — the address you send clients and candidates. You can **Copy** it or **Change the link**. Your page lives at `sebenzahub.co.za/agency/<your-firm>`, and each recruiter's card sits under it.
   - **No link yet?** If the firm has never saved a link, the field reads **No link yet** and the button reads **Choose the link**. The suggested link is made from the agency name, with accents folded (Café Talent becomes `cafe-talent`). The page and the cards on it open once a link is saved.
   - **Link rules.** 3 to 60 lower-case letters, digits or dashes. A few reserved words (such as `admin`, `api`, `settings`, `new` and `edit`) are refused. The dialog warns you straight away if another agency or a colleague already uses the link.
-- **Who can open it** — one choice for the whole page: **Public** (anyone, including search engines), **Registered Users Only**, **Clients Only** or **Private** (nobody outside the firm).
+- **Who can open it** — one choice for the whole page: **Public** (anyone, including search engines), **Registered Users Only** or **Private** (nobody outside the firm).
 - **What the page shows** — switch each part of the page on or off: **Agency Info**, **Statistics**, **Team**, **Success stories**, **Fees** and **B-BBEE**. Empty sections stay off the page until they have something in them.
 
-![[r-ch05-agency-settings.png]]
+![[recruiter-05-09-settings-agency-link.webp]]
+*Agency → Settings, The address card. 1: the agency link. 2: Copy. 3: Change the link.*
 
-> [!screenshot] Screenshot needed: Agency settings (r-ch05-agency-settings.png)
-> **Screen:** /dashboard/recruiter/profile → **Agency** → **Settings**
-> **Show:** The **Who gets in** card with **Who can open it** set to Public and the list of who opens the page, the **What the page shows** list of six switches (Agency Info, Statistics, Team, Success stories, Fees, B-BBEE), and **The address** card with the agency link, **Copy** and **Change the link**.
-> **Highlight:** The **Who can open it** choice and the **Change the link** button.
-> **Data:** demo data only
+![[recruiter-05-10-settings-who-can-open-it.webp]]
+*The Who gets in card. 1: the Who can open it choice, set to Public. 2: the list of who gets in with that choice.*
+
+![[recruiter-05-11-settings-what-the-page-shows.webp]]
+*The What the page shows card. 1: the switch for a section. Each of the six sections has its own.*
 
 ## How clients see the agency page
 
@@ -126,11 +131,11 @@ The agency page at `sebenzahub.co.za/agency/<your-firm>` has a header with the f
 
 To check the page without leaving your profile, click **As clients see it** at the top of the Profile page.
 
-> [!screenshot] Screenshot needed: Agency page as clients see it
-> **Screen:** /agency/<your-firm> (signed out, page set to Public)
-> **Show:** The public agency page: the header with name, logo, industry chips and contact links, then the Agency Info, Statistics (empty until placements are recorded), Team and Fees sections.
-> **Highlight:** The Statistics section.
-> **Data:** demo data only
+![[recruiter-05-12-agency-page-top.webp]]
+*The agency page, opened by someone who is not signed in. 1: the header with the contact links. 2: Agency Info. 3: Statistics, filled from recorded placements.*
+
+![[recruiter-05-13-agency-page-team-and-fees.webp]]
+*Further down the same page. 1: Team. 2: Fees. 3: B-BBEE.*
 
 ## What you must fill in vs what can wait
 
@@ -146,7 +151,7 @@ To check the page without leaving your profile, click **As clients see it** at t
 
 - **Write the description for a client, not for yourself.** Say who you place, where, and how fast.
 - **Check the preview before you leave a section.** It's exactly what clients see.
-- **Set "Who can open it" on purpose.** Public is best for being found. Clients Only suits firms that work by referral.
+- **Set "Who can open it" on purpose.** Public is best for being found.
 - **Keep the firm's details in one place.** Many of the same details also sit in **Settings → Organization** (Chapter 8). Agency size is shared between the two.
 
 ## Checklist
