@@ -2,7 +2,7 @@
 title: "Chapter 25 — Keep your candidate database clean and lawful"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, candidates, popia, consent, duplicates, data-quality, retention]
 status: active
 user-types: [recruiter]
@@ -62,17 +62,14 @@ Sebenza Hub records the reason, who confirmed it and when, and emails the POPIA 
 
 When everyone is done, the card says **Every record has a confirmed reason.**
 
-> [!screenshot] Screenshot needed: Candidates Consent tab
-> **Screen:** /dashboard/recruiter/candidates?tab=consent
-> **Show:** The Consent tab with the Why you may hold these people bars (Consent, Asked us for work, Legitimate interest, Added before reasons were required, No confirmed reason), the "to confirm" pill, and the Confirm the reason card with two people listed
-> **Highlight:** The Confirm the reason button on the first row
-> **Data:** demo data only
+![[recruiter-25-01-consent-tab.webp]]
+*The Consent tab on the Candidates page. 1: Confirm the reason, for someone with no reason on file.*
 
-> [!screenshot] Screenshot needed: Confirm the reason sheet
-> **Screen:** /dashboard/recruiter/candidates?tab=consent → Confirm the reason
-> **Show:** The "Confirm the reason for [name]" sheet with the three reasons, one picked, the line saying where the POPIA notice will go, and the Record the reason button
-> **Highlight:** The Record the reason button
-> **Data:** demo data only
+![[recruiter-25-02-confirm-reason.webp]]
+*The Confirm the reason sheet. 1: Record the reason.*
+
+![[recruiter-25-03-lawful-bases.webp]]
+*The reasons you can choose from.*
 
 ### POPIA notices
 
@@ -116,11 +113,8 @@ You can't record consent on someone's behalf. The person answers for themselves.
 
 The person answers yes or no to each question on a page that shows the exact wording. Their answers, and the words they saw, are kept on the record. **You can ask only once.** If they say no or don't answer, your organisation can't ask again. Until they answer, the tab shows when the link expires.
 
-> [!screenshot] Screenshot needed: Record Consent tab with Ask for consent
-> **Screen:** /dashboard/recruiter/candidates → a candidate record → Consent
-> **Show:** The record's Consent tab with How this person was added (Lawful basis, Recorded by, Recorded on, Notice to the person), the Process and contact, Share with a client, WhatsApp channel and Background check rows, and the Ask for consent panel open with the Send the request button
-> **Highlight:** The Send the request button and the "You can ask only once" line
-> **Data:** demo data only
+![[recruiter-25-04-ask-for-consent.webp]]
+*The Ask for consent panel on a record. 1: Send the request. 2: the reminder that you can ask only once.*
 
 ## 3. Duplicates: one person, one record
 
@@ -132,7 +126,7 @@ The **Duplicates** tab doesn't list every duplicate in the database at once. It'
 2. Tick the record you want to keep.
 3. Click **Find duplicates** in the **Selected** rail.
 4. The **Duplicates of [name]** sheet lists up to 10 matching records from your whole database, each with its source, when it was added, and its email and phone.
-5. If they're the same person, click **Merge into this record**.
+5. If they're the same person, click **Merge**.
 6. Check the **Merge** sheet. It names the record that's **Kept**. Each duplicate's applications, notes and tags fold into it, and the duplicate is deleted. The kept record's reason and consents stand.
 7. Click **Merge**.
 
@@ -140,11 +134,8 @@ The **Duplicates** tab doesn't list every duplicate in the database at once. It'
 
 If nothing matches, the sheet says **No duplicates found**.
 
-> [!screenshot] Screenshot needed: Find duplicates and merge
-> **Screen:** /dashboard/recruiter/candidates → Select → Find duplicates
-> **Show:** The "Duplicates of [name]" sheet listing two matching records with source, date added, email and phone, and the Merge into this record button
-> **Highlight:** The Merge into this record button
-> **Data:** demo data only
+![[recruiter-25-05-find-duplicates.webp]]
+*The Duplicates sheet, with one matching record. 1: Merge.*
 
 ### Stop duplicates at the door
 
@@ -165,11 +156,8 @@ Unlike Consent, Coverage follows the search and filters on the Database tab (sta
 
 A **Source quality** card is marked **Not built yet**. The counts by source don't yet say how many people reached an interview.
 
-> [!screenshot] Screenshot needed: Coverage tab
-> **Screen:** /dashboard/recruiter/candidates?tab=coverage
-> **Show:** The Coverage tab with the Where they came from, Where they are (with the "of 9 provinces" pill) and When they can start bar cards, including an Unknown bar
-> **Highlight:** The Unknown bar in Where they are
-> **Data:** demo data only
+![[recruiter-25-06-coverage-tab.webp]]
+*The Coverage tab. 1: the people whose town is not known.*
 
 ### Use Coverage to plan
 
@@ -201,11 +189,8 @@ A record with **submissions or placements** with a client can't be deleted. Merg
 
 **Deleting isn't erasing.** If a person asks to be erased under POPIA, that's a different request. An admin runs it, and it covers the whole platform. Chapter 74 explains data requests.
 
-> [!screenshot] Screenshot needed: Remove from your database
-> **Screen:** /dashboard/recruiter/candidates → a candidate record → Delete
-> **Show:** The "Remove from your database?" box with its four effects, the note about POPIA erasure requests, and the Remove from database button
-> **Highlight:** The note about erasure requests
-> **Data:** demo data only
+![[recruiter-25-07-remove-from-database.webp]]
+*The Remove from your database sheet. 1: what stays and what goes when the person asked you to erase them.*
 
 ## A weekly 15-minute routine
 

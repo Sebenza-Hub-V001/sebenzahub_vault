@@ -2,7 +2,7 @@
 title: "Chapter 32 — Check match scores and verdicts"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, screening, verdicts, match-score, ai]
 status: active
 user-types: [recruiter]
@@ -41,11 +41,8 @@ The score is a match of the candidate's CV against the job description: skills, 
 | Under 40% | **Weak Match** |
 | No score | **Not scored** (the CV hasn't been matched yet) |
 
-> [!screenshot] Screenshot needed: AI match card
-> **Screen:** /dashboard/recruiter/applications → an open application → Match
-> **Show:** The **AI match** card with a percentage, its label (for example **Strong Match**), the **Why this score** text and the matched and missing skills chips, with the **Verdict check** card below it
-> **Highlight:** The score and its label
-> **Data:** demo data only
+![[recruiter-32-01-match-tab.webp]]
+*The Match tab on an application. 1: the AI match score, with its label on the right. 2: How the verdict is worked out.*
 
 ## 2. What the verdict says
 
@@ -103,13 +100,11 @@ The check runs in the background. You can close the sheet and keep working. Each
 
 The first time you use it, you're asked for AI consent. A run may use AI credits (Chapter 4).
 
-![[r-ch17-ai-candidate-screening-shortlist.png]]
+![[recruiter-32-02-verdicts-tab.webp]]
+*The Verdicts tab. 1: Verdict check. 2: a job's counts, with Out of date on the right.*
 
-> [!screenshot] Screenshot needed: Applications verdicts (r-ch17-ai-candidate-screening-shortlist.png)
-> **Screen:** /dashboard/recruiter/applications?tab=verdicts
-> **Show:** The Applications page on the **Verdicts** tab: each job's counts (Judged, current · Out of date · Not judged · Not enough data · Last run), the **Run the verdict check** sheet open with **Who to judge**, and rows showing the verdict pill with the AI match beside it
-> **Highlight:** The **Verdict check…** button and an "Out of date" count
-> **Data:** demo data only
+![[recruiter-32-03-run-verdict-check.webp]]
+*The Run the verdict check sheet. 1: Who to judge.*
 
 ### Run it for one application
 
@@ -124,13 +119,8 @@ These tools give you extra context. Treat them as supporting evidence, never as 
 - **AI Workbench → Predictive Hiring** estimates how likely a candidate is to succeed and stay (Chapter 71).
 - **AI Workbench → Location Intel** looks at commute and location in the South African market (Chapter 73).
 
-![[r-ch17-predictive-hiring-risk-score.png]]
-
-> [!screenshot] Screenshot needed: Predictive Hiring results (r-ch17-predictive-hiring-risk-score.png)
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=predictive-hiring
-> **Show:** AI Workbench on the **Predictive Hiring** tab, its **Results** sub-tab open after a prediction: the verdict heading and the Multi-Dimensional Analysis card.
-> **Highlight:** The verdict and the **Retention** sub-tab in the strip.
-> **Data:** demo data only
+![[recruiter-32-04-predictive-hiring.webp]]
+*The Results tab after a prediction. 1: the verdict. Scroll the row of tabs sideways to reach Retention.*
 
 ## Pro tips
 

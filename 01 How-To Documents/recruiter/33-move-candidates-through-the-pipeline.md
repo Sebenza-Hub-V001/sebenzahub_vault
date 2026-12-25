@@ -2,7 +2,7 @@
 title: "Chapter 33 — Move candidates through the pipeline"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, pipeline, kanban, daily-workflow, auto-pilot, stages]
 status: active
 user-types: [recruiter]
@@ -13,13 +13,8 @@ dashboard-path: /dashboard/recruiter/pipeline
 
 # Chapter 33 — Move candidates through the pipeline
 
-![[r-ch16-pipeline-kanban-hero.png]]
-
-> [!screenshot] Screenshot needed: Pipeline board (r-ch16-pipeline-kanban-hero.png)
-> **Screen:** /dashboard/recruiter/pipeline → Board
-> **Show:** The Pipeline for one requisition: the requisition switcher, the tabs (Board, Stages, Compare, Team votes, Auto-Pilot, Equity, Saved comparisons) and the board with cards in New, Screening, Interview, Offer and Hired
-> **Highlight:** The requisition switcher and the tab strip
-> **Data:** demo data only
+![[recruiter-33-01-pipeline-board.webp]]
+*The Pipeline for one job. 1: click the job name to switch jobs. 2: the tabs.*
 
 If you only opened one page in Sebenza Hub every morning, it should be the Pipeline. Every candidate on a job sits here, by stage, with what's owed next. This chapter covers how to use the Board, how to read the Stages tab, how to use Auto-Pilot with care, and a daily routine that makes it a habit.
 
@@ -67,13 +62,8 @@ You can show the board as **Board**, **List** or **Compact**, and order it by **
 2. To move many at once, select several cards (Ctrl or Cmd and click, or tick the boxes in the list) and move them together. Any card that can't move is named, never skipped silently.
 3. Decide on **Ask before notifying**. On, every move asks if the candidate should be told. Off, moves are quiet. Leave it on until you know your process well.
 
-![[r-ch16-drag-between-stages.png]]
-
-> [!screenshot] Screenshot needed: Moving cards between stages (r-ch16-drag-between-stages.png)
-> **Screen:** /dashboard/recruiter/pipeline → Board
-> **Show:** Two cards selected on the board with the Selected rail open (Move to, Message, Select all visible), and the Ask before notifying switch in the actions row
-> **Highlight:** The Move to button and the Ask before notifying switch
-> **Data:** demo data only
+![[recruiter-33-02-selected-cards.webp]]
+*Two cards selected. 1: Move to. 2: Ask before notifying.*
 
 ### Quick filters
 
@@ -113,11 +103,8 @@ Your firm sets the stages for every board in **Settings → Pipeline → Pipelin
 
 Open the **Stages** tab to see how many candidates sit in each stage, how long they've been there, and who is past the stage's target. Use it every midday to nudge stuck candidates along.
 
-> [!screenshot] Screenshot needed: Pipeline stages and SLA
-> **Screen:** /dashboard/recruiter/pipeline → Stages
-> **Show:** The Stages tab for one requisition, with each stage's count, time in stage and the candidates past the target
-> **Highlight:** A stage with candidates past the target
-> **Data:** demo data only
+![[recruiter-33-03-stages-tab.webp]]
+*The Stages tab with day targets set. 1: a stage with someone past the target.*
 
 ## 3. Use Auto-Pilot with care
 
@@ -131,11 +118,11 @@ Open the **Stages** tab to see how many candidates sit in each stage, how long t
 
 **Why care matters:** a rule acts without asking you each time. A rule that rejects or messages candidates does it to everyone who meets the trigger. Start with reminders and team notifications. Add rules that reject or message candidates only once you trust the trigger. For a reject rule, the reason is chosen once, when you set it up, because there's nobody to ask when it fires.
 
-> [!screenshot] Screenshot needed: Auto-Pilot rule builder
-> **Screen:** /dashboard/recruiter/pipeline → Auto-Pilot
-> **Show:** The Auto-Pilot tab with one rule open in the builder: a name, the **Time in Stage** trigger with a stage and number of days, and a **Notify Team** action, plus the list of existing rules with their Active switches
-> **Highlight:** The trigger choice
-> **Data:** demo data only
+![[recruiter-33-04-auto-pilot-rules.webp]]
+*The Auto-Pilot tab, with one rule on and one off. 1: New Rule.*
+
+![[recruiter-33-05-rule-trigger.webp]]
+*Step 2 of a new rule. 1: the trigger choices, here Time in Stage.*
 
 Chapter 67 covers automation across the whole firm.
 

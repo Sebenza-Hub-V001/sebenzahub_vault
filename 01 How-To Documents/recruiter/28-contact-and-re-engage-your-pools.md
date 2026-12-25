@@ -2,7 +2,7 @@
 title: "Chapter 28 — Contact and re-engage your pools"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, talent-pool, crm, re-engagement, consent, outreach, popia]
 status: active
 user-types: [recruiter]
@@ -47,28 +47,22 @@ The **What each action needs** table spells it out:
 
 To ask a person for their consent, open their candidate record and use **Ask for consent** on its **Consent** tab. Chapter 25 shows you how.
 
-> [!screenshot] Screenshot needed: Talent pools Consent tab
-> **Screen:** /dashboard/recruiter/talent-pool?tab=consent
-> **Show:** The Consent tab with the "Consent to email about new jobs" card and the What each action needs table
-> **Highlight:** The Message pool, by email row
-> **Data:** demo data only
+![[recruiter-28-01-consent-tab.webp]]
+*The Consent tab, with who said yes per channel. 1: Message pool, by email.*
 
 ## 2. Message a pool
 
 1. Open a pool and click **Message pool**.
 2. The **Message the pool** sheet says who it goes to: only the members who said yes to emails about new jobs.
 3. Choose **Email** as the **Channel**. WhatsApp isn't sent from this sheet yet.
-4. Fill in the **Subject**, pick a **Template** (such as "New role at a client" or "Check-in: are you still open?") and a **Language**, then write the **Message**. Say what's in it for them.
+4. Fill in the **Subject**, then write the **Message**. Say what's in it for them.
 5. Leave **Log against every member emailed** ticked so each person's last contact updates.
-6. Click **Send and log**.
+6. Click the send button. It shows how many people it will reach, such as **Email 3 and log**.
 
 You can close the sheet while it sends. Open **Message pool** again to see the result, including anyone who was skipped and why.
 
-> [!screenshot] Screenshot needed: Message the pool
-> **Screen:** /dashboard/recruiter/talent-pool → a pool → Message pool
-> **Show:** The Message the pool sheet with Channel set to Email, a Subject, the Template and Language pickers, a short message, and the Log against every member emailed tick
-> **Highlight:** The Send and log button
-> **Data:** demo data only
+![[recruiter-28-02-message-pool.webp]]
+*The Message the pool sheet for email. 1: the send button. Its number is how many people can be emailed.*
 
 ## 3. Outreach: what went out
 
@@ -79,11 +73,11 @@ Open the **Outreach** tab to see what your pools sent:
 
 Replies aren't measured here. Click **Message** on a pool to open its composer.
 
-> [!screenshot] Screenshot needed: Talent pools Outreach tab
-> **Screen:** /dashboard/recruiter/talent-pool?tab=outreach
-> **Show:** The Outreach tab with the Sends per week bars for eight weeks and the By pool list with each pool's send count and last send
-> **Highlight:** Nothing
-> **Data:** demo data only
+![[recruiter-28-03-sends-per-week.webp]]
+*The Outreach tab: Sends per week, for eight weeks.*
+
+![[recruiter-28-04-sends-by-pool.webp]]
+*The By pool list, with each pool's sends and its last send.*
 
 ## 4. Engagement: who's going cold
 
@@ -95,11 +89,8 @@ Below that, **Alert rules across pools** shows any alert rules set on your pools
 
 Engagement measures contact, not availability. To find out who's open to work, ask them.
 
-> [!screenshot] Screenshot needed: Talent pools Engagement tab
-> **Screen:** /dashboard/recruiter/talent-pool?tab=engagement
-> **Show:** The Engagement tab with a stacked Hot / Warm / Cool / Cold bar per pool and the Re-warm queue with Re-warm and First contact buttons
-> **Highlight:** The Re-warm queue
-> **Data:** demo data only
+![[recruiter-28-05-engagement-tab.webp]]
+*The Engagement tab. 1: Re-warm, for people going cold. 2: First contact, for people nobody has messaged.*
 
 ## 5. Contacts: your Talent CRM
 
@@ -109,11 +100,8 @@ Its tabs are **Overview**, **Contacts**, **Pipeline**, **Revenue** and **Network
 
 The **Overview** tab shows **Needs Attention**: people you haven't contacted in 30 days or more.
 
-> [!screenshot] Screenshot needed: Talent CRM contacts
-> **Screen:** /dashboard/recruiter/talent-pool?tab=contacts → Contacts
-> **Show:** The Talent CRM with its tabs (Overview, Contacts, Pipeline, Revenue, Network) and a list of contacts with status, engagement and last contact
-> **Highlight:** The Add Contact button
-> **Data:** demo data only
+![[recruiter-28-06-crm-contacts.webp]]
+*The Contacts tab. 1: Add Contact.*
 
 ### Why it matters
 
@@ -154,19 +142,11 @@ A new campaign starts as a draft. Click **Activate** to start it, **Pause** to s
 
 Re-engagement converts best when the message refers to your history together. "Hi, we have a role for you" gets ignored. "Hi Thandi, we spoke in March about the logistics role, and you came a close second. A similar role has just opened. Interested?" gets answered.
 
-![[r-ch13-candidate-reengagement.png]]
+![[recruiter-28-07-re-engagement-campaigns.webp]]
+*The Re-Engagement tab. 1: Campaigns. 2: New Campaign.*
 
-> [!screenshot] Screenshot needed: Re-engagement campaigns (r-ch13-candidate-reengagement.png)
-> **Screen:** /dashboard/recruiter/talent-pool?tab=re-engagement → Campaigns
-> **Show:** The Re-Engagement tab with its tabs (Overview, AI Discover, Candidates, Campaigns, Outreach, Sequences, Analytics, Automation, Intelligence, Signals, ROI) and a list of campaigns
-> **Highlight:** The Campaigns tab
-> **Data:** demo data only
-
-> [!screenshot] Screenshot needed: Create Re-Engagement Campaign
-> **Screen:** /dashboard/recruiter/talent-pool?tab=re-engagement → Campaigns → New Campaign
-> **Show:** The Create Re-Engagement Campaign dialog with Campaign Name filled in, Primary Channel set to Email and a short Message Template
-> **Highlight:** The Create Campaign button
-> **Data:** demo data only
+![[recruiter-28-08-new-campaign.webp]]
+*The Create Re-Engagement Campaign window. 1: Create Campaign.*
 
 ## A weekly candidate rhythm
 

@@ -2,7 +2,7 @@
 title: "Chapter 24 — Work with a candidate record"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, candidates, candidate-record, notes, bulk-export]
 status: active
 user-types: [recruiter]
@@ -53,11 +53,8 @@ Below that are two rails:
 
 At the bottom are **Add note**, **Edit** and **Delete**. Use **J** and **K** to move to the next or previous person, and the arrow keys to move between tabs. Press **?** for the full list of shortcuts.
 
-> [!screenshot] Screenshot needed: Candidate record open over the list
-> **Screen:** /dashboard/recruiter/candidates → a candidate record
-> **Show:** The record open over the Database list, with the name, email and phone, the Completeness, Applications and Added facts, the Stage rail, the Actions rail (Email, WhatsApp, Book interview, Request documents, Send assessment, Add to pool) and the tab strip
-> **Highlight:** The Stage rail and the Actions rail
-> **Data:** demo data only
+![[recruiter-24-01-candidate-record.webp]]
+*A candidate record open over the list. 1: the Stage rail. 2: the Actions rail. 3: the tabs.*
 
 ## 3. The record's tabs
 
@@ -79,11 +76,8 @@ At the bottom are **Add note**, **Edit** and **Delete**. Use **J** and **K** to 
 
 The **Overview** shows the person at a glance: **Record completeness**, their **Profile**, **Work history & education** (with certifications, projects, awards and referees if the CV had them), **Contact** details, **Links** and **Applications**. If the person came from a job board or another listing, **Open where this came from** takes you to the original.
 
-> [!screenshot] Screenshot needed: Candidate Overview tab
-> **Screen:** /dashboard/recruiter/candidates → a candidate record → Overview
-> **Show:** The Overview tab with Record completeness, Profile summary, Work history and Education, Contact and Links
-> **Highlight:** Record completeness
-> **Data:** demo data only
+![[recruiter-24-02-overview-tab.webp]]
+*The Overview tab. 1: Record completeness, with what is still missing.*
 
 ### Applications and Activity
 
@@ -99,11 +93,8 @@ The **Messages** tab doesn't build a conversation thread for a candidate. If you
 
 **Documents** lists the CV on the record and anything the person uploaded to their own Sebenza account, with each file's size. If the record has no CV yet, use **Add a CV**. To send a newer one, use **Replace the CV**. Files aren't marked as checked or approved, so open them and read them yourself.
 
-> [!screenshot] Screenshot needed: Candidate Documents tab
-> **Screen:** /dashboard/recruiter/candidates → a candidate record → Documents
-> **Show:** The Documents tab with a CV file and its size listed
-> **Highlight:** The CV row
-> **Data:** demo data only
+![[recruiter-24-03-documents-tab.webp]]
+*The Documents tab. 1: the CV on file.*
 
 ### Skills
 
@@ -114,21 +105,18 @@ The **Messages** tab doesn't build a conversation thread for a candidate. If you
 
 A skill can appear in both sections. That's expected.
 
-> [!screenshot] Screenshot needed: Candidate Skills tab
-> **Screen:** /dashboard/recruiter/candidates → a candidate record → Skills
-> **Show:** The Skills tab with the On the record section, the Languages row and the Verified by the candidate section with one verified skill and its evidence link
-> **Highlight:** The Verified by the candidate section
-> **Data:** demo data only
+![[recruiter-24-04-skills-tab.webp]]
+*The Skills tab. 1: the Verified by the candidate line.*
 
 ### Notes
 
 **Notes** shows every note your team has written, pinned notes first and then newest first, with who wrote it. To add one, click **Add note**. The **Add a note** box asks: *"What should the next person to open this record know?"* Type it and click **Save note**.
 
-> [!screenshot] Screenshot needed: Add a note
-> **Screen:** /dashboard/recruiter/candidates → a candidate record → Notes → Add note
-> **Show:** The Notes tab with two earlier notes and the Add a note dialog open, with a note typed in
-> **Highlight:** The Save note button
-> **Data:** demo data only
+![[recruiter-24-05-notes-tab.webp]]
+*The Notes tab. 1: Add note.*
+
+![[recruiter-24-06-add-note.webp]]
+*The Add note sheet, filled in. 2: Save note.*
 
 ### AI
 
@@ -138,11 +126,8 @@ Click **Generate insights** for an AI read of the person: a fit score, skill mat
 
 **Availability** shows **Notice period**, **Salary expectation**, **Work arrangement**, **Willing to relocate**, **Languages** and **Your team's note**. A blank field says why it's blank, usually because nobody has asked yet. **No** is a real answer, so it's shown as No.
 
-> [!screenshot] Screenshot needed: Candidate Availability tab
-> **Screen:** /dashboard/recruiter/candidates → a candidate record → Availability
-> **Show:** The Availability tab with Notice period, Salary expectation, Work arrangement and Willing to relocate filled in, and Your team's note blank with its reason
-> **Highlight:** Nothing
-> **Data:** demo data only
+![[recruiter-24-07-availability-tab.webp]]
+*The Availability tab, with what the candidate said and your team's own note.*
 
 ## 4. Keep the record up to date
 

@@ -2,7 +2,7 @@
 title: "Chapter 27 — Build a talent pool"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, talent-pool, segmentation, matching, popia]
 status: active
 user-types: [recruiter]
@@ -58,11 +58,8 @@ Every pool needs a **purpose**: why these people are kept together. This is POPI
 
 A pool needs a name and a purpose. Once it's created, it needs members before anything can be measured.
 
-> [!screenshot] Screenshot needed: New pool
-> **Screen:** /dashboard/recruiter/talent-pool → New pool
-> **Show:** The New pool sheet with the four starts (Blank, From a template, AI pool builder, Import a spreadsheet), Blank selected, and Pool name, Purpose, Tags and Colour filled in
-> **Highlight:** The Purpose field and the Create pool button
-> **Data:** demo data only
+![[recruiter-27-01-new-pool.webp]]
+*The New pool sheet. 1: Purpose. 2: Create pool.*
 
 ## 2. Add members
 
@@ -74,11 +71,8 @@ There are three ways to fill a pool:
 
 Adding someone doesn't message them. A new member starts as **Cold** until you contact them.
 
-> [!screenshot] Screenshot needed: Add members
-> **Screen:** /dashboard/recruiter/talent-pool → a pool → Add members
-> **Show:** The Add members sheet with Name, Email, Source to record and Notes filled in, the POPIA reason picked, the tick box ticked, and the "Adding is not contacting." line
-> **Highlight:** The Add to pool button
-> **Data:** demo data only
+![[recruiter-27-02-add-members.webp]]
+*The Add members sheet, with people ticked. 1: Add to pool.*
 
 ## 3. Read the Pools tab
 
@@ -93,13 +87,8 @@ Each pool also gets a **Pool health** score out of 100.
 
 The tiles at the top show **Never contacted**, **Going cold** and **Thin or at risk**. The **Next best action** card suggests what to do next, such as adding the first members to an empty pool. Use **All**, **Active** and **Archived** to switch between live and archived pools, and search pools, members, tags and sources.
 
-![[r-ch14-talent-pools-list.png]]
-
-> [!screenshot] Screenshot needed: Talent pools list (r-ch14-talent-pools-list.png)
-> **Screen:** /dashboard/recruiter/talent-pool → Pools
-> **Show:** The Talent pools page with the tab strip (Pools, Matches, Engagement, Outreach, Consent, Overlap, Contacts, Re-Engagement) and a list of pools with their purpose and Hot / Warm / Cool / Cold mix
-> **Highlight:** The New pool button
-> **Data:** demo data only
+![[recruiter-27-03-pools-list.webp]]
+*The Pools tab. 1: New pool. 2: the tabs.*
 
 ## 4. Open a pool
 
@@ -117,11 +106,8 @@ Each action shows what it needs first, such as members, consent or an active poo
 
 The **Lifecycle** chips (**Building**, **Active**, **Nurturing**, **Paused** and **Archived**) show where the pool stands. Archiving keeps the members, notes and logged sends, but stops new members and sends until you reopen it.
 
-> [!screenshot] Screenshot needed: An open pool and its actions
-> **Screen:** /dashboard/recruiter/talent-pool → a pool
-> **Show:** An open pool with its members and the actions rail (Message pool, Start sequence, Invite to a job, Score against a role, Build a shortlist, Share with client)
-> **Highlight:** The actions rail
-> **Data:** demo data only
+![[recruiter-27-04-open-pool.webp]]
+*A pool, open on its Members tab. 1: the Actions rail. 2: Add members.*
 
 ## 5. Match pools to your live jobs
 
@@ -134,11 +120,8 @@ Open the **Matches** tab. Each of your open jobs gets a card.
 
 If **Score against a role** is greyed out, the pool has no members or is archived. The reason shows under the picker.
 
-> [!screenshot] Screenshot needed: Matches tab
-> **Screen:** /dashboard/recruiter/talent-pool?tab=matches
-> **Show:** The Matches tab with two open job cards, each with a Which pool picker and the Score against a role button
-> **Highlight:** The Score against a role button
-> **Data:** demo data only
+![[recruiter-27-05-matches-tab.webp]]
+*The Matches tab. 1: Score against a role.*
 
 ## 6. Tidy up with the Overlap tab
 
@@ -152,11 +135,8 @@ Open the **Overlap** tab. It lists everyone who sits in two or more pools, match
 
 If nobody overlaps, the tab says **Nobody is in two pools**.
 
-> [!screenshot] Screenshot needed: Overlap tab
-> **Screen:** /dashboard/recruiter/talent-pool?tab=overlap
-> **Show:** The Overlap tab with "people in two or more pools", a pool pair row with the shared count and percentage, and a person row with two pool chips and the Remove from button
-> **Highlight:** The Remove from button
-> **Data:** demo data only
+![[recruiter-27-06-overlap-tab.webp]]
+*The Overlap tab, for people who sit in more than one pool. 1: take the person out of a pool.*
 
 ## Pools and your plan
 

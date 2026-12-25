@@ -2,7 +2,7 @@
 title: "Chapter 30 — Run outreach and referrals"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, find-talent, outreach, sequences, referrals, popia]
 status: active
 user-types: [recruiter]
@@ -34,11 +34,8 @@ Each due outreach step shows here for you to send. If it's outside contact hours
 
 When nothing waits, Today suggests what to do next, such as **Connect a source** for your CV inbox or running one of your saved searches.
 
-> [!screenshot] Screenshot needed: Today with steps due
-> **Screen:** /dashboard/recruiter/candidate-sourcing → Today
-> **Show:** The Today tab with the Steps due card listing two people whose next outreach step is ready, and the They replied card with one reply
-> **Highlight:** The Steps due card
-> **Data:** demo data only
+![[recruiter-30-01-steps-due.webp]]
+*They replied and Steps due on the Today tab. 1: send the next step.*
 
 ## 2. Outreach
 
@@ -55,11 +52,8 @@ Under **Reports** you'll find **Checks**, **Library** and **Archived**.
 
 Each due step shows on **Today** for you to send. LinkedIn messages are copied for you to send by hand. Email and WhatsApp messages can only go in contact hours: **Monday to Friday 08:00 to 20:00, Saturday 09:00 to 13:00, never on Sundays or public holidays.** A second approach to the same person within 5 working days is refused, and Outreach warns you if one person is in two outreaches at once.
 
-> [!screenshot] Screenshot needed: Find Talent Outreach
-> **Screen:** /dashboard/recruiter/candidate-sourcing?tab=outreach
-> **Show:** The Outreach tab with its views (All, Sequences, Lists, Recruitment sequences, Drafts, Needs you), one running sequence with In it, Reached, Replied and Interested counts, and the New outreach button
-> **Highlight:** The New outreach button
-> **Data:** demo data only
+![[recruiter-30-02-outreach-tab.webp]]
+*The Outreach tab, with one running and one draft. 1: New outreach.*
 
 ### Before you send
 
@@ -94,19 +88,11 @@ The page shows each referral's progress (**To review**, **In progress**, **Place
 
 **Who refers** shows each referrer and what came of their referrals: referred, to review, in progress, placed and reward paid. It's counted from the referrals. It's never a score on a person. The **Thank** button for a placement, referral campaigns, the link to share and reward payouts are also shown on the page but aren't switched on yet.
 
-![[r-ch30-referral-tracking-attribution.png]]
+![[recruiter-30-03-referrals-tab.webp]]
+*The Referrals tab. 1: Review. 2: the tab.*
 
-> [!screenshot] Screenshot needed: Referrals to review (r-ch30-referral-tracking-attribution.png)
-> **Screen:** /dashboard/recruiter/candidate-sourcing?tab=referrals
-> **Show:** The Find Talent tab strip with **Referrals** selected, the **To review** list with a referred person, who referred them and the **Review** button, and the **Who refers** table below.
-> **Highlight:** The **Review** button.
-> **Data:** demo data only
-
-> [!screenshot] Screenshot needed: Review the referral
-> **Screen:** /dashboard/recruiter/candidate-sourcing?tab=referrals → **Review**
-> **Show:** The "Review the referral" panel with the three choices (Ask them once, They gave permission, Decline) and **Decline** selected, with the reason box filled in.
-> **Highlight:** The three choices.
-> **Data:** demo data only
+![[recruiter-30-04-review-referral.webp]]
+*Review the referral. 1: Ask them once. 2: They gave permission. 3: Decline, which needs a reason.*
 
 ### When to ask for referrals
 
@@ -128,11 +114,11 @@ Ask the people you've placed for referrals. They're often your best source.
 
 Use it once a month. If lots of people are found but few have a reason on record, record the reasons. If many are reached but few reply, look at your wording.
 
-> [!screenshot] Screenshot needed: Find Talent Results
-> **Screen:** /dashboard/recruiter/candidate-sourcing?tab=results
-> **Show:** The Results tab set to the last 30 days, with the Found, Reason on record, Reached, Replied, Interested, In a pipeline and Placed counts and the breakdown by source
-> **Highlight:** The Download the results button
-> **Data:** demo data only
+![[recruiter-30-05-results-tab.webp]]
+*The Results tab, set to 30 days.*
+
+![[recruiter-30-06-results-export.webp]]
+*Further down the same tab. 1: Download the results.*
 
 ## Pro tips
 

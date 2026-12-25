@@ -2,7 +2,7 @@
 title: "Chapter 26 — Rediscover past candidates"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, rediscovery, silver-medalists, sourcing, candidates]
 status: active
 user-types: [recruiter]
@@ -31,11 +31,8 @@ Open **Candidates → Rediscover**: [https://www.sebenzahub.co.za/dashboard/recr
 
 Start on **Home**. The desk card **"Who do I already know for this role?"** lists people in your book who fit one of your live roles **and agreed to be matched**. It's the quickest win on your desk. People who haven't answered your consent ask, or said no, are counted but never named.
 
-> [!screenshot] Screenshot needed: Who do I already know for this role?
-> **Screen:** /dashboard/recruiter/home
-> **Show:** The Home desk card "Who do I already know for this role?" with a live role picked and the people from your book who fit it
-> **Highlight:** The card title and the role picker
-> **Data:** demo data only
+![[recruiter-26-01-who-do-i-know.webp]]
+*The Who do I already know card on Home. 1: the jobs you can switch between. Each person shows how many requirements they meet, with an Invite button.*
 
 ## 2. Talent Rediscovery
 
@@ -67,23 +64,18 @@ For each person you can **View Details**, **Add to Watchlist**, **Add Note** or 
 
 If nobody fits, try loosening a filter or choosing a different job.
 
-> [!screenshot] Screenshot needed: Rediscover Search for a job
-> **Screen:** /dashboard/recruiter/candidates?tab=rediscover → Search
-> **Show:** The Search tab with a job chosen under Select a Job, the filters panel (Skills, Location, Min Match Score, Previous Stages, Applied Between, Availability, Engagement Status) and a list of past candidates with their match scores, two of them ticked
-> **Highlight:** The Select a Job picker and the Add to Pipeline button
-> **Data:** demo data only
+![[recruiter-26-02-rediscover-search.webp]]
+*The Search tab. 1: Select a Job. 2: Find Matches. 3: Advanced Filters.*
+
+![[recruiter-26-03-rediscover-matches.webp]]
+*The people found, best match first. The orange button at the end of a row adds that person to a pipeline.*
 
 ### Silver Medalists
 
 **Silver Medalists** are your warmest past candidates: people who reached the later stages of an earlier application with you but weren't hired. Each shows the role they applied for. Click **Watch** to add them to your Watchlist, or **Pipeline** to add them to a job.
 
-![[r-ch13-talent-rediscovery-view.png]]
-
-> [!screenshot] Screenshot needed: Talent Rediscovery (r-ch13-talent-rediscovery-view.png)
-> **Screen:** /dashboard/recruiter/candidates?tab=rediscover → Silver Medalists
-> **Show:** The Rediscover tab with its own tabs (Overview, Search, Silver Medalists, Campaigns, Watchlist, Segments, Templates, Analytics, Intelligence) and a list of Silver Medalists with their earlier role and stage
-> **Highlight:** The Silver Medalists tab
-> **Data:** demo data only
+![[recruiter-26-04-silver-medalists.webp]]
+*The Silver Medalists tab. 1: the tab. 2: add the person to a pipeline.*
 
 ### Watchlist, Segments and Templates
 

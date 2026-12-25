@@ -2,7 +2,7 @@
 title: "Chapter 29 — Find new talent"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, sourcing, find-talent, ai-search, linkedin, market]
 status: active
 user-types: [recruiter]
@@ -23,11 +23,8 @@ Open **Find Talent** in the side menu (Jobs & Sourcing): [https://www.sebenzahub
 
 Find Talent is for **people who haven't applied**: find them, reach them with a reason on record, and see who answered. Old links to AI Search, Talent Discovery, LinkedIn Leads and Market Intelligence still work. They open the right tab here.
 
-> [!screenshot] Screenshot needed: Find Talent Today
-> **Screen:** /dashboard/recruiter/candidate-sourcing → Today
-> **Show:** The Find Talent page with its seven tabs (Today, People, Search, Outreach, Referrals, Results, Market) and the Today cards (They replied, Steps due, Cannot be reached yet, Found, never reached)
-> **Highlight:** The tab strip
-> **Data:** demo data only
+![[recruiter-29-01-today-tab.webp]]
+*The Today tab, with the people who wait on you in order. 1: Today.*
 
 ## The seven tabs
 
@@ -60,11 +57,8 @@ Every tool answers the same question: "where is the next candidate for this job?
 
 Select people to **Add to outreach**, **Add to a pool**, **Record the reason**, **Change owner**, **Tag** or **Export CSV**.
 
-> [!screenshot] Screenshot needed: Find Talent People
-> **Screen:** /dashboard/recruiter/candidate-sourcing?tab=people
-> **Show:** The People tab with the Source, Reason, Outreach and Sort filters, the Missing strip, and a list of people with their source chips
-> **Highlight:** The Add people button and the Missing strip
-> **Data:** demo data only
+![[recruiter-29-02-people-tab.webp]]
+*The People tab. 1: Add people. 2: the filters.*
 
 ### People you found on LinkedIn
 
@@ -84,13 +78,8 @@ On People you can filter by source, select people and then **Add to outreach**, 
 
 LinkedIn outreach falls under LinkedIn's own rules and POPIA. **You** are responsible for what your messages say and for honouring every opt-out. Chapter 74 covers POPIA. To nurture leads with a sequence, see Chapter 30.
 
-![[r-ch13-linkedin-leads-import.png]]
-
-> [!screenshot] Screenshot needed: People filtered to LinkedIn (r-ch13-linkedin-leads-import.png)
-> **Screen:** /dashboard/recruiter/candidate-sourcing?tab=people
-> **Show:** Find Talent → People with the source filter set to LinkedIn (you supplied), a few people selected and the selection rail (Add to outreach, Add to a pool, Export CSV)
-> **Highlight:** The source filter and the Add people button
-> **Data:** demo data only
+![[recruiter-29-03-people-from-linkedin.webp]]
+*People you supplied from LinkedIn, with two ticked. 1: the Source filter. 2: Add to outreach.*
 
 ## 2. Search
 
@@ -116,23 +105,15 @@ Search has these views:
 
 Select people in the results to **Compare** them, **Add to outreach** or **Add to a pool**.
 
-> [!screenshot] Screenshot needed: Find Talent Search
-> **Screen:** /dashboard/recruiter/candidate-sourcing?tab=search → Find
-> **Show:** The Search tab with the five starts (Describe them, From a job, Like this person, Seekers open to work, Through people we know), a typed description, and the Search and Search with AI buttons
-> **Highlight:** The line saying it searches the people you hold
-> **Data:** demo data only
+![[recruiter-29-04-search-tab.webp]]
+*The Search tab on Describe them. 1: the line that says it only searches people you already hold.*
 
 ### AI ranking
 
 **Rank with AI** (on **From a job**) and **Search with AI** put the results in an order to help you look, shown as a "help to look" ring. Everyone who matched is still listed. It never scores a person out. Under POPIA (section 71), a model may help you look, but a decision about a person stays with you.
 
-![[r-ch12-candidate-search-results.png]]
-
-> [!screenshot] Screenshot needed: Search results (r-ch12-candidate-search-results.png)
-> **Screen:** /dashboard/recruiter/candidate-sourcing?tab=search → From a job → Rank with AI
-> **Show:** Search results for a job, each person with their help-to-look ring, and the selection rail (Add to outreach, Add to a pool, Compare, Export CSV) with two people ticked
-> **Highlight:** The Rank with AI button and the selection rail
-> **Data:** demo data only
+![[recruiter-29-05-search-results.webp]]
+*A search from a job, ranked. 1: Rank with AI.*
 
 ## 3. Market
 
@@ -143,11 +124,8 @@ Select people in the results to **Compare** them, **Add to outreach** or **Add t
 - **Talent** — where the people you hold work, and an estimate of talent flowing in and out of each competitor.
 - **Client brief** — what you can tell a client: your own numbers (people you hold, reached and replied) beside competitor estimates, clearly labelled.
 
-> [!screenshot] Screenshot needed: Find Talent Market
-> **Screen:** /dashboard/recruiter/candidate-sourcing?tab=market → Competitors
-> **Show:** The Market tab with its views (Competitors, Pay, Talent, Client brief), one analysed competitor showing Open roles, Recent hires, Time to fill and Pay range with the AI read label, and the Add a competitor button
-> **Highlight:** The AI read label and the Analyse button
-> **Data:** demo data only
+![[recruiter-29-06-market-tab.webp]]
+*The Market tab, with one company tracked. Every figure is an AI estimate. 1: Analyse again.*
 
 ## The first hour on a new role
 

@@ -2,7 +2,7 @@
 title: "Chapter 31 — Work your applications inbox"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, screening, applications, inbox, duplicates, sources]
 status: active
 user-types: [recruiter]
@@ -21,11 +21,8 @@ Open **Applications** in the side menu (Screen & Evaluate): [https://www.sebenza
 
 The page heading reads **Applications**: every application across your jobs, in one inbox. Click an application and its record opens over the list, so you never lose your place.
 
-> [!screenshot] Screenshot needed: Applications inbox
-> **Screen:** /dashboard/recruiter/applications → Inbox
-> **Show:** The Applications page on the **Inbox** tab: the band at the top with the **Verdict check…** and **Export** actions, the tab strip (Inbox, Stalled, Verdicts, By job, Sources, Notifications, Duplicates, Consents) and a list of applications, newest first
-> **Highlight:** The tab strip and the search box
-> **Data:** demo data only
+![[recruiter-31-01-applications-inbox.webp]]
+*The Applications page on the Inbox tab. 1: the tabs. 2: the search box.*
 
 ## The tabs
 
@@ -70,11 +67,11 @@ Triage goes faster from the keyboard on a desktop. Press **?** to see the full l
 
 Withdrawn candidates and colleagues' jobs are left out of a selection. Anyone a channel can't reach is skipped and counted, never guessed at.
 
-> [!screenshot] Screenshot needed: Bulk move from the inbox
-> **Screen:** /dashboard/recruiter/applications → Inbox
-> **Show:** Three applications ticked, the **Selected** rail with **Move to** and a target stage picked, and the move sheet open with **Reason, for every candidate moved** and the **Tell them** switch
-> **Highlight:** The **Move to** stage picker and the **Tell them** switch
-> **Data:** demo data only
+![[recruiter-31-02-bulk-move.webp]]
+*Three applications ticked. 1: the stage to move them to.*
+
+![[recruiter-31-03-move-sheet.webp]]
+*The move sheet for Rejected, which asks for a reason. 2: Tell them.*
 
 If blind hiring is on, names are hidden in the inbox and the search matches job titles only (Chapter 40).
 
@@ -88,11 +85,8 @@ Work it top to bottom:
 2. Act on it: move it on, message the candidate, or reject them kindly.
 3. If a whole stage keeps stalling, look at that stage on the Pipeline (Chapter 33).
 
-> [!screenshot] Screenshot needed: Stalled applications
-> **Screen:** /dashboard/recruiter/applications?tab=stalled
-> **Show:** The **Stalled** tab with applications grouped under their stage names, each row showing the candidate and job
-> **Highlight:** One stage group
-> **Data:** demo data only
+![[recruiter-31-04-stalled-tab.webp]]
+*The Stalled tab, grouped by stage. 1: how many are over the line in that stage.*
 
 ## 3. Check sources and duplicates
 
@@ -108,21 +102,15 @@ The **By job** tab has three cards:
 
 The **Sources** tab shows **Where applications come from**: each source and how many of its applicants reached interview. Use it to see which job boards and channels bring you people worth interviewing, not just volume. "Reached interview" reads the stage an application is in now, so someone rejected after an interview isn't counted.
 
-> [!screenshot] Screenshot needed: Where applications come from
-> **Screen:** /dashboard/recruiter/applications?tab=sources
-> **Show:** The **Sources** tab with the **Where applications come from** card listing several sources with their counts and how many reached interview
-> **Highlight:** The top source row
-> **Data:** demo data only
+![[recruiter-31-05-sources-tab.webp]]
+*Where applications come from. 1: the top source.*
 
 ### Duplicates
 
 The **Duplicates** tab finds one person with applications on more than one of your jobs. When someone has two live applications, decide which role fits before both teams interview them. Applications on jobs with blind hiring on are left out, because linking them would reveal who they are.
 
-> [!screenshot] Screenshot needed: Duplicate applications
-> **Screen:** /dashboard/recruiter/applications?tab=duplicates
-> **Show:** The **Duplicates** tab with one candidate card showing two live applications on different jobs
-> **Highlight:** The "2 applications" pill
-> **Data:** demo data only
+![[recruiter-31-06-duplicates-tab.webp]]
+*One person with two live applications. 1: the count.*
 
 ### Notifications and Consents
 
