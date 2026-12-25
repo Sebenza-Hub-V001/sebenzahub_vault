@@ -2,7 +2,7 @@
 title: "Chapter 70 — Run reports and track KPIs"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, analytics, kpi, reports, targets]
 status: active
 user-types: [recruiter]
@@ -36,11 +36,8 @@ Open **Analytics → KPIs**. The tab is headed **KPI Dashboard**, with four butt
 4. Under **Financial Targets (cents)**, fill in **Revenue** and **Pipeline**. Type the amount in cents. The rand amount shows under the box so you can check it. For R500 000, type 50000000.
 5. Click **Save Targets**.
 
-> [!screenshot] Screenshot needed: Set KPI Targets window
-> **Screen:** /dashboard/recruiter/analytics?tab=kpis → **Set Targets**
-> **Show:** The Set KPI Targets window with demo Activity Targets filled in and a Revenue target, with the rand amount showing under the box.
-> **Highlight:** The rand amount under the Revenue box.
-> **Data:** demo data only
+![[recruiter-70-01-set-targets.webp]]
+*The Set KPI Targets window. 1: the rand amount under Revenue.*
 
 ## 2. Log your activity
 
@@ -49,11 +46,11 @@ Your KPIs are only as good as what you record. There are two ways to log:
 - **Quick Log.** Next to the period picker are one-click buttons: **Call**, **Email**, **Source**, **Submit**, **Interview** and **Placement**. Click one each time you do it.
 - **Log Activity.** For more detail, click **Log Activity**. Pick the **Activity Type**, and add a **Description**, **Contact Name**, **Contact Type** (Candidate, Client or Hiring Manager), **Job Title**, **Client**, **Candidate**, **Duration (min)**, **Outcome** (Positive, Neutral or Negative) and **Notes**.
 
-> [!screenshot] Screenshot needed: Quick Log buttons and Log Activity window
-> **Screen:** /dashboard/recruiter/analytics?tab=kpis → **Log Activity**
-> **Show:** The period picker with the Quick Log buttons beside it, and the Log Activity window open with a demo call filled in.
-> **Highlight:** The Quick Log buttons.
-> **Data:** demo data only
+![[recruiter-70-02-quick-log.webp]]
+*The period picker and the buttons beside it. 1: Quick Log.*
+
+![[recruiter-70-03-log-activity.webp]]
+*The Log Activity window with a demo call. 2: Log Activity, which saves it.*
 
 ## 3. Read your KPIs every Monday
 
@@ -70,13 +67,8 @@ The KPI Dashboard has its own tabs:
 
 If a number jumps or drops sharply, a banner at the top tells you. Click the X to dismiss it.
 
-![[r-ch25-kpi-dashboard-hero.png]]
-
-> [!screenshot] Screenshot needed: KPI Dashboard (r-ch25-kpi-dashboard-hero.png)
-> **Screen:** /dashboard/recruiter/analytics → **KPIs**
-> **Show:** The KPI Dashboard header with **Log Activity**, **Set Targets**, **What-If** and **Achievements**, the period picker, and the Overview tab with the headline numbers.
-> **Highlight:** The **Set Targets** button.
-> **Data:** demo data only
+![[recruiter-70-04-kpi-dashboard.webp]]
+*The KPI Dashboard on its Overview tab. 1: Set Targets.*
 
 ### Ten minutes on Monday
 
@@ -98,11 +90,8 @@ Click **What-If** to open the **What-If Scenario Simulator**. Move the **Calls p
 
 If you haven't logged enough yet, it says so. Log some calls, submissions and placements first.
 
-> [!screenshot] Screenshot needed: What-If Scenario Simulator
-> **Screen:** /dashboard/recruiter/analytics?tab=kpis → **What-If**
-> **Show:** The two sliders, the Projected Monthly Outcomes row and the historical conversion rates underneath.
-> **Highlight:** The Projected Monthly Outcomes row.
-> **Data:** demo data only
+![[recruiter-70-05-what-if.webp]]
+*The What-If Scenario Simulator. 1: Projected Monthly Outcomes.*
 
 **Achievements** shows the badges you've unlocked, and how many are left.
 
@@ -128,17 +117,11 @@ Each card says the question the report answers. To run one:
 
 Cards with a dashed border and a **Not built** badge are reports that are planned. They can't be clicked, and each says why it isn't there yet.
 
-> [!screenshot] Screenshot needed: Reports hub
-> **Screen:** /dashboard/recruiter/analytics?tab=reports
-> **Show:** The Reports header, the banner with the number of available reports, and the Pipeline & Funnel section with its cards, plus one dashed **Not built** card.
-> **Highlight:** The banner with the number of available reports.
-> **Data:** demo data only
+![[recruiter-70-06-reports-hub.webp]]
+*The Reports tab. 1: how many reports are available.*
 
-> [!screenshot] Screenshot needed: A report page with its toolbar
-> **Screen:** /dashboard/recruiter/reports/velocity?tab=velocity
-> **Show:** The Velocity & Job Health page with its three tabs, the period buttons, the date boxes, and the **CSV** and **Print / PDF** buttons above the Velocity & Time-in-Stage report.
-> **Highlight:** The **CSV** and **Print / PDF** buttons.
-> **Data:** demo data only
+![[recruiter-70-07-report-toolbar.webp]]
+*The Velocity & Job Health report. 1: CSV, with Print / PDF beside it.*
 
 Some reports also sit where you make the decision, such as the EE report on **Equity** ([[01 How-To Documents/recruiter/78-plan-and-report-on-employment-equity|Chapter 78 — Plan and report on employment equity]]).
 

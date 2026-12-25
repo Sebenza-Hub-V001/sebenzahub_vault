@@ -2,7 +2,7 @@
 title: "Chapter 69 — Read your analytics"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, analytics, dashboard, pipeline, smart-alerts]
 status: active
 user-types: [recruiter]
@@ -47,21 +47,15 @@ Below the dates are eight headline cards for that period: **Total Applications**
 
 The date range and cards hide on Reports, KPIs, Predictive and Candidate NPS. Those tabs have their own controls.
 
-> [!screenshot] Screenshot needed: Analytics date range and headline cards
-> **Screen:** /dashboard/recruiter/analytics
-> **Show:** The Analytics Overview header, the quick range buttons (7D to 1Y), the From and To dates, and the two rows of headline cards with up and down badges.
-> **Highlight:** The quick range buttons.
-> **Data:** demo data only
+![[recruiter-69-01-date-range-and-cards.webp]]
+*The Analytics Overview header and the headline cards. 1: the quick range buttons.*
 
 ## 2. Command Center: every morning
 
 Open **Command Center** first thing. It answers one question: what needs me today?
 
-> [!screenshot] Screenshot needed: Analytics Command Center
-> **Screen:** /dashboard/recruiter/analytics → **Command Center**
-> **Show:** The tab strip, the KPI cards (including **Alerts**), the **Efficiency Score**, the **Pipeline Forecast** card and the **Smart Alerts** list with an expiring offer and a stale job.
-> **Highlight:** The Smart Alerts list.
-> **Data:** demo data only
+![[recruiter-69-02-command-center.webp]]
+*The Command Center tab with demo data. 1: Smart Alerts.*
 
 What you'll see, from top to bottom:
 
@@ -101,23 +95,15 @@ Once a month, give these three tabs half an hour.
 
 **Pipeline** has the **Recruitment Funnel**, **Stage Velocity (Avg Days)** and **Bottleneck Detection**. A stage that takes more than 3 days on average shows amber. More than 7 days shows red. That's your bottleneck.
 
-![[r-ch25-recruiter-analytics-funnel.png]]
-
-> [!screenshot] Screenshot needed: Analytics Pipeline tab (r-ch25-recruiter-analytics-funnel.png)
-> **Screen:** /dashboard/recruiter/analytics → **Pipeline**
-> **Show:** The Recruitment Funnel, Stage Velocity and Bottleneck Detection cards for a demo date range.
-> **Highlight:** The stage marked red in Bottleneck Detection.
-> **Data:** demo data only
+![[recruiter-69-03-pipeline-tab.webp]]
+*The Pipeline tab. 1: the slowest stage, marked in red.*
 
 **Quality** has **Candidate Quality** (how your candidates spread across quality bands), **Offer Performance** and **Interview Analytics** (total, completed, scheduled, cancelled and no-show interviews).
 
 **Performance** has **Top 15 Jobs** (status, applications, views, conversion, match score and a mini pipeline for each job) and **Period Comparison**, which puts applications, candidates, interviews, offers and hires next to the previous period.
 
-> [!screenshot] Screenshot needed: Analytics Performance tab
-> **Screen:** /dashboard/recruiter/analytics → **Performance**
-> **Show:** The Top 15 Jobs table and the Period Comparison card for a demo date range.
-> **Highlight:** One job with a low conversion rate.
-> **Data:** demo data only
+![[recruiter-69-04-performance-tab.webp]]
+*The Performance tab. 1: a job that many people view but few apply for.*
 
 Ask yourself:
 
@@ -139,6 +125,7 @@ Read it as a second opinion, not an order. If it suggests something, check the n
 > **Show:** The AI Pipeline Intelligence card after **Generate Insights** has run, with the Forecasting, Recommendations and Risks blocks, and the three cards below.
 > **Highlight:** The **Generate Insights** button.
 > **Data:** demo data only
+> **Not taken yet:** Generate Insights stops with an error in the app at the moment
 
 ## The rhythm
 

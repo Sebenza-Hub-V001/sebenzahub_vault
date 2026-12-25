@@ -2,7 +2,7 @@
 title: "Chapter 67 — Automate your daily tasks"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, automation, workflow-automation, automation-templates, schedules, chains, history]
 status: active
 user-types: [recruiter]
@@ -25,11 +25,8 @@ At the top are two buttons, **Templates** and **New Automation**, and six counte
 
 The tabs are **Automations**, **AI Insights**, **Chains**, **Templates**, **Webhooks**, **A/B Tests**, **History**, **Schedules**, **Analytics** and **Rapid Workflow**. This chapter covers Automations, Templates, Schedules, Chains and History. Rapid Workflow has its own chapter: [[01 How-To Documents/recruiter/68-fill-a-job-fast-with-rapid-workflow|Chapter 68 — Fill a job fast with Rapid Workflow]].
 
-> [!screenshot] Screenshot needed: Workflow Automation page
-> **Screen:** /dashboard/recruiter/workflow-automation → **Automations**
-> **Show:** The Workflow Automation header with **Templates** and **New Automation**, the six counters, the tab strip, and a few demo automations with their trigger badge, action chips and on/off switch.
-> **Highlight:** The **New Automation** button.
-> **Data:** demo data only
+![[recruiter-67-01-automation-page.webp]]
+*The Workflow Automation page with four demo automations. 1: New Automation.*
 
 ## Which triggers work today
 
@@ -54,11 +51,8 @@ The quickest way in is a ready-made template.
 3. Read the template's description. A good first one is **Auto-Acknowledge Applications**, which sends an acknowledgement email the moment a new application arrives.
 4. Click **Use This Template**. The automation is created and you're taken back to **Automations**.
 
-> [!screenshot] Screenshot needed: Automation Templates
-> **Screen:** /dashboard/recruiter/workflow-automation?tab=templates
-> **Show:** The Automation Templates tab with the category filter and several template cards, one with **Use This Template** and one showing **Coming soon**.
-> **Highlight:** The **Use This Template** button on Auto-Acknowledge Applications.
-> **Data:** demo data only
+![[recruiter-67-02-automation-templates.webp]]
+*The Templates tab. 1: Use This Template. The greyed ones are not ready yet.*
 
 ## Step 2 — Build your own rule
 
@@ -68,13 +62,8 @@ The quickest way in is a ready-made template.
 4. Under **Then do this (Actions)**, add one or more actions, such as **Send Email**, **Send WhatsApp**, **Notify Team Member**, **Move Pipeline Stage**, **Add Tag** or **Add to Talent Pool**.
 5. Click **Create Automation**.
 
-![[r-ch34-workflow-automation-rule-builder.png]]
-
-> [!screenshot] Screenshot needed: Automation rule builder (r-ch34-workflow-automation-rule-builder.png)
-> **Screen:** /dashboard/recruiter/workflow-automation → **New Automation**
-> **Show:** The Create New Automation dialog with the trigger groups open (Candidate, Pipeline, Interview, Offer, Time-Based), **Stage Changed** selected, other triggers greyed out with a **Coming soon** badge, and a **Send Email** action added. Optionally, an older automation card behind it showing the red **Never runs** badge and its note.
-> **Highlight:** The **Stage Changed** trigger and a **Coming soon** badge.
-> **Data:** demo data only
+![[recruiter-67-03-rule-builder.webp]]
+*The Create New Automation window. 1: the trigger you pick. 2: Coming soon, which means you cannot pick it yet.*
 
 ### Good first rules
 
@@ -102,11 +91,8 @@ On **Automations**, each card shows the automation's name, its badge (**Active**
 
 Check it every week for surprises, such as a run marked **Failed** or a rule that runs far more often than you expected.
 
-> [!screenshot] Screenshot needed: Automation History
-> **Screen:** /dashboard/recruiter/workflow-automation?tab=history
-> **Show:** The Execution History tab with the status and automation filters and a few demo runs, one marked Success and one marked Failed with its error.
-> **Highlight:** The status filter.
-> **Data:** demo data only
+![[recruiter-67-04-automation-history.webp]]
+*The History tab. 1: the status filter.*
 
 ## Step 5 — Add a schedule
 
@@ -120,11 +106,8 @@ Check it every week for surprises, such as a run marked **Failed** or a rule tha
 
 Each schedule shows its automation, **Active** or **Paused**, its type, time, days and timezone, and its next run.
 
-> [!screenshot] Screenshot needed: Create Schedule dialog
-> **Screen:** /dashboard/recruiter/workflow-automation?tab=schedules → **Add Schedule**
-> **Show:** The Create Schedule dialog with a demo automation picked, Schedule Type set to Weekly, a time, Monday ticked and Timezone set to Africa/Johannesburg (SAST).
-> **Highlight:** The **Schedule Type** field.
-> **Data:** demo data only
+![[recruiter-67-05-create-schedule.webp]]
+*The Create Schedule window, set to every Monday. 1: Schedule Type.*
 
 ## Step 6 — Link automations with chains
 
@@ -138,11 +121,8 @@ Each schedule shows its automation, **Active** or **Paused**, its type, time, da
 
 Select a chain to see its flow: the trigger at the top, each step in order with what happens on success, and **Chain Complete** at the end. **Recent Executions** shows how far each run got.
 
-> [!screenshot] Screenshot needed: Automation Chains
-> **Screen:** /dashboard/recruiter/workflow-automation?tab=chains
-> **Show:** The Automation Chains tab with **New Chain**, a list of demo chains, and one chain selected showing its flow from the trigger to **Chain Complete**, with Recent Executions below.
-> **Highlight:** The chain's flow.
-> **Data:** demo data only
+![[recruiter-67-06-automation-chains.webp]]
+*An open chain with its steps and recent runs. 1: the trigger that starts it.*
 
 ## The right amount of automation
 

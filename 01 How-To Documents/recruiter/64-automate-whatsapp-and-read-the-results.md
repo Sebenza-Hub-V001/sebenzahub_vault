@@ -2,7 +2,7 @@
 title: "Chapter 64 — Automate WhatsApp and read the results"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, whatsapp, automation, quick-replies, auto-replies, keyword-flows, insights, results]
 status: active
 user-types: [recruiter]
@@ -51,11 +51,8 @@ Each row shows its kind, its state and how often it has been used:
 
 Use the **Kind** and **State** filters, or the search box, to find a row. **Compact** shows a tighter list.
 
-> [!screenshot] Screenshot needed: WhatsApp Automation tab
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Automation**
-> **Show:** The summary line, the Kind and State filters, the buttons (Try it, New quick reply, New auto-reply, New answer, New keyword flow, New A/B test), and a list with your agency's own rows above Sebenza's, showing Running, Quiet and Off chips.
-> **Highlight:** The row of New buttons and one state chip.
-> **Data:** demo data only
+![[recruiter-64-01-automation-tab.webp]]
+*The Automation tab with demo rules. 1: the New buttons. 2: a rule's state.*
 
 ### Add a quick reply
 
@@ -79,11 +76,8 @@ Use the **Kind** and **State** filters, or the search box, to find a row. **Comp
 
 Only the first auto-reply that matches acts, so keep your words specific.
 
-> [!screenshot] Screenshot needed: New auto-reply form
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Automation** → **New auto-reply**
-> **Show:** The form with Name, When set to "A message has these words", Priority, Words filled with a few demo words, Then set to "A message", and the reply text.
-> **Highlight:** The **When** and **Then** fields.
-> **Data:** demo data only
+![[recruiter-64-02-new-auto-reply.webp]]
+*The New auto-reply form. 1: When. 2: Then.*
 
 ### Teach the bot an answer
 
@@ -105,11 +99,8 @@ A new flow is a draft with no steps. It only runs once it has steps and is switc
 
 Click **Try it** to test your rules safely. Pick who is writing (for example, someone writing for the first time), type what a candidate would write, and click **Try it**. The panel shows what was checked, in order: auto-replies first, then keyword flows, then answers. Nothing is sent.
 
-> [!screenshot] Screenshot needed: Try it panel
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Automation** → **Try it**
-> **Show:** The Try it panel with "What a candidate writes" filled with a demo question, and the "What was checked, in order" list showing Auto-replies, Keyword flows and Answers.
-> **Highlight:** The "What was checked, in order" list.
-> **Data:** demo data only
+![[recruiter-64-03-try-it.webp]]
+*The Try it panel after a test question. 1: the rule that matched. The list shows what was checked, in order.*
 
 ### Change or remove a row
 
@@ -127,11 +118,8 @@ What you see depends on how your number is set up:
 
 A language with fewer than 20 conversations is not read on its own.
 
-> [!screenshot] Screenshot needed: Mind Map tab
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Mind Map**
-> **Show:** The Mind Map summary line for a number in Inbox mode, with the **Open Setup** button.
-> **Highlight:** The **Open Setup** button.
-> **Data:** demo data only
+![[recruiter-64-04-mind-map.webp]]
+*The Mind Map tab. 1: Open Setup.*
 
 ## 3. Insights: volume, timing, language and cost
 
@@ -157,11 +145,8 @@ On the funnel card, **Where they go quiet — Mind Map** takes you to the Mind M
 - A template is never free. Marketing and utility templates are both billed by Meta.
 - The template count includes messages Meta accepted from your broadcasts this month. A template sent one by one from a conversation isn't included.
 
-> [!screenshot] Screenshot needed: Insights tab
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Insights**
-> **Show:** The Volume and Delivery cards side by side, then the funnel card (Wrote to you, Wrote more than once, Applied through a link or a chat) with the **Where they go quiet — Mind Map** button.
-> **Highlight:** The funnel card.
-> **Data:** demo data only
+![[recruiter-64-05-insights-tab.webp]]
+*The Insights tab with demo numbers. 1: the funnel.*
 
 ## 4. Results: what WhatsApp brought you
 
@@ -183,11 +168,8 @@ Use it to spot your strongest apply links and copy what works, such as the langu
 
 The **Outcomes** card lists how a conversation can end (Booked, Applied, Answered, Not now, Wrong number, Spam or scam), recorded by a person when they close it.
 
-> [!screenshot] Screenshot needed: Results tab
-> **Screen:** /dashboard/recruiter/whatsapp-bot → **Results**
-> **Show:** The summary line, the numbered steps (Conversations and Applications with figures, then Interviews, Placements and Fees), and the By link table with a few demo apply links.
-> **Highlight:** The By link table's "Against your median" column.
-> **Data:** demo data only
+![[recruiter-64-06-results-tab.webp]]
+*The Results tab with demo numbers. 1: Against your median.*
 
 ## Pro tips
 

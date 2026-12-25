@@ -2,7 +2,7 @@
 title: "Chapter 71 — Use predictions and candidate feedback"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, predictive-analytics, predictive-hiring, candidate-nps, candidate-experience]
 status: active
 user-types: [recruiter]
@@ -38,6 +38,7 @@ It shows your **Avg Time to Fill**, **Pipeline Candidates**, **Offer Accept Rate
 > **Show:** The four headline metrics, the **Pipeline Health** card with a stage marked **Bottleneck**, and the **Hiring Demand Forecast** card.
 > **Highlight:** The Bottleneck badge.
 > **Data:** demo data only
+> **Not taken yet:** this page has no figures to show in the app yet
 
 Use it to act, not just to watch:
 
@@ -61,11 +62,8 @@ The AI Workbench asks for your consent to AI processing the first time you open 
 4. Use **Counter-Offer** and **Ghosting** to spot candidates you might lose ([[01 How-To Documents/recruiter/89-stop-candidates-from-going-quiet|Chapter 89 — Stop candidates from going quiet]]).
 5. Use **Compare** to discuss two or three finalists with your client. **Rankings** shows the result.
 
-> [!screenshot] Screenshot needed: Predictive Hiring inputs
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=predictive-hiring → **Predict**
-> **Show:** The Predictive Hiring tab strip, the Job Details and Candidate Details cards filled in, and the **Run Comprehensive Prediction** button.
-> **Highlight:** The **Run Comprehensive Prediction** button.
-> **Data:** demo data only
+![[recruiter-71-01-predictive-hiring.webp]]
+*The Predict tab, filled in with demo details. 1: Run Comprehensive Prediction.*
 
 ### The honest limits
 
@@ -83,13 +81,8 @@ To ask for feedback:
 
 Ask after interviews and after placements, while the experience is fresh. Before your first request, the page says **No feedback collected yet**, with a **Send First Request** button.
 
-![[r-ch30-nps-results-chart.png]]
-
-> [!screenshot] Screenshot needed: Candidate NPS results (r-ch30-nps-results-chart.png)
-> **Screen:** /dashboard/recruiter/analytics?tab=candidate-nps → **Overview**
-> **Show:** The Candidate NPS page with **Export**, **Bulk Request** and **Request Feedback** at the top, the inner tabs (Overview to Pipeline) and the NPS score with the split of promoters, passives and detractors.
-> **Highlight:** The **Request Feedback** button.
-> **Data:** demo data only
+![[recruiter-71-02-nps-overview.webp]]
+*The Candidate NPS page with demo answers. 1: Request Feedback.*
 
 ### Reading the responses
 
@@ -111,11 +104,8 @@ Click **Export** to download your responses as **CSV** or **JSON**.
 
 The **Recovery** tab has the **Detractor Recovery Playbook**. Set each detractor to **Pending**, **In Progress**, **Recovered** or **Lost**, and keep notes as you go.
 
-> [!screenshot] Screenshot needed: Detractor Recovery Playbook
-> **Screen:** /dashboard/recruiter/analytics?tab=candidate-nps → **Recovery**
-> **Show:** The Detractor Recovery Playbook with two demo detractors, one set to In Progress with a recovery note.
-> **Highlight:** The status of the In Progress detractor.
-> **Data:** demo data only
+![[recruiter-71-03-recovery-playbook.webp]]
+*The Detractor Recovery Playbook. 1: the status, set to In Progress.*
 
 ## 4. Turn rejection into goodwill: the coaching report
 
@@ -123,13 +113,8 @@ On **Video Interviews → Video Analysis → Coaching**, click **Generate Coachi
 
 Candidates remember how you treated them when they didn't get the job. Good feedback turns a rejection into a future referral.
 
-![[r-ch30-coaching-report-document.png]]
-
-> [!screenshot] Screenshot needed: Coaching report (r-ch30-coaching-report-document.png)
-> **Screen:** /dashboard/recruiter/video-interviews?tab=analysis → **Coaching**
-> **Show:** The Coaching tab after **Generate Coaching Report** has run, with the feedback for the candidate and the **Copy Coaching Report** button.
-> **Highlight:** The **Copy Coaching Report** button.
-> **Data:** demo data only
+![[recruiter-71-04-coaching-report.webp]]
+*The start of a demo coaching report. 1: Copy Coaching Report.*
 
 For more on reviewing video interviews, see [[01 How-To Documents/recruiter/47-review-video-interviews|Chapter 47 — Review video interviews]].
 

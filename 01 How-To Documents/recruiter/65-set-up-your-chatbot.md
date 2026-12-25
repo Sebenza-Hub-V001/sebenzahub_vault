@@ -2,7 +2,7 @@
 title: "Chapter 65 — Set up your chatbot"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, chatbot, knowledge-base, chatbot-flows, proactive-triggers, widget, embed]
 status: active
 user-types: [recruiter]
@@ -31,11 +31,8 @@ A row of counters sits at the top: Total Chats, Active, Resolved, Closed, Last 2
 
 Running the chatbot day to day (Live Takeover, Handoff Rules, the Simulator, the Screening Bot and Analytics) is in Chapter 66.
 
-> [!screenshot] Screenshot needed: Chatbot Command Center
-> **Screen:** /dashboard/recruiter/chatbot
-> **Show:** The Chatbot Command Center header, the row of eight counters, and the full tab strip with Knowledge Base selected.
-> **Highlight:** The tab strip.
-> **Data:** demo data only
+![[recruiter-65-01-command-center.webp]]
+*The Chatbot Command Center. 1: the tabs.*
 
 ### What the chatbot does well
 
@@ -67,11 +64,8 @@ Each entry shows how many **hits** it has had, so you can see which questions co
 
 Start with 10 to 15 entries covering the questions your team answers every week.
 
-> [!screenshot] Screenshot needed: Add Knowledge Base Entry
-> **Screen:** /dashboard/recruiter/chatbot → **Knowledge Base** → **Add Entry**
-> **Show:** The Add Knowledge Base Entry dialog with Category, Question, Alternative Questions, Answer, Language and Tags filled with a demo question about remote work.
-> **Highlight:** The **Alternative Questions** box.
-> **Data:** demo data only
+![[recruiter-65-02-knowledge-entry.webp]]
+*The Add Knowledge Base Entry form, filled in. 1: Alternative Questions.*
 
 ## Step 2 — Add flows for the main journeys
 
@@ -86,11 +80,8 @@ The six cards at the top of the tab show the building blocks a flow uses: **Welc
 
 Each flow card shows **Active** or **Draft**, its version, its trigger, and how many nodes, uses and completions it has. Use the switch to turn a flow on or off.
 
-> [!screenshot] Screenshot needed: Chatbot Flows tab
-> **Screen:** /dashboard/recruiter/chatbot → **Flows**
-> **Show:** The Conversation Flows header with **Create Flow**, the six building-block cards, and two demo flow cards (one Active, one Draft) with their trigger keyword and switch.
-> **Highlight:** The **Create Flow** button.
-> **Data:** demo data only
+![[recruiter-65-03-flows-tab.webp]]
+*The Flows tab with two demo flows. 1: Create Flow.*
 
 ## Step 3 — Set proactive triggers
 
@@ -134,11 +125,8 @@ Click **Save Configuration** when you're done.
 
 Make it sound like your agency, not a generic help-desk bot.
 
-> [!screenshot] Screenshot needed: Chatbot Widget Config
-> **Screen:** /dashboard/recruiter/chatbot → **Widget Config**
-> **Show:** The General Settings card with Widget Title, Bot Name, Welcome Message, Offline Message, **Bot Personality** and **Default Language**, the Appearance and Behavior cards, and the Widget Preview, with the full tab strip visible above.
-> **Highlight:** The Bot Personality and Default Language fields, and the **Save Configuration** button.
-> **Data:** demo data only
+![[recruiter-65-04-widget-config.webp]]
+*The widget settings. 1: Bot Personality. 2: Default Language. 3: Save Configuration.*
 
 ## Step 5 — Put it on your site
 
@@ -160,6 +148,7 @@ On the channel's card:
 > **Show:** The Multi-Channel Embed & Deploy header with **New Channel**, and two demo channel cards (a Website Widget and a Career Fair QR) with their **Copy URL** and **Copy Code** buttons and the start of the embed code.
 > **Highlight:** The **Copy Code** button.
 > **Data:** demo data only
+> **Not taken yet:** the Copy URL and Copy Code buttons do not show in the app at the moment
 
 Test the chatbot in the **Simulator** before you share it widely (Chapter 66).
 

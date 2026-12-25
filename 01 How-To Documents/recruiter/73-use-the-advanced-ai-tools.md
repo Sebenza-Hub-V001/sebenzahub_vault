@@ -2,7 +2,7 @@
 title: "Chapter 73 — Use the advanced AI tools"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, ai-workbench, team-dna, panel-analysis, engagement-score, requirement-check, location-intelligence, batch-jobs]
 status: active
 user-types: [recruiter]
@@ -44,13 +44,8 @@ The AI suggests what to look for in the next hire. Other Team DNA tools include 
 
 Use it when taking a brief from a client, so you search for what really makes people succeed there.
 
-![[r-ch26-team-dna-composition.png]]
-
-> [!screenshot] Screenshot needed: Team DNA Composition Map (r-ch26-team-dna-composition.png)
-> **Screen:** /dashboard/recruiter/ai-toolbox → **Team DNA** → **Composition Map**
-> **Show:** The Team DNA tool list and a finished Composition Map for a demo team (team structure and archetypes).
-> **Highlight:** The Composition Map tool.
-> **Data:** demo data only
+![[recruiter-73-01-composition-map.webp]]
+*A demo team and the start of its result. 1: the Composition Map tool.*
 
 ## 2. Panel Analysis: how your interviewers score
 
@@ -62,13 +57,11 @@ It shows:
 - **Where panel members disagree**, and how often.
 - **Bias patterns**, such as one interviewer scoring one group lower.
 
-![[r-ch26-disagreement-scorecard-overlay.png]]
+![[recruiter-73-02-panel-tabs.webp]]
+*The Panel Analysis tabs. 1: Disagreements.*
 
-> [!screenshot] Screenshot needed: Panel disagreements (r-ch26-disagreement-scorecard-overlay.png)
-> **Screen:** /dashboard/recruiter/ai-toolbox → **Panel Analysis** → **Disagreements**
-> **Show:** The Panel Analysis tab strip and the Disagreements view comparing panel members' scores for one demo candidate.
-> **Highlight:** The criterion where panel members disagree most.
-> **Data:** demo data only
+![[recruiter-73-03-panel-disagreements.webp]]
+*Two demo scorecards compared. 1: the point the panel disagrees on most.*
 
 ### Acting on what you find
 
@@ -87,13 +80,8 @@ It shows:
 
 In South Africa, bias in hiring is a legal issue as well as an ethical one, under the Employment Equity Act. Being able to show that you check for it protects you and your clients.
 
-![[r-ch26-interviewer-effectiveness-scoring.png]]
-
-> [!screenshot] Screenshot needed: Interviewer effectiveness (r-ch26-interviewer-effectiveness-scoring.png)
-> **Screen:** /dashboard/recruiter/ai-toolbox → **Panel Analysis** → **Effectiveness**
-> **Show:** Each demo interviewer's effectiveness results on the Effectiveness tab.
-> **Highlight:** One interviewer's effectiveness score.
-> **Data:** demo data only
+![[recruiter-73-04-effectiveness.webp]]
+*The Effectiveness results for a demo panel. 1: one interviewer's score.*
 
 Scorecards and video interviews have their own bias checks. See [[01 How-To Documents/recruiter/49-calibrate-scorecards-and-check-for-bias|Chapter 49 — Calibrate scorecards and check for bias]] and [[01 How-To Documents/recruiter/47-review-video-interviews|Chapter 47 — Review video interviews]].
 
@@ -103,11 +91,8 @@ Scorecards and video interviews have their own bias checks. See [[01 How-To Docu
 
 Use it to triage: call the candidates whose engagement is slipping before they go quiet. **Message Lab** helps you write the message to send them. For a full plan, see [[01 How-To Documents/recruiter/89-stop-candidates-from-going-quiet|Chapter 89 — Stop candidates from going quiet]].
 
-> [!screenshot] Screenshot needed: Engagement score
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=engagement → **Score**
-> **Show:** The Engagement tab strip and a finished score for one demo candidate, with the Drop-off Risk shown.
-> **Highlight:** The Drop-off Risk.
-> **Data:** demo data only
+![[recruiter-73-05-engagement-score.webp]]
+*A finished demo score. 1: Drop-off Risk.*
 
 ## 4. Requirement Check: when one role is stuck
 
@@ -125,13 +110,8 @@ It usually points to one of three things:
 2. **The role isn't competitive.** Talk to the client about the pay, the location or a nice-to-have requirement.
 3. **The sourcing is too narrow.** Add channels, or search wider on Find Talent ([[01 How-To Documents/recruiter/29-find-new-talent|Chapter 29 — Find new talent]]).
 
-![[r-ch25-source-quality-scoring.png]]
-
-> [!screenshot] Screenshot needed: Requirement Check results (r-ch25-source-quality-scoring.png)
-> **Screen:** /dashboard/recruiter/ai-toolbox → **Requirement Check**
-> **Show:** A finished analysis with the result tabs (Overview to Intelligence), the **Flagged Requirements** list and the **AI-Optimized Requirements** card.
-> **Highlight:** The Flagged Requirements list.
-> **Data:** demo data only
+![[recruiter-73-06-requirement-check.webp]]
+*A finished demo check. 1: Flagged Requirements.*
 
 ## 5. Location Intel: check where the talent is
 
@@ -146,11 +126,8 @@ The two you'll use most:
 
 Location intelligence is on Growth and above.
 
-> [!screenshot] Screenshot needed: Location Intel Talent Map
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=location → **Talent Map**
-> **Show:** The Location Intelligence tab strip with **Talent Map** selected, a demo role and industry filled in, and the Province Talent Scores and top cities after **Analyze Talent Density**.
-> **Highlight:** The top province in Province Talent Scores.
-> **Data:** demo data only
+![[recruiter-73-07-talent-map.webp]]
+*The Talent Map for a demo role. 1: the top province.*
 
 ## 6. Batch Jobs: watch big AI runs finish
 
@@ -173,17 +150,11 @@ A **CV Export** batch builds branded CV packs. Its page links to **CV Exports**,
 
 Before your first batch, the tab says **No batch jobs yet**.
 
-> [!screenshot] Screenshot needed: Batch AI Jobs list
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=batch
-> **Show:** Two demo batches: one Bulk Screen batch Processing with its progress bar and a Cancel button, and one Completed with its summary numbers.
-> **Highlight:** The progress bar of the processing batch.
-> **Data:** demo data only
+![[recruiter-73-08-batch-jobs.webp]]
+*Two demo batches. 1: how far the running batch is.*
 
-> [!screenshot] Screenshot needed: Batch job detail
-> **Screen:** /dashboard/recruiter/batch-jobs/(a demo batch)
-> **Show:** A finished demo Bulk Screen batch with the Completed, Failed and Remaining counts, the **Retry Failed** button, and the Items tab filtered to Failed.
-> **Highlight:** The **Retry Failed** button.
-> **Data:** demo data only
+![[recruiter-73-09-batch-detail.webp]]
+*A finished demo batch, showing its failed items. 1: Retry Failed. The button also shows how many failed.*
 
 ## Plans
 

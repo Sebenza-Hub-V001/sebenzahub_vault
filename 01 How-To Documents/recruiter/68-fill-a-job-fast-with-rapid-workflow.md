@@ -2,7 +2,7 @@
 title: "Chapter 68 — Fill a job fast with Rapid Workflow"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, rapid-workflow, automation, shortlisting, high-volume]
 status: active
 user-types: [recruiter]
@@ -35,6 +35,7 @@ Rapid Workflow has four tabs of its own: **Workflow**, **History**, **Performanc
 > **Show:** The Rapid Workflow tabs (Workflow, History, Performance, Achievements), the six steps (Select Role, Keyword shortlist, Quick Screen, Submit, Schedule, Summary) with Quick Screen active, candidate cards, and the **Approve All** and **Review <threshold%** buttons.
 > **Highlight:** The step strip and the **Approve All** button.
 > **Data:** demo data only
+> **Not taken yet:** the shortlist step stops with an error in the app, so the steps after it cannot be reached
 
 ## When to use it
 
@@ -61,11 +62,8 @@ Rapid Workflow has four tabs of its own: **Workflow**, **History**, **Performanc
    - **Submission Template** — the style of cover note, such as Professional, Executive Summary or Concise Brief.
 4. Click **Start Workflow**.
 
-> [!screenshot] Screenshot needed: Rapid Workflow Select Role
-> **Screen:** /dashboard/recruiter/workflow-automation?tab=rapid → step 1
-> **Show:** The Select Role & Configure card with a demo job picked, the four Quick Templates, the Shortlist Size, Criteria, Review Below and Submission Template fields, and the **Start Workflow** button.
-> **Highlight:** The **Start Workflow** button.
-> **Data:** demo data only
+![[recruiter-68-01-select-role.webp]]
+*Step 1, with a job picked. 1: Start Workflow.*
 
 ## Step 2 — Keyword shortlist
 
@@ -92,6 +90,7 @@ When you're done, click **Continue to Submit**.
 > **Show:** A demo candidate card with the rejection reasons open (Underqualified, Salary mismatch, Location mismatch, Skills gap and others), the custom reason box, and the **Skip Reason** and **Reject with Tags** buttons.
 > **Highlight:** The **Reject with Tags** button.
 > **Data:** demo data only
+> **Not taken yet:** the shortlist step stops with an error in the app, so this window cannot be reached
 
 ## Steps 4 and 5 — Submit and Schedule
 
@@ -113,6 +112,7 @@ Press **→** to move on to Summary.
 > **Show:** The Summary step with Time per Step, the Funnel (Shortlisted, Approved, Submitted, Scheduled), Outcomes, and the **Export** and **New Workflow** buttons.
 > **Highlight:** The Funnel.
 > **Data:** demo data only
+> **Not taken yet:** the shortlist step stops with an error in the app, so the summary cannot be reached
 
 ## A rapid placement checklist
 

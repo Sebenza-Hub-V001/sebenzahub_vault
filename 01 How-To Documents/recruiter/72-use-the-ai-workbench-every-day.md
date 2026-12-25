@@ -2,7 +2,7 @@
 title: "Chapter 72 — Use the AI Workbench every day"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, ai-workbench, ai, matching, candidate-intelligence]
 status: active
 user-types: [recruiter]
@@ -35,11 +35,8 @@ The first time you open the AI Workbench, a card headed **AI Processing Consent 
 
 Each tool uses your plan's AI allowance. See [[01 How-To Documents/recruiter/04-understand-plans-seats-and-credits|Chapter 4 — Understand plans, seats and credits]].
 
-> [!screenshot] Screenshot needed: AI Workbench tab strip
-> **Screen:** /dashboard/recruiter/ai-toolbox
-> **Show:** The AI Workbench header and the full tab strip, from Recommend to Batch Jobs, with the Recommend tool open below.
-> **Highlight:** The seven quick tools at the start of the tab strip.
-> **Data:** demo data only
+![[recruiter-72-01-tab-strip.webp]]
+*The AI Workbench. 1: the seven quick tools start here, from Recommend to Resume.*
 
 ## 1. Recommend: rank your candidates for a job
 
@@ -52,11 +49,8 @@ Use it when a new job comes in and you want to know who you already have.
 
 You get a ranked list. Each candidate shows a fit score out of 100, a label (**strong match**, **good match**, **consider** or **weak match**), a one-line headline and their top reasons. If nobody fits, it says **No matches found in your pool.**
 
-> [!screenshot] Screenshot needed: Recommend results
-> **Screen:** /dashboard/recruiter/ai-toolbox → **Recommend**
-> **Show:** A demo job picked, Top N and Pool size set, and the ranked list with fit scores, match labels and top reasons.
-> **Highlight:** The top-ranked candidate's fit score and label.
-> **Data:** demo data only
+![[recruiter-72-02-recommend.webp]]
+*Demo candidates ranked for a Mine Planner job. 1: the top fit score, with its label.*
 
 For how match scores work across the platform, see [[01 How-To Documents/recruiter/32-check-match-scores-and-verdicts|Chapter 32 — Check match scores and verdicts]].
 
@@ -70,11 +64,8 @@ It shows a score with a label (**Strong match** from 80, **Reasonable match** fr
 
 Match asks for IDs rather than names. If you'd rather pick the job from a list, use **Recommend** instead.
 
-> [!screenshot] Screenshot needed: Match result
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=candidate-match
-> **Show:** The Candidate–Job Match card after **Score match**, with the score, the match label, and the Matched skills and Missing skills badges.
-> **Highlight:** The Missing skills badges.
-> **Data:** demo data only
+![[recruiter-72-03-match.webp]]
+*A demo match result. 1: Missing skills.*
 
 ## 3. Email: draft a recruitment email
 
@@ -86,11 +77,8 @@ Match asks for IDs rather than names. If you'd rather pick the job from a list, 
 
 You get a **Subject** and a **Body**. Read it, change what you need, and copy it into your message. To save emails you send often, see [[01 How-To Documents/recruiter/59-create-email-templates|Chapter 59 — Create email templates]].
 
-> [!screenshot] Screenshot needed: Email Composer result
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=compose-email
-> **Show:** The Email Composer with Context set to outreach, a demo candidate name and job title, and the drafted Subject and Body below.
-> **Highlight:** The drafted Subject.
-> **Data:** demo data only
+![[recruiter-72-04-email-composer.webp]]
+*A drafted demo email. 1: Subject.*
 
 ## 4. Tests: pick the right assessments
 
@@ -100,11 +88,8 @@ You get a **Subject** and a **Body**. Read it, change what you need, and copy it
 
 It lists assessment templates that fit the role, each with a relevance score out of 100 and the reason it was picked. To build or send a test, see [[01 How-To Documents/recruiter/35-build-a-test|Chapter 35 — Build a test]] and [[01 How-To Documents/recruiter/36-send-a-test-and-read-the-results|Chapter 36 — Send a test and read the results]].
 
-> [!screenshot] Screenshot needed: Test Recommender result
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=recommend-tests
-> **Show:** A pasted demo job description and the list of recommended tests with relevance scores and reasons.
-> **Highlight:** The relevance score of the top test.
-> **Data:** demo data only
+![[recruiter-72-05-test-recommender.webp]]
+*Three tests for a demo job. 1: the relevance score.*
 
 ## 5. Cluster: group a pool
 
@@ -114,11 +99,8 @@ It lists assessment templates that fit the role, each with a relevance score out
 
 It groups similar candidates. Each group has a name, a short description, how many candidates are in it, their average experience and the skills they share. Use the groups to build talent pools ([[01 How-To Documents/recruiter/27-build-a-talent-pool|Chapter 27 — Build a talent pool]]).
 
-> [!screenshot] Screenshot needed: Talent Pool Clustering result
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=talent-pool-cluster
-> **Show:** The clusters returned for a demo list of candidates, each with its name, description, count, average experience and shared skills.
-> **Highlight:** One cluster's shared skills.
-> **Data:** demo data only
+![[recruiter-72-06-talent-clusters.webp]]
+*A demo pool in three groups. 1: the skills a group shares.*
 
 ## 6. Brand: write employer brand copy
 
@@ -128,11 +110,8 @@ It groups similar candidates. Each group has a name, a short description, how ma
 
 You get a **Tagline**, a **Mission**, a **Culture** description, an **Employee Value Proposition** and **Suggested sections**. Use it as a first draft for your brand page or a client's job ads ([[01 How-To Documents/recruiter/80-build-your-employer-brand-page|Chapter 80 — Build your employer brand page]]).
 
-> [!screenshot] Screenshot needed: Employer Brand Generator result
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=employer-brand
-> **Show:** The form filled in for a demo company and the generated Tagline, Mission, Culture, Employee Value Proposition and Suggested sections.
-> **Highlight:** The Tagline.
-> **Data:** demo data only
+![[recruiter-72-07-employer-brand.webp]]
+*Brand copy for a demo company. 1: Tagline.*
 
 ## 7. Resume: read a CV in seconds
 
@@ -142,11 +121,8 @@ You get a **Tagline**, a **Mission**, a **Culture** description, an **Employee V
 
 It pulls out the candidate's name, contact details, skills, experience and education as structured data. To add a candidate to your database from a CV, see [[01 How-To Documents/recruiter/23-add-and-import-candidates|Chapter 23 — Add and import candidates]].
 
-> [!screenshot] Screenshot needed: Resume Parser result
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=resume-parse
-> **Show:** Demo CV text pasted in the box and the structured result below.
-> **Highlight:** The **Parse resume** button.
-> **Data:** demo data only
+![[recruiter-72-08-resume-parser.webp]]
+*A demo CV and the start of its result. 1: Parse resume.*
 
 If any tool can't finish, a red box under the button says why.
 
@@ -167,11 +143,8 @@ The report has tabs: **Executive**, **Evidence Hub**, **Skills**, **Experience**
 
 At the top of the report, use **PDF** to download it, **Copy** to copy the summary, **Save** to bookmark it, and **Redo** to run it again. The clock button next to **Generate Intelligence Report** shows your **Recent Summaries** on this browser.
 
-> [!screenshot] Screenshot needed: AI Candidate Intelligence report
-> **Screen:** /dashboard/recruiter/ai-toolbox?tab=summary
-> **Show:** A demo candidate and job selected, and a finished report on the Executive tab, with the PDF, Copy, Save and Redo buttons.
-> **Highlight:** The **Generate Intelligence Report** button.
-> **Data:** demo data only
+![[recruiter-72-09-candidate-report.webp]]
+*A finished demo report on the Executive tab. 1: Generate Intelligence Report.*
 
 > **The usual warning.** Every report carries the note: "AI suggestion. A person on your team makes the hiring decision." AI summaries help you sort and prepare. They don't make decisions. A "skill gap" note doesn't mean reject the candidate.
 

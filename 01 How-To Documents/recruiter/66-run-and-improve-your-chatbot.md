@@ -2,7 +2,7 @@
 title: "Chapter 66 — Run and improve your chatbot"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, chatbot, live-takeover, handoff-rules, simulator, screening-bot, chatbot-analytics]
 status: active
 user-types: [recruiter]
@@ -43,11 +43,8 @@ Always test before you share the chatbot. The Simulator answers the same way the
 
 If a question gets no good answer, add it to the **Knowledge Base** (Chapter 65) and test again.
 
-> [!screenshot] Screenshot needed: Chatbot Simulator
-> **Screen:** /dashboard/recruiter/chatbot → **Simulator**
-> **Show:** A running simulation with the Salary Seeker persona, a short demo exchange, and the Session Analysis panel (Messages, KB Matches, Flows Triggered, Issues Found) with Rate This Session.
-> **Highlight:** The Session Analysis panel.
-> **Data:** demo data only
+![[recruiter-66-01-simulator.webp]]
+*A test chat in the Simulator. 1: Session Analysis.*
 
 ## Step 2 — Read your conversations
 
@@ -62,11 +59,8 @@ Some chats need a person. **Live Takeover** shows them.
 3. Click **Take Over**.
 4. Click **Suggest** to get suggested replies, matched from your knowledge base and canned responses. Click one to put it in the reply box, then make it personal.
 
-> [!screenshot] Screenshot needed: Live Takeover
-> **Screen:** /dashboard/recruiter/chatbot → **Live Takeover**
-> **Show:** The Live Chat Takeover header with the three counters, the Active Queue with one demo chat selected, its messages, the **Take Over** button and suggested replies under the chat.
-> **Highlight:** The **Take Over** button.
-> **Data:** demo data only
+![[recruiter-66-02-live-takeover.webp]]
+*Two demo chats waiting in Live Takeover. 1: Take Over.*
 
 ### Set up canned responses
 
@@ -90,11 +84,8 @@ Canned responses are your saved replies for takeovers.
 
 Always have a rule for **User Request**, so anyone who asks for a person gets one. Add a **Keyword Match** rule for sensitive words, such as "discrimination", "disability" or "complaint".
 
-> [!screenshot] Screenshot needed: Create Handoff Rule
-> **Screen:** /dashboard/recruiter/chatbot → **Handoff Rules** → **Add Rule**
-> **Show:** The Create Handoff Rule dialog with Rule Name, Condition set to Keyword Match, a demo Condition Value, and Assignment Strategy set to Round Robin.
-> **Highlight:** The **Condition** field.
-> **Data:** demo data only
+![[recruiter-66-03-handoff-rule.webp]]
+*The Create Handoff Rule form. 1: Condition.*
 
 ## Step 5 — Correct its answers with AI Training
 
@@ -113,11 +104,8 @@ Open **Analytics** (the **Chatbot Analytics Dashboard**):
 
 Check it once a week. A falling resolution rate usually means visitors are asking something your knowledge base doesn't cover yet.
 
-> [!screenshot] Screenshot needed: Chatbot Analytics
-> **Screen:** /dashboard/recruiter/chatbot → **Analytics**
-> **Show:** The four headline cards, the Daily Conversation Volume chart, Quick Insights and the Conversation Status Breakdown.
-> **Highlight:** The **Resolution Rate** card.
-> **Data:** demo data only
+![[recruiter-66-04-chatbot-analytics.webp]]
+*Chatbot Analytics with demo chats. 1: Resolution Rate.*
 
 ### More ways to improve
 
@@ -146,13 +134,8 @@ Keep yes/no questions for knock-outs (Chapter 20).
 
 **Skip the screening bot** for senior and executive roles, where a human conversation is expected, and for low-volume roles where you'll read every application anyway.
 
-![[r-ch17-screening-chatbot-conversation.png]]
-
-> [!screenshot] Screenshot needed: Screening bot campaigns and self-service links (r-ch17-screening-chatbot-conversation.png)
-> **Screen:** /dashboard/recruiter/chatbot?tab=screening → **Campaigns**
-> **Show:** The AI Screening Bot with its tab strip, the **Campaigns** tab open, the **Self-Service Link** and **New Campaign** buttons, and the Active Self-Service Links card with one demo link.
-> **Highlight:** The **Self-Service Link** button.
-> **Data:** demo data only
+![[recruiter-66-05-screening-links.webp]]
+*Screening bot campaigns and links. 1: Self-Service Link.*
 
 ## Plans
 
