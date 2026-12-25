@@ -2,7 +2,7 @@
 title: "Chapter 52 — Approve, negotiate and check an offer"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, offers, approvals, negotiation, compliance, pay-equity, offer-activity]
 status: active
 user-types: [recruiter]
@@ -38,19 +38,13 @@ Open the **Approvals** tab. You'll see:
 - **The firm's policy** — your approval chains and the rules that decide who must approve. Use **Edit the policy** to change them.
 - **Time to decide, by role** — the median working days each role takes, and the approval decisions of the last 30 days.
 
-> [!screenshot] Screenshot needed: Offer approvals
-> **Screen:** /dashboard/recruiter/offers?tab=approvals
-> **Show:** The **Approvals** tab: the queue grouped by who holds each approval (yours first), an overdue step with its clock, and the firm's approval policy below.
-> **Highlight:** An overdue step and its clock against the role's allowance.
-> **Data:** demo data only
+![[recruiter-52-01-offer-approvals.webp]]
+*The Approvals tab. 1: a late step, against the time the role is allowed.*
 
 When an offer waits on you, click **Record your decision**. In the **Your decision** slip, choose **Approve** or **Reject**, or add a **Comment**. You can also **Delegate** a step or **Add a step** to a chain.
 
-> [!screenshot] Screenshot needed: Your decision slip
-> **Screen:** /dashboard/recruiter/offers?tab=approvals → Record your decision
-> **Show:** The **Your decision** slip for a demo offer: who holds the step, and the **Approve**, **Reject** and **Comment** choices.
-> **Highlight:** The **Approve** and **Reject** choices.
-> **Data:** demo data only
+![[recruiter-52-02-your-decision.webp]]
+*The Your decision slip. 1: Approve. 2: Reject.*
 
 If an approver has already decided, the offer can't be pulled back to a draft. A rejected offer says who rejected it; revising the terms asks the chain again.
 
@@ -64,11 +58,8 @@ Each open counter shows the candidate's words, **Offered** against **Their ask**
 
 Use **Answer a counter** to revise the pay, hold the terms, accept their ask or reject the counter. Answering records your answer and sends nothing: tell the candidate yourself, and change the offer's pay with **Edit the terms**.
 
-> [!screenshot] Screenshot needed: Answer a counter
-> **Screen:** /dashboard/recruiter/offers?tab=negotiations → Answer a counter
-> **Show:** The **Answer a counter** slip: the candidate's words quoted, their ask beside what was offered, the band headroom, and the four answers (revise, hold, accept, reject).
-> **Highlight:** The band headroom line.
-> **Data:** demo data only
+![[recruiter-52-03-answer-a-counter.webp]]
+*The slip that answers a counter-offer. 1: the room left in the band.*
 
 - **Answer before the respond-by date.** A counter left unanswered past it reads as a no.
 - A revision inside the band goes out as a new version. One above the band, or against a policy condition, needs its approver first.
@@ -90,11 +81,8 @@ Rounds beyond three usually mean one side is unrealistic. Talk to the client abo
 
 The tab opens with **What the rules find**: each rule with the live offers it catches and the fix for each. Below it, **The compliance ledger** lists every live offer against every rule. Use **Record the audit** on a live offer to record that it was checked.
 
-> [!screenshot] Screenshot needed: Offer Compliance tab
-> **Screen:** /dashboard/recruiter/offers?tab=compliance
-> **Show:** The **Compliance** tab: **What the rules find** with a demo offer flagged against its band, **The compliance ledger** below it, and the **Pay equity by role** card.
-> **Highlight:** The flagged offer and its fix.
-> **Data:** demo data only
+![[recruiter-52-04-offer-compliance.webp]]
+*The Compliance tab. 1: an offer above its band.*
 
 **Pay equity by role** reads pay across people doing the same work, in aggregate only. It flags a role whose highest and lowest offers are more than 10% apart, so you can check there's a reason. **The floor this page reads** shows the minimum wage figures the checks use.
 
@@ -105,11 +93,8 @@ The tab opens with **What the rules find**: each rule with the live offers it ca
 - **Gone quiet** lists open offers with no event for longer than usual for your firm. Each row says who holds it and offers the one move that unsticks it, plus **Open**. A reminder counts as an event, so it clears the row.
 - The log below lists every event, newest first and grouped by day. Use the search box (**Search events, people or offers**) and the chips to filter by kind: **Approvals**, **Sent and reminded**, **Negotiation**, **Answers**, **Changes and letters** and **Notes**. **Clear the filters** shows everything again.
 
-> [!screenshot] Screenshot needed: Offer Activity tab
-> **Screen:** /dashboard/recruiter/offers?tab=activity
-> **Show:** The **Activity** tab: the **Gone quiet** card with one demo offer and its move, and the log below grouped by day with the event-type chips.
-> **Highlight:** The **Gone quiet** card.
-> **Data:** demo data only
+![[recruiter-52-05-offer-activity.webp]]
+*The Activity tab. 1: Gone quiet.*
 
 Each offer also has its own **Activity** tab in the offer pane, and a **Versions** tab that shows how its terms changed.
 

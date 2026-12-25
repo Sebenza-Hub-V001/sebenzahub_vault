@@ -2,7 +2,7 @@
 title: "Chapter 50 — Create and send an offer"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, offers, offer-readiness, respond-by, offer-answers]
 status: active
 user-types: [recruiter]
@@ -36,13 +36,8 @@ Offers is **one page with ten tabs**. Old links (offer letters, templates, appro
 | **Compare** | Two or three offers side by side | 53 |
 | **Pay** | Every live offer against its band, plus Benchmarking, the salary calculator and the predictor | 53 |
 
-![[r-ch20-offer-management-list.png]]
-
-> [!screenshot] Screenshot needed: Offers list (r-ch20-offer-management-list.png)
-> **Screen:** /dashboard/recruiter/offers
-> **Show:** The Offers page on the **Offers** tab: the band with its tiles and status rail, the **New offer** button, the ten-tab strip (Offers to Pay) and a list of offers in different statuses.
-> **Highlight:** The **New offer** button and the tab strip.
-> **Data:** demo data only
+![[recruiter-50-01-offers-list.webp]]
+*The Offers page. 1: New offer. 2: the tab strip.*
 
 Three tiles at the top of the page are quick views of the offers that need you: **Not ready to send**, **Approval overdue** and **Past the respond-by**.
 
@@ -50,11 +45,8 @@ Three tiles at the top of the page are quick views of the offers that need you: 
 
 Check the pay first (Chapter 53). Then click **New offer**. Start from an application, from a template or by duplicating an offer. Fill in the package: pay and pay basis, bonus, start date, **Respond by**, notice period, work arrangement, benefits and conditions. Click **Save the draft**. A draft reaches no one.
 
-> [!screenshot] Screenshot needed: Make an offer slip
-> **Screen:** /dashboard/recruiter/offers → New offer
-> **Show:** The **Make an offer** slip with **Start from** set to From an application, the candidate's application and template picked, the pay, start date and **Respond by** filled, and the **Save the draft** button.
-> **Highlight:** The **Start from** choice and the band line under the pay.
-> **Data:** demo data only
+![[recruiter-50-02-make-an-offer.webp]]
+*The Make an offer slip, filled from an application. 1: how to start. 2: the line that checks the pay.*
 
 The offer shows where it sits against its template's band: **Below the band**, inside it, or **Above the band**.
 
@@ -66,11 +58,8 @@ The **Readiness** tab answers one question: can this offer go, and if not, what 
 
 Anything that stops the offer is flagged under **Not ready to send**. Use **Fix the draft** (or the fix on the line) to sort it out. Pay below the national minimum wage blocks the offer outright.
 
-> [!screenshot] Screenshot needed: Offer Readiness tab
-> **Screen:** /dashboard/recruiter/offers → open an offer → Readiness
-> **Show:** The offer pane on the **Readiness** tab for a demo draft: the verdict at the top, **The route to sent** with its three steps, and the check lines grouped by the law, the terms and the firm's policy.
-> **Highlight:** **The route to sent**.
-> **Data:** demo data only
+![[recruiter-50-03-offer-readiness.webp]]
+*The Readiness tab of a draft offer. 1: The route to sent.*
 
 ## Step 3 — Send it for approval
 
@@ -88,11 +77,8 @@ When the last approval is in, the offer can go. Click **Approve & send** (or **A
 
 Approving is sending. The offer is marked **Sent** only once the email has gone out. If it can't be delivered, the slip says why and stays open. An offer with no email address can't be sent: add the address on the terms first.
 
-> [!screenshot] Screenshot needed: Approve and send slip
-> **Screen:** /dashboard/recruiter/offers → open an approved offer → Approve & send
-> **Show:** The **Approve and send** slip for a demo candidate: **Goes to** with a demo email address, the **Approvals** line, and the preview of the email with its subject.
-> **Highlight:** The email preview.
-> **Data:** demo data only
+![[recruiter-50-04-approve-and-send.webp]]
+*The Approve and send slip. 1: the email that goes to the candidate.*
 
 To send a signed offer letter as well, see Chapter 51.
 
@@ -105,11 +91,8 @@ Open the offer's **Response** tab. It shows whether the offer reached the candid
 - **Withdraw** — pull an offer that's no longer valid (**Withdraw this offer**). Answered offers can't be withdrawn.
 - **Record the answer** — when the candidate replies, click **They accepted** or **They declined**. If they come back with a counter, click **Record a counter-offer** (Chapter 52).
 
-> [!screenshot] Screenshot needed: Offer Response tab
-> **Screen:** /dashboard/recruiter/offers → open a sent offer → Response
-> **Show:** The offer pane on the **Response** tab: the window in working days up to the respond-by date, the **Extend** and **Withdraw** buttons, and the **Record the answer** card with **They accepted**, **They declined** and **Record a counter-offer**.
-> **Highlight:** The **Record the answer** card.
-> **Data:** demo data only
+![[recruiter-50-05-offer-response.webp]]
+*The Response tab of a sent offer. 1: Record the answer.*
 
 What to do with each answer:
 
@@ -117,21 +100,15 @@ What to do with each answer:
 - **Declined** — record the reason. It feeds **Analytics**.
 - **No answer** — an offer **Past the respond-by** date can be followed up, given a new date, or left to lapse (**Let it lapse**).
 
-> [!screenshot] Screenshot needed: Accepted offer: Create the placement
-> **Screen:** /dashboard/recruiter/offers
-> **Show:** An accepted offer open in the offer pane, with the **Accepted …** line ("Starts … Create the placement so the fee invoices from the start date.") and the **Create the placement** button.
-> **Highlight:** The **Create the placement** button.
-> **Data:** demo data only
+![[recruiter-50-06-create-the-placement.webp]]
+*An accepted offer. 1: Create the placement.*
 
 ## Learn from your answers
 
 The **Analytics** tab shows acceptance rates by role, the median time in approval and why offers are declined. If "competing offer" is your top decline reason, you're too slow. If "pay" dominates, check your benchmarking (Chapter 53).
 
-> [!screenshot] Screenshot needed: Offer Analytics tab
-> **Screen:** /dashboard/recruiter/offers?tab=analytics
-> **Show:** The **Analytics** tab with acceptance rates by role, the median time in approval and the decline reasons.
-> **Highlight:** The decline reasons.
-> **Data:** demo data only
+![[recruiter-50-07-offer-analytics.webp]]
+*The Analytics tab of Offers. 1: Why candidates say no.*
 
 ## Pro tips
 

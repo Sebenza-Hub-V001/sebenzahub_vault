@@ -2,7 +2,7 @@
 title: "Chapter 51 — Write offer letters and templates"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, offers, offer-letters, offer-templates, pay-bands]
 status: active
 user-types: [recruiter]
@@ -39,11 +39,8 @@ Open the **Templates** tab. Each template is a card showing:
 
 The band is what the readiness check measures an offer against (Chapter 50). An offer above the band needs an exception approved first (Chapter 52).
 
-> [!screenshot] Screenshot needed: Offer Templates tab
-> **Screen:** /dashboard/recruiter/offers?tab=templates
-> **Show:** The **Templates** tab with two or three demo template cards: the band, the offers count, the band strip with dots for offers, the **Seeds** benefits and the **Make an offer from it** and **Edit the band** buttons.
-> **Highlight:** The band strip on one card.
-> **Data:** demo data only
+![[recruiter-51-01-offer-templates.webp]]
+*Five templates on the Templates tab. 1: the band strip, with a dot for each offer.*
 
 If you have none yet, the tab says **No offer template yet**.
 
@@ -60,27 +57,21 @@ You create a new template in the letter editor:
 
 Your template joins the list under **Custom Templates**, and it shows on the Offers **Templates** tab too. To remove one, click the bin on its card and confirm.
 
-> [!screenshot] Screenshot needed: Create Custom Template
-> **Screen:** /dashboard/recruiter/offers?tab=letter-editor → Templates → Custom Template
-> **Show:** The **Create Custom Template** window with a demo name, the Category set to Standard, a description, the **Available Merge Fields** and a short letter body using merge fields.
-> **Highlight:** The **Available Merge Fields**.
-> **Data:** demo data only
+![[recruiter-51-02-create-custom-template.webp]]
+*The Create Custom Template window. 1: Available Merge Fields.*
 
 ## Step 3 — Set the band
 
 Back on the Offers **Templates** tab, click **Edit the band** on the template. The slip shows the template, its band **Now**, and how many **Live offers** use it.
 
 1. Type the **Lowest** and **Highest** pay in rand, on the template's own basis (a year or a month).
-2. Read the line under the fields. It names the live offers the new band brings inside or puts outside.
+2. Read the line at the bottom left of the slip. It names the live offers the new band brings inside or puts outside.
 3. Click **Save the band**.
 
 Bands are typed in by you. Benchmarking holds the market numbers to base them on (Chapter 53).
 
-> [!screenshot] Screenshot needed: Edit the band slip
-> **Screen:** /dashboard/recruiter/offers?tab=templates → Edit the band
-> **Show:** The **Edit the band** slip: Template, Now and Live offers at the top, the **Lowest** and **Highest** fields filled, the effect line, and **Save the band**.
-> **Highlight:** The effect line under the fields.
-> **Data:** demo data only
+![[recruiter-51-03-edit-the-band.webp]]
+*The Edit the band slip. 1: what the new band changes.*
 
 To start a new offer on a template, click **Make an offer from it**. The **New offer** slip opens with the template picked (Chapter 50).
 
@@ -99,24 +90,16 @@ Open the **Letters** tab. Letters are grouped by what each needs:
 
 Each row carries one button for its next step, such as **Draft the letter**, **Send the update** or **Switch to …**. Offers that are live with no letter show under **Live, no letter**.
 
-![[r-ch20-offer-letter-generator-output.png]]
-
-> [!screenshot] Screenshot needed: Offer letter editor (r-ch20-offer-letter-generator-output.png)
-> **Screen:** /dashboard/recruiter/offers?tab=letter-editor
-> **Show:** The letter editor opened from **Letters → Open the letter editor**, with a drafted offer letter for a demo candidate.
-> **Highlight:** The drafted letter.
-> **Data:** demo data only
+![[recruiter-51-04-offer-letter.webp]]
+*A letter opened from the letter editor with View Details. 1: the letter.*
 
 Click **Draft the letter**. The letter slip opens with the letter written from the offer's terms. Pick the **Template**: **Standard offer letter**, **Conditional offer — checks pending**, **Fixed-term offer** or **Executive offer**. The slip recommends one: a conditional letter while a check is still outstanding, an executive letter for an executive role.
 
 - Before the offer is sent, click **Attach it to the offer**. Nothing reaches the candidate yet. The letter goes with the offer on **Approve & send**.
 - After the offer is sent, the slip lets you **Write it from the terms** (save a draft) or **Send the letter on file**, which emails the candidate a link to it.
 
-> [!screenshot] Screenshot needed: Letter slip
-> **Screen:** /dashboard/recruiter/offers?tab=letters → Draft the letter
-> **Show:** The letter slip for a demo offer: the **On file** line, the **Template** picker with its recommendation, the letter text written from the terms, and the **Attach it to the offer** button.
-> **Highlight:** The **Template** picker and its recommendation.
-> **Data:** demo data only
+![[recruiter-51-05-draft-the-letter.webp]]
+*The letter slip, before the offer is sent. 1: the Template and the one it recommends.*
 
 ## Step 5 — Keep letters current and signed
 

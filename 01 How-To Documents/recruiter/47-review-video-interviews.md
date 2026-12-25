@@ -2,7 +2,7 @@
 title: "Chapter 47 — Review video interviews"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, video-interviews, video-analysis, ai-analysis, rankings, bias, popia]
 status: active
 user-types: [recruiter]
@@ -40,11 +40,11 @@ Open an interview from the **Interviews** tab. Each interview has **Overview**, 
 
 To score against set criteria, create a weighted rubric on the **Scorecards** tab (**New Scorecard**).
 
-> [!screenshot] Screenshot needed: Evaluate a video interview
-> **Screen:** /dashboard/recruiter/video-interviews → Interviews → an interview → Evaluations
-> **Show:** A completed demo interview open on **Evaluations**, with the **Evaluate** button, one submitted evaluation (overall score, recommendation, strengths and concerns) and the **Create Highlight Clip** action.
-> **Highlight:** The **Evaluate** button.
-> **Data:** demo data only
+![[recruiter-47-01-open-a-video-interview.webp]]
+*An interview open on its Overview. 1: Evaluate. 2: Clip, to mark a key moment.*
+
+![[recruiter-47-02-video-interview-evaluations.webp]]
+*Two evaluations on the Evaluations tab of the same interview.*
 
 ## Step 2 — Read the AI video analysis
 
@@ -75,13 +75,8 @@ The AI reads the transcript and reports on it. Its tabs:
 
 AI analysis uses your AI consent and credits.
 
-![[r-ch19-sentiment-timeline-chart.png]]
-
-> [!screenshot] Screenshot needed: Sentiment timeline (r-ch19-sentiment-timeline-chart.png)
-> **Screen:** /dashboard/recruiter/video-interviews?tab=analysis → Sentiment
-> **Show:** The Video Analysis tab after a Full Deep Analysis, on its **Sentiment** sub-tab, with the tone chart across the interview.
-> **Highlight:** The sentiment chart.
-> **Data:** demo data only
+![[recruiter-47-03-sentiment-timeline.webp]]
+*The Sentiment tab of the analysis. 1: the tone and engagement chart.*
 
 ### How to read it
 
@@ -108,13 +103,8 @@ Video and speech analysis is one of the most biased areas of recruitment AI. It 
 
 **Use AI video analysis only to sort, never to decide.** If you're about to reject someone mainly because of a low AI score, **stop and watch the video yourself**. Under POPIA (section 71), a decision about a person can't rest on an automated result alone.
 
-![[r-ch19-bias-audit-overlay.png]]
-
-> [!screenshot] Screenshot needed: DEI Audit (r-ch19-bias-audit-overlay.png)
-> **Screen:** /dashboard/recruiter/video-interviews?tab=analysis → DEI Audit
-> **Show:** The Video Analysis tab on its **DEI Audit** sub-tab, with the fairness findings for the interview.
-> **Highlight:** The **DEI Audit** sub-tab.
-> **Data:** demo data only
+![[recruiter-47-04-dei-audit.webp]]
+*The fairness findings for one interview. 1: the DEI Audit tab.*
 
 ## Step 3 — Spot patterns on Intelligence
 
@@ -130,11 +120,8 @@ Open the **Intelligence** tab (**Interview Intelligence**). It looks across all 
 
 Click **STAR Builder** to generate behavioural questions for a competency, with Situation, Task, Action and Result prompts and follow-ups you can copy.
 
-> [!screenshot] Screenshot needed: Video Interviews Intelligence tab
-> **Screen:** /dashboard/recruiter/video-interviews?tab=intelligence
-> **Show:** The **Intelligence** tab with the Interview Conversion Funnel, Evaluator Calibration and Candidate Experience cards, and the **STAR Builder** button.
-> **Highlight:** The conversion funnel.
-> **Data:** demo data only
+![[recruiter-47-05-interview-intelligence.webp]]
+*The Intelligence tab. 1: the Interview Conversion Funnel.*
 
 ## Step 4 — Use Rankings to decide who to watch first
 
@@ -146,11 +133,8 @@ Open the **Rankings** tab (**Smart Candidate Rankings**). It ranks completed int
 
 If speed or agreement is missing, that part is left out and the other weights are scaled to fit. Rankings are plain arithmetic, not AI. A candidate with no evaluator scores yet is not scored.
 
-> [!screenshot] Screenshot needed: Video interview Rankings
-> **Screen:** /dashboard/recruiter/video-interviews?tab=rankings
-> **Show:** The **Rankings** tab with the explainer, the three weight badges (Eval score, Speed, Consistency), and a ranked list of demo candidates with their composite and eval scores, the top one marked "Top Candidate".
-> **Highlight:** The weight badges.
-> **Data:** demo data only
+![[recruiter-47-06-video-interview-rankings.webp]]
+*The Rankings tab, with the top candidate first. 1: the three weights.*
 
 ## Pro tips
 

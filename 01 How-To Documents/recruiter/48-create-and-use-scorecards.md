@@ -2,7 +2,7 @@
 title: "Chapter 48 — Create and use scorecards"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, scorecards, evaluation, criteria, analytics]
 status: active
 user-types: [recruiter]
@@ -34,11 +34,8 @@ At the top are four figures: **Total Scorecards**, **Total Evaluations**, **Avg.
 | **360° Intel** | Scores against what happened next (Chapter 49) |
 | **Templates** | Ready-made scorecards by role |
 
-> [!screenshot] Screenshot needed: Scorecards Overview
-> **Screen:** /dashboard/recruiter/scorecards
-> **Show:** The Scorecards page on **Overview**: the four stat cards, the tab strip from Overview to Templates, the **Templates** and **Create Scorecard** buttons, and a few demo scorecard cards.
-> **Highlight:** The **Create Scorecard** button.
-> **Data:** demo data only
+![[recruiter-48-01-scorecards-overview.webp]]
+*The Overview tab of Scorecards. 1: Create Scorecard.*
 
 ## Step 1 — Start from a template
 
@@ -52,13 +49,8 @@ The scorecard form opens filled in. Change anything you like, then save.
 
 **AI Template Builder** drafts criteria for a role name you've typed in the form.
 
-![[r-ch18-scorecard-template-editor.png]]
-
-> [!screenshot] Screenshot needed: Scorecard templates (r-ch18-scorecard-template-editor.png)
-> **Screen:** /dashboard/recruiter/scorecards?tab=templates
-> **Show:** The Scorecards page on the **Templates** tab with the search, the category badges, and template cards listing each criterion with its weight and a **Use Template** button.
-> **Highlight:** One template's criteria list.
-> **Data:** demo data only
+![[recruiter-48-02-scorecard-templates.webp]]
+*The Templates tab. 1: a template's criteria, each with its weight.*
 
 ## Step 2 — Build or edit a scorecard
 
@@ -76,11 +68,8 @@ Click **Create Scorecard** (or **Save Changes** when editing).
 
 Use 5 to 8 criteria per scorecard. Fewer misses things. More and interviewers stop reading them.
 
-> [!screenshot] Screenshot needed: Create Scorecard dialog
-> **Screen:** /dashboard/recruiter/scorecards → Create Scorecard
-> **Show:** The **Create Scorecard** dialog with Name, Status, Description and Assign to Job filled, five criteria with weights adding to 100%, and the **AI Suggest Criteria** and **Add Criterion** buttons.
-> **Highlight:** The weights column.
-> **Data:** demo data only
+![[recruiter-48-03-create-scorecard.webp]]
+*A scorecard with five criteria. 1: the weights, which add up to 100.*
 
 ### Manage your scorecards
 
@@ -99,23 +88,20 @@ Each interviewer scores the candidate on the scorecard.
 
 Ask every interviewer on the panel to submit their own. Calibration and bias checks only work with more than one evaluator per candidate.
 
-> [!screenshot] Screenshot needed: Submit an evaluation
-> **Screen:** /dashboard/recruiter/scorecards → a scorecard → Evaluate
-> **Show:** The evaluation dialog with each criterion scored 1 to 5 (one showing its "Good" label), a comment on one criterion, the Overall Recommendation set to Yes, and the Weighted Score out of 5.0.
-> **Highlight:** The Weighted Score.
-> **Data:** demo data only
+![[recruiter-48-04-submit-an-evaluation.webp]]
+*An evaluation, ready to submit. 1: the Weighted Score.*
 
 ## Step 4 — Read the responses
 
-Open the **Responses** tab. Each evaluation shows its scorecard, the scores per criterion, the recommendation and the notes. Where several people scored the same candidate, it shows **Consensus Reached** or **Split Decision**.
+Open the **Responses** tab. Each evaluation shows its scorecard, the scores per criterion, the recommendation and the notes. To see whether your evaluators agree on a scorecard, go to **Overview** and click **View Responses** in the scorecard's menu. The window shows **Consensus Reached** or **Split Decision**.
 
 Filter by scorecard, recommendation, evaluator or score range (**High (4-5)**, **Mid (2.5-4)**, **Low (0-2.5)**), and sort by date or score. Click **Export CSV** to download the list.
 
-> [!screenshot] Screenshot needed: Scorecard Responses tab
-> **Screen:** /dashboard/recruiter/scorecards?tab=responses
-> **Show:** The **Responses** tab with the filter row, the **Export CSV** button, and a few demo evaluations, one marked "Split Decision".
-> **Highlight:** The "Split Decision" badge.
-> **Data:** demo data only
+![[recruiter-48-05-scorecard-responses.webp]]
+*The Responses tab, with its filters. 1: Export CSV.*
+
+![[recruiter-48-06-view-responses.webp]]
+*The window that View Responses opens on one scorecard. 1: Split Decision.*
 
 ## Step 5 — Read the results
 
@@ -133,11 +119,8 @@ Charts of **Score Distribution**, **Recommendation Breakdown**, **Criteria Perfo
 
 How well each scorecard separates candidates (**Effectiveness**), evaluator scoring profiles for building a balanced panel (**Panel Optimization**), a quality-of-hire score, and a **Forecast**. It needs at least 5 evaluations.
 
-> [!screenshot] Screenshot needed: Scorecard Analytics tab
-> **Screen:** /dashboard/recruiter/scorecards?tab=analytics
-> **Show:** The **Analytics** tab with Total Responses, Evaluators, Top Criterion and Most Differentiating at the top, and the Score Distribution and Criteria Performance charts.
-> **Highlight:** The Most Differentiating figure.
-> **Data:** demo data only
+![[recruiter-48-07-scorecard-analytics.webp]]
+*The Analytics tab. 1: Most Differentiating.*
 
 ## Scorecards and interview feedback
 

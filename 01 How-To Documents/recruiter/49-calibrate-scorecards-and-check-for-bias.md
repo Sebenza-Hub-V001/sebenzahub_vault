@@ -2,7 +2,7 @@
 title: "Chapter 49 — Calibrate scorecards and check for bias"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, scorecards, calibration, bias, fairness, interview-intelligence]
 status: active
 user-types: [recruiter]
@@ -42,11 +42,8 @@ What you see:
 - **Evaluator Pair Agreement** — for pairs who scored the same candidates: how many they shared, how often they agreed, and the average difference.
 - **Calibration Recommendations** — what to do, for example run a calibration session or add clearer descriptions for each score level.
 
-> [!screenshot] Screenshot needed: Scorecards Calibration tab
-> **Screen:** /dashboard/recruiter/scorecards?tab=calibration
-> **Show:** The **Calibration** tab with the Inter-Rater Reliability card (a percentage and its rating), Active Evaluators, Halo Effect Alerts, the evaluator table with the Leniency column, and the Leniency / Severity Index chart.
-> **Highlight:** The Inter-Rater Reliability percentage.
-> **Data:** demo data only
+![[recruiter-49-01-calibration-tab.webp]]
+*The Calibration tab. 1: Inter-Rater Reliability.*
 
 ### What to do with it
 
@@ -74,11 +71,8 @@ Four inner tabs:
 
 Below the tabs are recommendations, such as **Randomize Criteria Order**, **Add Behavioral Anchors**, **Use Absolute Standards** or **Schedule Calibration Session**.
 
-> [!screenshot] Screenshot needed: Scorecards Bias tab
-> **Screen:** /dashboard/recruiter/scorecards?tab=bias_detector
-> **Show:** The **Bias** tab with the Fairness Score, the Bias Alerts, Score-Rec Mismatches and Blind Spots Found figures, and the **Alerts** inner tab with one demo alert showing its Evidence and Fix.
-> **Highlight:** The alert's **Fix** line.
-> **Data:** demo data only
+![[recruiter-49-02-bias-alerts.webp]]
+*Two alerts on the Bias tab. 1: the Fix for an alert.*
 
 ## Live Cal.: benchmark yourself against the team
 
@@ -99,11 +93,8 @@ Open **Live Cal.** (it needs evaluations from several evaluators). You see:
 
 Click **Try Again** to score again, or **Done** to close.
 
-> [!screenshot] Screenshot needed: Benchmark Calibration dialog
-> **Screen:** /dashboard/recruiter/scorecards?tab=live_calibration → Benchmark Scoring → Reveal & Compare
-> **Show:** The **Benchmark Calibration** dialog after Reveal & Compare: "Alignment with team", your average against the team average, the per-criterion chart of Your Score against Team Average, and the Recommendation Comparison.
-> **Highlight:** The Alignment with team figure.
-> **Data:** demo data only
+![[recruiter-49-03-benchmark-calibration.webp]]
+*Your scores beside the team average, after Reveal & Compare. 1: Alignment with team.*
 
 ## 360° Intel: scores against what happened next
 
@@ -120,11 +111,8 @@ Four inner tabs:
 
 It also warns about low panel coverage, and when almost everyone (or almost no one) gets a positive recommendation.
 
-> [!screenshot] Screenshot needed: Scorecards 360° Intel tab
-> **Screen:** /dashboard/recruiter/scorecards?tab=interview_intel
-> **Show:** The **360° Intel** tab with the six summary figures (Candidates, Evaluations, Panel Reviewed, Interviewed, With Feedback, Pass Rate) and the **Pipeline Intel** inner tab's "Average Score by Pipeline Stage" chart.
-> **Highlight:** The Pass Rate figure.
-> **Data:** demo data only
+![[recruiter-49-04-interview-intel.webp]]
+*The 360° Intel tab, on Pipeline Intel. 1: Pass Rate.*
 
 ## A simple calibration routine
 

@@ -2,7 +2,7 @@
 title: "Chapter 44 — Build an interview kit"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, interview-kits, interview-questions, bias-check, ai-questions, employment-equity]
 status: active
 user-types: [recruiter]
@@ -37,11 +37,8 @@ The old AI Questions page is now **Interview Kits → AI Questions**.
 
 Everyone at your agency sees every kit. Candidates never see a kit.
 
-> [!screenshot] Screenshot needed: Interview Kits list
-> **Screen:** /dashboard/recruiter/interview-kits
-> **Show:** The Interview Kits page on the **Kits** tab: the tab strip from Kits to AI Questions, the **Create a kit** button, and a list of demo kits, each with its posting chip and ready ring.
-> **Highlight:** The **Create a kit** button.
-> **Data:** demo data only
+![[recruiter-44-01-interview-kits-list.webp]]
+*The Kits tab, with each kit's ready ring and posting. 1: Create a kit.*
 
 ## Step 1 — Create a kit
 
@@ -57,11 +54,8 @@ Click **Create a kit**. Choose how to start:
 
 Then fill in the **Name** (required), the **Stage** (required), the **Slot** (the minutes you book) and the **Posting** (optional). For pasted questions, set each one's category, difficulty and minutes. Click **Create the kit**.
 
-> [!screenshot] Screenshot needed: Create a kit slip
-> **Screen:** /dashboard/recruiter/interview-kits → Create a kit
-> **Show:** The **Create a kit** slip with the five starts (Blank, From a template, From a posting, Duplicate a kit, Paste questions), **From a template** chosen, a template picked, and Name, Stage, Slot and Posting filled in.
-> **Highlight:** The five starts.
-> **Data:** demo data only
+![[recruiter-44-02-create-a-kit.webp]]
+*A kit made from a library template. 1: the ways to start. 2: Create the kit.*
 
 ### The template library
 
@@ -101,13 +95,8 @@ Open the **AI Questions** tab. It needs your AI consent.
 
 The AI Questions tab also has a **Bank**, an **Interview Guide**, a **Scorecard**, **Practice**, **Analytics** and a **Bias Scanner**.
 
-![[r-ch18-ai-interview-questions-output.png]]
-
-> [!screenshot] Screenshot needed: Interview Kits AI Questions (r-ch18-ai-interview-questions-output.png)
-> **Screen:** /dashboard/recruiter/interview-kits?tab=ai-questions
-> **Show:** Interview Kits on the **AI Questions** tab, inner tab **Generate**, with Job Title, Seniority Level and Key Skills filled and a set of generated questions below, with **Save Set** and **Copy All** visible.
-> **Highlight:** **Copy All**
-> **Data:** demo data only
+![[recruiter-44-03-ai-questions.webp]]
+*A set of questions on the AI Questions tab. 1: Copy All.*
 
 ## Step 4 — Check for bias and legal risk
 
@@ -119,11 +108,8 @@ Open the **Bias** tab. It reads every question and follow-up against thirteen wo
 
 A question that touches a listed ground is only lawful when the job's inherent requirement is recorded on it. These are word patterns, so a clean scan is not a legal opinion.
 
-> [!screenshot] Screenshot needed: Interview Kits Bias tab
-> **Screen:** /dashboard/recruiter/interview-kits?tab=bias
-> **Show:** The **Bias** tab with one demo question flagged as Legal risk, the pattern it matched, and the suggested rewrite.
-> **Highlight:** The suggested rewrite.
-> **Data:** demo data only
+![[recruiter-44-04-bias-tab.webp]]
+*A question marked Legal risk on the Bias tab. 1: Instead, the suggested rewrite.*
 
 ## Step 5 — Check the kit's health
 

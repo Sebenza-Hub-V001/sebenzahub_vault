@@ -2,7 +2,7 @@
 title: "Chapter 53 — Get the pay right"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, offers, salary-benchmarking, salary-calculator, paye, acceptance-predictor, compare-offers]
 status: active
 user-types: [recruiter]
@@ -37,11 +37,8 @@ Open the **Pay** tab. It answers one question: is every live offer lawful and in
 
 Each problem row carries its fix: **Change the pay**, or **Edit the band** when the band itself is wrong (Chapter 51).
 
-> [!screenshot] Screenshot needed: Offers Pay tab
-> **Screen:** /dashboard/recruiter/offers?tab=pay
-> **Show:** The **Pay** tab: the verdict, **The book's pay** card, and **Where each live offer sits** with demo offers on their band scales, one marked outside the band with **Change the pay** and **Edit the band**.
-> **Highlight:** The row outside the band and its two buttons.
-> **Data:** demo data only
+![[recruiter-53-01-offers-pay-tab.webp]]
+*The Pay tab. 1: an offer above the top of its band. 2: the button that changes its pay.*
 
 At the foot, the **Pay tools** card lists the three tools. Click **Open the pay tools** to open them. They sit on three sub-tabs: **Benchmarking**, **Salary Calculator** and **Predictor**.
 
@@ -56,11 +53,8 @@ To add one, click **Add Benchmark** and fill in:
 - **Salary Percentiles (ZAR Annual)** — the minimum, the 25th percentile, the **Median** (required), the 75th percentile and the maximum.
 - **Sample Size** — how many salaries the numbers come from.
 
-> [!screenshot] Screenshot needed: Add Benchmark
-> **Screen:** /dashboard/recruiter/offers?tab=pay-tools&pay=benchmarking → Add Benchmark
-> **Show:** The **Add Benchmark** form for a demo role: Job Title, Industry, Region, Experience Level, Source, and the five salary percentiles with a sample size.
-> **Highlight:** The **Median** field.
-> **Data:** demo data only
+![[recruiter-53-02-add-benchmark.webp]]
+*The Add New Benchmark form. 1: Median, the one salary figure you must fill in.*
 
 Then use the page's tabs:
 
@@ -81,6 +75,7 @@ The **Overall Competitiveness Score** at the top shows the share of your offers 
 > **Show:** The Benchmarking **Compare** tab with a demo offer and a benchmark picked, showing the **Market Position Analysis**: the offer's place on the range and its distance from the median.
 > **Highlight:** The **Market Position Analysis**.
 > **Data:** demo data only
+> **Not taken yet:** this page does not open in the current app once a benchmark is saved.
 
 ## Step 3 — Work out take-home and cost to company
 
@@ -90,13 +85,8 @@ The **Salary Calculator (ZA)** uses the 2026/2027 tax year rates (1 March 2026 t
 - **Cost-to-Company** — what the client pays in total, including employer UIF, SDL, employer medical aid and pension.
 - **Net → Gross** — when a candidate asks for a take-home number, enter the **Target monthly net (R)** to find the **Required gross**.
 
-![[r-ch20-salary-calculator-gross-to-net.png]]
-
-> [!screenshot] Screenshot needed: Salary Calculator, Gross to Net (r-ch20-salary-calculator-gross-to-net.png)
-> **Screen:** /dashboard/recruiter/offers?tab=pay-tools&pay=calculator
-> **Show:** The **Salary Calculator** in **Gross → Net** mode with a monthly gross entered and the take-home result, with PAYE, UIF and the medical credit shown.
-> **Highlight:** The take-home figure.
-> **Data:** demo data only
+![[recruiter-53-03-salary-calculator.webp]]
+*The calculator on Gross to Net. 1: the monthly take-home pay.*
 
 **Quote take-home, not gross.** South African candidates anchor on what lands in their account. Show the client the **Cost-to-Company** figure, so nobody is surprised by the employer's costs.
 
@@ -112,11 +102,8 @@ To run a prediction, open **Predict**:
 
 The result, **Will They Accept?**, shows a probability with its **Positive factors**, **Risk factors** and **Suggestions**.
 
-> [!screenshot] Screenshot needed: Offer Acceptance Predictor result
-> **Screen:** /dashboard/recruiter/offers?tab=pay-tools&pay=predictor → Predict
-> **Show:** The **Predict** tab with a demo offer quick-filled and the **Will They Accept?** result: the probability, positive factors, risk factors and suggestions.
-> **Highlight:** The probability.
-> **Data:** demo data only
+![[recruiter-53-04-offer-predictor.webp]]
+*A prediction for one offer. 1: the chance that the candidate accepts.*
 
 The Predictor has more tabs for deeper work: **Overview**, **Batch** (up to 10 offers at once), **What-If** (change salary, benefits or work arrangement and see the effect), **Negotiate**, **X-Ray**, **CTC Calc**, **Counter Intel** (what the candidate's current employer may counter with), **Insights**, **Analytics** and **History**.
 
@@ -131,11 +118,8 @@ Open the **Compare** tab to put two or three offers next to each other. Add an o
 
 The table shows only the terms where the offers differ, plus each offer's place in its band. What they agree on is one line. Nothing is scored and there is no winner. Click **Remove** to take an offer out.
 
-> [!screenshot] Screenshot needed: Compare offers
-> **Screen:** /dashboard/recruiter/offers?tab=compare
-> **Show:** The **Compare** tab with two demo offers for the same role: the picker with their chips, the verdict on the pay spread, and the table of differing terms.
-> **Highlight:** The verdict on the pay spread.
-> **Data:** demo data only
+![[recruiter-53-05-compare-offers.webp]]
+*Two offers for the same role on the Compare tab. 1: the spread in pay.*
 
 ## Pro tips
 

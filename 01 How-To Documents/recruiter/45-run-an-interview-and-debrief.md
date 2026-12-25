@@ -2,7 +2,7 @@
 title: "Chapter 45 — Run an interview and debrief"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, interviews, interview-kits, debrief, scorecards, interview-notes]
 status: active
 user-types: [recruiter]
@@ -37,11 +37,8 @@ Open the interview in **Scheduling** and click its **Prep** tab:
 
 Read the CV too. Five minutes of prep is the best thing you can do before an interview.
 
-> [!screenshot] Screenshot needed: Interview Prep tab
-> **Screen:** /dashboard/recruiter/scheduling → an interview → Prep
-> **Show:** An upcoming interview's **Prep** tab with "What they score", "A plan for 45 minutes" and the "Prep with AI" card with its **Generate prep with AI · 1 credit** button.
-> **Highlight:** The plan for the interview's length.
-> **Data:** demo data only
+![[recruiter-45-01-interview-prep.webp]]
+*The Prep tab of an interview. 1: the plan for the interview's length.*
 
 ## During: run the interview with your kit
 
@@ -58,11 +55,8 @@ Open **Interview Kits → Run**.
 
 If the kit has a Legal risk question, a warning tells you to fix it first on the Bias tab ([[01 How-To Documents/recruiter/44-build-an-interview-kit|Chapter 44 — Build an interview kit]]).
 
-> [!screenshot] Screenshot needed: Run tab set-up
-> **Screen:** /dashboard/recruiter/interview-kits?tab=run
-> **Show:** The **Run** tab's "Set up the interview" card with Kit, Candidate, Interviewer, Format and Language in the room filled, and the **Start the interview** button.
-> **Highlight:** The **Candidate** field and **Start the interview**.
-> **Data:** demo data only
+![[recruiter-45-02-set-up-the-interview.webp]]
+*The set-up card on the Run tab. 1: Candidate. 2: Start the interview.*
 
 ### Ask each question
 
@@ -77,11 +71,8 @@ The run shows one question at a time with:
 
 Click **Next question**, or **Previous** to go back. **Exit without saving** leaves the run.
 
-> [!screenshot] Screenshot needed: Run tab question card
-> **Screen:** /dashboard/recruiter/interview-kits?tab=run (during a run)
-> **Show:** The run strip (kit, candidate, format, version, "Question 2 of 6", the clock), the question card with STAR prompts, the Notes box, the 1 to 5 rating, the Prompts panel and the red-flag chips.
-> **Highlight:** The 1 to 5 rating and the red-flag chips.
-> **Data:** demo data only
+![[recruiter-45-03-ask-a-question.webp]]
+*One question during a run. 1: Rate this answer. 2: the red flags to tap.*
 
 ### Score the candidate
 
@@ -109,11 +100,8 @@ Mark the interview held, then open its **Feedback** tab in Scheduling and click 
 
 Once scorecards are in, the interview's **Feedback** tab shows **The debrief**. Click **Write the debrief · 1 credit**. AI summarises what the panel wrote: where they agree and differ, blind spots and next steps. It reads the scorecards only. A person decides.
 
-> [!screenshot] Screenshot needed: Interview Feedback tab with debrief
-> **Screen:** /dashboard/recruiter/scheduling → an interview → Feedback
-> **Show:** A held interview's **Feedback** tab with two demo scorecards (recommendation, overall, each criterion) and "The debrief" card with **Write the debrief · 1 credit**.
-> **Highlight:** The **Write the debrief · 1 credit** button.
-> **Data:** demo data only
+![[recruiter-45-04-interview-feedback.webp]]
+*Two scorecards on the Feedback tab of a held interview. 1: Write the debrief.*
 
 ### In Interview Kits: the Debrief tab
 
@@ -128,11 +116,8 @@ Click **Add an evaluator** to add a second interviewer's scores. Click **Copy th
 
 **Tell the candidate the outcome** writes a WhatsApp message with the decision and what the panel assessed, never a score, a note or a name. It can't be sent from the page yet: copy it and send it from your own WhatsApp.
 
-> [!screenshot] Screenshot needed: Interview Kits Debrief tab
-> **Screen:** /dashboard/recruiter/interview-kits?tab=debrief
-> **Show:** The **Debrief** tab for one demo candidate with two evaluators: the head figures (Evaluators, Agreement, Weighted score, Consensus), the "Scores by criterion" table with one Divergent row, and the "Start here:" line.
-> **Highlight:** The Divergent row and "Start here:".
-> **Data:** demo data only
+![[recruiter-45-05-debrief-tab.webp]]
+*Two evaluators on the Debrief tab. 1: a Divergent score. 2: Start here.*
 
 ## Pro tips
 

@@ -2,7 +2,7 @@
 title: "Chapter 46 — Run video interviews"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, video-interviews, async-interviews, live-rooms, interview-templates, popia]
 status: active
 user-types: [recruiter]
@@ -40,13 +40,8 @@ Open **Video Interviews** in the side menu (Interview): [https://www.sebenzahub.
 | Starter | 10 a month, with AI analysis |
 | Growth and above | Unlimited, with AI analysis |
 
-![[r-ch19-video-interview-session.png]]
-
-> [!screenshot] Screenshot needed: Video Interviews dashboard (r-ch19-video-interview-session.png)
-> **Screen:** /dashboard/recruiter/video-interviews
-> **Show:** The Video Interviews page on the **Dashboard** tab: the stat tiles (including Evaluated and Avg AI Score), the **New Interview** button and the tab strip from Dashboard to Video Analysis.
-> **Highlight:** The **New Interview** button.
-> **Data:** demo data only
+![[recruiter-46-01-video-interviews-dashboard.webp]]
+*The Dashboard tab of Video Interviews. 1: New Interview.*
 
 ## The two modes
 
@@ -75,11 +70,8 @@ Each interview is for one candidate. To invite several people at once with the s
 
 The candidate gets a unique link. If the invite didn't go, use **Resend Invite**. Before the camera starts, they're told what's being recorded and why, and must agree. Their agreement is recorded under POPIA. Each answer is recorded separately, so you can jump straight to a specific answer.
 
-> [!screenshot] Screenshot needed: Create Video Interview dialog
-> **Screen:** /dashboard/recruiter/video-interviews → New Interview
-> **Show:** The **Create Video Interview** dialog with Interview Type set to On-Demand (Async), candidate name and email, Max Retakes, Time Limit per Question, Complete by, the questions box with **AI Generate**, and the **Create Interview** button.
-> **Highlight:** **Interview Type** and **AI Generate**.
-> **Data:** demo data only
+![[recruiter-46-02-create-video-interview.webp]]
+*The Create Video Interview window. 1: Interview Type. 2: AI Generate.*
 
 ### Questions that work
 
@@ -98,11 +90,8 @@ Open the **Interviews** tab to see every video interview and its status. Click o
 
 On **Live Rooms**, click **New Room**, then copy the **Candidate link** for the candidate and the **Panel link** for your panel. Room settings include a waiting room, screen share, **In-Room Chat** and **Auto Record** (on by default) if you want the session recorded.
 
-> [!screenshot] Screenshot needed: Live room links
-> **Screen:** /dashboard/recruiter/video-interviews → Live Rooms
-> **Show:** The **Live Rooms** tab with one room card showing its settings badges and the **Candidate link** and **Panel link** buttons.
-> **Highlight:** The **Candidate link** and **Panel link** buttons.
-> **Data:** demo data only
+![[recruiter-46-03-live-room-links.webp]]
+*Two rooms on the Live Rooms tab. 1: Candidate link. 2: Panel link.*
 
 ### Recording consent
 
@@ -118,11 +107,8 @@ Templates save a question set you use often, so every candidate for a role gets 
 
 Or click **AI Generator** to draft questions with AI first. Built-in templates are marked **Built-in**. On any template, **Use Template** opens a new interview with its questions filled in. The template's menu has **Clone**, which makes a copy you can change, and **Delete**.
 
-> [!screenshot] Screenshot needed: Video interview templates
-> **Screen:** /dashboard/recruiter/video-interviews?tab=templates
-> **Show:** The **Templates** tab ("Interview Templates") with the **AI Generator** and **New Template** buttons and a few template cards, one marked **Built-in**, each with **Use Template**.
-> **Highlight:** The **New Template** button.
-> **Data:** demo data only
+![[recruiter-46-04-video-interview-templates.webp]]
+*The Templates tab, with one template marked Built-in. 1: New Template.*
 
 ## Step 5 — Brand the interview and set automations
 
@@ -131,11 +117,8 @@ Open **Settings**:
 - **Interview Branding** — your company name, colours, a welcome message and a thank-you message on the candidate's interview page. A preview shows how it looks.
 - **Interview Automations** — click **New Automation** to set what happens on interview events, such as reminders and what happens when an interview passes its deadline.
 
-> [!screenshot] Screenshot needed: Video interview settings
-> **Screen:** /dashboard/recruiter/video-interviews?tab=settings
-> **Show:** The **Settings** tab with the Interview Branding card (Company Name, Primary Color, Welcome Message, Thank You Message, the preview) and the Interview Automations card with **New Automation**.
-> **Highlight:** The branding preview.
-> **Data:** demo data only
+![[recruiter-46-05-video-interview-settings.webp]]
+*The Settings tab, with your branding and an automation. 1: the preview.*
 
 ## When to use video, and when to skip it
 
