@@ -2,7 +2,7 @@
 title: "Chapter 79 — Track B-BBEE and diversity"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, compliance, bbbee, diversity, transformation, employment-equity]
 status: active
 user-types: [recruiter]
@@ -50,13 +50,8 @@ The first time you open B-BBEE, it says **Set Up Your B-BBEE Scorecard**. Click 
 
 The **Overview** then shows each element's score against its target, and your current level.
 
-![[r-ch28-bbbee-scorecard-tracker.png]]
-
-> [!screenshot] Screenshot needed: B-BBEE scorecard (r-ch28-bbbee-scorecard-tracker.png)
-> **Screen:** /dashboard/recruiter/ee-reports → **B-BBEE** → **Overview**
-> **Show:** The B-BBEE tab strip and the Overview scorecard with each element's score against its target and the current level.
-> **Highlight:** The element scores.
-> **Data:** demo data only
+![[recruiter-79-01-scorecard.webp]]
+*The B-BBEE Overview with demo scores. 1: the first of the element scores.*
 
 ### Step 2 — Keep your certificates
 
@@ -64,21 +59,15 @@ On **Certs**, click **Add Certificate** to keep track of B-BBEE certificates, wi
 
 Only a SANAS-accredited verification agency can issue a valid B-BBEE certificate. The **Agencies** tab lists **SANAS-Accredited Verification Agencies**, and shows the **Sector Charter Codes & Scoring Weights** for each sector.
 
-> [!screenshot] Screenshot needed: Add Certificate
-> **Screen:** /dashboard/recruiter/ee-reports?tab=bbbee → **Certs** → **Add Certificate**
-> **Show:** The **Add Certificate** dialog with a demo certificate number, a demo verification agency, issue and expiry dates, level, total score and turnover category.
-> **Highlight:** The **Expiry Date** field.
-> **Data:** demo data only
+![[recruiter-79-02-certificate.webp]]
+*The Add Certificate window, filled in. 1: Expiry Date.*
 
 ### Step 3 — Record your placements' impact
 
 On **Placements**, click **Record Placement** to record each placement's impact: the **Candidate Name**, **Email**, **Job Title**, **Client Name**, **Occupational Level**, **Contract Type**, **Placement Date** and **Est. Points Impact**. Under **Demographics**, tick whether the person is **Black (African, Coloured, Indian)**, **Female**, **Youth (Under 35)** or **Disabled**. Click **Save**.
 
-> [!screenshot] Screenshot needed: Record Placement Impact
-> **Screen:** /dashboard/recruiter/ee-reports?tab=bbbee → **Placements** → **Record Placement**
-> **Show:** The **Record Placement Impact** dialog with a demo candidate, job, client, occupational level, contract type and points impact, and two Demographics boxes ticked.
-> **Highlight:** The Demographics checkboxes.
-> **Data:** demo data only
+![[recruiter-79-03-placement-impact.webp]]
+*The Record Placement Impact window, filled in. 1: Demographics.*
 
 ### Step 4 — Track your clients' scorecards
 
@@ -92,11 +81,8 @@ On **Placements**, click **Record Placement** to record each placement's impact:
 
 On **Report**, click **Download PDF Report** to make a **B-BBEE Compliance Report** with your level, element scores, transformation placements, skills development and certificate status. The report is for internal use; B-BBEE verification must be done by a SANAS-accredited agency.
 
-> [!screenshot] Screenshot needed: B-BBEE Compliance Report Generator
-> **Screen:** /dashboard/recruiter/ee-reports?tab=bbbee → **Report**
-> **Show:** The **Compliance Report Generator** heading, the note listing what the report includes, and the **Download PDF Report** button.
-> **Highlight:** The **Download PDF Report** button.
-> **Data:** demo data only
+![[recruiter-79-04-compliance-report.webp]]
+*The Report tab with demo scores. 1: Download PDF Report.*
 
 To hide identifying details while you screen candidates, see [[01 How-To Documents/recruiter/40-use-blind-hiring|Chapter 40 — Use blind hiring]].
 
@@ -120,13 +106,11 @@ Placed:       18% women
 
 Here the pool was balanced, but the biggest drop is at screening. That's where to look. Check your knock-outs, your CV screening and your screening bot ([[01 How-To Documents/recruiter/20-set-up-screening-for-a-job|Chapter 20 — Set up screening for a job]]). The analytics show you *where* to look, not *why*.
 
-![[r-ch26-diversity-pipeline-stages.png]]
+![[recruiter-79-05-pipeline-form.webp]]
+*The Pipeline Analysis form, filled in with demo numbers. 1: Run Comprehensive Diversity Analysis.*
 
-> [!screenshot] Screenshot needed: Diversity Pipeline Analysis (r-ch26-diversity-pipeline-stages.png)
-> **Screen:** /dashboard/recruiter/ee-reports → **Diversity Analytics** → **Pipeline Analysis**
-> **Show:** The **AI-Powered Pipeline Analysis** card with demo stage figures in **Pipeline Demographics**, the Company EE Goals and Industry fields, and the results after **Run Comprehensive Diversity Analysis**.
-> **Highlight:** The stage with the biggest drop in the results.
-> **Data:** demo data only
+![[recruiter-79-06-pipeline-result.webp]]
+*A demo result. 2: the biggest drop, at Interview.*
 
 ### Warning signs
 
@@ -140,11 +124,8 @@ There's no single "right" number. It depends on the role, the client's EE target
 
 Your clients have EE targets. On **Goals & Targets**, click **Add Goal** to set a target for a designated group. In **Create Diversity Goal**, give it a **Goal Name**, pick the **Category** and **Target Group**, and set the **Target %**, **Current %**, **Occupational Level** and **Deadline**. Add a **Department (optional)** and **Notes (optional)**, then click **Create Goal**. Track progress against it from the same tab.
 
-> [!screenshot] Screenshot needed: Create Diversity Goal
-> **Screen:** /dashboard/recruiter/ee-reports?tab=diversity → **Goals & Targets** → **Add Goal**
-> **Show:** The **Create Diversity Goal** dialog with a demo goal "Increase Black representation at Senior Management", a target group, target and current percentages, a level and a deadline.
-> **Highlight:** The **Create Goal** button.
-> **Data:** demo data only
+![[recruiter-79-07-diversity-goal.webp]]
+*The Create Diversity Goal window, filled in. 1: Create Goal.*
 
 ### Step 3 — Use the other checks
 

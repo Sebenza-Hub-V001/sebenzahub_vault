@@ -2,7 +2,7 @@
 title: "Chapter 82 — Run marketing campaigns"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, marketing, campaigns, content-studio, audiences, social-media]
 status: active
 user-types: [recruiter]
@@ -29,18 +29,16 @@ This chapter covers the first four tabs. Events, Nurture, Advocacy, Autopilot an
 
 1. Open **Campaigns** and click **New Campaign** (or **Create Campaign** if you have none yet).
 2. Give it a **Campaign Name**, such as "Q1 Senior Dev Hiring Push".
-3. Pick the **Channel**: LinkedIn, Facebook, Instagram, Twitter/X, Google Ads, Email, Job Board or Career Site.
+3. Pick the **Channel**: LinkedIn, Facebook, Instagram, Twitter/X, Google Ads, Email, Job Board or Career Site. For **Job Board**, also pick the **Job to advertise** and turn on the **Boards** you want.
 4. Write the objective and target in **Description**.
 5. Add a **Budget (ZAR)**, a **Start Date** and an **End Date** if you have them.
 6. Click **Create Campaign**. It starts as a **Draft**.
 
-![[r-ch30-campaign-builder.png]]
+![[recruiter-82-01-channel-list.webp]]
+*The Create Campaign window with the Channel list open. 1: Channel.*
 
-> [!screenshot] Screenshot needed: Create a campaign (r-ch30-campaign-builder.png)
-> **Screen:** /dashboard/recruiter/recruitment-marketing → **Campaigns** → **New Campaign**
-> **Show:** The Create Campaign dialog with Campaign Name, the Channel list open (LinkedIn, Facebook, Instagram, Twitter/X, Google Ads, Email, Job Board, Career Site), Description, Budget (ZAR), Start Date and End Date.
-> **Highlight:** The **Channel** list.
-> **Data:** demo data only
+![[recruiter-82-02-job-board-campaign.webp]]
+*With Job Board picked, you also choose the job and the boards.*
 
 ### Run it
 
@@ -52,11 +50,8 @@ Each campaign card shows its status, channel, impressions, clicks, applications,
 
 Use the search box and the status filter (**All Status**, **Draft**, **Active**, **Paused**, **Completed**) to find a campaign.
 
-> [!screenshot] Screenshot needed: Campaign list
-> **Screen:** /dashboard/recruiter/recruitment-marketing → **Campaigns**
-> **Show:** The Campaign Overview counters at the top, the search box and status filter, and two or three campaign cards with their status badge, channel badge, figures, budget bar and the **Launch** or **Pause** button.
-> **Highlight:** The **Launch** button on a draft campaign.
-> **Data:** demo data only
+![[recruiter-82-03-campaign-list.webp]]
+*Three demo campaigns. 1: Launch, on a draft campaign.*
 
 ## 2. Write the content in Content Studio
 
@@ -70,11 +65,8 @@ Use the search box and the status filter (**All Status**, **Draft**, **Active**,
 
 Use the type filter to find content later. Read everything the AI writes before you use it.
 
-> [!screenshot] Screenshot needed: Create marketing content
-> **Screen:** /dashboard/recruiter/recruitment-marketing → **Content Studio** → **Create Content**
-> **Show:** The Create Marketing Content dialog with Content Type set to Job Advertisement, the Channel, Title / Headline, the Content Body filled in, the **AI Generate** button, CTA Text and Tags.
-> **Highlight:** The **AI Generate** button.
-> **Data:** demo data only
+![[recruiter-82-04-create-content.webp]]
+*The Create Marketing Content window, filled in. 1: AI Generate.*
 
 ## 3. Define who it's for in Audiences
 
@@ -85,11 +77,8 @@ Use the type filter to find content later. Read everything the AI writes before 
 5. Fill in the **Job Titles**, **Skills**, **Locations** and **Industries**, separated by commas, and the **Min Experience** and **Max Experience** in years.
 6. Click **Create Audience**.
 
-> [!screenshot] Screenshot needed: Create a target audience
-> **Screen:** /dashboard/recruiter/recruitment-marketing → **Audiences** → **Create Audience**
-> **Show:** The Create Target Audience dialog filled in: Audience Name, Audience Type (Candidate Persona), Estimated Size, Job Titles, Skills, Locations, Industries and the experience range.
-> **Highlight:** The **Audience Type** list.
-> **Data:** demo data only
+![[recruiter-82-05-create-audience.webp]]
+*The Create Target Audience window, filled in. 1: Audience Type.*
 
 A clear audience keeps your content focused. Write for one kind of person at a time.
 
@@ -105,11 +94,8 @@ Sebenza Hub keeps your posts and their dates here as your plan. It doesn't post 
 
 Use the platform filter to see one network at a time.
 
-> [!screenshot] Screenshot needed: Plan a social post
-> **Screen:** /dashboard/recruiter/recruitment-marketing → **Social Media** → **New Post**
-> **Show:** The Create Social Post dialog with Platform set to LinkedIn, the Content filled in, the **AI Generate** button, Hashtags and the Schedule date, and the **Schedule Post** button.
-> **Highlight:** The **Schedule (optional)** field.
-> **Data:** demo data only
+![[recruiter-82-06-social-post.webp]]
+*The Create Social Post window, filled in. 1: Schedule (optional).*
 
 ## 5. The other tabs
 

@@ -2,7 +2,7 @@
 title: "Chapter 76 — Keep your POPIA records"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, compliance, popia, information-officer, data-map, training, dpa, audit-trail]
 status: active
 user-types: [recruiter]
@@ -41,11 +41,11 @@ POPIA section 55 requires an **Information Officer**. They handle DSARs, breache
 
 Each officer's card shows **Registered** or **Not Registered**, and **Trained** once their training is done. When you've registered them with the Information Regulator, click **Mark Registered**. When they've finished their training, click **Mark Trained**. Add your deputies the same way.
 
-> [!screenshot] Screenshot needed: Appoint Information Officer
-> **Screen:** /dashboard/recruiter/compliance → **Officers**
-> **Show:** The **Appoint Information Officer** dialog open over the Officers tab ("Appoint an Information Officer or Deputy IO as required by POPIA Section 55"), with a demo name filled in.
-> **Highlight:** The **Appoint Officer** button and the dialog's **Appoint** button.
-> **Data:** demo data only
+![[recruiter-76-01-officers.webp]]
+*The Officers tab. 1: Appoint Officer.*
+
+![[recruiter-76-02-appoint-officer.webp]]
+*The Appoint Information Officer form, filled in. 2: Appoint.*
 
 ## 2. Map your data
 
@@ -66,11 +66,8 @@ The **Data Map** is your inventory of personal information: what you collect, wh
 
 Add one entry for each kind of processing, such as CVs, interview recordings and background checks. To remove an entry, click the bin on its card.
 
-> [!screenshot] Screenshot needed: Data Map entries
-> **Screen:** /dashboard/recruiter/compliance?tab=data-mapping
-> **Show:** Two or three demo data map cards, each with its category and legal basis badges, data elements, source, storage, retention, responsible person and purpose, one with the **Cross-border** badge.
-> **Highlight:** The **Add Entry** button.
-> **Data:** demo data only
+![[recruiter-76-03-data-map.webp]]
+*The Data Map with demo entries. 1: Add Entry.*
 
 ## 3. Record your data processing agreements (DPAs)
 
@@ -84,11 +81,8 @@ A DPA is your agreement with a company that processes personal data for you, suc
 
 A new agreement is a **Draft**. Click **Activate** once it's signed. An active agreement shows **Unverified** until you click **Verify**, after you've checked the processor really meets the terms. Each card shows a tick or a cross for each clause. The counters at the top show **Total**, **Active**, **Unverified** and **Expiring Soon**.
 
-> [!screenshot] Screenshot needed: DPAs list
-> **Screen:** /dashboard/recruiter/compliance?tab=dpas
-> **Show:** The four counters and two demo agreements: one **Draft** with **Activate**, and one active and **Unverified** with **Verify**, with the clause ticks (Breach notification, Sub-processor, Data return).
-> **Highlight:** The **Verify** button.
-> **Data:** demo data only
+![[recruiter-76-04-agreements-list.webp]]
+*The list of data processing agreements. 1: Verify.*
 
 ## 4. Track your team's POPIA training
 
@@ -101,11 +95,8 @@ The table lists each person, their module and status. Click **Start** when they 
 
 Having no POPIA training records at all lowers your compliance score as much as overdue training does.
 
-> [!screenshot] Screenshot needed: POPIA training
-> **Screen:** /dashboard/recruiter/compliance?tab=training
-> **Show:** The counters, the **Training Modules** card with completion bars, and the table with demo team members, their modules and statuses, with **Start** and **Complete** on an unfinished row.
-> **Highlight:** The **Assign Training** button.
-> **Data:** demo data only
+![[recruiter-76-05-training.webp]]
+*The training list. 1: Assign Training.*
 
 ## 5. Track your filings with the Information Regulator
 
@@ -118,11 +109,8 @@ Keep every filing and letter to the Information Regulator in one place: your Inf
 
 A new filing is a **Draft**. Click **Submit** once you've sent it; the date is recorded. When the Regulator confirms receipt, click **Acknowledged**. After that, use **Update...** to mark it **Approved**, **Rejected** or **Completed**. A filing past its due date that isn't done shows **Overdue!**.
 
-> [!screenshot] Screenshot needed: Regulatory filings
-> **Screen:** /dashboard/recruiter/compliance?tab=filings
-> **Show:** The counters (Total, Submitted, Completed, Overdue) and demo filings: a **Draft** IO registration with **Submit**, and a submitted breach notification with **Acknowledged**.
-> **Highlight:** The **New Filing** button.
-> **Data:** demo data only
+![[recruiter-76-06-filings.webp]]
+*The regulatory filings. 1: New Filing.*
 
 ## 6. Use the Audit Trail
 
@@ -141,13 +129,8 @@ The **Audit Trail** records who did what, and when, across the platform. It's fo
 
 At the top, **Compliance Report** opens a **Compliance Readiness Report**, and **CSV** and **JSON** download the trail.
 
-![[r-ch28-audit-trail-timeline.png]]
-
-> [!screenshot] Screenshot needed: Audit Trail Activity Feed (r-ch28-audit-trail-timeline.png)
-> **Screen:** /dashboard/recruiter/compliance → **Audit Trail** → **Activity Feed**
-> **Show:** The Audit Trail tabs and the Activity Feed with the search box ("Search actions, entities, URLs...") and the severity filter, listing demo actions with names, times and places.
-> **Highlight:** The search box.
-> **Data:** demo data only
+![[recruiter-76-07-audit-trail.webp]]
+*The Audit Trail activity feed with demo entries. 1: the search box.*
 
 ### Anomalies
 
@@ -163,11 +146,8 @@ On **Watch Rules**, click **New Watch Rule** to be alerted to risky actions.
 4. Choose **Notify Via** (**In-App Notification**, **Email** or **Webhook**) and a **Cooldown (minutes)**.
 5. Click **Create Rule**.
 
-> [!screenshot] Screenshot needed: Create Watch Rule
-> **Screen:** /dashboard/recruiter/compliance → **Audit Trail** → **Watch Rules** → **New Watch Rule**
-> **Show:** The **Create Watch Rule** dialog with a demo rule "Excessive data exports": Threshold type, a severity, the condition Export count / Greater than / 100, and Notify Via set to Email.
-> **Highlight:** The **Create Rule** button.
-> **Data:** demo data only
+![[recruiter-76-08-watch-rule.webp]]
+*The Create Watch Rule form, filled in. 1: Create Rule.*
 
 ### When the audit trail saves you
 

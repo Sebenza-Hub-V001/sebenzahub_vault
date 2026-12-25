@@ -2,7 +2,7 @@
 title: "Chapter 83 — Grow your reach"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, marketing, events, nurture, advocacy, autopilot, brand-health]
 status: active
 user-types: [recruiter]
@@ -36,11 +36,8 @@ Career fairs, webinars and open days put you in front of people who aren't looki
 
 Each event card shows its type, status, a **Virtual** badge for online events, and its **Registered**, **Attended**, **Leads** and **Applications** figures. The counters at the top add these up across all your events.
 
-> [!screenshot] Screenshot needed: Create a recruitment event
-> **Screen:** /dashboard/recruiter/recruitment-marketing → **Events** → **New Event**
-> **Show:** The Create Recruitment Event dialog with Event Name, Event Type (Career Fair), Description, the **Virtual Event** switch, Location, Start Date, End Date, Capacity, Budget (ZAR) and Tags.
-> **Highlight:** The **Event Type** list.
-> **Data:** demo data only
+![[recruiter-83-01-create-event.webp]]
+*The Create Recruitment Event window, filled in. 1: Event Type.*
 
 Tip: put the QR code for your brand page or career site on your stand and handouts (Chapters 80 and 81).
 
@@ -59,11 +56,8 @@ Each sequence card has a switch to mark it **Active** or **Inactive**, and shows
 
 Nurture is where you plan the sequence. It doesn't send the messages for you. To send timed emails to candidates automatically, set up an email sequence: see [[01 How-To Documents/recruiter/60-set-up-email-sequences|Chapter 60 — Set up email sequences]].
 
-> [!screenshot] Screenshot needed: Create a nurture sequence
-> **Screen:** /dashboard/recruiter/recruitment-marketing → **Nurture** → **New Sequence**
-> **Show:** The Create Nurture Sequence dialog with Sequence Name, Description, Trigger (Candidate Added to Pool), Target Audience, and three Sequence Steps (Email, Wait, Email) with their delay, subject line and message.
-> **Highlight:** The **Add Step** button.
-> **Data:** demo data only
+![[recruiter-83-02-nurture-sequence.webp]]
+*The Create Nurture Sequence window with three steps. 1: Add Step.*
 
 ## 3. Turn your team into advocates
 
@@ -91,11 +85,8 @@ When an advocate shares a post, click **Record Share** beside their name. Enter 
 
 The counters at the top show **Total Shares**, **Total Reach**, **Total Clicks** and **Referrals**.
 
-> [!screenshot] Screenshot needed: Advocacy leaderboard
-> **Screen:** /dashboard/recruiter/recruitment-marketing → **Advocacy**
-> **Show:** The four counters (Total Shares, Total Reach, Total Clicks, Referrals), the **Add Advocate** and **Create Shareable Content** buttons, the Advocacy Leaderboard with three demo advocates, their level badges, shares, reach and points, and the **Record Share** button, and the Shareable Content Library below.
-> **Highlight:** The **Record Share** button.
-> **Data:** demo data only
+![[recruiter-83-03-advocacy.webp]]
+*The Advocacy tab with demo numbers. 1: Record Share.*
 
 ## 4. Get suggestions from Autopilot
 
@@ -108,11 +99,8 @@ Autopilot looks at your campaigns and suggests how to improve them.
 
 Autopilot doesn't change your campaigns on its own. You decide what to act on.
 
-> [!screenshot] Screenshot needed: Autopilot recommendations
-> **Screen:** /dashboard/recruiter/recruitment-marketing → **Autopilot**
-> **Show:** The **Run AI Autopilot** button and two recommendation cards with their priority badge, type badge, impact badge, Current and Projected figures, action steps, and the **Mark Done** and **Dismiss** buttons.
-> **Highlight:** The **Mark Done** button.
-> **Data:** demo data only
+![[recruiter-83-04-autopilot.webp]]
+*Two demo suggestions. 1: Mark Done.*
 
 ## 5. Check your Brand Health
 
@@ -126,11 +114,8 @@ Brand Health gives your employer brand a score, so you can see whether it's gett
    - **Competitor Brand Comparison** and an **AI Strategic Summary**.
 3. Run it again each month. Each run is saved as a snapshot, and **Brand Health Trend** shows how your score moves over time.
 
-> [!screenshot] Screenshot needed: Brand health report
-> **Screen:** /dashboard/recruiter/recruitment-marketing → **Brand Health**
-> **Show:** A finished report: Overall Brand Health score, the Brand Dimension Scores chart with its eight areas, Brand Health Trend, Top Strengths, Improvement Areas and the AI Strategic Summary.
-> **Highlight:** The Overall Brand Health score.
-> **Data:** demo data only
+![[recruiter-83-05-brand-health.webp]]
+*A demo Brand Health report. 1: Overall Brand Health.*
 
 Work on your weakest area first. A low career page score, for example, points you back to Chapter 81.
 

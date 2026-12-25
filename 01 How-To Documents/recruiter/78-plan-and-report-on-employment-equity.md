@@ -2,7 +2,7 @@
 title: "Chapter 78 — Plan and report on employment equity"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, compliance, employment-equity, ee, action-plans, eea4, skills-development, consultations]
 status: active
 user-types: [recruiter]
@@ -48,11 +48,8 @@ An action plan says what you'll do to fix one gap, by when, and who owns it.
 
 The counters show **Total Plans**, **In Progress**, **Completed** and **Avg Progress**. Click the pencil on a plan to update its progress as you go.
 
-> [!screenshot] Screenshot needed: Create Action Plan
-> **Screen:** /dashboard/recruiter/ee-reports → **Action Plans** → **Add Plan**
-> **Show:** The **Create Action Plan** dialog with a demo plan: name, objective, Senior Management level, a target demographic, current and target counts, timeframe and strategy.
-> **Highlight:** The **Current Count** and **Target Count** fields.
-> **Data:** demo data only
+![[recruiter-78-01-action-plan.webp]]
+*The Create Action Plan window, filled in. 1: Current Count. 2: Target Count.*
 
 ## 2. Record your affirmative action measures
 
@@ -67,11 +64,8 @@ Affirmative action measures are the programmes that speed up representation, suc
 
 The counters show **Total Measures**, **Active**, **Total Beneficiaries** and **Budget Utilised**, and a chart shows **Measures by Category**.
 
-> [!screenshot] Screenshot needed: AA Measures
-> **Screen:** /dashboard/recruiter/ee-reports → **AA Measures**
-> **Show:** The four counters, the **Measures by Category** chart and two demo measures, such as a graduate programme and a mentoring programme, with their beneficiaries and owner.
-> **Highlight:** The **Add Measure** button.
-> **Data:** demo data only
+![[recruiter-78-02-measures.webp]]
+*Two demo measures. 1: Add Measure.*
 
 ## 3. Capture income differentials (EEA4)
 
@@ -85,11 +79,11 @@ The EEA4 shows pay differences by race and gender at each occupational level.
 
 The tab shows your **Avg Gender Pay Gap**, **Avg Race Pay Gap** and how many **Levels Analysed**, with charts of the **Pay Gap by Occupational Level** and the **Salary Range by Level**, and a table of your **Income Differential Data**.
 
-> [!screenshot] Screenshot needed: Income differentials (EEA4)
-> **Screen:** /dashboard/recruiter/ee-reports → **Income (EEA4)**
-> **Show:** The Avg Gender Pay Gap, Avg Race Pay Gap and Levels Analysed cards, the Pay Gap by Occupational Level chart, and the Income Differential Data table with demo rows.
-> **Highlight:** The **Add Data** button.
-> **Data:** demo data only
+![[recruiter-78-03-income-charts.webp]]
+*The Income (EEA4) tab with demo numbers. 1: Add Data.*
+
+![[recruiter-78-04-income-table.webp]]
+*The Income Differential Data table further down the tab.*
 
 ## 4. Read your skills development figures (EEA2 Section D)
 
@@ -100,11 +94,8 @@ Open **Skills Dev (EEA2-D)**. The **Skills development (EEA2 Section D)** card c
 - Section D has no foreign-national column. If foreign nationals were trained, a line tells you how many were left out.
 - If some trained people couldn't be placed on the grid, a line tells you how many, and whether race, gender or occupational level is missing. Complete their records before you file.
 
-> [!screenshot] Screenshot needed: Skills development (EEA2 Section D)
-> **Screen:** /dashboard/recruiter/ee-reports → **Skills Dev (EEA2-D)**
-> **Show:** The Skills development (EEA2 Section D) card with the From and To dates, the **Apply** button and the grid by occupational level with demo counts, down to the Grand total row.
-> **Highlight:** The **Apply** button.
-> **Data:** demo data only
+![[recruiter-78-05-skills-development.webp]]
+*The Section D table with demo numbers. 1: Apply.*
 
 ## 5. Record your consultations
 
@@ -117,11 +108,8 @@ The EE Act requires you to consult your employees. Record each meeting here.
 
 The counters show **Total Meetings**, **Completed**, **Scheduled** and your **Last Meeting**.
 
-> [!screenshot] Screenshot needed: Record Consultation
-> **Screen:** /dashboard/recruiter/ee-reports → **Consultations** → **Record Meeting**
-> **Show:** The **Record Consultation** dialog with a demo EE Committee Meeting, its date, key outcomes and next meeting date.
-> **Highlight:** The **Consultation Type** list.
-> **Data:** demo data only
+![[recruiter-78-06-consultation.webp]]
+*The Record Consultation window, filled in. 1: Consultation Type.*
 
 ## 6. Check your compliance
 
@@ -138,11 +126,8 @@ Open **Compliance**. The **EE Act Compliance Dashboard** gives you a score and a
 
 Each item you haven't met has a **Fix Now** button that takes you to the right place. Below the checklist are **Key EE Deadlines** (such as the EEA2 and EEA4 submission by 15 January each year), **Regulatory Requirements**, the **EE Act Penalty Risk Calculator** and your **Report History**.
 
-> [!screenshot] Screenshot needed: EE Act Compliance Dashboard
-> **Screen:** /dashboard/recruiter/ee-reports → **Compliance**
-> **Show:** The compliance score ring and the checklist, with a few items met and others showing **Fix Now**, and the Key EE Deadlines card below.
-> **Highlight:** A **Fix Now** button.
-> **Data:** demo data only
+![[recruiter-78-07-compliance.webp]]
+*The compliance checklist with one item still open. 1: Fix Now.*
 
 ## 7. Mark your report as submitted
 
@@ -154,11 +139,8 @@ When you've filed your EE report with the Department of Employment and Labour, r
 
 These buttons record the status in Sebenza Hub. You still file the return with the Department yourself.
 
-> [!screenshot] Screenshot needed: Report Actions
-> **Screen:** /dashboard/recruiter/ee-reports → **Workforce Profile** → Report Actions
-> **Show:** The **Report Actions** card under the workforce table, with the **Submit to DoEL** button on a draft report, and the status badge in the page header.
-> **Highlight:** The **Submit to DoEL** button.
-> **Data:** demo data only
+![[recruiter-78-08-report-actions.webp]]
+*The Report Actions card for a draft report. 1: Submit to DoEL.*
 
 ## 8. Analyse and plan ahead
 
@@ -172,11 +154,8 @@ These tabs help you see where you're heading:
 | **EE Composition** | **EE Pipeline & Shortlist Composition**: representation at each hiring stage against your annual and sector targets, built only from applicants who chose to share their details. Download it with **Composition CSV** or **Target gaps CSV** |
 | **Trends** | **Historical Trends & Forecasting** across your reporting periods. Until you have reports for two or more years it shows **Build Your EE History**, with **Create Report for New Period** |
 
-> [!screenshot] Screenshot needed: EE What-If Scenario Simulator
-> **Screen:** /dashboard/recruiter/ee-reports → **Simulator**
-> **Show:** The Simulation Parameters with demo planned hires, and the Projected Impact and Before vs After Comparison cards.
-> **Highlight:** The Projected Impact card.
-> **Data:** demo data only
+![[recruiter-78-09-simulator.webp]]
+*The Simulator with seven planned hires. 1: Projected Impact.*
 
 ## Pro tips
 

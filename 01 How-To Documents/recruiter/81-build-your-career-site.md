@@ -2,7 +2,7 @@
 title: "Chapter 81 — Build your career site"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, career-site, brand, custom-domain, seo]
 status: active
 user-types: [recruiter]
@@ -23,13 +23,8 @@ The old Career Site page is now **Brand → Career Site**. Old links open it the
 
 Its tabs are **Dashboard**, **Pages**, **Jobs**, **Branding**, **Culture**, **Stories**, **AI Studio**, **Share**, **Engage** and **Analytics**.
 
-![[r-ch29-career-site-builder-editor.png]]
-
-> [!screenshot] Screenshot needed: Career site pages (r-ch29-career-site-builder-editor.png)
-> **Screen:** /dashboard/recruiter/brand?tab=career-site → **Pages**
-> **Show:** The career site tab strip (Dashboard to Analytics), a few pages listed with their Published or Draft badge and **Live** switch, and the **Quick Add Suggested Pages** card below.
-> **Highlight:** The **Live** switch on one page.
-> **Data:** demo data only
+![[recruiter-81-01-pages.webp]]
+*The Pages tab with two live pages and one draft. 1: the Live switch.*
 
 ## 1. Build your pages
 
@@ -43,11 +38,8 @@ Its tabs are **Dashboard**, **Pages**, **Jobs**, **Branding**, **Culture**, **St
 2. Turn on **On Site** for each job you want on your career site.
 3. Turn on **Featured** to pin a job to the top.
 
-> [!screenshot] Screenshot needed: Choose jobs for the career site
-> **Screen:** /dashboard/recruiter/brand?tab=career-site → **Jobs**
-> **Show:** The Job Listings table with the "on site" and "featured" counts, columns Position, Department, Location, Type, On Site, Featured and Posted, and the Job Display Settings card.
-> **Highlight:** The **On Site** and **Featured** switches.
-> **Data:** demo data only
+![[recruiter-81-02-jobs.webp]]
+*The Jobs tab. 1: the On Site switch. 2: the Featured column. Click a star to feature a job.*
 
 ## 3. Set your look and address
 
@@ -57,21 +49,11 @@ Its tabs are **Dashboard**, **Pages**, **Jobs**, **Branding**, **Culture**, **St
 4. Want your own address, such as careers.youragency.co.za? Enter it under **Custom Domain**, then point your CNAME record (a setting with whoever hosts your web address) to Sebenza Hub, as the note under the field explains.
 5. Save. Your site is live at your Public URL.
 
-![[r-ch29-custom-domain-settings.png]]
+![[recruiter-81-03-domain-seo.webp]]
+*The Domain & SEO card, filled in. 1: Custom Domain.*
 
-> [!screenshot] Screenshot needed: Domain and SEO settings (r-ch29-custom-domain-settings.png)
-> **Screen:** /dashboard/recruiter/brand?tab=career-site → **Branding** → Domain & SEO
-> **Show:** The Domain & SEO card with the **Public URL** field and its **Visit** button, the **Custom Domain** field with the CNAME note under it, and the Global SEO Title and Global Meta Description fields.
-> **Highlight:** The **Custom Domain** field.
-> **Data:** demo data only
-
-![[r-ch29-published-career-site-preview.png]]
-
-> [!screenshot] Screenshot needed: Your live career site (r-ch29-published-career-site-preview.png)
-> **Screen:** The public career site at /careers/your-agency
-> **Show:** The live career site home page with the agency branding, a published page and the open positions list.
-> **Highlight:** nothing
-> **Data:** demo data only
+![[recruiter-81-04-live-site.webp]]
+*A demo career site as visitors see it.*
 
 ## 4. Share it
 
@@ -83,11 +65,8 @@ Open **Share** (the **Share & Embed Center**). It has:
 - **UTM Link Builder**, to make trackable links for a campaign by filling in **Source**, **Medium** and **Campaign**.
 - **Email Signature Badge**, a hiring badge for your team's email signatures. Click **Copy HTML**.
 
-> [!screenshot] Screenshot needed: Share and embed your career site
-> **Screen:** /dashboard/recruiter/brand?tab=career-site → **Share**
-> **Show:** The Share & Embed Center with the Job Board Widget, We're Hiring Badge (with **Copy Badge Code**), QR Code Generator, UTM Link Builder (Source, Medium, Campaign) and Email Signature Badge cards.
-> **Highlight:** The **QR Code Generator** card.
-> **Data:** demo data only
+![[recruiter-81-05-share.webp]]
+*The Share & Embed Center. 1: QR Code Generator.*
 
 Then use **Analytics** to see what's working.
 

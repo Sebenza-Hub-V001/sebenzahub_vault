@@ -2,7 +2,7 @@
 title: "Chapter 77 — Set up employment equity"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, compliance, employment-equity, ee, workforce-profile, gap-analysis, barriers]
 status: active
 user-types: [recruiter]
@@ -52,11 +52,11 @@ Everything on this page hangs off a report for one reporting period.
 
 The report's status and period show as a badge next to **New Report**. Once you have more than one report, a **Reporting Period** list appears above the tabs so you can switch between years.
 
-> [!screenshot] Screenshot needed: Create EE Report
-> **Screen:** /dashboard/recruiter/ee-reports → **New Report**
-> **Show:** The Employment Equity page header with the **New Report** button, and the **Create EE Report** dialog with a demo year in Reporting Period (Year).
-> **Highlight:** The **Create Report** button.
-> **Data:** demo data only
+![[recruiter-77-01-new-report-button.webp]]
+*The top of the Employment Equity page. 1: New Report. The badge beside it shows the status and year of the report.*
+
+![[recruiter-77-02-create-report.webp]]
+*The Create EE Report window. 2: Create Report.*
 
 ## Step 2 — Set your targets and classify your jobs
 
@@ -79,11 +79,8 @@ The **Occupational level per job** card lists your firm's jobs. For each one, pi
 
 These are the statutory EEA9 levels, not your own seniority ladder. A job can only be measured against a target once it's classified. If some jobs have no level, the card tells you how many: their applicants are still counted, but can't be measured against a target.
 
-> [!screenshot] Screenshot needed: EE Setup
-> **Screen:** /dashboard/recruiter/ee-reports → **EE Setup**
-> **Show:** The **Annual EE targets** card with two demo targets listed, and the **Occupational level per job** card with demo jobs, one still on **Not classified** and the amber note counting unclassified jobs.
-> **Highlight:** The **Add** button on the targets card.
-> **Data:** demo data only
+![[recruiter-77-03-ee-setup.webp]]
+*The EE Setup tab with two targets, and one job still on Not classified. 1: Add.*
 
 ## Step 3 — Capture your workforce profile
 
@@ -99,19 +96,11 @@ The six occupational levels are Top Management, Senior Management, Professionall
 
 The table ends with a **GRAND TOTAL** row and a **% of Workforce** row. Persons with disabilities show as a separate bar on the chart, not stacked into the headcount.
 
-![[r-ch28-ee-report-eea2-output.png]]
+![[recruiter-77-04-workforce-profile.webp]]
+*The workforce profile with demo numbers. 1: the Workforce Profile tab.*
 
-> [!screenshot] Screenshot needed: EE Workforce Profile (r-ch28-ee-report-eea2-output.png)
-> **Screen:** /dashboard/recruiter/ee-reports → **Workforce Profile**
-> **Show:** The Equity tab strip and the EEA2 workforce profile by occupational level, split by African, Coloured, Indian, White and foreign nationals, male and female, with people with disabilities.
-> **Highlight:** The Workforce Profile tab.
-> **Data:** demo data only
-
-> [!screenshot] Screenshot needed: Edit one occupational level
-> **Screen:** /dashboard/recruiter/ee-reports → **Workforce Profile** → edit a level
-> **Show:** The **Edit: Senior Management** window with demo headcounts in each race and gender cell, the Total, and the **Of whom, persons with disabilities** box with demo figures.
-> **Highlight:** The **Of whom, persons with disabilities** box.
-> **Data:** demo data only
+![[recruiter-77-05-edit-level.webp]]
+*The Edit window for Senior Management. 1: Of whom, persons with disabilities.*
 
 Filing the report is covered in [[01 How-To Documents/recruiter/78-plan-and-report-on-employment-equity|Chapter 78 — Plan and report on employment equity]].
 
@@ -125,11 +114,11 @@ Open **Gap Analysis**. It compares your workforce with South Africa's Economical
 
 The tab fills in once you've captured your workforce profile. Until then it says **Add workforce data to see gap analysis**.
 
-> [!screenshot] Screenshot needed: Gap Analysis
-> **Screen:** /dashboard/recruiter/ee-reports → **Gap Analysis**
-> **Show:** The **EAP Benchmark Gap Analysis** bar chart with demo figures and the **Representation Heatmap** with a mix of green, yellow and red cells.
-> **Highlight:** The red cells on the heatmap.
-> **Data:** demo data only
+![[recruiter-77-06-benchmark-gap.webp]]
+*Your workforce against the benchmark, with demo numbers.*
+
+![[recruiter-77-07-heatmap.webp]]
+*The Representation Heatmap. 1: a red cell, where a group is below the benchmark.*
 
 ## Step 5 — Log your barriers
 
@@ -144,21 +133,15 @@ A barrier is anything that stops you reaching your equity targets, such as how y
 
 The counters show **Total Barriers**, **Critical/High**, **Being Addressed** and **Resolved**, and a chart shows **Barriers by Category**. On each barrier, click **Show remediation plan** to read the plan, or the pencil to edit it.
 
-> [!screenshot] Screenshot needed: Barriers
-> **Screen:** /dashboard/recruiter/ee-reports → **Barriers**
-> **Show:** The four barrier counters, the **Barriers by Category** chart and two demo barriers, one with its remediation plan open.
-> **Highlight:** The **Log Barrier** button.
-> **Data:** demo data only
+![[recruiter-77-08-barriers.webp]]
+*Two demo barriers, one with its remediation plan open. 1: Log Barrier.*
 
 ## Your EE Dashboard
 
 Once your data is in, the **Dashboard** tab shows **Total Workforce**, **Diversity Score**, **Compliance Score** and **Active Plans**, with charts for **Race Distribution**, **Gender Distribution** and **EAP Benchmark Gaps**, an **EE Compliance Checklist** and a **Demographic Summary**. Alerts at the top point you to what needs attention.
 
-> [!screenshot] Screenshot needed: EE Dashboard
-> **Screen:** /dashboard/recruiter/ee-reports → **Dashboard**
-> **Show:** The four headline cards (Total Workforce, Diversity Score, Compliance Score, Active Plans) and the Race Distribution and Gender Distribution charts with demo figures.
-> **Highlight:** The Compliance Score card.
-> **Data:** demo data only
+![[recruiter-77-09-ee-dashboard.webp]]
+*The Dashboard tab with demo numbers. 1: Compliance Score.*
 
 ## Pro tips
 

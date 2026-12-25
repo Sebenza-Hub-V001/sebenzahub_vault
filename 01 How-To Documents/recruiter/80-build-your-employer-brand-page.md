@@ -2,7 +2,7 @@
 title: "Chapter 80 — Build your employer brand page"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, brand, employer-brand, brand-page, testimonials]
 status: active
 user-types: [recruiter]
@@ -23,13 +23,8 @@ The page is called **Employer Brand Page**. Its tabs are **Profile**, **Brand Id
 
 At the top you'll see your **Brand Score** (how complete your page is), a **Preview** button, a **Save** button and four counters: **Page Views**, **Team Members**, **Testimonials** and **Awards**.
 
-![[r-ch29-brand-content-library.png]]
-
-> [!screenshot] Screenshot needed: Brand page editor (r-ch29-brand-content-library.png)
-> **Screen:** /dashboard/recruiter/brand → **Profile**
-> **Show:** The Employer Brand Page header with the Brand Score bar, **Preview** and **Save**, the four counters (Page Views, Team Members, Testimonials, Awards), the full tab strip from Profile to Career Site, and the Company Information and Brand Assets cards.
-> **Highlight:** The tab strip and the **Company Name** field.
-> **Data:** demo data only
+![[recruiter-80-01-profile-tab.webp]]
+*The brand page editor on the Profile tab. 1: the tabs. 2: Company Name.*
 
 Click **Save** at the top after each tab you fill in. Your work isn't kept until you save.
 
@@ -54,11 +49,8 @@ Your agency profile (Chapter 5) builds your public agency page and the card clie
 5. Under **Brand Colors**, set your **Primary Color**, **Secondary Color** and **Accent Color**. The preview shows how they look.
 6. Click **Save**.
 
-> [!screenshot] Screenshot needed: Brand Identity tab
-> **Screen:** /dashboard/recruiter/brand → **Brand Identity**
-> **Show:** The AI Brand Generator card with **Generate Full Brand**, **Generate Values** and **Generate Testimonials**, the Tagline & Mission card filled in, two or three Company Values, and the Brand Colors card with its preview.
-> **Highlight:** The **Generate Full Brand** button.
-> **Data:** demo data only
+![[recruiter-80-02-brand-identity.webp]]
+*The Brand Identity tab, filled in. 1: Generate Full Brand.*
 
 Read everything the AI writes before you save it. Change anything that doesn't sound like you.
 
@@ -70,11 +62,8 @@ Read everything the AI writes before you save it. Change anything that doesn't s
 4. If it fits your agency, add your **Technology Stack** too.
 5. Click **Save**.
 
-> [!screenshot] Screenshot needed: Culture and perks
-> **Screen:** /dashboard/recruiter/brand → **Culture & Perks**
-> **Show:** The Company Culture box filled in, and the Benefits & Perks card with the Quick Benefits Summary and one category holding two or three perks.
-> **Highlight:** The **Add Category** button.
-> **Data:** demo data only
+![[recruiter-80-03-culture-perks.webp]]
+*The Culture & Perks tab, filled in. 1: Add Category.*
 
 ## 4. Media
 
@@ -84,11 +73,8 @@ Read everything the AI writes before you save it. Change anything that doesn't s
 4. Under **Custom Content Sections**, click **Add Section** to write your own section, or **AI Section** to draft one such as "Day in the Life" or "Learning & Development". Use the arrows to change their order.
 5. Click **Save**.
 
-> [!screenshot] Screenshot needed: Media tab
-> **Screen:** /dashboard/recruiter/brand → **Media**
-> **Show:** The Photo Gallery with three demo photos and captions, the Awards & Recognitions card with one award, and the Custom Content Sections card with one section.
-> **Highlight:** The **Add Photo** button.
-> **Data:** demo data only
+![[recruiter-80-04-media-tab.webp]]
+*The Media tab with demo pictures. 1: Add Photo.*
 
 ## 5. Testimonials
 
@@ -98,11 +84,8 @@ Read everything the AI writes before you save it. Change anything that doesn't s
 
 **AI Generate** writes sample testimonials to start from. Replace them with real quotes from your team before you publish. Made-up quotes damage trust.
 
-> [!screenshot] Screenshot needed: Employee testimonials
-> **Screen:** /dashboard/recruiter/brand → **Testimonials**
-> **Show:** The Employee Testimonials card with two filled-in testimonials (demo names, job titles, quotes and star ratings), and the **AI Generate** and **Add** buttons.
-> **Highlight:** The **Add** button.
-> **Data:** demo data only
+![[recruiter-80-05-testimonials.webp]]
+*Two demo testimonials. 1: Add.*
 
 ## 6. The other tabs
 
@@ -122,11 +105,8 @@ These are optional, but they make the page richer:
 4. Turn on the **Publish Brand Page** switch. It saves straight away. When the green box says **Your brand page is live!**, the page is public. Use the copy and open buttons beside the link.
 5. Fill in the **SEO Settings**: an **SEO Title** (about 60 characters) and an **SEO Description** (about 160 characters). The search result preview shows how it will look.
 
-> [!screenshot] Screenshot needed: Publish your brand page
-> **Screen:** /dashboard/recruiter/brand → **Publish**
-> **Show:** The Quick Start Templates row, the Publication Settings card with the **Publish Brand Page** switch turned on, the URL Slug field and the green "Your brand page is live!" box with its link.
-> **Highlight:** The **Publish Brand Page** switch.
-> **Data:** demo data only
+![[recruiter-80-06-publish.webp]]
+*The Publish tab with the page live. 1: the Publish Brand Page switch.*
 
 ### Share it
 
@@ -136,11 +116,8 @@ Lower down on **Publish**:
 - **Share Your Brand** has **Share on LinkedIn**, **Share on X / Twitter**, **Share on Facebook**, **Copy Link** and **Share via Email**.
 - **Embed Widget** gives you a "We're Hiring" button for your own website. Click **Copy Embed Code** and paste it into your site.
 
-> [!screenshot] Screenshot needed: Share your brand page
-> **Screen:** /dashboard/recruiter/brand → **Publish** (lower half)
-> **Show:** The QR Code card with **Save QR Code**, the Share Your Brand card with its five buttons, and the Embed Widget card with the code box, **Copy Embed Code** and the "We're Hiring" button preview.
-> **Highlight:** The **Copy Embed Code** button.
-> **Data:** demo data only
+![[recruiter-80-07-share.webp]]
+*The sharing cards lower down on Publish. 1: Copy Embed Code.*
 
 Click **Preview** at the top any time to see the page as visitors will.
 

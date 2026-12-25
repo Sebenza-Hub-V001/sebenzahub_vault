@@ -2,7 +2,7 @@
 title: "Chapter 74 — Manage consent, data requests and retention"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, compliance, popia, privacy, consent, dsar, retention]
 status: active
 user-types: [recruiter]
@@ -30,11 +30,8 @@ Open **Compliance** in the side menu (under **Compliance & Governance**): [https
 
 **Start on the Dashboard.** It shows your **Overall POPIA Compliance Score**, a card for each area (such as active breaches, open complaints and Information Officers), **Compliance Alerts**, the **POPIA 8 Conditions of Lawful Processing** with which ones you meet, and a **POPIA Readiness Checklist**. Use it to see what to fix next.
 
-> [!screenshot] Screenshot needed: POPIA Compliance Centre Dashboard
-> **Screen:** /dashboard/recruiter/compliance → **Dashboard**
-> **Show:** The POPIA Compliance Centre header, the tab strip, the Overall POPIA Compliance Score and the row of area cards, with the POPIA 8 Conditions of Lawful Processing card below.
-> **Highlight:** The Overall POPIA Compliance Score.
-> **Data:** demo data only
+![[recruiter-74-01-dashboard.webp]]
+*The POPIA Compliance Centre dashboard with demo records. 1: Overall POPIA Compliance Score.*
 
 On the **Candidates** page, the **Consent** and **Retention** tabs show the same picture for your candidate database. The **No confirmed reason** view lists records with no confirmed lawful reason; nothing can be sent to them. A record whose reason was stored but nobody has confirmed it yet names that reason and says **not confirmed yet**. [[01 How-To Documents/recruiter/25-keep-your-candidate-database-clean-and-lawful|Chapter 25 — Keep your candidate database clean and lawful]] covers those tabs.
 
@@ -88,13 +85,8 @@ To withdraw a consent, click **Revoke** on its row. It moves to **Revoked**.
 
 **Reusable wording.** **Use Template** only appears when you have an active template for the consent type you picked. Click **Templates** to see your consent templates, and **New Template** to add one, with a **Template Name**, **Consent Type**, **Legal Basis**, the **Template Text**, an **Expiry (days)**, a **Renewal Reminder (days before)** and whether it **Requires periodic renewal**. Click **Create Template**.
 
-![[r-ch27-popia-consent-dashboard.png]]
-
-> [!screenshot] Screenshot needed: Compliance Consents tab (r-ch27-popia-consent-dashboard.png)
-> **Screen:** /dashboard/recruiter/compliance → **Consents**
-> **Show:** The Compliance tab strip and the Consents list with the **All Consents / Active / Revoked** filter, the **Templates** button and the **Record Consent** button.
-> **Highlight:** The Active / Revoked filter.
-> **Data:** demo data only
+![[recruiter-74-02-consents-tab.webp]]
+*The Consents tab with demo records. 1: the All Consents, Active and Revoked filter.*
 
 ### Why they got the email
 
@@ -111,13 +103,11 @@ A DSAR is a person asking to see, correct or erase their data.
 3. **Gather and review the data.** Remove anything about other people, such as a colleague's interview notes, before you share it.
 4. **Respond within 30 days.** A new request is **Pending**. Click **Process** to move it to **Processing**, then **Complete**. Or click **Reject** on a pending request.
 
-![[r-ch27-dsar-request-screen.png]]
+![[recruiter-74-03-dsar-list.webp]]
+*The DSAR list. 1: New DSAR.*
 
-> [!screenshot] Screenshot needed: New DSAR (r-ch27-dsar-request-screen.png)
-> **Screen:** /dashboard/recruiter/compliance → **DSARs** → **New DSAR**
-> **Show:** The **New Data Subject Access Request** dialog with Subject Email, Subject Phone, Data Types to Delete and Notes / Reason, over the DSAR list with its status filter.
-> **Highlight:** The **Submit DSAR** button.
-> **Data:** demo data only
+![[recruiter-74-04-new-dsar.webp]]
+*The New DSAR form, filled in. 2: Submit DSAR.*
 
 ### Erasure requests
 
@@ -143,13 +133,8 @@ How retention runs:
 
 Don't keep data "forever". Set a policy and stick to it.
 
-![[r-ch27-consent-audit-log.png]]
-
-> [!screenshot] Screenshot needed: Retention policies (r-ch27-consent-audit-log.png)
-> **Screen:** /dashboard/recruiter/compliance → **Retention**
-> **Show:** The retention policy list with each policy's period and its **Auto-delete** or **Manual review** badge, including a call-notes policy with the **Dry run only** badge and the note that it is counted, not deleted.
-> **Highlight:** The **Add Policy** button.
-> **Data:** demo data only
+![[recruiter-74-05-retention-policies.webp]]
+*The retention policies. 1: Add Policy.*
 
 ## Breaches and your Information Officer
 
@@ -172,13 +157,8 @@ Don't keep data "forever". Set a policy and stick to it.
 
 POPIA is the legal minimum. How candidates feel about you is what builds trust. **Analytics → Candidate NPS** shows how candidates rate your process ([[01 How-To Documents/recruiter/71-use-predictions-and-candidate-feedback|Chapter 71 — Use predictions and candidate feedback]]). A candidate who feels mishandled is the one most likely to complain.
 
-![[r-ch27-candidate-nps-results.png]]
-
-> [!screenshot] Screenshot needed: Candidate NPS results (r-ch27-candidate-nps-results.png)
-> **Screen:** /dashboard/recruiter/analytics → **Candidate NPS** → **Overview**
-> **Show:** The NPS score with the split of promoters (9 to 10), passives (7 to 8) and detractors (0 to 6), and the **Request Feedback** button.
-> **Highlight:** The NPS score.
-> **Data:** demo data only
+![[recruiter-74-06-candidate-nps.webp]]
+*The candidate feedback scores with demo numbers. 1: Request Feedback.*
 
 ## Plans
 
