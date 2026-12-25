@@ -2,7 +2,7 @@
 title: "Chapter 22 — Publish to job boards"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, job-board, distribution, publishing, budget]
 status: active
 user-types: [recruiter]
@@ -44,23 +44,21 @@ If a card shows an amber warning that something is missing, "this board can't pu
 
 Boards that Sebenza Hub no longer offers, but that you connected before, show under **Legacy boards (no longer offered)**. You can only disable them.
 
-> [!screenshot] Screenshot needed: Connect job boards
-> **Screen:** /dashboard/recruiter/job-board-integrations → **Integrations**
-> **Show:** The board cards (Pnet, CareerJunction, Careers24, Indeed and the rest) with their cost line, Connected or Disconnected badge and **Enable** or **Disable** button, and the LinkedIn card marked as not yet available.
-> **Highlight:** The **Enable** button on one board.
-> **Data:** demo data only
+![[recruiter-22-01-job-board-hub.webp]]
+*The Job Board Hub. 1: Job Boards in the side menu. 2: the Integrations tab.*
+
+![[recruiter-22-02-board-cards.webp]]
+*Two board cards. 1: the cost. 2: Connected or Disconnected. 3: Enable or Disable. 4: Sync. 5: Test. 6: Configure.*
 
 ## Step 2 — Choose the boards on the job
 
 When you create or edit a job ([[01 How-To Documents/recruiter/18-create-and-publish-a-job|Chapter 18]]), open the **Publishing** tab and tick the boards under **Post to external job boards**. The pane's **Where it goes** list then shows where the job will reach: **Public on Sebenza Hub**, the free feed boards, the credit boards and LinkedIn (share only). A job set to Private or Internal goes to no board.
 
-![[r-ch11-publish-channel-selector.png]]
+![[recruiter-22-03-board-ticks.webp]]
+*Post to external job boards. 1: the tick box. 2: the state of the board.*
 
-> [!screenshot] Screenshot needed: Job board ticks and Where it goes (r-ch11-publish-channel-selector.png)
-> **Screen:** /dashboard/recruiter/jobs → a job → Edit → Publishing
-> **Show:** The Post to external job boards ticks (LinkedIn, Pnet, Adzuna, CareerJet, Indeed, Careers24, CareerJunction) with their connection states, and the Where it goes list in the side panel
-> **Highlight:** The Where it goes list
-> **Data:** demo data only
+![[recruiter-22-04-where-it-goes.webp]]
+*The Where it goes card, with every place the job will show.*
 
 ## Step 3 — Publish a job to the boards
 
@@ -76,21 +74,18 @@ You can send a job out from the Job Board Hub, or from the job itself.
 
 **From the job:** open the job, go to its **Reach** tab and click **Push to a board**. Tick the boards and click **Submit to … boards**. The advert goes out as it stands, and the sheet shows what each board said. You can also click **Distribute…** on the Jobs page's **Reach** tab ([[01 How-To Documents/recruiter/19-manage-your-live-jobs|Chapter 19]]).
 
-> [!screenshot] Screenshot needed: Multi-Board Publisher
-> **Screen:** /dashboard/recruiter/job-board-integrations?tab=publish
-> **Show:** The Multi-Board Publisher card with a demo job selected, three boards ticked, Expires In set to 30 days, and the Publish to 3 Boards and Schedule buttons
-> **Highlight:** The Publish to 3 Boards button
-> **Data:** demo data only
+![[recruiter-22-05-multi-board-publisher.webp]]
+*The Multi-Board Publisher. 1: pick the job. 2: pick the boards. 3: Expires In. 4: Publish. 5: Schedule.*
 
 ### Post automatically
 
 On the **Publish** tab, under **Auto-Posting Rules**, click **New Rule**. Give the rule a name, choose the **Trigger Event** (**When a new job is created**, **When a job is approved** or **When a job status becomes published**), pick the **Target Boards** and set **Auto-Expire After (days)**. Click **Create Rule**.
 
-> [!screenshot] Screenshot needed: Auto-posting rule
-> **Screen:** /dashboard/recruiter/job-board-integrations → **Publish** → **New Rule**
-> **Show:** The Auto-Posting Rules card and the new rule dialog with the trigger list open: "When a new job is created", "When a job is approved", "When a job status becomes published".
-> **Highlight:** The trigger list.
-> **Data:** demo data only
+![[recruiter-22-06-templates-and-rules.webp]]
+*The Posting Templates and Auto-Posting Rules cards, each with a New button.*
+
+![[recruiter-22-07-create-auto-posting-rule.webp]]
+*Create Auto-Posting Rule. 1: name. 2: Trigger Event. 3: Target Boards. 4: Auto-Expire After. 5: Create Rule.*
 
 ### Posting templates
 
@@ -110,11 +105,8 @@ Below the calendar, **All Scheduled Posts** lists each scheduled post with its b
 
 Use the calendar to spread your posts out, and to spot jobs about to expire before they drop off the boards.
 
-> [!screenshot] Screenshot needed: Posting Calendar
-> **Screen:** /dashboard/recruiter/job-board-integrations?tab=calendar
-> **Show:** The Posting Calendar for one month with demo posts on several days, the Published, Scheduled and Expiring legend, and the All Scheduled Posts list below
-> **Highlight:** The legend
-> **Data:** demo data only
+![[recruiter-22-08-posting-calendar.webp]]
+*The Posting Calendar. 1: go to another month. 2: what the colours mean. 3: All Scheduled Posts.*
 
 ## Step 5 — Watch the budget
 
@@ -125,11 +117,8 @@ Open the **Budget & ROI** tab.
 
 The tab then shows **Total Budget**, **Total Spent** (with how much of the budget is used), **Avg Cost/Application** and **Avg Cost/Hire**. The **Budget vs Spend** chart compares each board, and **ROI per Board** shows each board's spend against its budget, its applications and its cost per application.
 
-> [!screenshot] Screenshot needed: Budget and ROI
-> **Screen:** /dashboard/recruiter/job-board-integrations?tab=budget
-> **Show:** The Budget & ROI Tracking tab with the four totals (Total Budget, Total Spent, Avg Cost/Application, Avg Cost/Hire), the Budget vs Spend chart and the ROI per Board bars for two demo boards
-> **Highlight:** The ROI per Board bars
-> **Data:** demo data only
+![[recruiter-22-09-budget-and-roi.webp]]
+*The Budget & ROI tab, with the four totals, Budget vs Spend and ROI per Board.*
 
 ## The other tabs
 

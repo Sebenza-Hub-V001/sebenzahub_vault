@@ -2,7 +2,7 @@
 title: "Chapter 17 — Write a job description with AI Writer"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, jobs, ai-jd-writer, job-descriptions, bias-detection]
 status: active
 user-types: [recruiter]
@@ -43,11 +43,8 @@ The page is called **AI Job Description Writer**. It works on one draft at a tim
 3. Check the tiles at the top. **Required** shows how many of the must-have fields are filled in. You need the job industry, job title, seniority level and at least one must-have skill.
 4. Click **Generate**. The AI writes the five sections of the description as a new draft, scores it and opens it.
 
-> [!screenshot] Screenshot needed: New JD brief
-> **Screen:** /dashboard/recruiter/jobs?tab=writer → New JD
-> **Show:** The New JD pane with the Way in chips (New JD, Import & enhance, Three variations), the Required, Brief depth and AI runs tiles, the Role section filled in, and the Generate button
-> **Highlight:** The Required tile and the Generate button
-> **Data:** demo data only
+![[recruiter-17-01-new-jd-brief.webp]]
+*New JD on the Role tab. 1: industry. 2: sub-industry. 3: job title. 4: department. 5: seniority level. 6: Way in. 7: Generate, Quick generate and Save brief.*
 
 ### Helpers in the brief
 
@@ -98,13 +95,11 @@ Click **See it as a candidate** to read the draft the way an applicant would. Cl
 
 **Always edit the AI's draft.** The AI is good at structure and weak on the client's own culture and team. Twenty minutes of editing makes the post feel real.
 
-![[r-ch11-ai-jd-generator-output.png]]
+![[recruiter-17-02-open-draft.webp]]
+*An open draft. 1: the star. 2: Readiness. 3: Actions. 4: See it as a candidate. 5: the tabs.*
 
-> [!screenshot] Screenshot needed: AI Writer with a generated description (r-ch11-ai-jd-generator-output.png)
-> **Screen:** /dashboard/recruiter/jobs?tab=writer → Description
-> **Show:** The AI JD Writer with a draft open: the 13 tabs (Brief to Drafts), the generated description, and the Actions row with Re-score and Languages
-> **Highlight:** The New JD, Import & enhance and Three variations buttons at the top
-> **Data:** demo data only
+![[recruiter-17-03-description-tab.webp]]
+*The Description tab (sample AI text). 1: show or hide the sources. 2: Regenerate. 3: change or delete a line. 4: Add a line.*
 
 ## Step 3 — Improve a description you already have
 
@@ -115,11 +110,11 @@ If the client sends you their own advert, don't start from scratch:
 3. Click **Grade and enhance**. The AI grades the advert from A to F, lists **Strengths found** and **Critical issues**, and writes an enhanced version.
 4. Read the changes, then click **Use the enhanced version**. It is saved as a new draft, and the pasted original is kept with the brief.
 
-> [!screenshot] Screenshot needed: Import and enhance grade
-> **Screen:** /dashboard/recruiter/jobs?tab=writer → Import & enhance
-> **Show:** The Import & enhance pane after grading: the pasted advert, the Graded card with the letter grade, Strengths found and Critical issues, and the Use the enhanced version button
-> **Highlight:** The grade and the Use the enhanced version button
-> **Data:** demo data only
+![[recruiter-17-04-import-and-enhance.webp]]
+*Import & enhance. 1: paste your old advert. 2: Grade and enhance.*
+
+![[recruiter-17-05-graded-advert.webp]]
+*The grade, the strengths, the critical issues and the improvements (sample AI result).*
 
 ## Step 4 — Try three versions
 
@@ -135,11 +130,8 @@ Every draft you write is kept. Open the **Drafts** tab to find one again. Search
 
 A draft is private. Only you can see it until you create a job from it.
 
-> [!screenshot] Screenshot needed: Drafts tab
-> **Screen:** /dashboard/recruiter/jobs?tab=writer → Drafts
-> **Show:** The Drafts tab with the filter chips (All, Ready to post, Mine, Favourites, Templates, Needs work, Bias flags, Used in a job), the Search drafts box and a list of demo drafts with one starred
-> **Highlight:** The Templates and Used in a job chips
-> **Data:** demo data only
+![[recruiter-17-06-drafts-tab.webp]]
+*The Drafts tab, with the filter chips, the search box and one starred draft.*
 
 ## Step 6 — Use the description in a job
 
@@ -149,11 +141,11 @@ A draft is private. Only you can see it until you create a job from it.
 
 The job gets a copy. If you change the draft afterwards, the job doesn't change.
 
-> [!screenshot] Screenshot needed: Use in a job
-> **Screen:** /dashboard/recruiter/jobs?tab=writer → Brief
-> **Show:** The Brief tab of a finished draft: the brief summary on the left and the card with the Use in a job button
-> **Highlight:** The Use in a job button
-> **Data:** demo data only
+![[recruiter-17-07-brief-tab.webp]]
+*The Brief tab. 1: the brief. 2: pay. 3: benefits.*
+
+![[recruiter-17-08-use-in-a-job.webp]]
+*Lower on the Brief tab. 4: the OFO code. 5: Linked posting, with the Use in a job button.*
 
 ## Pro tips
 

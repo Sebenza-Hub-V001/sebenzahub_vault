@@ -2,7 +2,7 @@
 title: "Chapter 23 — Add and import candidates"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, candidates, bulk-import, cv-parsing, popia]
 status: active
 user-types: [recruiter]
@@ -23,11 +23,8 @@ Open **Candidates** in the side menu (Jobs & Sourcing): [https://www.sebenzahub.
 
 The page opens on the **Database** tab: every person your agency holds, in one list. The two buttons you need in this chapter sit at the top: **Add candidate** and **Import…**.
 
-> [!screenshot] Screenshot needed: Candidates database
-> **Screen:** /dashboard/recruiter/candidates → Database
-> **Show:** The Candidates page with the tab strip (Database, Board, Consent, Duplicates, Coverage, Imports, Retention, Rediscover, Exports), the search box and a list of candidate records
-> **Highlight:** The Add candidate and Import… buttons
-> **Data:** demo data only
+![[recruiter-23-01-candidates-page.webp]]
+*The Candidates page. 1: Add candidate. 2: Import.*
 
 If your database is empty, the page says **No candidates yet** and offers **Add candidate** straight away.
 
@@ -44,13 +41,8 @@ Click **Add candidate**. The **Add to the database** sheet opens. Under **How to
 
 The **Import…** button on the page opens the spreadsheet and bulk CV wizards too.
 
-![[r-ch14-csv-bulk-import.png]]
-
-> [!screenshot] Screenshot needed: Add to the database sheet (r-ch14-csv-bulk-import.png)
-> **Screen:** /dashboard/recruiter/candidates → Add candidate
-> **Show:** The Add to the database sheet with the four ways in (Type in, Upload a CV, From spreadsheet, Bulk CV import), From spreadsheet selected, and the Why may you hold this person's details? question
-> **Highlight:** The four ways in and the POPIA question
-> **Data:** demo data only
+![[recruiter-23-02-from-spreadsheet.webp]]
+*Add to the database, with its four starts. 1: From spreadsheet. 2: Open the import wizard. The wizard asks why you may hold these people's details.*
 
 ## The POPIA question
 
@@ -82,11 +74,8 @@ While you type, Sebenza Hub checks your database for the same phone number, emai
 - Click **Open [name]'s record** to update that record instead. This is usually right.
 - Click **Add anyway** if it really is a different person. Both records will then show each other when you run **Find duplicates** (Chapter 25).
 
-> [!screenshot] Screenshot needed: Type in with a duplicate warning
-> **Screen:** /dashboard/recruiter/candidates → Add candidate → Type in
-> **Show:** The Type in form with Full name, Email, Phone, City, Province, Source, Availability and Tags filled in, and the "Looks like" warning naming an existing record with "same email" and the Add anyway button
-> **Highlight:** The Looks like warning and its two buttons
-> **Data:** demo data only
+![[recruiter-23-03-type-in.webp]]
+*Type in, with a duplicate warning. 1: the person's details. 2: the source. 3: the LinkedIn link. 4: the Looks like warning, with Open the record and Add anyway. 5: why you may hold the details.*
 
 ## 2. Add one person from a CV
 
@@ -97,11 +86,8 @@ While you type, Sebenza Hub checks your database for the same phone number, emai
 
 The AI reads the CV and creates the record: name, contact details, roles, education and skills. One CV makes one record. The first time you use it, Sebenza Hub asks for your AI consent, because an AI model reads the CV.
 
-> [!screenshot] Screenshot needed: Upload a CV
-> **Screen:** /dashboard/recruiter/candidates → Add candidate → Upload a CV
-> **Show:** The Upload a CV start with a chosen PDF ("Chosen: demo-cv.pdf"), the POPIA question answered and the tick box ticked
-> **Highlight:** The Parse the CV and add button
-> **Data:** demo data only
+![[recruiter-23-04-upload-a-cv.webp]]
+*Upload a CV. 1: why you may hold the details. 2: the file you chose. Then click Parse the CV and add.*
 
 ## 3. Import a spreadsheet
 
@@ -117,11 +103,8 @@ Use this for a list you already keep. Click **Add candidate → From spreadsheet
    A line under the choice tells you exactly what the import will do, for example "This import will: 40 created · 5 updated". Answer the POPIA question for the whole file, then click the import button.
 4. **Done.** You see how many records were **Created**, **Updated** and **Skipped**, and any **Errors**. Open **View error details** to fix those rows and import them again. Click **Import another file** to carry on.
 
-> [!screenshot] Screenshot needed: Spreadsheet import preview
-> **Screen:** /dashboard/recruiter/candidates → Import… → Import Candidates (step 3. Preview)
-> **Show:** The Import Candidates wizard on Preview, with the Total, Valid, Duplicates and Errors counts, the Skip / Update / Create anyway choice, the "This import will" line and the first valid rows
-> **Highlight:** The duplicate choice and the "This import will" line
-> **Data:** demo data only
+![[recruiter-23-05-spreadsheet-preview.webp]]
+*The Preview step. 1 to 4: the four steps of the wizard. Choose Skip, Update or Create anyway, then read the This import will line.*
 
 ## 4. Bulk import CVs
 
@@ -139,11 +122,8 @@ Use this when you have a pile of CV files. Click **Add candidate → Bulk CV imp
 
 Each CV is read for contact details, summary, skills, languages, work history, education, certifications, projects and awards.
 
-> [!screenshot] Screenshot needed: Bulk CV import review
-> **Screen:** /dashboard/recruiter/candidates → Import… → Bulk Import CVs (step 2. Review)
-> **Show:** The Review step with Total files, Will import and Exact dupes (skipped), the AI-parsed CVs this month bar, the Skip / Update / Create anyway choice and the Import button
-> **Highlight:** The monthly CV bar and the Import button
-> **Data:** demo data only
+![[recruiter-23-06-bulk-cv-review.webp]]
+*The Review step. 1 to 4: the four steps of the wizard. The bar shows your AI-parsed CVs this month, and the import button is at the bottom.*
 
 ## 5. Check the import on the Imports tab
 
@@ -159,11 +139,8 @@ Every spreadsheet and bulk CV import gets a card, newest first (the 25 newest ar
 
 If you haven't imported anything yet, the tab says so.
 
-> [!screenshot] Screenshot needed: Imports tab
-> **Screen:** /dashboard/recruiter/candidates?tab=imports
-> **Show:** Two import cards, one Spreadsheet and one Bulk CVs, each with its status pill, date, Rows in the file, Added or updated, Skipped, Errors and Duplicate rule
-> **Highlight:** The Added or updated and Errors counts
-> **Data:** demo data only
+![[recruiter-23-07-imports-tab.webp]]
+*The Imports tab, with one bulk CV run and one spreadsheet run.*
 
 ## Pro tips
 

@@ -2,7 +2,7 @@
 title: "Chapter 20 — Set up screening for a job"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, screening, knockouts, screening-roles, screening-criteria, auto-screening-rules]
 status: active
 user-types: [recruiter]
@@ -49,13 +49,11 @@ A screening role holds the criteria the AI ranks candidates against. Set one up 
 
 Saving a role scores nobody and tells nobody. Nothing happens until you add candidates.
 
-![[r-ch15-screening-roles-config.png]]
+![[recruiter-20-01-create-screening-role.webp]]
+*Create a screening role. 1: job title. 2: urgency. 3: description. 4: department. 5: location. 6: must-have skills. 7: nice-to-have skills. 8: knockouts. 9: scoring weights. 10: AI generate criteria. 11: Create role.*
 
-> [!screenshot] Screenshot needed: Create a screening role sheet (r-ch15-screening-roles-config.png)
-> **Screen:** /dashboard/recruiter/jobs?tab=screening → Create Screening Role
-> **Show:** The Create a screening role sheet with Job title, Urgency, Description, Department, Location, Must-have skills, Nice-to-have skills, Knockouts and the Scoring weights sliders totalling 100%
-> **Highlight:** The AI generate criteria and Create role buttons
-> **Data:** demo data only
+![[recruiter-20-02-scoring-weights.webp]]
+*Scoring weights, open. The four sliders must add up to 100%.*
 
 ### Screening candidates against the role
 
@@ -67,19 +65,11 @@ Scores fall into bands: **Excellent** (80 and up), **Good** (60 to 79), **Averag
 
 The role's tabs are **Candidates**, **Rankings**, **AI Insights** (recurring concerns across candidates) and **Activity** (a log of every screening action). From a candidate you can **Shortlist**, **Reject**, **Add to talent pool** or add a note.
 
-![[r-ch15-criteria-generator-output.png]]
+![[recruiter-20-03-ai-generated-criteria.webp]]
+*What AI generate criteria fills in (sample AI result). 1: must-have skills. 2: nice-to-have skills. 3: knockouts. 4: scoring weights.*
 
-> [!screenshot] Screenshot needed: AI-generated criteria (r-ch15-criteria-generator-output.png)
-> **Screen:** /dashboard/recruiter/jobs?tab=screening → Create Screening Role → AI generate criteria
-> **Show:** The Create a screening role sheet after AI generate criteria has filled in the must-have skills, nice-to-have skills, knockouts and weights, with the "Criteria generated" message
-> **Highlight:** The filled-in skills and knockouts
-> **Data:** demo data only
-
-> [!screenshot] Screenshot needed: Screened candidates on a role
-> **Screen:** /dashboard/recruiter/jobs?tab=screening → a role → Candidates
-> **Show:** A screening role's Candidates tab with scored candidates (Overall Score, Knocked Out marker, flags), the role's tabs (Candidates, Rankings, AI Insights, Activity) and the AI Screen, Bulk AI Screen and Multi-Agent Screen buttons
-> **Highlight:** The score bands and the Bulk AI Screen button
-> **Data:** demo data only
+![[recruiter-20-04-candidate-list.webp]]
+*The Candidates tab (sample AI scores). 1: actions for the people you ticked. 2: the score. 3: a flag. 4: a candidate who was knocked out. 5: not screened yet. 6: view. 7: AI Screen. 8: Multi-Agent Screen. 9: remove.*
 
 > ⚠️ **The AI ranks. You decide.** AI scores are a sorting tool, not a hiring decision. They can be unfair to unusual career paths, career gaps and under-represented groups. Under POPIA (section 71), a decision about a person must not rest on an automated score alone. Read the reasoning, and look at the candidates the AI ranked low.
 
@@ -97,11 +87,8 @@ Rules are checked from top to bottom, and the first one that matches wins. A rul
 
 To see what a rule did for one person, open their application and its **Screening** tab. It shows whether a rule fired, no rule fired, or the rules never ran (for example, for applications that came in by WhatsApp). [[01 How-To Documents/recruiter/31-work-your-applications-inbox|Chapter 31]] covers applications.
 
-> [!screenshot] Screenshot needed: Auto-Screening Rules window
-> **Screen:** /dashboard/recruiter/jobs → Postings → a job's More menu → Screening rules
-> **Show:** The Auto-Screening Rules window with two demo rules (IF Years of Experience >= 3 THEN Auto-Shortlist; IF Driver's License Has THEN Flag for Review), the Add Rule button and Save Rules
-> **Highlight:** The IF and THEN parts of one rule
-> **Data:** demo data only
+![[recruiter-20-05-auto-screening-rules.webp]]
+*The Auto-Screening Rules window, with three IF and THEN rules, Add Rule and Save Rules.*
 
 > ⚠️ **Use Auto-Reject with care.** A rule that turns people away is an automated decision. Under POPIA (section 71), a decision about a person must not rest on an automated process alone. Prefer **Flag for Review**, and check the people a rule rejected.
 
@@ -121,13 +108,8 @@ A knock-out should be:
 - **Clear.** "Do you have 5 or more years of Postgres experience?" is clear. "Are you familiar with databases?" isn't.
 - **Honest to answer.** Don't ask things only an interview could find out.
 
-![[r-ch15-knockout-questions-editor.png]]
-
-> [!screenshot] Screenshot needed: Screening questions on the Apply tab (r-ch15-knockout-questions-editor.png)
-> **Screen:** /dashboard/recruiter/jobs → a job → Edit → Apply
-> **Show:** The Screening questions card with two yes/no questions, each with its Must answer Yes tick, the Add question box, and the note that questions are recorded on the posting only
-> **Highlight:** The Must answer Yes tick
-> **Data:** demo data only
+![[recruiter-20-06-screening-questions.webp]]
+*The Screening questions card. 1: type a question. 2: Add question. 3: Must answer Yes. 4: suggestions from the checklist.*
 
 ### Examples that work
 

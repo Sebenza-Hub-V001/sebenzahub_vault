@@ -2,7 +2,7 @@
 title: "Chapter 16 — Work with clients in the Manager Portal"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, manager-portal, clients, client-reviews, targets, fairness]
 status: active
 user-types: [recruiter]
@@ -33,13 +33,11 @@ At the top you'll see:
 
 A dash (**—**) on this page means "not measured", never zero. Days are counted as South African working days, with public holidays left out.
 
-![[r-ch34-hiring-manager-portal.png]]
+![[recruiter-16-01-manager-portal.webp]]
+*The Manager Portal. 1: the side menu row. 2: Read and Refresh. 3: people, live roles and candidates moving. 4: Waiting on you, Past target and Unowned. 5: decisions and scorecards. 6: Status. 7: Actions. 8: Ask a client to review. 9: the tabs. 10: Ask.*
 
-> [!screenshot] Screenshot needed: Manager Portal (r-ch34-hiring-manager-portal.png)
-> **Screen:** /dashboard/recruiter/hiring-manager → **Today**
-> **Show:** The Manager Portal with its tabs (Today, Decisions, Team, Flow, Targets, Fairness, Settings), the Waiting on you, Past target and Unowned tiles, the Firm / Mine switch, the **Ask a client to review** button at the top, and Today's list grouped under "Someone is waiting on a decision", "Candidates are slipping" and "Due soon".
-> **Highlight:** The **Ask a client to review** button.
-> **Data:** demo data only
+![[recruiter-16-02-today-list.webp]]
+*The Today list. 1: How this was counted. 2: who needs a manager, in order. 3: what happens if it waits. 4: the button on the row.*
 
 ## 1. Ask a client to review candidates
 
@@ -60,11 +58,8 @@ Owners and admins can ask a client to review on any role. A member can ask on th
 
 When the reviewer submits their review, the request is marked **Answered**.
 
-> [!screenshot] Screenshot needed: Ask a client to review
-> **Screen:** /dashboard/recruiter/hiring-manager → **Ask a client to review**
-> **Show:** The "Ask a client to review" panel for a demo role: Client's hiring manager picked (a demo name · demo client), a Due date, and the Candidates to review list with two candidates ticked and one greyed out as "no consent to share, left out", and the **Send the review request** button.
-> **Highlight:** The greyed-out candidate and the **Send the review request** button.
-> **Data:** demo data only
+![[recruiter-16-03-ask-a-client-to-review.webp]]
+*Ask a client to review. 1: a note about who can be asked. 2: the hiring manager. 3: the due date. 4: the candidates, with one greyed out because there is no consent to share. 5: Send the review request.*
 
 ## 2. Track client reviews and chase late ones
 
@@ -76,11 +71,8 @@ Open the **Decisions** tab and scroll to **Client reviews**. Each request shows:
 
 On a request that hasn't been answered, click **Nudge** (it shows the reviewer's name) to send them a reminder on WhatsApp. Outside WhatsApp's 24-hour window, an approved template message is sent. A nudge is a reminder only: it changes nothing on the record. Late reviews also show at the top of the **Today** tab, under **Someone is waiting on a decision**.
 
-> [!screenshot] Screenshot needed: Client reviews on Decisions
-> **Screen:** /dashboard/recruiter/hiring-manager → **Decisions** tab → Client reviews
-> **Show:** The Client reviews card with three demo requests: one Answered, one Due on a future date, and one "2 wd late" with its **Nudge** button.
-> **Highlight:** The late request and its **Nudge** button.
-> **Data:** demo data only
+![[recruiter-16-04-client-reviews.webp]]
+*Client reviews. 1: a request that is late. 2: Nudge. 3: a request that was answered.*
 
 ### See which clients slow you down
 
@@ -88,11 +80,8 @@ Open the **Flow** tab and find **Which clients slow hiring?**. Each client shows
 
 Bring this to your next client meeting. "Your reviews take a median of 6 working days, and we lose good candidates in that time" is a fact, not a complaint.
 
-> [!screenshot] Screenshot needed: Which clients slow hiring
-> **Screen:** /dashboard/recruiter/hiring-manager → **Flow** tab → Which clients slow hiring?
-> **Show:** The "Which clients slow hiring?" card with three demo clients: one with "Median 2.5 wd", one "Too few to judge", and one with a "3 wd late" pill, candidates waiting and a **Nudge** button.
-> **Highlight:** The late client's row.
-> **Data:** demo data only
+![[recruiter-16-05-clients-that-slow-hiring.webp]]
+*6: the Which clients slow hiring? card, with a late client and its Nudge button.*
 
 ## 3. Track decisions
 
@@ -115,11 +104,14 @@ Open the **Targets** tab.
 - **Set a goal**: a target over a figure the page already measures. The current value is read from your records, never typed.
 - **What will we place, and what is it worth?**: the fees you can expect to earn, with a range.
 
-> [!screenshot] Screenshot needed: Targets tab
-> **Screen:** /dashboard/recruiter/hiring-manager → **Targets** tab
-> **Show:** The Stage targets table (Stage, Target, Inside, Past, Median now) with demo figures, the five promises (First review, Scorecard, Approval, Time in stage, First reply), and the **Set a goal** button.
-> **Highlight:** The Stage targets table.
-> **Data:** demo data only
+![[recruiter-16-06-stage-targets.webp]]
+*Targets, from the top. 1: are the promises kept. 2: Stage targets. 3: Change a target.*
+
+![[recruiter-16-07-five-promises.webp]]
+*Lower down. 4: the five promises. 5: How, which explains the figure.*
+
+![[recruiter-16-08-goals.webp]]
+*At the bottom. 6: Goals. 7: Set a goal. 8: the forecast.*
 
 ## 5. Check fairness
 
@@ -133,11 +125,8 @@ It reads two gates, **Applied → interview** and **Interview → offer**, by **
 
 Until applicants have declared their details, the tab says there's nothing to read yet.
 
-> [!screenshot] Screenshot needed: Fairness tab
-> **Screen:** /dashboard/recruiter/hiring-manager → **Fairness** tab
-> **Show:** The "Does every group get through at the same rate?" band and the Applied → interview table by population group with demo counts (Applied, Reached interview, Rate, Against the highest), with one small group shown as withheld.
-> **Highlight:** The "Against the highest" column.
-> **Data:** demo data only
+![[recruiter-16-09-fairness.webp]]
+*The Fairness tab. 1: the short answer. 2: Applied to interview, by group. 3: Against the highest.*
 
 For the full employment equity picture, see [[01 How-To Documents/recruiter/79-track-bbbee-and-diversity|Chapter 79 — Track B-BBEE and diversity]].
 

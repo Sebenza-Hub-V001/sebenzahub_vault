@@ -2,7 +2,7 @@
 title: "Chapter 18 — Create and publish a job"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, jobs, posting, create-job, compliance, seo, publishing]
 status: active
 user-types: [recruiter]
@@ -43,11 +43,8 @@ Click **Create job**. The **Create a job posting** sheet offers five ways to sta
 | **Sebenza DOCX** | Fill in the Sebenza Hub Word template (**Download the template**), then click **Import the DOCX**. It accepts .docx or .pdf. |
 | **CSV / Excel** | Click **Open the import wizard** to import many jobs at once: upload, map the columns, preview, import. Every row lands as a **draft** with its own reference number. |
 
-> [!screenshot] Screenshot needed: Create a job posting sheet
-> **Screen:** /dashboard/recruiter/jobs → Create job
-> **Show:** The Create a job posting sheet with the five starts (Blank, From a template, Paste text (AI), Sebenza DOCX, CSV / Excel), Blank selected and the Create the draft button
-> **Highlight:** The five start buttons
-> **Data:** demo data only
+![[recruiter-18-01-create-job-window.webp]]
+*The Create a job posting sheet, with its five ways to start. 1: Blank.*
 
 Apart from **CSV / Excel**, every start ends in the same place: the **create pane**, where you finish the job. Nothing becomes a job until you save it there.
 
@@ -73,11 +70,11 @@ The create pane has these tabs. Fill in what's relevant and skip what isn't:
 | **History** | What changed on this draft. |
 | **Performance** | Appears once the job has been live. How the posting is doing. |
 
-> [!screenshot] Screenshot needed: Create pane tabs
-> **Screen:** /dashboard/recruiter/jobs → Create job → Blank → Create the draft
-> **Show:** The create pane on the Role tab, with the tab strip (Role, Requirements, Pay & perks, Company & place, Getting there, Apply, Compliance, Publishing, Preview, History), the Job title and industry fields, and the Save draft button
-> **Highlight:** The tab strip and Save draft
-> **Data:** demo data only
+![[recruiter-18-02-create-pane.webp]]
+*The create pane. 1: Back to Jobs. 2: Ready to publish. 3: Could fill it. 4: Applications to expect. 5: Status. 6: Actions. 7: Discard. 8: Save draft. 9: Where it goes. 10: See it as the seeker. 11: keyboard shortcuts.*
+
+![[recruiter-18-03-role-tab.webp]]
+*The tab strip and the Role tab, filled in. 2: the Role tab.*
 
 **Job titles.** Pick the industry first, then the title from the list. The list now includes the job titles from South Africa's official occupation list (OFO 2021). Every OFO title is tagged to a sub-industry, so filtering by sub-industry doesn't hide them. If yours isn't there, choose **Other — type your own job title…**.
 
@@ -100,11 +97,11 @@ Before a job goes live, use the checks built into the pane:
 - **SEO and Google for Jobs** (Publishing tab) — shows whether the job is eligible for Google for Jobs and how seekers search for the title.
 - **Preview** — read it as a candidate. Typos jump out.
 
-> [!screenshot] Screenshot needed: Preview tab
-> **Screen:** /dashboard/recruiter/jobs → a draft → Edit → Preview
-> **Show:** The create pane's Preview tab showing the job exactly as candidates will see it, with the preview link
-> **Highlight:** The preview link
-> **Data:** demo data only
+![[recruiter-18-04-preview-on-the-phone.webp]]
+*The Preview tab. 10: the tab. Below it, the job as a WhatsApp card and as the page on a phone.*
+
+![[recruiter-18-05-preview-public-page.webp]]
+*Lower on the Preview tab: the public page, as candidates will read it.*
 
 ## Step 5 — Publish
 
@@ -118,11 +115,8 @@ Click **Publish…**. The **Publish** sheet checks, line by line:
 
 Some jobs may be held at **Pending review** for a Sebenza Hub check before going live. A held job is reported as **Submitted for review**, never as live. It goes live once it is approved.
 
-> [!screenshot] Screenshot needed: Publish sheet
-> **Screen:** /dashboard/recruiter/jobs → a draft → Edit → Publish…
-> **Show:** The Publish sheet with its check rows: blockers, plan limit, approval, reference number and All six compliance checks pass
-> **Highlight:** The plan limit row
-> **Data:** demo data only
+![[recruiter-18-06-publish-sheet.webp]]
+*The Publish sheet. 1: Before publish, with the plan limit row. 2: the reference number. 3: the six compliance checks. 4: where it goes. 5: the publish gate.*
 
 ### Plan limits
 

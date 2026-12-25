@@ -2,7 +2,7 @@
 title: "Chapter 15 — Log client calls"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, clients, call-notes, follow-ups, relationships]
 status: active
 user-types: [recruiter]
@@ -23,11 +23,11 @@ The tab opens as **Call Notes**, with two buttons at the top, **Quick Log** and 
 
 **Notes** · **Follow-ups** · **Going Cold** · **Objections** · **Playbooks** · **Sentiment** · **Analytics** · **AI Coach**
 
-> [!screenshot] Screenshot needed: Call Notes
-> **Screen:** /dashboard/recruiter/clients → **Calls** tab
-> **Show:** The Call Notes page with the **Quick Log** and **New Call Note** buttons, the eight tabs, and the Notes tab listing a few demo call notes with their outcome, contact and date, plus the tag and outcome filters.
-> **Highlight:** The **New Call Note** button.
-> **Data:** demo data only
+![[recruiter-15-01-open-the-calls-tab.webp]]
+*The Calls tab on the Clients page. 1: Clients in the side menu. 2: the Calls tab. 3: New Call Note. 4: Quick Log. 5: Export.*
+
+![[recruiter-15-02-notes-tab.webp]]
+*The Notes tab. 1: the figures for the last 7 days. 2: the quick filters. 3: search. 4: more filters. 5: tick a note to work on several. 6: a call note.*
 
 ## 1. Log a call
 
@@ -43,11 +43,8 @@ Click **Save note**.
 
 You don't set the mood of the call yourself. The AI reads it from your notes: right after saving when the note has a recording turned into text, or when you run the AI read from the saved note. Each read uses one AI read from your plan.
 
-> [!screenshot] Screenshot needed: New call note
-> **Screen:** /dashboard/recruiter/clients → **Calls** → **New Call Note**
-> **Show:** The New Call Note panel with Outcome set to Connected, the "Who & when" section filled in for a demo client contact, **They are a** set to Client and a demo company picked in **Client record**, and the section list (Who & when, The call, Notes, Follow-up, Sharing).
-> **Highlight:** The **Client record** box.
-> **Data:** demo data only
+![[recruiter-15-03-new-call-note.webp]]
+*New call note on the Who & when section. 1 to 5: the five sections. 6: the outcome. 7: Save note, which wakes up once the notes are filled in.*
 
 ### The 30-second rule
 
@@ -74,11 +71,8 @@ Open **Follow-ups** to see every call you marked for follow-up, in priority orde
 
 When the list is empty it says **All caught up!**
 
-> [!screenshot] Screenshot needed: Call follow-ups
-> **Screen:** /dashboard/recruiter/clients → **Calls** → **Follow-ups** tab
-> **Show:** The Follow-ups tab with three demo follow-ups in priority order, each with the contact, due date and what has to happen, and the **Prep** and **Done** buttons.
-> **Highlight:** The **Done** button on the top follow-up.
-> **Data:** demo data only
+![[recruiter-15-04-follow-ups-tab.webp]]
+*The Follow-ups tab, most urgent first. 1: Prep. 2: Done.*
 
 ## 5. Catch contacts going cold
 

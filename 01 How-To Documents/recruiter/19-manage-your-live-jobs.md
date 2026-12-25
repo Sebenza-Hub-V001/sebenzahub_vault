@@ -2,7 +2,7 @@
 title: "Chapter 19 — Manage your live jobs"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, jobs, job-statuses, job-health, job-import, compliance]
 status: active
 user-types: [recruiter]
@@ -23,13 +23,11 @@ The page is called **Job postings**. Its tabs are **Postings**, **Board**, **Clo
 
 Click any job on any tab and it opens over the list, with its own tabs. Close it to come back to where you were.
 
-![[r-ch11-job-list-status.png]]
+![[recruiter-19-01-jobs-page.webp]]
+*The Job postings page. 1: Jobs in the side menu. 2: closing, quiet and waiting counts. 3: the 7 day figures. 4: Status. 5: Actions, with Create job. 6: Everyone or Mine only. 7: the tabs.*
 
-> [!screenshot] Screenshot needed: Jobs page with statuses (r-ch11-job-list-status.png)
-> **Screen:** /dashboard/recruiter/jobs → Postings
-> **Show:** The Job postings page: the dark band with the status segments, the tab strip (Postings, Board, Closing, Health, Reach, Held, Hygiene, Compliance, AI Writer, Screening) and a list of postings with Live, Draft, Paused and Awaiting approval chips
-> **Highlight:** The Create job button and the status chips
-> **Data:** demo data only
+![[recruiter-19-02-postings-tab.webp]]
+*The top of the Postings tab. 1: what needs you. 2: search. 3: view. 4: sort. 5: Filters.*
 
 ## Read the top of the page
 
@@ -70,11 +68,11 @@ Click **Select**, tick the jobs (or pick a set, such as **Drafts** or **Closing 
 
 Click **Export CSV** to download the list as filtered.
 
-> [!screenshot] Screenshot needed: Bulk actions on postings
-> **Screen:** /dashboard/recruiter/jobs → Postings → Select
-> **Show:** The Postings list in select mode with three demo jobs ticked and the bulk buttons (Publish…, Pause…, Close…, Mark filled…, Reassign…, Delete…)
-> **Highlight:** The selected count and the Publish… button
-> **Data:** demo data only
+![[recruiter-19-03-select-postings.webp]]
+*Postings in select mode. 1: Select all on this page. 2: Select a group. 3: the tick box.*
+
+![[recruiter-19-04-bulk-buttons.webp]]
+*4: the bulk buttons, with the number of postings you selected.*
 
 ## Import jobs
 
@@ -91,11 +89,8 @@ To import a spreadsheet:
 
 Every imported job is saved as a **Draft** with its own reference number. Nothing is published. Open each one, tick the POPIA and background check consents on its **Compliance** tab, then publish it.
 
-> [!screenshot] Screenshot needed: Bulk import preview
-> **Screen:** /dashboard/recruiter/jobs → Import… → CSV / Excel → Open the import wizard
-> **Show:** The Bulk-import jobs from CSV / Excel window on the preview step, with the Total, Valid and Invalid (missing title) counts, the preview table and the Import draft jobs button
-> **Highlight:** The Valid count and the Import button
-> **Data:** demo data only
+![[recruiter-19-05-import-preview.webp]]
+*The preview step, with the Total, Valid and Invalid counts. Here one industry must still be matched, so the import button waits.*
 
 ## The Board tab
 
@@ -103,11 +98,11 @@ The Board shows your jobs as cards in columns by status: **Draft**, **Live**, **
 
 Drag a card to another column, or use the move button on the card (**Publish**, **Pause**, **Resume** or **Repost**). Either way, the job's status sheet opens so you can give a reason and choose who to notify. Moving a closed job back to Live opens the repost sheet instead.
 
-> [!screenshot] Screenshot needed: Jobs Board tab
-> **Screen:** /dashboard/recruiter/jobs?tab=board
-> **Show:** The Board tab with demo job cards in the Draft, Live, Paused, Closed and Filled columns, and the move button on a card
-> **Highlight:** The move button on one card
-> **Data:** demo data only
+![[recruiter-19-06-board-first-columns.webp]]
+*The Board tab, first columns. 4: the tab. Each card has its own move button.*
+
+![[recruiter-19-07-board-last-columns.webp]]
+*The Board tab, last columns: Live, Paused, Closed and Filled.*
 
 ## The Closing tab
 
@@ -119,11 +114,8 @@ For each job you can:
 - **Repost…** to put the job live again with a closing date 30 days out. You must say what changed: **Pay**, **Title or wording**, **More boards** or **Requirements**. Reposting the same advert with nothing changed is refused, because the same advert into the same silence rarely works.
 - **Mark filled…** or **Close…** to end the job. Both open the job's status sheet.
 
-> [!screenshot] Screenshot needed: Closing tab
-> **Screen:** /dashboard/recruiter/jobs?tab=closing
-> **Show:** The Closing tab with demo jobs in the Expired and Within 7 days groups, and the Extend 30 days, Repost…, Mark filled… and Close… buttons on a row
-> **Highlight:** The Extend 30 days button
-> **Data:** demo data only
+![[recruiter-19-08-closing-tab.webp]]
+*The Closing tab. 5: the tab. Each row has Extend 30 days, Repost and Mark filled.*
 
 ## The Health tab
 
@@ -149,11 +141,8 @@ Don't assume a job is up until it says **Live**. Click **Distribute…** on a ro
 
 Below the table, **Before the application** lists views, saves and apply starts, which are not counted yet, and **Client links** is for sharing a read-only page with a client, which is not available yet.
 
-> [!screenshot] Screenshot needed: Reach tab
-> **Screen:** /dashboard/recruiter/jobs?tab=reach
-> **Show:** The Where each posting is table with demo jobs, Live, Sent and Failed chips in the board columns, and the Distribute… button on a row
-> **Highlight:** One Live chip and one Failed chip with its reason
-> **Data:** demo data only
+![[recruiter-19-09-reach-tab.webp]]
+*The Reach tab. 7: the tab. Each column is a job board, with Distribute at the end of the row.*
 
 ## The Held tab
 
@@ -171,11 +160,8 @@ The Hygiene tab finds clutter:
 - **Possible duplicates**: jobs with the same title and client within 30 days. Click **Keep this one** on the job you want to keep. The other copies in the group that are drafts with no applications are deleted, with no undo. Anything live or with applications is left for you to close yourself.
 - **Stale drafts · 60 days or more**: drafts nobody has touched in 60 days. Click **Archive…** on one, or **Archive all** for the lot. You pick a reason, and nothing is deleted. An archived draft can be reopened from the **Archived** segment.
 
-> [!screenshot] Screenshot needed: Hygiene tab
-> **Screen:** /dashboard/recruiter/jobs?tab=hygiene
-> **Show:** The Hygiene tab with one Possible duplicate group (two demo jobs with the same title and client) and the Stale drafts card with an Archive… button
-> **Highlight:** The Keep this one button
-> **Data:** demo data only
+![[recruiter-19-10-hygiene-tab.webp]]
+*The Hygiene tab. 9: the tab. Stale drafts are at the top and possible duplicates below.*
 
 ## The Compliance tab
 
@@ -190,11 +176,8 @@ The Compliance tab asks "**Would an auditor pass it?**" Each job gets four dots:
 
 Jobs with a gap are listed first, with the reason for each missing dot. Click **Fix in the panel** to open the job on its **Compliance** tab and fix it there.
 
-> [!screenshot] Screenshot needed: Compliance tab
-> **Screen:** /dashboard/recruiter/jobs?tab=compliance
-> **Show:** The Would an auditor pass it? card with demo jobs, their four compliance dots, the reasons for the missing dots and the Fix in the panel button
-> **Highlight:** The Fix in the panel button
-> **Data:** demo data only
+![[recruiter-19-11-compliance-tab.webp]]
+*The Compliance tab. 10: the tab. Each job shows its four dots, the reasons and Fix in the panel.*
 
 ## Watch how a live job is doing
 
@@ -203,13 +186,8 @@ Jobs with a gap are listed first, with the reason for each missing dot. Click **
 
 Check every new role weekly in its first month. If a job is struggling, fix the salary or requirements early, before it goes stale.
 
-![[r-ch11-job-ai-insights-dashboard.png]]
-
-> [!screenshot] Screenshot needed: Live job performance (r-ch11-job-ai-insights-dashboard.png)
-> **Screen:** /dashboard/recruiter/jobs → a live job → Edit → Performance
-> **Show:** The Performance tab of a job that has been live: how the posting is doing on each channel
-> **Highlight:** nothing
-> **Data:** demo data only
+![[recruiter-19-12-performance-tab.webp]]
+*The Performance tab. 1: the funnel. 2: Spend control. 3: Diagnosis and next action. 4: Performance. 5: Improve this posting.*
 
 ## Pro tips
 

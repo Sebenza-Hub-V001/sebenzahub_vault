@@ -2,7 +2,7 @@
 title: "Chapter 21 — Set up and run approvals"
 type: concept
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 tags: [how-to, recruiter, approvals, approval-workflows, job-approval, delegations, governance]
 status: active
 user-types: [recruiter]
@@ -27,11 +27,8 @@ The tabs are **Job posts**, **My Queue**, **All**, **Intelligence**, **Templates
 
 Approval workflows are on Starter (3 levels) and above.
 
-> [!screenshot] Screenshot needed: Approval Governance Center
-> **Screen:** /dashboard/recruiter/approval-workflows
-> **Show:** The Approval Governance Center with the seven count cards (My Queue, Approved, Rejected, Cancelled, Overdue, Critical, Total), the ten tabs and the From Template and New Workflow buttons
-> **Highlight:** The My Queue count and the New Workflow button
-> **Data:** demo data only
+![[recruiter-21-01-approvals-page.webp]]
+*The Approval Governance Center. 1: Approvals in the side menu. 2: From Template. 3: New Workflow. 4: the red banner and View All. 5: the counts, starting with My Queue. 6: the tabs.*
 
 ## Step 1 — Turn on approval for job posts
 
@@ -46,11 +43,8 @@ Only organisation owners and admins can change these settings. If your team list
 
 When this is on, a job published by a member who isn't an approver waits until a manager approves it. The person who posted it sees it as **Awaiting approval** on the Jobs page's **Held** tab, where they can **Nudge the approver** ([[01 How-To Documents/recruiter/19-manage-your-live-jobs|Chapter 19]]).
 
-> [!screenshot] Screenshot needed: Job approval workflow setting
-> **Screen:** /dashboard/recruiter/settings?tab=approvals
-> **Show:** The Job approval workflow card with Require approval before job posts go live switched on, the Approvers list with two demo team members ticked, and the Reminder frequency (hours) field
-> **Highlight:** The Require approval before job posts go live switch
-> **Data:** demo data only
+![[recruiter-21-02-job-approval-setting.webp]]
+*The Job approval workflow card. 1: the switch. 2: Approvers. 3: Reminder frequency. 4: Save Approval Settings.*
 
 ## Step 2 — Approve or send back job posts
 
@@ -61,11 +55,8 @@ Open the **Job posts** tab. It lists **Job posts awaiting approval**. Each card 
 
 If nothing is waiting, the tab says **Nothing waiting for approval**.
 
-> [!screenshot] Screenshot needed: Job posts awaiting approval
-> **Screen:** /dashboard/recruiter/approval-workflows?tab=jobposts
-> **Show:** The Job posts tab with two demo job cards marked Awaiting approval, each with the poster's name, date, location, salary, the Preview link and the Approve and Request changes buttons
-> **Highlight:** The Approve and Request changes buttons
-> **Data:** demo data only
+![[recruiter-21-03-job-posts-tab.webp]]
+*Job posts that wait for approval. 1: Preview. 2: Approve. 3: Request changes.*
 
 ## Step 3 — Work your queue
 
@@ -83,11 +74,8 @@ Use the search box and the **Priority** filter to find one fast. Tick several an
 
 A workflow moves through **Pending**, **In Progress**, **Approved**, **Rejected** or **Cancelled**. The **All** tab lists every workflow, with filters for status, type and priority, as cards, a table or a board you can drag between columns.
 
-> [!screenshot] Screenshot needed: My Queue
-> **Screen:** /dashboard/recruiter/approval-workflows?tab=queue
-> **Show:** My Queue with two demo workflow cards (one offer, one budget request), their priority and due date badges, Step 1 of 2, and the Approve, Reject, Escalate, Cancel and Comments buttons
-> **Highlight:** The Escalate button
-> **Data:** demo data only
+![[recruiter-21-04-my-queue.webp]]
+*My Queue. 1: search. 2: All Priorities. 3: Bulk Action. Approve, Reject and the small Escalate, Cancel and Comments buttons are on each card.*
 
 ## Step 4 — Start a workflow
 
@@ -115,11 +103,8 @@ If you approve the same kind of thing often, save the chain once.
 
 To use one, click **Use Template** on its card, or **From Template** at the top of the page (it appears once you have a template). In **Create Workflow from Template**, pick the template, add the reference name, priority, due date and notes, then click **Create from Template**.
 
-> [!screenshot] Screenshot needed: Create Workflow Template
-> **Screen:** /dashboard/recruiter/approval-workflows?tab=templates → New Template
-> **Show:** The Create Workflow Template window with a demo template name, entity type Offer Letter, and two approval steps with approver roles and SLA hours, plus the Add Step button
-> **Highlight:** The Add Step button
-> **Data:** demo data only
+![[recruiter-21-05-workflow-template.webp]]
+*Create Workflow Template. 1: name. 2: description. 3: entity type. 4: priority. 5: Add Step. 6: step name. 7: approver role. 8: hours. 9: Required step. 10: Create Template.*
 
 ## Step 6 — Set policy rules
 
@@ -133,11 +118,8 @@ Policy rules decide when extra approval kicks in, so you don't have to remember.
 
 Each rule shows as **Active** or **Disabled**. Use the buttons on a rule to switch it on or off, or delete it.
 
-> [!screenshot] Screenshot needed: Create Policy Rule
-> **Screen:** /dashboard/recruiter/approval-workflows?tab=policy → New Rule
-> **Show:** The Create Policy Rule window with a demo rule: Field Salary, Operator Greater Than, Value 500000, Action Type Require Additional Approval
-> **Highlight:** The Condition row
-> **Data:** demo data only
+![[recruiter-21-06-policy-rule.webp]]
+*Create Policy Rule. 1: name. 2: description. 3: entity type. 4: priority. 5 to 7: the condition. 8: action type. 9: step name. 10: approver role. 11: the rule in words. 12: Create Rule.*
 
 ## Step 7 — Hand over your approvals while you're away
 
