@@ -2,7 +2,7 @@
 title: "Chapter 18 — \"Hiring managers are unhappy with the calibre\""
 type: concept
 created: 2026-04-28
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, troubleshooting, scenario, hiring-manager, calibre, predictive-hiring, requirement-analyzer, scorecards]
 status: active
 user-types: [business]
@@ -62,13 +62,8 @@ The recruiter thought "senior backend developer" meant tech lead level. The hiri
 
 **Try: Predictive Hiring _(Premium)_.** Why this helps in this scenario: on the **Predict** tab you enter the job and one candidate, then click **Run Comprehensive Prediction**. The **Results** tab gives a multi-dimensional analysis, skills match, retention analysis, green and red flags, and a **Hiring Decision Brief** (Strong Hire, Hire, Conditional Hire or No Hire). The **Compare** tab takes several shortlisted candidates and returns **Rankings** — so you can rank by likely outcomes, not just CV match. These are AI estimates from the details you enter. Lives at [https://www.sebenzahub.co.za/dashboard/business/predictive-hiring](https://www.sebenzahub.co.za/dashboard/business/predictive-hiring), covered in [[01 How-To Documents/corporate/09-making-offers|Chapter 9]].
 
-![[c-ch18-predictive-hiring-rank.png]]
-
-> [!screenshot] Screenshot needed: Predictive Hiring candidate rankings (c-ch18-predictive-hiring-rank.png)
-> **Screen:** /dashboard/business/predictive-hiring → Rankings tab
-> **Show:** The Rankings card for three or four demo candidates compared for one role, with the Insights card beside it
-> **Highlight:** The top-ranked candidate
-> **Data:** demo data only
+![[corporate-18-01-candidate-rankings.webp]]
+*Three candidates ranked for one role. 1: the top candidate.*
 
 ### Pattern 3 — The hiring manager's expectations are unrealistic
 
@@ -85,13 +80,8 @@ The hiring manager wants a "senior dev with 12 years' experience, R600k–R800k 
 
 **Try: AI bias check (Requirement Restriction Analyzer) _(Standard)_.** Why this helps in this scenario: it gives the posting a restrictiveness score out of 100, flags the requirements that shrink the candidate pool most, and suggests a wider list — so you can show the hiring manager exactly which "nice-to-have" is killing the calibre conversation. Run it before the difficult conversation, not during. Open it from the **More** menu on the requisition's row on the **Jobs** page (Ch.5).
 
-![[c-ch18-requirement-restriction-evidence.png]]
-
-> [!screenshot] Screenshot needed: AI bias check as push-back evidence (c-ch18-requirement-restriction-evidence.png)
-> **Screen:** /dashboard/business/jobs → a job's More menu → AI bias check
-> **Show:** The AI bias check sheet for a demanding senior role: a high Restrictiveness score, the Talent pool line next to "With the suggested list", and three Flagged requirements with their "Try" suggestions
-> **Highlight:** The gap between the current and suggested talent pool
-> **Data:** demo data only
+![[corporate-18-02-bias-evidence.webp]]
+*The AI bias check for a senior role. 1: how many more people the suggested list could reach.*
 
 ## After the diagnostic: the recovery plan
 
@@ -136,23 +126,13 @@ Keep the written plan with the requisition's records. It becomes valuable when a
 
 When calibre is the complaint, the next round must come with scorecards (Ch.7) attached and the panel debrief done in-platform — not in email or Slack. The Pipeline's **Team votes** tab lets each person on the hiring team vote once per candidate, so the team's read sits next to the scorecards. Scorecards force interviewers to rate against the same competencies and write rationale that's auditable. They depersonalise the calibre conversation: instead of "I didn't like them", the discussion becomes "they scored 2 on Technical Depth and 4 on Communication — what does that tell us about the role and the panel's calibration?"
 
-![[c-ch18-scorecard-panel-disagreement.png]]
-
-> [!screenshot] Screenshot needed: Scorecard responses for one panel (c-ch18-scorecard-panel-disagreement.png)
-> **Screen:** /dashboard/business/scorecards → Responses tab
-> **Show:** The Responses tab filtered to one scorecard, listing three evaluators' scores and recommendations for the same demo candidate, with one evaluator clearly lower than the others
-> **Highlight:** The outlier evaluator's score
-> **Data:** demo data only
+![[corporate-18-03-panel-scores.webp]]
+*Four scores for the same candidate. 1: the score that is far below the others. The app shows a short code for each person, not a name.*
 
 For repeat calibre disputes with the same hiring manager, open the **Calibration** tab on the Scorecards page ([https://www.sebenzahub.co.za/dashboard/business/scorecards](https://www.sebenzahub.co.za/dashboard/business/scorecards)). The **Leniency / Severity Index** shows how each evaluator's average compares to the organisation mean, and **Evaluator Pair Agreement** shows how well pairs of evaluators agree when they score the same candidates. Use them to see whether one specific interviewer is consistently scoring lower than the panel — that's a calibration conversation, not a candidate-quality conversation.
 
-![[c-ch18-disagreement-analyzer-pattern.png]]
-
-> [!screenshot] Screenshot needed: Scorecards Calibration tab (c-ch18-disagreement-analyzer-pattern.png)
-> **Screen:** /dashboard/business/scorecards → Calibration tab
-> **Show:** The Leniency / Severity Index with four demo evaluators, one well below the organisation mean, and the Evaluator Pair Agreement card below it
-> **Highlight:** The severe evaluator's bar
-> **Data:** demo data only
+![[corporate-18-04-calibration.webp]]
+*The Calibration tab. 1: the strictest scorer, who is also the long orange bar in the chart below.*
 
 ## When to push back vs accept
 

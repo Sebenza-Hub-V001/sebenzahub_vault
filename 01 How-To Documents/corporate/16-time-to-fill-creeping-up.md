@@ -2,7 +2,7 @@
 title: "Chapter 16 — \"My time-to-fill is creeping up\""
 type: concept
 created: 2026-04-28
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, troubleshooting, scenario, time-to-fill, analytics, reports, requirement-analyzer, predictive-hiring]
 status: active
 user-types: [business]
@@ -10,13 +10,8 @@ user-types: [business]
 
 # Chapter 16 — "My time-to-fill is creeping up"
 
-![[c-ch16-time-to-fill-trend-chart.png]]
-
-> [!screenshot] Screenshot needed: Velocity & Time-in-Stage report (c-ch16-time-to-fill-trend-chart.png)
-> **Screen:** /dashboard/business/reports/velocity → Velocity & Time-in-Stage tab
-> **Show:** The "Velocity & Job Health" page with the Velocity & Time-in-Stage tab open: the Median time to hire card, the Slowest stage card, and the Time in stage chart for a 90-day period
-> **Highlight:** The Median time to hire number
-> **Data:** demo data only
+![[corporate-16-01-time-to-hire.webp]]
+*The last 90 days. 1: the median time to hire.*
 
 This is the most common alarm bell in corporate TA. You check your reports ([[01 How-To Documents/corporate/14-analytics-and-reporting|Chapter 14]]) and time-to-hire is up — not catastrophically, but consistently for the last 4–6 weeks. Hiring managers are starting to notice. The instinct is to push harder on sourcing. Don't. Diagnose first, then act.
 
@@ -55,13 +50,8 @@ Offered → Hired        85%           75%       slight drop
 
 In this example, the drift is between Screened and Interviewed. That's where you investigate, not at sourcing or offers.
 
-![[c-ch16-funnel-conversion-comparison.png]]
-
-> [!screenshot] Screenshot needed: Recruitment Funnel with conversion rates (c-ch16-funnel-conversion-comparison.png)
-> **Screen:** /dashboard/business/analytics → Pipeline tab
-> **Show:** The Analytics Overview page with a 90D period selected, the Pipeline tab open, the Recruitment Funnel chart and the row of stage-to-stage conversion percentages under it, plus the Stage Velocity and Bottleneck Detection cards below
-> **Highlight:** The one conversion percentage that has dropped
-> **Data:** demo data only
+![[corporate-16-02-funnel-conversion.webp]]
+*The Pipeline tab for 90 days. 1: a step where fewer people get through.*
 
 The funnel **localises** the problem. Without it, you're guessing — and TA leaders who guess waste budget on the wrong fix. The **Bottleneck Detection** card on the same tab flags any stage where candidates sit too long on average.
 
@@ -78,23 +68,15 @@ You're looking for patterns across multiple requisitions, not just one. If three
 
 **Try: AI bias check (Requirement Restriction Analyzer) _(Standard)_.** Why this helps in this scenario: it scores how restrictive the requirements on a posting are and how much they shrink the candidate pool, so you can show the hiring manager exactly which "nice-to-have" is killing the time-to-fill. Pair with the hiring-manager conversation in [[01 How-To Documents/corporate/18-hiring-managers-unhappy-with-calibre|Chapter 18]].
 
-![[c-ch16-requirement-restriction-flags.png]]
-
-> [!screenshot] Screenshot needed: AI bias check results (c-ch16-requirement-restriction-flags.png)
-> **Screen:** /dashboard/business/jobs → a job's More menu → AI bias check
-> **Show:** The "AI bias check" sheet for one posting: the Restrictiveness score out of 100, the Talent pool line, the "With the suggested list" line, two Flagged requirements with their "Try" suggestions, and the Suggested requirements list
-> **Highlight:** The Restrictiveness score and the first flagged requirement
-> **Data:** demo data only
+![[corporate-16-03-bias-check.webp]]
+*The AI bias check for a Boilermaker job. 1: the Restrictiveness score. 2: the requirements that keep people out.*
 
 ### Step 4 — Check sourcing channel effectiveness
 
 Open **Velocity & Job Health → Source Effectiveness** ([https://www.sebenzahub.co.za/dashboard/business/reports/velocity?tab=sources](https://www.sebenzahub.co.za/dashboard/business/reports/velocity?tab=sources)). It shows, per channel, how many applications came in, how many qualified and how many were hired. Compare last quarter with this one. If your top channel has gone quiet (LinkedIn algorithm change, Talent CRM gone stale), that's the cause.
 
-> [!screenshot] Screenshot needed: Source Effectiveness report
-> **Screen:** /dashboard/business/reports/velocity → Source Effectiveness tab
-> **Show:** The Channels card listing three or four channels with applications, qualified and hired counts for the selected period
-> **Highlight:** The top channel's row
-> **Data:** demo data only
+![[corporate-16-04-source-effectiveness.webp]]
+*The Channels card. 1: the top channel.*
 
 To see whether the channel went quiet or the market moved, use **Predictive Hiring** ([https://www.sebenzahub.co.za/dashboard/business/predictive-hiring](https://www.sebenzahub.co.za/dashboard/business/predictive-hiring), in the **Make Offer** sidebar group). Fill in the job (and a sample candidate with skills) on the **Predict** tab first, then:
 
@@ -102,23 +84,15 @@ To see whether the channel went quiet or the market moved, use **Predictive Hiri
 
 **Try: Predictive Hiring — Compete tab _(Premium)_.** Why this helps in this scenario: **Generate Competitive Intelligence** gives a market overview, a competitor analysis and a compensation benchmark for the role — so you know if your offer or sourcing footprint is now off-market.
 
-![[c-ch16-search-market-pulse.png]]
-
-> [!screenshot] Screenshot needed: Predictive Hiring talent heatmap (c-ch16-search-market-pulse.png)
-> **Screen:** /dashboard/business/predictive-hiring → Heatmap tab
-> **Show:** The Market Demand banner, the Skills Supply/Demand Heatmap and the Location Intelligence card for one demo role
-> **Highlight:** The Market Demand level
-> **Data:** demo data only
+![[corporate-16-05-talent-heatmap.webp]]
+*The Heatmap tab for one role. 1: the Market Demand level.*
 
 ### Step 5 — Check team-level patterns
 
 Open **Analytics → Reports → Cost, Database & Demand → Hiring-Demand Forecast** ([https://www.sebenzahub.co.za/dashboard/business/reports/planning?tab=demand](https://www.sebenzahub.co.za/dashboard/business/reports/planning?tab=demand)). The **Recruiter load** card lists each recruiter with their open requisitions and the median age of those requisitions, and the page flags open requisitions with no owner. If everyone's requisitions are ageing, it's a process or market problem. If only one person's are, it's a coaching or capacity problem.
 
-> [!screenshot] Screenshot needed: Hiring-Demand Forecast recruiter load
-> **Screen:** /dashboard/business/reports/planning → Hiring-Demand Forecast tab
-> **Show:** The Open requisitions, Per recruiter, Hires (90 days) and Months to clear tiles, and the Recruiter load card with three demo recruiters and their median requisition age
-> **Highlight:** The recruiter with the oldest median age
-> **Data:** demo data only
+![[corporate-16-06-recruiter-load.webp]]
+*The Hiring-Demand Forecast tab. 1: the person whose open jobs are the oldest.*
 
 ## The 8 common root causes
 

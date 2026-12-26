@@ -2,7 +2,7 @@
 title: "Chapter 14 — Analytics and reporting"
 type: concept
 created: 2026-04-26
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, analytics, reports, predictive, diversity, cost-centers, custom-reports, reporting]
 status: active
 user-types: [business]
@@ -21,11 +21,8 @@ The pages you'll use:
 - **Cost Centers** ([https://www.sebenzahub.co.za/dashboard/business/cost-centers](https://www.sebenzahub.co.za/dashboard/business/cost-centers)) — which department or budget pays for each hire.
 - **Custom Reports** ([https://www.sebenzahub.co.za/dashboard/business/custom-reports](https://www.sebenzahub.co.za/dashboard/business/custom-reports)) — saved report definitions with the metrics you choose.
 
-> [!screenshot] Screenshot needed: Analytics sidebar group
-> **Screen:** /dashboard/business/analytics (sidebar open)
-> **Show:** The Analytics group expanded, listing Reports, Recruitment, Predictive, Diversity, Cost Centers and Custom Reports
-> **Highlight:** The group heading
-> **Data:** demo data only
+![[corporate-14-01-analytics-sidebar.webp]]
+*The sidebar. 1: the Analytics group, open.*
 
 ## The analytics rhythm
 
@@ -65,11 +62,8 @@ Reports built on the audit trail (such as the Processing & Disclosure Log) are o
 
 **How to use it.** Open Reports when you need a specific answer ("how long do candidates sit in each stage?", "what did agencies cost us this quarter?") and click the matching card.
 
-> [!screenshot] Screenshot needed: Reports hub
-> **Screen:** /dashboard/business/reports
-> **Show:** The Reports header, the "X of Y reports are available" banner, and the report cards grouped by section, including one "Opens an existing page" card and one "Not built" card
-> **Highlight:** The availability banner
-> **Data:** demo data only
+![[corporate-14-02-reports-hub.webp]]
+*The Reports page. 1: how many of the reports you can open today.*
 
 ## See your data live
 
@@ -102,25 +96,18 @@ The stat cards across the top show **Total Applications**, **Unique Candidates**
 
 That's the routine. Not "stare at every chart." A focused 10-minute scan, then act on what stands out.
 
-![[c-ch08-analytics-dashboard-hero.png]]
+![[corporate-14-03-command-center.webp]]
+*The Command Center tab. 1: the period buttons.*
 
-> [!screenshot] Screenshot needed: Analytics Overview Command Center (c-ch08-analytics-dashboard-hero.png)
-> **Screen:** /dashboard/business/analytics → Command Center tab
-> **Show:** The Analytics Overview header with the period buttons (7D to 1Y), the six tabs, the eight stat cards, and the alerts and Stage Drop-off Waterfall sections
-> **Highlight:** The period buttons
-> **Data:** demo data only
+![[corporate-14-04-drop-off-waterfall.webp]]
+*Lower on the same tab: how many people you lose between each pair of stages.*
 
 ### Bottleneck Detection
 
 On the **Pipeline** tab, use **Stage Velocity (Avg Days)** and **Bottleneck Detection** to see which stages hold candidates longest. Long dwell at an early screening stage usually means under-resourced TA; long dwell at a hiring-manager review stage usually means manager engagement is the issue. It's the most useful single drill-down on the page; get familiar with it.
 
-![[c-ch14-bottleneck-view-stage-dwell.png]]
-
-> [!screenshot] Screenshot needed: Pipeline tab with Bottleneck Detection (c-ch14-bottleneck-view-stage-dwell.png)
-> **Screen:** /dashboard/business/analytics → Pipeline tab
-> **Show:** The Recruitment Funnel, the Stage Velocity (Avg Days) chart and the Bottleneck Detection card with at least one flagged stage
-> **Highlight:** The Bottleneck Detection card
-> **Data:** demo data only
+![[corporate-14-05-bottlenecks.webp]]
+*The lower half of the Pipeline tab. 1: Bottleneck Detection, with the slowest stage at the top.*
 
 ### The numbers that lie
 
@@ -142,13 +129,8 @@ Each month, walk through these questions and see if the data gives you a clear a
 
 If you can't answer one of these from the data, that's a sign your data hygiene is off, usually missing reject reasons or stale stage assignments. Fix the data and the answer becomes visible.
 
-![[c-ch08-advanced-analytics-drilldown.png]]
-
-> [!screenshot] Screenshot needed: Performance tab with Period Comparison (c-ch08-advanced-analytics-drilldown.png)
-> **Screen:** /dashboard/business/analytics → Performance tab
-> **Show:** The Top 15 Jobs table and the Period Comparison section comparing this period with the previous one
-> **Highlight:** The Period Comparison section
-> **Data:** demo data only
+![[corporate-14-06-performance-tab.webp]]
+*The Performance tab. 1: Period Comparison, this period against the one before it.*
 
 ## Predict where the pipeline is going
 
@@ -186,6 +168,7 @@ The predictions are probabilistic, not certainties. Use them as an early warning
 > **Show:** The four stat cards, the Pipeline Health card with a Bottleneck badge, the Hiring Demand Forecast card and the AI Predictive Features — Quick Access grid
 > **Highlight:** The Bottleneck badge
 > **Data:** demo data only
+> **Not taken yet:** this page stays empty in the current app, even when you have hiring data.
 
 ## Track diversity and equity outcomes
 
@@ -224,13 +207,8 @@ The application pool was reasonably balanced, but the share falls at every stage
 
 Diversity Analytics doesn't tell you *which* of these is the cause, but **Critical Drop-off Points** tells you *where* to investigate. Once you know screening is the leak, go back to the screening tools ([[01 How-To Documents/corporate/07-screening-and-evaluating|Chapter 7]]) and audit each one. The **Bias Detection** tab's JD Bias Detector checks a job description for exclusionary language, and **Panel Check** looks at interview panels.
 
-![[c-ch14-diversity-funnel-stage-dropoff.png]]
-
-> [!screenshot] Screenshot needed: Diversity pipeline analysis results (c-ch14-diversity-funnel-stage-dropoff.png)
-> **Screen:** /dashboard/business/diversity-analytics → Pipeline Analysis tab
-> **Show:** The Overall Diversity Score, the Pipeline Stage Breakdown and the Critical Drop-off Points section after an analysis has run
-> **Highlight:** Critical Drop-off Points
-> **Data:** demo data only
+![[corporate-14-07-diversity-analysis.webp]]
+*The answer after an analysis has run. 1: Critical Drop-off Points.*
 
 ### What "good" looks like
 
@@ -267,11 +245,8 @@ Set your targets on **Goals & Targets** so progress toward your Employment Equit
 1. Click **New Cost Center**. Enter a **Code** (for example "ENG-PLATFORM"), a **Name**, and optionally an **Annual budget (ZAR)**.
 2. Review **Offer Spend** against **Budget** monthly. Edit a cost center to change its details, or **Deactivate** one that is no longer used.
 
-> [!screenshot] Screenshot needed: Cost Centers table
-> **Screen:** /dashboard/business/cost-centers
-> **Show:** The Cost Centers header with New Cost Center, and the table with Code, Name, Budget, Jobs, Offer Spend and Status for three or four cost centers
-> **Highlight:** The Offer Spend column
-> **Data:** demo data only
+![[corporate-14-08-cost-centers.webp]]
+*The Cost Centers page. 1: Offer Spend, the total of the offers linked to each cost center.*
 
 ## Save the reports you need
 
@@ -291,21 +266,11 @@ Set your targets on **Goals & Targets** so progress toward your Employment Equit
 4. Optionally set a **Schedule**: **Daily**, **Weekly**, **Monthly** or **Quarterly**. Then save.
 5. On the saved report, click **AI Narrative** for the executive summary and key findings.
 
-![[c-ch08-custom-reports-builder.png]]
+![[corporate-14-09-create-report.webp]]
+*A new custom report. 1: tick the metrics you want.*
 
-> [!screenshot] Screenshot needed: Create Custom Report dialog (c-ch08-custom-reports-builder.png)
-> **Screen:** /dashboard/business/custom-reports → Create Report
-> **Show:** The create dialog with Report Name, Format (PDF / CSV / Excel (XLSX)), the Metrics checkboxes and the Schedule dropdown
-> **Highlight:** The Metrics checkboxes
-> **Data:** demo data only
-
-![[c-ch14-custom-report-scheduled-delivery.png]]
-
-> [!screenshot] Screenshot needed: Saved custom report card (c-ch14-custom-report-scheduled-delivery.png)
-> **Screen:** /dashboard/business/custom-reports
-> **Show:** A saved report card with its format, schedule and metric badges, the AI Narrative button, the disabled Generate button with its "not available yet" tooltip, and an AI Executive Summary with Key Findings below
-> **Highlight:** The AI Narrative button
-> **Data:** demo data only
+![[corporate-14-10-report-narrative.webp]]
+*A saved report with its summary. 1: AI Narrative. The Generate button is grey because it does not work yet.*
 
 ### The hiring-to-performance loop — the analysis most teams skip
 

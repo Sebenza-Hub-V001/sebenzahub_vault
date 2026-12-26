@@ -2,7 +2,7 @@
 title: "Chapter 19 — Advanced and AI orchestration"
 type: concept
 created: 2026-04-28
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, advanced, predictive-hiring, workforce-planning, hiring-manager, auto-pilot, automation, linda, whatsapp, ai]
 status: active
 user-types: [business]
@@ -46,13 +46,11 @@ When the hiring manager confirms the need, you're already 4 weeks ahead of where
 
 1. Run the Workforce Planning Predictor for each key department as part of quarterly workforce planning, and check the Hiring-Demand Forecast report weekly.
 
-![[c-ch19-predictive-hiring-department-forecast.png]]
+![[corporate-19-01-workforce-form.webp]]
+*The Workforce Planning Predictor. 1: Predict Workforce Needs.*
 
-> [!screenshot] Screenshot needed: Workforce Planning Predictor results (c-ch19-predictive-hiring-department-forecast.png)
-> **Screen:** /dashboard/business/predictive-hiring → Workforce tab
-> **Show:** The Workforce Planning Predictor form filled in for a demo Engineering department, with the Team Health Score and the Predicted Hiring Needs list (roles with urgency badges and confidence percentages) below it
-> **Highlight:** The Predicted Hiring Needs list
-> **Data:** demo data only
+![[corporate-19-02-workforce-result.webp]]
+*The answer. 1: Predicted Hiring Needs, with how soon and how sure.*
 
 2. Pick the highest-confidence predicted needs and start pre-sourcing — build a Talent CRM tag of candidates worth keeping warm against the predicted brief.
 3. Send the function leader a "thinking ahead" note: "We've been watching engineering growth signals and started lining up some senior dev profiles in case the team grows over the next quarter — happy to share the shortlist whenever you're ready."
@@ -78,23 +76,13 @@ Predictive Hiring is a forecasting tool, not a crystal ball. The forecasts are A
 1. Open **Team** and click the invite button. In **Invite Team Member**, type the hiring manager's email address, pick **Hiring Manager** under **Role**, and click **Send Invite**. If you've used all the seats on your plan, the box tells you and offers **Upgrade plan**.
 2. The hiring manager gets an invite email, accepts it, and signs in.
 
-![[c-ch19-hiring-manager-portal-landing.png]]
-
-> [!screenshot] Screenshot needed: Invite a hiring manager (c-ch19-hiring-manager-portal-landing.png)
-> **Screen:** /dashboard/business/team → Invite Team Member
-> **Show:** The Invite Team Member dialog with a demo email address typed in and "Hiring Manager" chosen in the Role dropdown; the team list behind it
-> **Highlight:** The Role dropdown set to Hiring Manager
-> **Data:** demo data only
+![[corporate-19-03-invite-manager.webp]]
+*The invitation. 1: the Role list, set to Hiring Manager.*
 
 3. On a requisition's **Pipeline**, the **Team votes** tab lets each person on the hiring team vote once per candidate. Ask hiring managers to vote there and fill in their scorecard (Ch.7), instead of sending feedback by email.
 
-![[c-ch19-hiring-manager-candidate-review.png]]
-
-> [!screenshot] Screenshot needed: Pipeline Team votes tab (c-ch19-hiring-manager-candidate-review.png)
-> **Screen:** /dashboard/business/pipeline → Team votes tab
-> **Show:** The Team votes tab for one demo requisition, with several candidates and the votes from two or three team members, including a hiring manager
-> **Highlight:** The hiring manager's votes
-> **Data:** demo data only
+![[corporate-19-04-team-votes.webp]]
+*The team's votes for one candidate. 1: each vote with its reason. The app shows voters as numbers, not names.*
 
 4. Keep an eye on the **Feedback due** count in the Pipeline's **Needs attention** panel. A hiring manager with feedback always due is a stalled-requisition risk to raise at the next workforce-planning check-in.
 
@@ -146,13 +134,11 @@ There's a temptation to automate everything. Resist. Over-automation creates a f
 4. **Add 2–3 more rules** at a time. Don't try to automate everything in one go.
 5. **Quarterly review** of all active rules — switch off anything that's producing weird results.
 
-![[c-ch19-workflow-automation-rule-builder.png]]
+![[corporate-19-05-autopilot-rules.webp]]
+*The Auto-Pilot tab with its rules. 1: New Rule.*
 
-> [!screenshot] Screenshot needed: Auto-Pilot rule builder (c-ch19-workflow-automation-rule-builder.png)
-> **Screen:** /dashboard/business/pipeline → Auto-Pilot tab → New Rule
-> **Show:** The Create Automation Rule dialog on the Trigger step with "Time in Stage" chosen and a day count set, and the list of existing rules with their on/off switches behind it
-> **Highlight:** The Time in Stage trigger
-> **Data:** demo data only
+![[corporate-19-06-time-in-stage-rule.webp]]
+*A new rule, step 2. 1: the Time in Stage trigger, here four days in Interview.*
 
 ## 4. Linda — the WhatsApp assistant
 
@@ -187,6 +173,7 @@ This is increasingly material as AI features take on more of the operational loa
 > **Show:** A demo candidate asking for open jobs, Linda replying with two matching jobs, then the candidate asking about an application and Linda giving its status
 > **Highlight:** Linda's job search reply
 > **Data:** demo data only
+> **Not taken yet:** this chat happens on a phone with a live WhatsApp number, so there is no picture of it yet.
 
 ## A final word on running the function
 

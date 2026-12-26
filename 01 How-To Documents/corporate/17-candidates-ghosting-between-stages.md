@@ -2,7 +2,7 @@
 title: "Chapter 17 — \"Candidates are ghosting between stages\""
 type: concept
 created: 2026-04-28
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, troubleshooting, scenario, ghosting, engagement, unified-inbox, pipeline, auto-pilot, re-engagement]
 status: active
 user-types: [business]
@@ -22,13 +22,8 @@ Open the Pipeline ([[01 How-To Documents/corporate/06-receiving-applications|Cha
 - They've stopped replying to emails and WhatsApp
 - Calls go to voicemail; messages go unread
 
-![[c-ch17-stage-age-stuck-cards.png]]
-
-> [!screenshot] Screenshot needed: Pipeline Stages tab with stuck candidates (c-ch17-stage-age-stuck-cards.png)
-> **Screen:** /dashboard/business/pipeline → Stages tab
-> **Show:** One requisition's Stages tab with the count of candidates and the average days in each stage, and the Needs attention panel on the side showing "Waiting on us" and "Feedback due" counts
-> **Highlight:** The stage with the highest average days
-> **Data:** demo data only
+![[corporate-17-01-stages-tab.webp]]
+*The Stages tab for one job. 1: the stage with the highest average days.*
 
 If 5+ candidates show this pattern in a week, it's not random — it's a systemic issue.
 
@@ -96,11 +91,14 @@ On **Analytics → Recruitment** ([https://www.sebenzahub.co.za/dashboard/busine
 
 **Try: Predictive Hiring — Ghosting tab _(Premium)_.** Why this helps in this scenario: the **Candidate Ghosting Predictor** takes one candidate's current stage, days in pipeline, days since last contact, responsiveness and interviews completed, and gives a stage-by-stage risk, a communication playbook and a re-engagement sequence. Open it at [https://www.sebenzahub.co.za/dashboard/business/predictive-hiring](https://www.sebenzahub.co.za/dashboard/business/predictive-hiring), fill in the job and candidate on the **Predict** tab first, then click **Predict Ghosting Risk**.
 
-> [!screenshot] Screenshot needed: Ghost Risk card and Ghosting Predictor
-> **Screen:** /dashboard/business/analytics → Overview tab, and /dashboard/business/predictive-hiring → Ghosting tab
-> **Show:** The Talent Pool & Risk card with the Ghost Risk donut (High, Medium, Low counts); then the Candidate Ghosting Predictor form filled in for one demo candidate with the Stage-by-Stage Risk result below it
-> **Highlight:** The "High" ghost risk count and the Predict Ghosting Risk button
-> **Data:** demo data only
+![[corporate-17-02-ghost-risk.webp]]
+*The Talent Pool & Risk card. 1: how many people are at high risk.*
+
+![[corporate-17-03-ghosting-form.webp]]
+*The Candidate Ghosting Predictor. 1: Predict Ghosting Risk.*
+
+![[corporate-17-04-ghosting-result.webp]]
+*The answer, stage by stage. 1: the stage with the highest risk.*
 
 ### Sentiment and engagement (in the Unified Inbox)
 
@@ -108,13 +106,8 @@ Open a conversation in the **Unified Inbox** (Ch.11). The banner at the top of t
 
 **Action:** Read the latest messages in that thread. Often it's a small concern you can address before it festers — sometimes it's something a hiring manager said in an interview that the candidate is now stewing on.
 
-![[c-ch17-sentiment-flag-inbox.png]]
-
-> [!screenshot] Screenshot needed: Unified Inbox conversation banner (c-ch17-sentiment-flag-inbox.png)
-> **Screen:** /dashboard/business/unified-inbox → an open thread
-> **Show:** One candidate conversation with the banner at the top showing the Health score, a "negative" sentiment badge, a "low engagement" badge and a risk flag; the Inbox, Needs Attention and SLA Tracker view buttons above
-> **Highlight:** The sentiment and engagement badges
-> **Data:** demo data only
+![[corporate-17-05-inbox-signals.webp]]
+*One conversation in the Unified Inbox. 1: the mood of the chat. 2: how much the person takes part.*
 
 ### Stage age in the Pipeline
 
@@ -136,13 +129,8 @@ Different stages produce different ghosting causes:
 | **Offer sent → response** | Better offer elsewhere; counter-offer from current employer |
 | **Offer accepted → start date** | "Buyer's remorse" — they're regretting the move |
 
-![[c-ch17-dropoff-funnel-stages.png]]
-
-> [!screenshot] Screenshot needed: Stage Drop-off Waterfall (c-ch17-dropoff-funnel-stages.png)
-> **Screen:** /dashboard/business/analytics → Command Center tab
-> **Show:** The Stage Drop-off Waterfall chart (Retained and Dropped bars per stage) with the "% lost" figures between each pair of stages underneath
-> **Highlight:** The stage pair with the biggest "% lost"
-> **Data:** demo data only
+![[corporate-17-06-drop-off.webp]]
+*The Stage Drop-off Waterfall. 1: the step where you lose the biggest share.*
 
 The cause changes by stage, so the fix changes too. Ghosting at the final stage is a different problem than ghosting at first response.
 
@@ -160,13 +148,14 @@ After every interaction, send a "what happens next and when" message. "I'll be i
 
 **Try: Pipeline Auto-Pilot.** Why this helps in this scenario: on a requisition's Pipeline, the **Auto-Pilot** tab holds rules that act when a card enters a stage, sits too long, or gets scored. A **Stage Entry** rule with a **Send Email** action (a saved template or your own message) sends the "what happens next" note every time, so silence stops being your default state. Click **New Rule** to build one, or **Templates** to start from a ready-made rule.
 
-![[c-ch17-recovery-sequence-day1-day8.png]]
+![[corporate-17-07-stage-entry-rule.webp]]
+*A new rule, step 2. 1: the Stage Entry trigger.*
 
-> [!screenshot] Screenshot needed: Auto-Pilot rule and re-engagement sequence (c-ch17-recovery-sequence-day1-day8.png)
-> **Screen:** /dashboard/business/pipeline → Auto-Pilot tab → New Rule; and /dashboard/business/predictive-hiring → Ghosting tab
-> **Show:** The "Create Automation Rule" dialog on the Trigger step with "Stage Entry" chosen, then the Actions step with a Send Email action; and the Ghosting tab's Re-Engagement Sequence card for one demo candidate
-> **Highlight:** The Stage Entry trigger and the Send Email action
-> **Data:** demo data only
+![[corporate-17-08-send-email-action.webp]]
+*Step 3. 1: the action, here Send Email. Choose a saved template or write a message before you create the rule.*
+
+![[corporate-17-09-re-engagement.webp]]
+*The Re-Engagement Sequence on the Ghosting tab, with a message for day 1, day 3 and day 8.*
 
 ### 3. Fast follow-ups
 

@@ -2,7 +2,7 @@
 title: "Chapter 15 — Knowledge base"
 type: concept
 created: 2026-04-26
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, knowledge-base, wiki, documentation, ai]
 status: active
 user-types: [business]
@@ -42,11 +42,11 @@ The page describes itself as "AI-powered wikis for workforce planning, policies,
 3. In the **Create a New Wiki** box, type a **Name** (e.g. "Vendor Intel", "Company Policies", "Workforce Plan FY25") and an optional **Description**, then click **Create Wiki**.
 4. You'll see "Wiki created" and land straight inside the new wiki. It starts with one page: **Index**.
 
-> [!screenshot] Screenshot needed: Create a New Wiki dialog
-> **Screen:** /dashboard/business/wiki → Create Wiki
-> **Show:** The Knowledge Base page with two or three wiki cards (name, description, page and source counts, "Updated" date) behind the open "Create a New Wiki" dialog with Name and Description filled in
-> **Highlight:** The Create Wiki button in the dialog
-> **Data:** demo data only
+![[corporate-15-01-wiki-list.webp]]
+*The Knowledge Base page. 1: Create Wiki.*
+
+![[corporate-15-02-create-wiki.webp]]
+*A new wiki. 1: Create Wiki.*
 
 You can have as many wikis as you like. Splitting by topic (one for vendors, one for policies, one for the workforce plan) keeps each wiki small enough to actually browse. Lumping everything into one wiki makes search worse over time.
 
@@ -62,11 +62,11 @@ Inside a wiki, the left panel has five icon tabs: **Pages**, **Sources**, **Chat
 4. Paste the content into the big box and click **Add Source**. The source appears in the list as **pending**.
 5. Click **Ingest** on the source. When it finishes, you'll see "Source ingested" with a short summary, and the source moves to **ingested**. If something goes wrong it shows **error** with the reason, and the button changes to **Retry**.
 
-> [!screenshot] Screenshot needed: Add Source dialog
-> **Screen:** /dashboard/business/wiki/:id → Sources tab → Add Source
-> **Show:** The Add Source dialog with a title, the type dropdown on Text, and pasted policy text; behind it the Sources list with one ingested and one pending source
-> **Highlight:** The Ingest button on the pending source
-> **Data:** demo data only
+![[corporate-15-03-add-source.webp]]
+*A new source, with the policy text pasted in.*
+
+![[corporate-15-04-sources-list.webp]]
+*The Sources tab. 1: Ingest, on a source that is still pending.*
 
 Ingest, Ask and Health Check use AI, so each run counts toward your plan's AI usage. A source you no longer need can be removed with its bin icon.
 
@@ -74,11 +74,8 @@ Ingest, Ask and Health Check use AI, so each run counts toward your plan's AI us
 
 The **Pages** tab lists every page, grouped by type. A small number next to a page title is how many other pages link to it. Click a page to read it on the right. Under the page you'll see **Referenced by:** (pages that link here) and **Links to:** (pages this one links to). Click any of them, or any `[[link]]` in the text, to jump to that page.
 
-> [!screenshot] Screenshot needed: Wiki viewer with a page open
-> **Screen:** /dashboard/business/wiki/:id → Pages tab
-> **Show:** The wiki name with page and source count badges at the top, the Pages list grouped by type on the left, and a policy page open on the right with its type tag, "Updated" time, and the Referenced by / Links to badges underneath
-> **Highlight:** The Referenced by and Links to badges
-> **Data:** demo data only
+![[corporate-15-05-wiki-page.webp]]
+*A policy page. 1: the pages that point to this one. 2: the pages this one points to.*
 
 Wiki-links match a page in the same wiki by its title. A link to a page that doesn't exist yet still shows as a link, but opens "Page not found." The wiki doesn't create empty stub pages for you.
 
@@ -94,11 +91,8 @@ Open the **Chat** tab (the brain icon):
 - Click the save icon next to **Ask** to ask the question and **save the answer as a new page** in the wiki.
 - Click **Health Check** to have the AI review the wiki. It lists issues such as orphan pages, contradictions, stale content, missing pages, missing links and gaps in coverage, or tells you "Wiki is healthy!"
 
-> [!screenshot] Screenshot needed: Wiki Chat answer and Health Check
-> **Screen:** /dashboard/business/wiki/:id → Chat tab
-> **Show:** A question in the Chat box, the AI Answer card with two Citations badges, and the Health Check card below it listing two issues with their type badges
-> **Highlight:** The save icon next to Ask, and the Health Check button
-> **Data:** demo data only
+![[corporate-15-06-wiki-chat.webp]]
+*A question with its answer. 1: the save icon, which keeps the answer as a page. 2: Health Check.*
 
 ## Edit a page
 
@@ -110,11 +104,8 @@ The wiki viewer shows pages read-only: there's no Edit button there. Each page a
 
 When you save, the page's links are worked out again, so new `[[links]]` you add show up under **Links to** straight away. A **Metadata** box under the page shows extra details the AI stored, such as which source a summary came from.
 
-> [!screenshot] Screenshot needed: Wiki page in edit mode
-> **Screen:** /dashboard/business/wiki/:id/page/:slug → Edit
-> **Show:** The Knowledge Base / Wiki / page title trail, the page type tag, the title box and markdown text box in edit mode, and the Save and Cancel buttons
-> **Highlight:** The Save button
-> **Data:** demo data only
+![[corporate-15-07-edit-page.webp]]
+*A page open for editing. 1: Save and Cancel, under the text box.*
 
 ## How to organise it
 
