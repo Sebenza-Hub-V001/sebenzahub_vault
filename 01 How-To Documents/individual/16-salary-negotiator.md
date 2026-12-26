@@ -2,7 +2,7 @@
 title: "Chapter 16 — Salary Negotiator"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, individual, salary, negotiation, ai, salary-insights, coaching]
 status: active
 user-types: [individual]
@@ -45,13 +45,8 @@ Write down three numbers:
 
 Your floor should not sit near the bottom of the estimated range for your role and experience. Your target should be near the median or slightly above. Your ceiling should be near the top of the range only if you have a strong reason (a competing offer, an unusually rare skill, or evidence the role is paid above market at this specific company).
 
-![[i-ch16-salary-insights-chart.png]]
-
-> [!screenshot] Screenshot needed: Salary Insights benchmark (i-ch16-salary-insights-chart.png)
-> **Screen:** /dashboard/individual/salary-negotiator?tab=insights → Benchmark
-> **Show:** The Salary Intelligence Engine form filled in, the Annual Minimum / Annual Median / Annual Maximum / Your position in range cards, the "Salary Range — Annual" bar with the M and Y markers, and the "Where your salary sits" gauge
-> **Highlight:** The salary range bar and the gauge
-> **Data:** demo data only
+![[individual-16-01-benchmark.webp]]
+*A salary benchmark. 1: the range bar, from lowest to highest pay. 2: the dial that shows where your salary sits.*
 
 ## Step 2 — Use the Salary Negotiator to build the counter
 
@@ -81,13 +76,8 @@ Your floor should not sit near the bottom of the estimated range for your role a
 
 You don't have to use every tab. The minimum is **Market Intel → Strategy Builder → Counter-Offer → Simulator**. The other tabs are there when you need them.
 
-![[i-ch16-structured-prep-workflow.png]]
-
-> [!screenshot] Screenshot needed: Salary Negotiator tabs (i-ch16-structured-prep-workflow.png)
-> **Screen:** /dashboard/individual/salary-negotiator
-> **Show:** The Salary Negotiator page header with the AI Powered badge, the Your Progress stat cards (Practice Sessions, Completed, Avg. Messages/Session, Scenarios Available) and the full row of fifteen tabs
-> **Highlight:** The Market Intel, Strategy Builder, Counter-Offer and Simulator tabs
-> **Data:** demo data only
+![[individual-16-02-negotiator-tabs.webp]]
+*The Salary Negotiator page. 1: Market Intel. 2: Strategy Builder. 3: Counter-Offer. 4: Simulator.*
 
 ## Step 3 — When you'd rather think out loud
 
@@ -107,13 +97,8 @@ If structured tabs feel like overkill, or you want a second pair of eyes on a st
 
 Click **Get Salary Intelligence**. Read the **Market Salary Range**, **Your Position Assessment**, **Negotiation Talking Points** (with **Copy All**), **Counter-Offer Strategy**, **Non-Salary Benefits to Negotiate**, **Red Flags to Watch** and **Timing & Boundaries** cards. Then move into the Salary Negotiator to build the actual counter and letter.
 
-![[i-ch16-negotiation-coach-chat.png]]
-
-> [!screenshot] Screenshot needed: Salary Coach results (i-ch16-negotiation-coach-chat.png)
-> **Screen:** /dashboard/individual/coaching → Salary Coach
-> **Show:** The Salary Coach form (Target Role, Location, Offer Amount, Negotiation Scenario) and the results: Market Salary Range with Low / Median / High, Your Position Assessment and Negotiation Talking Points
-> **Highlight:** The Get Salary Intelligence button
-> **Data:** demo data only
+![[individual-16-03-salary-coach.webp]]
+*Salary Coach results. 1: Get Salary Intelligence. Your talking points show further down.*
 
 ### Negotiation Sim — _Tier: see Pricing_
 
@@ -123,13 +108,8 @@ Click **Get Salary Intelligence**. Read the **Market Salary Range**, **Your Posi
 
 **How to use it.** Open Coaching → **Negotiation Sim** tab. Enter the **Role**, **Their Offer** and **Your Target** (ZAR per month) to match your real situation, then click **Start Negotiation**. Type your replies. Each reply from the hiring manager shows **Their tactic** and what the **Coach says**; click the lightbulb to turn hints on or off. Push through the awkward moments instead of restarting. When it ends you see **Negotiation Complete!** with the final agreed amount, your average score and the turns taken. The point isn't to find the "right" answer; it's to make the discomfort familiar so you don't freeze in the real thing. The Salary Negotiator's Simulator tab covers similar ground from inside the structured workflow, so pick whichever entry point feels lower-friction.
 
-![[i-ch16-live-coach-feedback.png]]
-
-> [!screenshot] Screenshot needed: Negotiation Sim in progress (i-ch16-live-coach-feedback.png)
-> **Screen:** /dashboard/individual/coaching → Negotiation Sim
-> **Show:** A role-play in progress: a hiring manager message with the "Their tactic" and "Coach says" lines, a hint showing, and the "Type your negotiation response..." box
-> **Highlight:** The "Coach says" line
-> **Data:** demo data only
+![[individual-16-04-negotiation-sim.webp]]
+*A practice talk in the Negotiation Sim, with scores for your last message.*
 
 ## Step 4 — Decide what to ask for
 

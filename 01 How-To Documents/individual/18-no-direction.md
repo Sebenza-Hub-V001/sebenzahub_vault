@@ -2,7 +2,7 @@
 title: "Chapter 18 — I don't know what to apply for"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, individual, troubleshooting, career, ai-coaching, career-path, career-story, search-strategy]
 status: active
 user-types: [individual]
@@ -14,13 +14,8 @@ This is a different problem from "I'm not getting responses." The previous chapt
 
 It's a more uncomfortable problem because it doesn't feel like a "tool" issue. But Sebenza Hub has tools for it, and they're worth using before you drift for another six months.
 
-![[i-ch18-direction-tools-overview.png]]
-
-> [!screenshot] Screenshot needed: Coaching tool groups (i-ch18-direction-tools-overview.png)
-> **Screen:** /dashboard/individual/coaching
-> **Show:** The AI Career Coaching page header and the grouped tool buttons, with the Career Guidance group (Career Coach, JD Decoder, Job Search, Career Story) in view and the sidebar showing Coaching and Career Path under Career Growth
-> **Highlight:** The Career Coach, Career Story and Job Search buttons, and Career Path in the sidebar
-> **Data:** demo data only
+![[individual-18-01-tool-groups.webp]]
+*The AI Career Coaching page. 1: Career Coach. 2: Career Story. 3: Job Search. 4: Career Path in the side menu.*
 
 ## Why this happens
 
@@ -60,13 +55,8 @@ Open **Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](
 
 1. Open **Coaching** → **Career Coach** tab. Click one of the **Quick Career Questions** to get going, or write your own under **Ask a Career Question**: add a **Target Role** if you have one, type **Your Question**, and click **Get Career Advice**. Be honest about where you are now, what you've enjoyed, what you haven't, what constraints you're working with, and what you're afraid of.
 
-![[i-ch18-coaching-chat.png]]
-
-> [!screenshot] Screenshot needed: Career Coach advice (i-ch18-coaching-chat.png)
-> **Screen:** /dashboard/individual/coaching → Career Coach
-> **Show:** The Quick Career Questions card, the Ask a Career Question card with a question typed in, and the AI Career Advice card with its Action Items
-> **Highlight:** The Get Career Advice button and the Action Items list
-> **Data:** demo data only
+![[individual-18-02-career-advice.webp]]
+*An answer from the Career Coach. 1: Get Career Advice. 2: Action Items.*
 
 2. Don't expect a single answer. Ask two or three rounds of questions over a couple of weeks; the later ones are sharper because you've sat with what came up in the first.
 3. Take notes between rounds. The insights fade fast, and each answer stands on its own.
@@ -92,13 +82,8 @@ Once coaching has surfaced themes, the next problem is articulation. Most people
 2. Fill in **Career Experiences** (your roles, experiences and achievements) and **Core Values & Passions** (both required), plus any **Career Transitions / Changes**, a **Target Role** and the **Primary Audience** (for example Hiring Managers or Recruiters). Then review the narrative it produces: your red thread, career themes, narrative arc and unique value proposition.
 3. Edit until it actually sounds like you and like a story you could defend in an interview.
 
-![[i-ch18-career-story-draft.png]]
-
-> [!screenshot] Screenshot needed: Career Story draft (i-ch18-career-story-draft.png)
-> **Screen:** /dashboard/individual/coaching → Career Story
-> **Show:** The Career Story Architect results: Your Red Thread, Career Themes, Your Narrative Arc and Your Unique Value Proposition, with the Copy This Version button
-> **Highlight:** Your Red Thread and the Copy This Version button
-> **Data:** demo data only
+![[individual-18-03-career-story.webp]]
+*A finished Career Story. 1: Your Red Thread. 2: Copy This Version.*
 
 4. Copy it somewhere safe (the tab doesn't keep it for you). You'll reuse it in the Cover Letter tab (Chapter 12) and the Elevator Pitch tab (Chapter 21).
 
@@ -116,13 +101,11 @@ Now that you have a story, look at where it can plausibly go.
 
 1. Open **Career Path**: [https://www.sebenzahub.co.za/dashboard/individual/career-path](https://www.sebenzahub.co.za/dashboard/individual/career-path). Enter your **Current Role** (required), **Career Goals**, **Industry** and **Years of Experience**, then click **Map Career Paths**.
 
-![[i-ch18-career-path-map.png]]
+![[individual-18-04-career-path-form.webp]]
+*The Career Path page with the form filled in. 1: Map Career Paths. 2: the Compare tab.*
 
-> [!screenshot] Screenshot needed: Career Path map (i-ch18-career-path-map.png)
-> **Screen:** /dashboard/individual/career-path → Overview (after Map Career Paths)
-> **Show:** The Career Path Intelligence form filled in and the mapped paths, each with its type (promotion, lateral, pivot), timeline, salary range and skills to acquire; the Overview, Roadmap, Compare and Salary tabs visible
-> **Highlight:** The Map Career Paths button and the Compare tab
-> **Data:** demo data only
+![[individual-18-05-career-paths.webp]]
+*The paths it found, each with a time, a pay range and the skills to learn.*
 
 2. Browse the options it gives you. Don't pick the first that looks appealing; note your gut reaction to each. Excitement, dread, surprise are all data.
 3. For the two or three you'd seriously consider, compare **Skills You Have** against **Skills to Acquire**, and use the **Compare** tab to put two paths side by side.
@@ -143,13 +126,8 @@ You have a direction. Now turn it into action — without this last step the pre
 1. Open **Coaching** → **Job Search** tab and feed in the direction you settled on after Career Path: **Target Role**, **Experience Level**, **Location** and **Current Status** (all required), plus your industry, target timeframe and biggest challenges.
 2. Review the weekly action plan it produces. Adjust anything that doesn't fit your real life (school runs, current job hours, energy levels).
 
-![[i-ch18-strategy-30-60-90-plan.png]]
-
-> [!screenshot] Screenshot needed: Job Search weekly plan (i-ch18-strategy-30-60-90-plan.png)
-> **Screen:** /dashboard/individual/coaching → Job Search
-> **Show:** The Job Search Strategy Advisor results: Your Strategy Overview, the Weekly Action Plan and the Weekly Milestones
-> **Highlight:** The Weekly Action Plan
-> **Data:** demo data only
+![[individual-18-06-weekly-plan.webp]]
+*A job search plan. 1: Weekly Action Plan.*
 
 3. Put the week-1 actions on your calendar today, not "soon".
 4. Re-generate the plan when something material changes — a new constraint, a new opportunity, a course completed.

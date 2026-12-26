@@ -2,7 +2,7 @@
 title: "Chapter 15 — Receiving an offer"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, individual, offers, negotiation, salary, application-portal]
 status: active
 user-types: [individual]
@@ -24,13 +24,8 @@ When an employer sends you an offer, you see it in these places:
 
 The platform keeps each offer as a structured record, not just a PDF letter, so you can see each part. If you have two or more offers, a **Compare Offers** button appears above the cards and lays them side by side (salary, salary type, start date, status, benefits).
 
-![[i-ch15-offer-record.png]]
-
-> [!screenshot] Screenshot needed: Offer card in Application Portal (i-ch15-offer-record.png)
-> **Screen:** /dashboard/individual/portal?tab=offers
-> **Show:** The Offers tab with one offer card: job title, salary in green with "(annual_ctc)", Start and Received dates, benefit badges, the italic Conditions line and the blue "sent" status badge
-> **Highlight:** The salary line and the "sent" status badge
-> **Data:** demo data only
+![[individual-15-01-offer-card.webp]]
+*An offer on the Offers tab. 1: the salary line. 2: the sent badge.*
 
 ## What's actually in an offer
 
@@ -80,11 +75,8 @@ Open **Salary** in the sidebar (under **Interview & Offer**) and click the **Ins
 
 If the base salary is at or above the estimated median for your role and location, you're being treated fairly. If it's well below the median, there's room to negotiate (or to walk).
 
-> [!screenshot] Screenshot needed: Salary Insights benchmark for an offer
-> **Screen:** /dashboard/individual/salary-negotiator?tab=insights → Benchmark
-> **Show:** The Salary Intelligence Engine form filled in, and the benchmark results: Annual Minimum, Annual Median, Annual Maximum and Your position in range cards, with the "Where your salary sits" gauge
-> **Highlight:** The Annual Median card and the gauge
-> **Data:** demo data only
+![[individual-15-02-offer-benchmark.webp]]
+*A salary benchmark. 1: Annual Median. 2: the dial that shows where your salary sits.*
 
 ## Step 4 — Decide which of three responses to give
 
@@ -132,13 +124,11 @@ If you do decide to negotiate, the **Salary Negotiator** is where the structured
 2. **Insights**: the full Salary Insights toolkit (Benchmark, What-If, Compare, Skills Value, Take-Home, Growth, Offer Decoder, Negotiate, Total Comp, History). Chapter 16 walks through it.
 3. **Strategy Builder**: set your numbers (current salary, target salary, walk-away minimum), your BATNA (your plan B) and your negotiation inventory (strengths, leverage, concessions), then get AI strategy recommendations.
 
-![[i-ch15-negotiation-advisor.png]]
+![[individual-15-03-strategy-numbers.webp]]
+*The Strategy Builder with your numbers filled in. 1: Walk-Away Minimum.*
 
-> [!screenshot] Screenshot needed: Strategy Builder tab (i-ch15-negotiation-advisor.png)
-> **Screen:** /dashboard/individual/salary-negotiator?tab=strategy
-> **Show:** The Define Your Numbers card (Target Role, Current Salary, Target Salary, Walk-Away Minimum), the Your BATNA card, the Negotiation Inventory card and the AI Strategy Recommendations card with results
-> **Highlight:** The Walk-Away Minimum field and the AI Strategy Recommendations card
-> **Data:** demo data only
+![[individual-15-04-strategy-advice.webp]]
+*Further down the same tab. 1: AI Strategy Recommendations.*
 
 4. **Offer Analyzer**: compares your current, offered and market-rate compensation side by side, lets you rate non-monetary factors, and gives an offer verdict.
 5. **Cost of Living**: compares the city you're moving from with the city you're moving to, and shows what you'd need to earn to keep your lifestyle.
@@ -146,26 +136,16 @@ If you do decide to negotiate, the **Salary Negotiator** is where the structured
 7. **Offer Matrix**: useful when you have more than one offer running. Compares up to four offers across nine weighted dimensions.
 8. **Counter-Offer**: a three-step wizard (your current offer details, your research and leverage, your counter-offer) that produces a counter-offer letter you can review, copy and send.
 
-![[i-ch15-playbook-document.png]]
-
-> [!screenshot] Screenshot needed: Counter-Offer letter (i-ch15-playbook-document.png)
-> **Screen:** /dashboard/individual/salary-negotiator?tab=counter
-> **Show:** The Counter-Offer wizard on its last step, with the Your Counter-Offer Letter card filled in and its copy button
-> **Highlight:** The Your Counter-Offer Letter card
-> **Data:** demo data only
+![[individual-15-05-counter-letter.webp]]
+*The last step of the Counter-Offer tab. 1: Your Counter-Offer Letter, with a copy button on the right.*
 
 9. **Script Library**: ready-made emails and scripts for common moments (for example a counter-offer response email, presenting a competing offer, a post-negotiation follow-up). Pick what feels natural; don't recite verbatim.
 10. **Objection Handler**: a library of common pushbacks ("budget is fixed", "already at the top of the band"), filterable by category, each with expert responses. Click **Practice Mode** to type your own answer first and then compare it.
 11. **Readiness**: a checklist self-assessment with a readiness score, which tells you whether you're actually prepared or just feel prepared.
 12. **Simulator**: pick a practice scenario (filter by category and difficulty), set it up, and negotiate against a simulated hiring manager that pushes back. Use this the day before the real call.
 
-![[i-ch15-scenario-practice.png]]
-
-> [!screenshot] Screenshot needed: Simulator practice session (i-ch15-scenario-practice.png)
-> **Screen:** /dashboard/individual/salary-negotiator?tab=simulator → a started scenario
-> **Show:** A practice negotiation in progress: the chat with the simulated hiring manager, plus the Live Coaching Tips, Quick Reference and Power Phrases panels
-> **Highlight:** The Live Coaching Tips panel
-> **Data:** demo data only
+![[individual-15-06-practice-session.webp]]
+*A practice salary talk in the Simulator. 1: Live Coaching Tips.*
 
 13. **Msg Analyzer**: paste a draft negotiation email or message, pick its type (for example Counter-Offer Email), and get instant feedback on tone, assertiveness, red flags and improvements before you send it.
 14. **My Style**: answer a short set of questions to discover your negotiation style, with your strengths, blind spots and personalised tips.
@@ -177,13 +157,8 @@ You don't have to use every tab. The minimum is **Market Intel → Strategy Buil
 
 If you want a quick read before you commit to a counter, open **Coaching** (under **Career Growth** in the sidebar) and click the **Salary Coach** tab under **Salary & Negotiation**. Fill in a short form (target role, location, the offer amount and the scenario, for example "Negotiating a new job offer") and click **Get Salary Intelligence** for a market range, talking points and a counter-offer strategy. It's lighter-weight than the Salary Negotiator's tabs. Once you've got clarity, drop into the Salary Negotiator to formalise it. Chapter 16 covers the Salary Coach and Salary Insights in more depth.
 
-![[i-ch15-roleplay-chat.png]]
-
-> [!screenshot] Screenshot needed: Salary Coach results (i-ch15-roleplay-chat.png)
-> **Screen:** /dashboard/individual/coaching → Salary Coach
-> **Show:** The Salary Coach form filled in and the results below it: Market Salary Range, Your Position Assessment, Negotiation Talking Points and Counter-Offer Strategy cards
-> **Highlight:** The Get Salary Intelligence button and the Negotiation Talking Points card
-> **Data:** demo data only
+![[individual-15-07-salary-coach.webp]]
+*Salary Coach results. 1: Get Salary Intelligence. 2: Negotiation Talking Points.*
 
 ### Option C — Decline
 

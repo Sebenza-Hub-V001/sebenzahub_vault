@@ -2,7 +2,7 @@
 title: "Chapter 14 — Using the Interview Simulator"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, individual, interview, ai, mock-interview, star, anxiety]
 status: active
 user-types: [individual]
@@ -34,13 +34,8 @@ The **Interviews** page (side menu → Interview & Offer → **Interviews**; the
 
 **Why it matters.** Practice under realistic conditions is the only way to build interview fluency. Reading about STAR doesn't teach you to use it under pressure — answering 30 questions across five sessions does.
 
-![[i-ch14-simulator-landing.png]]
-
-> [!screenshot] Screenshot needed: Interview Simulator setup (i-ch14-simulator-landing.png)
-> **Screen:** /dashboard/individual/interview-scheduling → Practice tab → Simulator
-> **Show:** The Interview Simulator header and its five tabs (Simulator, AI Studio, Quick Practice, History, Tips), with the Interview Type, Role & Experience and Difficulty & Settings cards and the Start Interview button
-> **Highlight:** The Interview Type cards and the Start Interview button
-> **Data:** demo data only
+![[individual-14-01-simulator-setup.webp]]
+*The Interview Simulator before you start. 1: the Interview Type cards. 2: Start Interview.*
 
 **How to use it.** Open **Interviews** → **Practice** tab: [https://www.sebenzahub.co.za/dashboard/individual/interview-scheduling?tab=practice](https://www.sebenzahub.co.za/dashboard/individual/interview-scheduling?tab=practice). (The old /interview-simulator address takes you there too.) The first time, you'll be asked to agree to AI processing before practice starts. The simulator has five tabs:
 
@@ -58,13 +53,8 @@ Treat each session like a real interview, even though nobody is watching:
 - **Stay in character as your professional self.** No "let me try this again as a joke" answers.
 - **Take one or two attempts per question, not ten.** The simulator's job is to give you feedback on a realistic answer, not a polished one.
 
-![[i-ch14-simulator-session.png]]
-
-> [!screenshot] Screenshot needed: Simulator answer feedback (i-ch14-simulator-session.png)
-> **Screen:** /dashboard/individual/interview-scheduling → Practice tab → during a session
-> **Show:** A question with the Your Answer box filled in, and the Answer Feedback card with the five dimension scores, Strengths, Areas for Improvement and the Ideal Response
-> **Highlight:** The five dimension scores
-> **Data:** demo data only
+![[individual-14-02-simulator-feedback.webp]]
+*Feedback on one answer. 1: the five scores, from Relevance to Confidence.*
 
 A useful sequence over a week:
 
@@ -83,13 +73,8 @@ A useful sequence over a week:
 
 **How to use it.** Open **Coaching**: [https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching) — and pick **Mock Interview** (under Interview Mastery). Enter the **Target Role**, **Experience Level** and **Interview Type** (and optionally the **Industry**), then start. Use this for quick reps; save the full Interview Simulator for the deeper sessions where dimension scoring matters. (The Interviews page also has a **Mock Chat** tab for chat-style practice.)
 
-![[i-ch14-ai-interview-chat.png]]
-
-> [!screenshot] Screenshot needed: Mock Interview in Coaching (i-ch14-ai-interview-chat.png)
-> **Screen:** /dashboard/individual/coaching → Mock Interview
-> **Show:** The Mock Interview setup with Target Role, Experience Level and Interview Type filled in, or a question in progress with the Your Answer box
-> **Highlight:** nothing
-> **Data:** demo data only
+![[individual-14-03-mock-interview.webp]]
+*A Mock Interview question with a typed answer, ready for Score My Answer.*
 
 ## STAR Builder (inside Coaching)
 
@@ -101,13 +86,8 @@ A useful sequence over a week:
 
 **How to use it.** Open **Coaching** → **STAR Builder**. Pick three or four behavioural questions you expect for the role. For each, type the **Interview Question** (and optionally the **Target Role**), then fill in **Situation**, **Task**, **Action** and **Result**. You get an **Overall STAR Score**, a **Polished STAR Response**, **Power Words to Use** and **Alternative Angles**. Memorise the Situation and Result; leave the middle flexible. Don't read STAR-built answers verbatim in the real interview — you'll sound rehearsed.
 
-![[i-ch14-star-builder.png]]
-
-> [!screenshot] Screenshot needed: STAR Builder result (i-ch14-star-builder.png)
-> **Screen:** /dashboard/individual/coaching → STAR Builder
-> **Show:** The Overall STAR Score and the Polished STAR Response card, with Power Words to Use and Alternative Angles below
-> **Highlight:** The Overall STAR Score
-> **Data:** demo data only
+![[individual-14-04-star-builder.webp]]
+*A STAR Builder result. 1: the overall score, with a score for each part below it.*
 
 ## Anxiety Toolkit (inside Coaching)
 
@@ -119,13 +99,8 @@ A useful sequence over a week:
 
 **How to use it.** Open **Coaching** → **Anxiety Toolkit** at least once before your first simulator session. Under **Tell Us About Your Interview**, pick the **Interview Type** and your **Anxiety Level**, add the role and date if you like, and describe **Your Specific Fears**. You get a **Breathing Exercise**, **Cognitive Reframes**, a **Day-Of Routine**, **Power Poses** and **Emergency Calm Techniques**. Pick the two or three that resonate, and use them in the 10 minutes before any high-stakes interview — real or mock.
 
-![[i-ch14-anxiety-toolkit.png]]
-
-> [!screenshot] Screenshot needed: Anxiety Toolkit result (i-ch14-anxiety-toolkit.png)
-> **Screen:** /dashboard/individual/coaching → Anxiety Toolkit
-> **Show:** The generated plan with the Breathing Exercise, Cognitive Reframes, Day-Of Routine, Power Poses and Emergency Calm Techniques sections, one of them expanded
-> **Highlight:** The Breathing Exercise section
-> **Data:** demo data only
+![[individual-14-05-anxiety-toolkit.webp]]
+*An Anxiety Toolkit plan. 1: the breathing exercise.*
 
 ## Day-of and post-interview tools (inside Interviews)
 
@@ -140,6 +115,7 @@ Once you have a real interview booked, open **Interviews**: [https://www.sebenza
 > **Show:** An upcoming interview card with the Join, Co-Pilot, AI Prep and Checklist buttons, and the AI Interview Prep Kit open below it showing Company Research, Likely Questions and Tips
 > **Highlight:** The AI Prep button
 > **Data:** demo data only
+> **Not taken yet:** the page shows an error when you click AI Prep, so the kit cannot be shown until the app is fixed.
 
 The **AI Prep** tab has six sub-tabs:
 
@@ -150,23 +126,13 @@ The **AI Prep** tab has six sub-tabs:
 - **Anxiety** — anxiety support for the day itself.
 - **Thank You** — write a personalised post-interview thank-you note referencing real talking points.
 
-![[i-ch14-thank-you-note.png]]
-
-> [!screenshot] Screenshot needed: Thank-you note (i-ch14-thank-you-note.png)
-> **Screen:** /dashboard/individual/interview-scheduling → AI Prep tab → Thank You sub-tab
-> **Show:** The Thank You sub-tab with its input fields filled in and a generated thank-you note below
-> **Highlight:** The generated note
-> **Data:** demo data only
+![[individual-14-06-thank-you.webp]]
+*The Thank You Note Generator. 1: the email, with a WhatsApp and a LinkedIn version below it.*
 
 The **History** tab holds **Self-Assessment**, **Follow-Up Planner**, **Reflection Journal** and **Past Interviews** — captured after the interview so the lessons compound across sessions. The **Compare** tab (**Interview Opportunity Comparison Matrix**) helps you weigh several interview opportunities against each other.
 
-![[i-ch14-interview-comparison.png]]
-
-> [!screenshot] Screenshot needed: Interview comparison (i-ch14-interview-comparison.png)
-> **Screen:** /dashboard/individual/interview-scheduling → Compare tab
-> **Show:** The Interview Opportunity Comparison Matrix with two or three opportunities compared
-> **Highlight:** nothing
-> **Data:** demo data only
+![[individual-14-07-compare.webp]]
+*Two jobs side by side on the Compare tab, with a ranking and advice below.*
 
 The point of these tabs isn't that you'll use every one — it's that the day-of and post-interview steps are gathered in one place rather than scattered across the platform. Read the Prep Kit the night before. Send the Thank You note within two hours of leaving. Run the Reflection Journal within 24 hours, while the conversation is still fresh.
 
@@ -182,13 +148,8 @@ The Interview Simulator scores every answer on five dimensions:
 | **Communication** | Clarity and professionalism |
 | **Confidence** | Assertiveness and conviction, without arrogance |
 
-![[i-ch14-scoring-breakdown.png]]
-
-> [!screenshot] Screenshot needed: Simulator performance breakdown (i-ch14-scoring-breakdown.png)
-> **Screen:** /dashboard/individual/interview-scheduling → Practice tab → end of a session
-> **Show:** The review screen with the Performance Breakdown (Relevance, Structure, Depth, Communication, Confidence averages) and the start of the Question-by-Question Review, with the New Interview button in the header
-> **Highlight:** The Performance Breakdown
-> **Data:** demo data only
+![[individual-14-08-simulator-breakdown.webp]]
+*The end of a practice interview. 1: Performance Breakdown, your average for each of the five scores.*
 
 The most common failure modes:
 

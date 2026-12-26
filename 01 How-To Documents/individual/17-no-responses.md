@@ -2,7 +2,7 @@
 title: "Chapter 17 — I'm not getting responses"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, individual, troubleshooting, application-analytics, ai-feedback, coaching, linkedin, networking, rejection]
 status: active
 user-types: [individual]
@@ -47,23 +47,15 @@ The pattern in the data tells you what to fix. Three common patterns:
 
 Pick the most likely cause based on your actual data, not your worst-case fear.
 
-![[i-ch17-application-analytics.png]]
-
-> [!screenshot] Screenshot needed: Application Analytics (i-ch17-application-analytics.png)
-> **Screen:** /dashboard/individual/application-analytics
-> **Show:** The five stat cards (Total Applications, Response Rate, Interview Rate, Active, This Week) and the Application Volume (8 Weeks), Status Distribution and Match Score Distribution charts
-> **Highlight:** The Response Rate card and the Status Distribution chart
-> **Data:** demo data only
+![[individual-17-01-analytics.webp]]
+*Application Analytics. 1: Response Rate. 2: Status Distribution.*
 
 ### AI Application Feedback (callback to Chapter 12)
 
 You don't have to guess application by application. **AI Application Feedback** tells you how well your skills and experience matched a specific job, with concrete improvement suggestions. Open **My Applications** ([https://www.sebenzahub.co.za/dashboard/individual/applications](https://www.sebenzahub.co.za/dashboard/individual/applications)) and click **Feedback** on each of your last 10 applications to open its AI Application Feedback. The pattern across them is often clearer than Analytics on its own. Full walk-through is in Chapter 12.
 
-> [!screenshot] Screenshot needed: AI Application Feedback dialog
-> **Screen:** /dashboard/individual/applications → Feedback on an application card
-> **Show:** An application card with its Feedback button, and the AI Application Feedback dialog open with its results
-> **Highlight:** The Feedback button on the card
-> **Data:** demo data only
+![[individual-17-02-ai-feedback.webp]]
+*AI feedback on one application. 1: Overall Fit, as a percentage.*
 
 ## Cause A — Wrong jobs (targeting)
 
@@ -135,13 +127,8 @@ If your CV is good but your profile fields are incomplete, you might be invisibl
 
 **How to use it.** Open **Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)) and switch to the **LinkedIn** tab (under **Documents & Profile**). Paste your **Current Headline** and **Current About/Summary**, enter your **Target Role** (required), and add your key skills and a short experience summary. Read the suggested rewrites and your profile strength score. Apply the headline and About-section changes first — they have the biggest impact on search rank. Re-run after a week to see what else has shifted. If you're getting recruiter views but no responses, the headline is usually the problem. If you're getting no views at all, it's the keyword density across the whole profile.
 
-![[i-ch17-linkedin-optimizer.png]]
-
-> [!screenshot] Screenshot needed: LinkedIn Optimizer results (i-ch17-linkedin-optimizer.png)
-> **Screen:** /dashboard/individual/coaching → LinkedIn
-> **Show:** The LinkedIn Profile Optimizer form (Current Headline, Current About/Summary, Target Role, Key Skills) and the results with the Profile Strength Score and rewritten headline
-> **Highlight:** The Profile Strength Score
-> **Data:** demo data only
+![[individual-17-03-linkedin.webp]]
+*LinkedIn Optimizer results. 1: your Profile Strength Score.*
 
 ## Cause D — Interview performance (callback to Chapter 14)
 
@@ -163,13 +150,8 @@ If you're getting to interviews but not progressing past the first round, and yo
 
 **How to use it.** Open **Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)) and switch to the **Weakness Alchemist** tab (under **Interview Mastery**). In **Your Weaknesses / Concerns**, describe two or three real weaknesses, not made-up ones; add a target role and any context if you like. The tool returns a reframed growth story and a word-for-word interview script you can use. Pick the one that feels most honest to you (the others will sound rehearsed when you say them out loud). Practise it until it sounds natural, then forget about it until the question comes up.
 
-![[i-ch17-weakness-alchemist.png]]
-
-> [!screenshot] Screenshot needed: Weakness Alchemist results (i-ch17-weakness-alchemist.png)
-> **Screen:** /dashboard/individual/coaching → Weakness Alchemist
-> **Show:** The Weakness-to-Strength Alchemist form filled in and the results: Your Growth Story and the Word-for-Word Interview Script with its Copy button
-> **Highlight:** The Word-for-Word Interview Script
-> **Data:** demo data only
+![[individual-17-04-weakness.webp]]
+*A Weakness Alchemist result. 1: the word-for-word script for your interview.*
 
 ## Cause G — A specific recent rejection has you stuck
 
@@ -183,13 +165,8 @@ Sometimes the issue isn't a pattern — it's a single rejection that's left you 
 
 **How to use it.** Open **Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)) and switch to the **Rejection Recovery** tab (under **Networking & Resilience**). Paste the **Rejection Message** (or describe it), enter the **Role Applied For** and the **Stage Rejected At**, and optionally say how you're feeling. The plan covers what likely happened, what was and wasn't in your control, a follow-up strategy and your next steps. Run it after any rejection that's hit you harder than the rest. Don't run it after every rejection — that turns into noise. Use it specifically when you're stuck and need a structured way out.
 
-![[i-ch17-rejection-recovery-plan.png]]
-
-> [!screenshot] Screenshot needed: Rejection Recovery plan (i-ch17-rejection-recovery-plan.png)
-> **Screen:** /dashboard/individual/coaching → Rejection Recovery
-> **Show:** The Rejection Recovery Coach results: What Likely Happened, What Was In Your Control / What Was NOT In Your Control, Follow-Up Strategy and Your Next Steps
-> **Highlight:** The Follow-Up Strategy card
-> **Data:** demo data only
+![[individual-17-05-rejection-plan.webp]]
+*A Rejection Recovery plan. 1: Follow-Up Strategy.*
 
 ## Cause H — You're not networking and the market is tight
 
@@ -203,13 +180,8 @@ Cold applications are slow. Referrals are fast. If your conversion rate is broke
 
 **How to use it.** Open **Coaching** ([https://www.sebenzahub.co.za/dashboard/individual/coaching](https://www.sebenzahub.co.za/dashboard/individual/coaching)) and switch to the **Message Crafter** tab (under **Networking & Resilience**). Identify 5–10 people at companies you'd actually want to work for. For each, generate a tailored message — not a generic "I'd love to connect." Send the message. Don't expect a response from every one (rates are typically 20–40%); the ones who do reply are now warm referrers for current and future roles. Run this monthly during an active search.
 
-![[i-ch17-networking-message-draft.png]]
-
-> [!screenshot] Screenshot needed: Message Crafter draft (i-ch17-networking-message-draft.png)
-> **Screen:** /dashboard/individual/coaching → Message Crafter
-> **Show:** The Networking Message Crafter form (Scenario, Recipient's Role, Your Current Role, Your Goal, Tone) and the drafted message with its Copy Message button and the Follow-Up Sequence
-> **Highlight:** The Copy Message button
-> **Data:** demo data only
+![[individual-17-06-message-draft.webp]]
+*A message from the Message Crafter. 1: Copy Message.*
 
 ## When the problem isn't you
 

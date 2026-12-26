@@ -2,7 +2,7 @@
 title: "Chapter 13 — Tracking applications and follow-ups"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, individual, applications, tracking, application-tracking, follow-up-reminders, analytics-dashboard]
 status: active
 user-types: [individual]
@@ -28,13 +28,8 @@ Before you get into the kanban boards and analytics, the foundation is the simpl
 
 Each application card has buttons for **View Job**, **Feedback**, **Insights**, **Note**, **Remind** and **Withdraw** (plus **Follow Up** when it's time to nudge). Click the job title to open the full detail, with **Overview**, **Timeline**, **Notes** and **AI Analysis** tabs. This view is your daily ground truth; everything else in this chapter is built on top of it.
 
-![[i-ch13-my-applications-list.png]]
-
-> [!screenshot] Screenshot needed: My Applications list (i-ch13-my-applications-list.png)
-> **Screen:** /dashboard/individual/applications
-> **Show:** The status tabs with counts, the search, date range, type and sort filters, and two or three application cards with status badges and the View Job, Feedback, Insights, Note, Remind and Withdraw buttons
-> **Highlight:** The status tabs
-> **Data:** demo data only
+![[individual-13-01-my-applications.webp]]
+*The My Applications list. 1: the status tabs, with a count on each.*
 
 > **Cross-reference:** The **Application Portal** (the control centre with list and kanban views, wellbeing, momentum, and ghost detection) is introduced in Chapter 12. This chapter focuses on what you do with the data once you can see it.
 
@@ -94,13 +89,8 @@ This view is the most useful one when you have more than three or four applicati
 - Notice when you have nothing in interview stage (a sign you need to apply more, or apply better)
 - Notice when you have *many* in interview stage (a sign to slow down on new applications and focus on prep)
 
-![[i-ch13-application-tracker-kanban.png]]
-
-> [!screenshot] Screenshot needed: Application Tracker board (i-ch13-application-tracker-kanban.png)
-> **Screen:** /dashboard/individual/application-tracker
-> **Show:** The board with the columns Applied, Viewed, Shortlisted, Interview, Offer, Hired, Rejected and Withdrawn, a few cards in the first columns, and the weekly digest panel on the right
-> **Highlight:** The column headers with their counts
-> **Data:** demo data only
+![[individual-13-02-tracker-board.webp]]
+*The Application Tracker board, on a wide screen. 1: the column headings, with a count next to each.*
 
 Look at it once or twice a week, not every day.
 
@@ -133,11 +123,8 @@ To set a reminder, click **Remind** on an application in My Applications. The **
 
 All your reminders live on **Reminders**: [https://www.sebenzahub.co.za/dashboard/individual/follow-up-reminders](https://www.sebenzahub.co.za/dashboard/individual/follow-up-reminders) — the **Follow-up Reminders** page, grouped into **Overdue**, **Next 7 Days**, **Later** and **Completed**. Mark each one complete, dismiss it or delete it when you're done.
 
-> [!screenshot] Screenshot needed: Follow-up Reminders page
-> **Screen:** /dashboard/individual/follow-up-reminders
-> **Show:** The Follow-up Reminders page with reminders grouped under Overdue, Next 7 Days and Later, each with its mark complete, dismiss and delete buttons
-> **Highlight:** The Overdue group
-> **Data:** demo data only
+![[individual-13-03-reminders.webp]]
+*The Follow-up Reminders page. 1: a reminder in the Overdue group.*
 
 Pick the reminder date using a standard cadence:
 
@@ -195,13 +182,8 @@ It shows:
 
 Use it to course-correct. If your response rate is below 5% across 20 applications, something is wrong — that's your cue to revisit Chapter 17 (troubleshooting). If response rates are fine but your applications stall before interview, the problem is the CV or the cover letter rather than the targeting.
 
-![[i-ch13-analytics-dashboard.png]]
-
-> [!screenshot] Screenshot needed: Application Analytics (i-ch13-analytics-dashboard.png)
-> **Screen:** /dashboard/individual/application-analytics
-> **Show:** The stat cards (Total Applications, Response Rate, Interview Rate, Active, This Week) and the Application Volume (8 Weeks), Status Distribution and Conversion Funnel charts
-> **Highlight:** The Response Rate and Interview Rate cards
-> **Data:** demo data only
+![[individual-13-04-analytics.webp]]
+*Application Analytics. 1: Response Rate. 2: Interview Rate.*
 
 Don't open Analytics every day. Look at it every two or three weeks, when you have enough new data to learn from.
 
@@ -228,13 +210,8 @@ If you only had time to look at one page per session, the Candidate Hub is the o
 
 A reasonable rhythm: open the **Candidate Hub** to plan the session, then drop into the **Application Portal** to do the work.
 
-![[i-ch13-candidate-hub-overview.png]]
-
-> [!screenshot] Screenshot needed: Candidate Hub overview (i-ch13-candidate-hub-overview.png)
-> **Screen:** /dashboard/individual/candidate-hub (side menu → Home)
-> **Show:** The Candidate Hub header with the AI Powered badge and the eight tabs (Overview, Intelligence, Applications, Practice Arena, Wellbeing, Skills, Profile & Docs, Achievements), with the Overview tab open
-> **Highlight:** The tab strip
-> **Data:** demo data only
+![[individual-13-05-candidate-hub.webp]]
+*The Candidate Hub. 1: the row of tabs, open on Overview.*
 
 ## A weekly tracking ritual
 

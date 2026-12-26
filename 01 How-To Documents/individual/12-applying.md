@@ -2,7 +2,7 @@
 title: "Chapter 12 — Applying to a job"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, individual, applications, applying, jd-decoder, cover-letter, quick-apply, ai-feedback, priority-applications, withdraw]
 status: active
 user-types: [individual]
@@ -14,13 +14,8 @@ This is the chapter where you actually apply. By now your profile is solid, your
 
 This walkthrough takes you through one application end-to-end and explains what each choice does. You'll do it slowly the first time and quickly after that.
 
-![[i-ch12-apply-flow-nav.png]]
-
-> [!screenshot] Screenshot needed: Job detail panel with Quick Apply (i-ch12-apply-flow-nav.png)
-> **Screen:** /dashboard/individual/all-jobs → click a job posted directly on Sebenza Hub
-> **Show:** The job detail panel open on the right, with its bottom action row: Compare, WhatsApp (if the job has a WhatsApp number) and the main Quick Apply button
-> **Highlight:** The Quick Apply button
-> **Data:** demo data only
+![[individual-12-01-job-panel.webp]]
+*The job panel, open on the Overview tab. 1: Quick Apply.*
 
 ## Before you click Apply
 
@@ -49,13 +44,11 @@ Before you apply, run the JD through the decoder. This is the single highest-lev
 3. Read the breakdown: your **Match Score**, the **Requirements Breakdown** (**Must-Have Requirements** vs **Nice-to-Have**), **Hidden Expectations**, the **Buzzword Decoder**, **Culture Signals**, **Red Flags**, a **Gap Analysis & Action Plan**, **Targeted Interview Prep** and a **Tailored Application Strategy**.
 4. Use the output to inform every later step: which CV to pick, which bullets to emphasise, what the cover letter should lead with.
 
-![[i-ch12-jd-decoder-output.png]]
+![[individual-12-02-jd-decoder.webp]]
+*JD Decoder results for one job advert. 1: your match score. 2: the Must-Have Requirements, with what you have in green.*
 
-> [!screenshot] Screenshot needed: JD Decoder results (i-ch12-jd-decoder-output.png)
-> **Screen:** /dashboard/individual/coaching → JD Decoder → after Decode This Job Description
-> **Show:** The summary header with the Match Score, the Requirements Breakdown with Must-Have Requirements and Nice-to-Have lists, and the Red Flags card below
-> **Highlight:** The Match Score and the Must-Have Requirements list
-> **Data:** demo data only
+![[individual-12-03-jd-red-flags.webp]]
+*Further down the same page: Culture Signals on the left and Red Flags on the right.*
 
 Don't treat Decoder as a deciding vote on whether to apply — that's still your call. Treat it as a brief that makes the rest of the application sharper.
 
@@ -85,11 +78,8 @@ On the **Jobs** page ([https://www.sebenzahub.co.za/dashboard/individual/all-job
 | **30-second intro video** | No | Only in the **Step-by-step** tab (the **Intro** step). |
 | **AI consent** | Yes, the first time | A tick box agreeing to AI processing of your application. You only see it if you haven't agreed before. |
 
-> [!screenshot] Screenshot needed: Apply form, Smart tab
-> **Screen:** /dashboard/individual/all-jobs → Quick Apply on a job → Apply for [job title] form
-> **Show:** The Smart, Chat and Step-by-step tabs, the "We've pre-filled this from your profile" banner, the You, CV, Cover letter and Quick questions sections, and the Submit application button
-> **Highlight:** The three mode tabs and the AI draft button
-> **Data:** demo data only
+![[individual-12-04-apply-form.webp]]
+*The apply form. 1: Smart. 2: Chat. 3: Step-by-step. 4: AI draft, to start your cover letter.*
 
 ## Step 1 — Choose the right CV
 
@@ -132,13 +122,8 @@ A bad cover letter hurts more than no cover letter. If you don't have anything s
 4. **Treat the output as a first draft, not a final version.** Read it and rewrite anything that sounds generic. The AI doesn't know your real motivation — the "why this company" line will always be the weakest part. Overwrite it with something true.
 5. A two-paragraph cover letter that mentions one specific thing about the role beats a three-paragraph AI letter that could apply to any company. Trim hard.
 
-![[i-ch12-cover-letter-draft.png]]
-
-> [!screenshot] Screenshot needed: AI cover letter draft (i-ch12-cover-letter-draft.png)
-> **Screen:** /dashboard/individual/cover-letter → AI Generator tab
-> **Show:** The AI Cover Letter Generator card with the Profile loaded badge, Tone set to Professional, Job Title and Company Name filled in, and a generated letter below it
-> **Highlight:** The Tone picker and the Generate Cover Letter button
-> **Data:** demo data only
+![[individual-12-05-cover-letter.webp]]
+*The Cover Letter page with a finished draft on the right. 1: Tone. 2: Generate Cover Letter.*
 
 ## Step 3 — Answer the quick questions
 
@@ -173,13 +158,8 @@ You'll see an **Application submitted!** confirmation, and the application appea
 
 **How to use it.** From **Favourites** ([https://www.sebenzahub.co.za/dashboard/individual/favourites](https://www.sebenzahub.co.za/dashboard/individual/favourites)), click the green **Quick Apply** button on a saved job. The **Quick Apply** box shows **Your Readiness** score, your match and the salary, plus a warning if the job has a ghost risk. Add an optional **Cover Letter** and click **Submit Application**. This box does not have a CV picker, so if you want to choose which CV to send, apply from the Jobs page instead.
 
-![[i-ch12-quick-apply-confirmation.png]]
-
-> [!screenshot] Screenshot needed: Quick Apply from Favourites (i-ch12-quick-apply-confirmation.png)
-> **Screen:** /dashboard/individual/favourites → Quick Apply on a saved job
-> **Show:** The Quick Apply box with "Applying to [job] at [company]", the Your Readiness score and factors, match and salary line, the Cover Letter (optional) box, and the Cancel and Submit Application buttons
-> **Highlight:** The Submit Application button
-> **Data:** demo data only
+![[individual-12-06-quick-apply.webp]]
+*The Quick Apply pop-up from your Favourites. 1: Submit Application.*
 
 ### Application Portal — _Tier: see Pricing_
 
@@ -189,13 +169,8 @@ You'll see an **Application submitted!** confirmation, and the application appea
 
 **How to use it.** Open **Application Portal**: [https://www.sebenzahub.co.za/dashboard/individual/portal](https://www.sebenzahub.co.za/dashboard/individual/portal). On the **Applications** tab, switch to **Kanban View**. Applications move between columns when the recruiter updates them; you don't drag them yourself. Click any card to open its detail panel, where you can see the pipeline progress and activity timeline, add **Personal Notes**, and click **Get Feedback** for AI feedback. Use the column counts as a quick health check. To set a follow-up reminder, use **Remind** on the application in My Applications (Chapter 13). Chapter 13 covers the day-to-day rhythm in more detail — for now, just know it's where your applications go to be managed once you've submitted.
 
-![[i-ch12-application-portal-kanban.png]]
-
-> [!screenshot] Screenshot needed: Application Portal kanban (i-ch12-application-portal-kanban.png)
-> **Screen:** /dashboard/individual/portal → Applications tab → Kanban View
-> **Show:** The stats row (Total Applied, Active, Interviews, Pending Offers), the Applications / Offers / Analytics tabs, and the kanban columns Applied, Under Review, Interview, Offer and Hired with a few cards
-> **Highlight:** The Kanban View toggle
-> **Data:** demo data only
+![[individual-12-07-portal-board.webp]]
+*The Application Portal in board view. 1: the two view buttons. The right one opens the board.*
 
 ### AI Application Feedback — _Tier: see Pricing_
 
@@ -205,13 +180,8 @@ You'll see an **Application submitted!** confirmation, and the application appea
 
 **How to use it.** It doesn't run by itself. Open **My Applications** and click **Feedback** on an application card. The **AI Application Feedback** box shows your **Overall Fit** percentage, **Strengths**, **Areas to Improve** and numbered **Next Steps** ("emphasise the SQL experience earlier", "your summary doesn't match this role's seniority"). You can also click **Get Feedback** in an application's detail panel in the Application Portal. Read the feedback for the first 5–10 applications carefully — patterns will emerge fast, and once you see them, you stop making the same mistake.
 
-![[i-ch12-ai-feedback-card.png]]
-
-> [!screenshot] Screenshot needed: AI Application Feedback box (i-ch12-ai-feedback-card.png)
-> **Screen:** /dashboard/individual/applications → Feedback on an application card
-> **Show:** The AI Application Feedback box with the job title and status badge, the Overall Fit bar, and the Strengths, Areas to Improve and Next Steps cards
-> **Highlight:** The Overall Fit percentage
-> **Data:** demo data only
+![[individual-12-08-ai-feedback.webp]]
+*AI feedback on one application. 1: Overall Fit, as a percentage.*
 
 ### Priority Applications — _Tier: see Pricing_
 
@@ -221,13 +191,8 @@ You'll see an **Application submitted!** confirmation, and the application appea
 
 **How to use it.** There's nothing to switch on. If your plan includes Priority Applications (see Pricing), every application you send while on that plan goes with priority. In **My Applications**, those applications show a **Sent with priority** badge.
 
-![[i-ch12-priority-badge.png]]
-
-> [!screenshot] Screenshot needed: Sent with priority badge (i-ch12-priority-badge.png)
-> **Screen:** /dashboard/individual/applications
-> **Show:** An application card with its status badge and the amber "Sent with priority" badge underneath
-> **Highlight:** The "Sent with priority" badge
-> **Data:** demo data only
+![[individual-12-09-priority-badge.webp]]
+*One card on My Applications. 1: the Sent with priority badge.*
 
 ## What happens next (timeline expectations)
 
@@ -256,11 +221,8 @@ If you don't hear back after 7–14 days, that's your cue to set a follow-up rem
 
 You can withdraw an application at any time until you're hired or rejected, including at the offer stage. Go to **My Applications** and click **Withdraw** on the application. In the **Withdraw Application** box, pick a **Reason for withdrawal**, add **Additional details (optional)**, and click **Withdraw**. This can't be undone. The status changes to `Withdrawn`. Withdrawing is fine — recruiters expect it occasionally and it doesn't damage your reputation on the platform.
 
-> [!screenshot] Screenshot needed: Withdraw Application box
-> **Screen:** /dashboard/individual/applications → Withdraw on an application card
-> **Show:** The Withdraw Application box with the Reason for withdrawal list open, the Additional details (optional) box, the "This action cannot be undone." warning and the Withdraw button
-> **Highlight:** The Reason for withdrawal list
-> **Data:** demo data only
+![[individual-12-10-withdraw.webp]]
+*The Withdraw Application pop-up with the list of reasons open. 1: Reason for withdrawal.*
 
 ## Checklist
 
