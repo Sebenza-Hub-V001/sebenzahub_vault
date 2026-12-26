@@ -2,7 +2,7 @@
 title: "Chapter 22 — Market Radar"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, individual, market-radar, market-intelligence, alerts, career-path]
 status: active
 user-types: [individual]
@@ -82,13 +82,8 @@ Open **Settings** → **Autopilot** tab ([https://www.sebenzahub.co.za/dashboard
 
 Click **Save Radar**. The radar starts producing alerts on the cadence you chose.
 
-![[i-ch22-market-radar-watches.png]]
-
-> [!screenshot] Screenshot needed: Job Market Radar settings (i-ch22-market-radar-watches.png)
-> **Screen:** /dashboard/individual/settings?tab=automation → Job Market Radar card
-> **Show:** Enable Market Radar switched on; Watch Companies, Watch Roles and Watch Industries each with one or two demo tags; the four alert switches; Alert Frequency set to Weekly; the Save Radar button
-> **Highlight:** The three watch lists and the Save Radar button
-> **Data:** demo data only
+![[individual-22-01-radar-settings.webp]]
+*The Job Market Radar card. 1: Watch Companies. 2: Watch Roles. 3: Watch Industries. 4: Save Radar.*
 
 ## Don't over-watch
 
@@ -134,36 +129,21 @@ The radar alerts tell you what's moving *out there*. The **Market Radar report**
 1. Open **Career Path** (in the **Career Growth** group of the sidebar) and click the **Market Radar** tab: [https://www.sebenzahub.co.za/dashboard/individual/career-path?tab=market-radar](https://www.sebenzahub.co.za/dashboard/individual/career-path?tab=market-radar). Old Career Pulse links land here too.
 2. Fill in **Current Role** (required), and add Industry, Sub-Industry, Location, Your Skills, Experience Summary, Target Role and Career Goals for a sharper report. Click **Generate Market Radar**.
 
-![[i-ch22-career-pulse-report.png]]
-
-> [!screenshot] Screenshot needed: Market Radar report form (i-ch22-career-pulse-report.png)
-> **Screen:** /dashboard/individual/career-path?tab=market-radar
-> **Show:** The Market Radar header (AI Insights badge) and the input form filled with demo values: Current Role, Industry, Location, Your Skills, Experience Summary, and the Generate Market Radar button
-> **Highlight:** The Generate Market Radar button
-> **Data:** demo data only
+![[individual-22-02-radar-form.webp]]
+*The Market Radar form, filled in. 1: Generate Market Radar.*
 
 3. Read it slowly — every tab is structured to surface a specific blind spot.
 
-![[i-ch22-demand-salary-trend.png]]
-
-> [!screenshot] Screenshot needed: Market Radar overview scores (i-ch22-demand-salary-trend.png)
-> **Screen:** /dashboard/individual/career-path?tab=market-radar → Overview tab (after generating)
-> **Show:** The four score gauges (Profile Strength, Employability, Market Demand, Industry Fit), the Skill Demand Trend and the Salary Competitiveness card
-> **Highlight:** Skill Demand Trend and Salary Competitiveness
-> **Data:** demo data only
+![[individual-22-03-radar-scores.webp]]
+*The Overview tab of a Market Radar report. 1: Skill Demand Trend. 2: Salary Competitiveness.*
 
 4. Cross-reference with what your radar alerts have been telling you. If the two disagree, the disagreement is the most useful signal in either.
 5. Re-generate quarterly, or after any major shift in your situation. The **History** tab tracks how your scores change over time.
 
 A worked example: you might believe your skills are in demand, but the report shows demand is declining. That's something to factor into the next direction decision (Chapter 18) and into the Career DNA tune-up (Chapter 21).
 
-![[i-ch22-hottest-cities-heatmap.png]]
-
-> [!screenshot] Screenshot needed: Geographic demand (i-ch22-hottest-cities-heatmap.png)
-> **Screen:** /dashboard/individual/career-path?tab=market-radar → Market Intel tab (after generating)
-> **Show:** The Geographic Demand card listing regions with demand-level badges, average salary and % remote, next to the Salary Benchmarks (ZAR Annual) table
-> **Highlight:** The Geographic Demand card
-> **Data:** demo data only
+![[individual-22-04-geographic-demand.webp]]
+*Part of the Market Intel tab. 1: Geographic Demand, province by province.*
 
 ## When to turn Market Radar off
 

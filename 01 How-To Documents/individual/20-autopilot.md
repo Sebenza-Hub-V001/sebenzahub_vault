@@ -2,7 +2,7 @@
 title: "Chapter 20 — Autopilot and auto-apply"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, individual, autopilot, auto-apply, automation, settings]
 status: active
 user-types: [individual]
@@ -24,13 +24,8 @@ Open **Settings** from the **Account** group in the sidebar and switch to the **
 4. **Interview AI War Room** — auto-research, auto-prep questions, an auto thank-you note and a debrief reminder for interviews (see Chapter 14).
 5. **Quick Automation** — Smart Auto-Apply, saved search alerts and auto-withdrawing stale applications.
 
-![[i-ch20-autopilot-settings.png]]
-
-> [!screenshot] Screenshot needed: Autopilot tab overview (i-ch20-autopilot-settings.png)
-> **Screen:** /dashboard/individual/settings?tab=automation
-> **Show:** The Settings tab bar with **Autopilot** selected, and the **AI Career Autopilot** card (Beta badge) with the master switch on, so the switch list below it is visible
-> **Highlight:** The Autopilot tab and the master switch reading "Autopilot is ON"
-> **Data:** demo data only
+![[individual-20-01-autopilot-tab.webp]]
+*The top of the Autopilot tab. 1: Autopilot. 2: the master switch, turned on.*
 
 This chapter focuses on the first card, the Smart Rules Engine and auto-apply. Chapters 14 and 22 cover the others.
 
@@ -50,13 +45,8 @@ Below the switches is a **Weekly Application Target** slider — the volume Auto
 
 Nothing is stored until you click **Save Autopilot** at the bottom of the card.
 
-![[i-ch20-threshold-sliders.png]]
-
-> [!screenshot] Screenshot needed: Autopilot switches and weekly target (i-ch20-threshold-sliders.png)
-> **Screen:** /dashboard/individual/settings?tab=automation → AI Career Autopilot card
-> **Show:** Master switch on; Auto-Write Cover Letters on with the Tone chips (Professional, Conversational, Creative, Technical); Auto Follow-Up on with "Follow up after (days)" and "Max attempts" dropdowns; the Weekly Application Target slider showing "10/wk"; the Save Autopilot button
-> **Highlight:** The Tone chips, the two follow-up dropdowns and the Weekly Application Target slider
-> **Data:** demo data only
+![[individual-20-02-autopilot-switches.webp]]
+*The rest of the Autopilot card. 1: Tone. 2: Follow up after (days). 3: Max attempts. 4: Weekly Application Target.*
 
 ## Smart Rules Engine
 
@@ -67,11 +57,8 @@ The second card lets you build your own IF/THEN rules. Click **Add Rule**, give 
 
 Each rule has its own on/off switch and a delete button. Click **Save Rules** when you're done.
 
-> [!screenshot] Screenshot needed: Smart Rules Engine
-> **Screen:** /dashboard/individual/settings?tab=automation → Smart Rules Engine card
-> **Show:** One saved rule (for example IF "No response for X days" = 10, THEN "Send me a notification"), its on/off switch, the Add Rule button and Save Rules
-> **Highlight:** The IF and THEN dropdowns
-> **Data:** demo data only
+![[individual-20-03-smart-rules.webp]]
+*One rule in the Smart Rules Engine. 1: IF. 2: THEN.*
 
 ## Smart Auto-Apply
 
@@ -85,11 +72,8 @@ Autopilot helps you apply. **Smart Auto-Apply** actually sends applications for 
 
 Auto-apply runs when your Auto Match runs, and it never applies twice to the same job. The **Quick Automation** card in Settings also has a **Smart Auto-Apply** switch with a **Match Threshold** slider.
 
-> [!screenshot] Screenshot needed: Smart Auto-Apply card
-> **Screen:** /dashboard/individual/auto-match → Smart Auto-Apply card
-> **Show:** The card with its switch on: Minimum Match Score slider (85%, "Strong"), Max Applications per Run dropdown, Only remote jobs switch, Minimum Salary (ZAR) box and Exclude Companies with one demo company added
-> **Highlight:** The Minimum Match Score slider and Max Applications per Run
-> **Data:** demo data only
+![[individual-20-04-smart-auto-apply.webp]]
+*The Smart Auto-Apply card. 1: Minimum Match Score. 2: Max Applications per Run.*
 
 ## Why you should be careful
 
@@ -156,13 +140,8 @@ Run this for two weeks. Check the queue daily. If the cover letters are good and
 
 ## Auditing what Autopilot has done
 
-![[i-ch20-auto-applied-review-queue.png]]
-
-> [!screenshot] Screenshot needed: Auto-Apply log (i-ch20-auto-applied-review-queue.png)
-> **Screen:** /dashboard/individual/auto-match → Auto-Apply tab
-> **Show:** The Auto-Apply Log card with a few entries, each showing job title, company, a status badge (Applied, Withdrawn or Not applied), the match score and the Withdraw button
-> **Highlight:** The status badges and the Withdraw button
-> **Data:** demo data only
+![[individual-20-05-auto-apply-log.webp]]
+*The Auto-Apply Log. 1: the status of each application. 2: Withdraw.*
 
 Open **My Applications** (Chapter 13) at least once a day while Autopilot is running. If Smart Auto-Apply is on, also open the **Auto-Apply** tab on the Auto Match page. It lists every auto-application with its status, and you can **Withdraw** one you don't want. Look for:
 

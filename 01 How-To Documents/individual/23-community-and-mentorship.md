@@ -2,7 +2,7 @@
 title: "Chapter 23 — Community and mentorship"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, individual, community, mentorship, interview-vault, portfolio]
 status: active
 user-types: [individual]
@@ -36,13 +36,8 @@ The separate **Mentorship** page — [https://www.sebenzahub.co.za/dashboard/ind
 
 You don't need all of them. The three that actually move your job hunt are **Interview Vault**, **Mentor Connect**, and **Mentorship** — Mentor Connect is for finding the relationship, Mentorship is for running it.
 
-![[i-ch23-community-hub.png]]
-
-> [!screenshot] Screenshot needed: Community Forum (i-ch23-community-hub.png)
-> **Screen:** /dashboard/individual/community → Feed tab
-> **Show:** The Community Forum header, the community stats bar, the full tab bar (Feed, Trending, Saved, My Posts, Leaderboard, Interviews, Hired!, Badges, Challenges, Mentors, Teach, Pulse) and a few demo posts in the feed
-> **Highlight:** The Interviews and Mentors tabs
-> **Data:** demo data only
+![[individual-23-01-community-forum.webp]]
+*The Community Forum on the Feed tab. 1: Interviews. 2: Mentors.*
 
 ## The community features that actually help your job hunt
 
@@ -59,11 +54,8 @@ You don't need all of them. The three that actually move your job hunt are **Int
 
 You can upvote entries that helped you.
 
-> [!screenshot] Screenshot needed: Interview Vault
-> **Screen:** /dashboard/individual/community?tab=interviews
-> **Show:** The "Search by company name..." box, the Outcome filter, the Share Your Experience button, and two demo entries, one expanded to show questions asked, stages, difficulty and tips
-> **Highlight:** The search box and the Share Your Experience button
-> **Data:** demo data only
+![[individual-23-02-interview-vault.webp]]
+*The Interviews tab with one entry open. 1: Share Experience.*
 
 This is gold when you have an interview booked at a specific company. Even one or two posts about how a company runs its process can change how you prepare.
 
@@ -72,7 +64,7 @@ How to use it well:
 1. **Search for the company you're interviewing with** before each interview
 2. **Read every entry**, even the older ones — patterns matter more than individual data points
 3. **Cross-check against Company Research** (Chapter 11) — Interview Vault tells you the *process*; Company Research tells you the *context*
-4. **Contribute back after your own interview**, regardless of the outcome. Click **Share Your Experience** and fill in Company Name, Job Title, the stages, the questions asked, the outcome and your tips. The vault only works because people share. Sharing your bad interviews is at least as valuable as sharing your good ones.
+4. **Contribute back after your own interview**, regardless of the outcome. Click **Share Experience** and fill in Company Name, Job Title, the stages, the questions asked, the outcome and your tips. The vault only works because people share. Sharing your bad interviews is at least as valuable as sharing your good ones.
 
 ### Mentor Connect (find a mentor)
 
@@ -91,13 +83,8 @@ Filter for someone who:
 
 Don't just pick the most senior person available. A senior executive with 30 years of experience may be too far removed from your day-to-day to give relevant advice. A mid-career person five years ahead of you is often more useful.
 
-![[i-ch23-mentor-connect-match.png]]
-
-> [!screenshot] Screenshot needed: Mentor Connect (i-ch23-mentor-connect-match.png)
-> **Screen:** /dashboard/individual/community?tab=mentors
-> **Show:** The Mentor Connect heading, the "Search mentors by name, industry, or expertise..." box, the Become a Mentor button, and two or three demo mentor cards with headline, years of experience, industry and expertise badges, spots left and the Request button
-> **Highlight:** The Request button on one card
-> **Data:** demo data only
+![[individual-23-03-mentor-connect.webp]]
+*The Mentors tab. 1: Request.*
 
 #### Asking for a mentor relationship
 
@@ -138,11 +125,8 @@ Across the top are four numbers: **Active Mentors**, **Sessions Completed**, **H
 - **Sessions** — upcoming sessions with their agenda and a **Join** button, and past sessions with their **Session Notes**
 - **Become a Mentor** — the mentor application (Headline, Bio, Industries, Expertise, Years of Experience, Max Mentees). Your mentor profile goes live as soon as you submit it.
 
-> [!screenshot] Screenshot needed: Mentorship – My Mentors
-> **Screen:** /dashboard/individual/mentorship → My Mentors tab
-> **Show:** The four stat tiles, the tab bar (Find Mentors, My Mentors, Sessions, Become a Mentor) and one demo mentor expanded to show Next Session with Join Session, Mentorship Goals with milestones, and a past session's Notes and Action Items
-> **Highlight:** The Mentorship Goals milestones and the Action Items
-> **Data:** demo data only
+![[individual-23-04-my-mentors.webp]]
+*The My Mentors tab with one mentor open. 1: Mentorship Goals, with steps to tick off. 2: Action Items from a past session.*
 
 How to use it well:
 
@@ -164,25 +148,18 @@ Community and mentorship work best when you have something concrete to point at.
 
 1. Open **Skills & Credentials** in the sidebar and click the **Portfolio Builder** tab: [https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=portfolio-builder](https://www.sebenzahub.co.za/dashboard/individual/skill-verifications?tab=portfolio-builder). (The old `/portfolio-builder` link opens this tab.) Stuck for ideas? The **AI Project Idea Generator** suggests projects from your skills, target role, complexity and time commitment.
 
-![[i-ch23-portfolio-builder-editor.png]]
-
-> [!screenshot] Screenshot needed: Portfolio Builder (i-ch23-portfolio-builder-editor.png)
-> **Screen:** /dashboard/individual/skill-verifications?tab=portfolio-builder → My Projects tab
-> **Show:** The Portfolio Project Builder header with New Project, the stat tiles (Total Projects, Featured, Skills Shown), Portfolio Strength, and the project form open with Title, Role, Company, Description, Problem, Outcomes, Technical Stack and Visibility filled with demo values
-> **Highlight:** The New Project button and the Visibility choice
-> **Data:** demo data only
+![[individual-23-05-new-project.webp]]
+*The New Project form, filled in. 1: Visibility. 2: Create Project.*
 
 2. Pick three to six pieces of work you'd actually defend in conversation. Quality over volume — a sparse portfolio of strong work beats a dense one of weak work. Click **New Project** for each.
 3. Write a one-paragraph context note for each piece: what it was, what you did, what changed because of it. Set the pieces you want seen to **Public**.
 4. Open the **Portfolio Showcase** tab and click **Share Portfolio** to copy your Portfolio Link, or **Download** to save a summary.
 
-![[i-ch23-published-portfolio-page.png]]
+![[individual-23-06-portfolio-showcase.webp]]
+*The Portfolio Showcase tab. 1: Share Portfolio.*
 
-> [!screenshot] Screenshot needed: Portfolio Showcase (i-ch23-published-portfolio-page.png)
-> **Screen:** /dashboard/individual/skill-verifications?tab=portfolio-builder → Portfolio Showcase tab
-> **Show:** Your Portfolio Overview, Portfolio Completeness, Featured Projects with tech stack, and the Share Portfolio dialog open showing the Portfolio Link with its copy button
-> **Highlight:** The Share Portfolio button and the Portfolio Link
-> **Data:** demo data only
+![[individual-23-07-share-portfolio.webp]]
+*The Share Your Portfolio pop-up. 1: your Portfolio Link.*
 
 5. Refresh quarterly. Old portfolios date you faster than old CVs.
 

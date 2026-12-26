@@ -2,7 +2,7 @@
 title: "Chapter 19 — I need to level up my skills"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, individual, learning, skills, courses, study-planner, assessments, practice, skill-tree, gamification]
 status: active
 user-types: [individual]
@@ -21,13 +21,8 @@ The learning surface inside Sebenza Hub is large: roughly twenty features, sprea
 
 To keep it navigable, this chapter groups the features into six stages: **Diagnose**, **Plan**, **Consume**, **Practice**, **Test & Prove**, and **Track**. Work through them in order the first time. After that, return to whichever stage your current goal lives in.
 
-![[i-ch19-learning-stages-overview.png]]
-
-> [!screenshot] Screenshot needed: My Learning page (i-ch19-learning-stages-overview.png)
-> **Screen:** /dashboard/individual/learning-paths
-> **Show:** The My Learning page header with the Browse catalog button, the full tab row (In progress, Completed, Certificates, Course Catalog, Micro Learning, Skill Tree, Study Planner, Learning Analytics) and the sidebar with Learning and Assessments visible
-> **Highlight:** The tab row
-> **Data:** demo data only
+![[individual-19-01-my-learning.webp]]
+*The My Learning page. 1: the tab row.*
 
 ## Stage 1 — Diagnose
 
@@ -41,16 +36,11 @@ Before you pick a course, find out what's actually missing.
 
 **How to use it.**
 
-1. Open **Career Path** (under **Career Growth** in the sidebar): [https://www.sebenzahub.co.za/dashboard/individual/career-path](https://www.sebenzahub.co.za/dashboard/individual/career-path). Enter your **Current Role** and **Career Goals** and click **Map Career Paths**. Open the path that matches your target role and read its **Skills to Acquire**.
+1. Open **Career Path** (under **Career Growth** in the sidebar): [https://www.sebenzahub.co.za/dashboard/individual/career-path](https://www.sebenzahub.co.za/dashboard/individual/career-path). Enter your **Current Role** and **Career Goals** and click **Map Career Paths**. Click **Explore** on the path that matches your target role and read its **Skills to Acquire**.
 2. If you have saved jobs, open **Job-Linked Learning** (under **Find Jobs** in the sidebar): [https://www.sebenzahub.co.za/dashboard/individual/job-linked-learning](https://www.sebenzahub.co.za/dashboard/individual/job-linked-learning) → **Skill Analysis** tab. Read **Most In-Demand Skills in Your Saved Jobs** and **Biggest Gaps Across Your Saved Jobs**.
 
-![[i-ch19-skill-gap-chart.png]]
-
-> [!screenshot] Screenshot needed: Skill gaps for a target role (i-ch19-skill-gap-chart.png)
-> **Screen:** /dashboard/individual/career-path → a mapped path
-> **Show:** A selected career path with its Skills You Have and Skills to Acquire cards
-> **Highlight:** The Skills to Acquire card
-> **Data:** demo data only
+![[individual-19-02-skill-gaps.webp]]
+*One path on the Career Path page, opened with Explore. 1: Skills to Acquire, the skills you still need.*
 
 3. Pick the top two or three Critical-bucket skills (see below). Ignore the rest for now.
 
@@ -94,13 +84,8 @@ Don't start consuming until you know the schedule and the sequence.
 2. Click **Add Study Block** for each slot you really have: pick the **Subject / Topic**, the **Day**, and a **Start Time** and **End Time**. Reasonable patterns: 30–45 min weekdays + a longer weekend session if working full-time; 90–120 min/day if between jobs; 20 min daily if family-heavy.
 3. Add a **New Learning Goal** for the skill, with a target date and milestones (one per line).
 
-![[i-ch19-study-planner-weekly-grid.png]]
-
-> [!screenshot] Screenshot needed: Study Planner week (i-ch19-study-planner-weekly-grid.png)
-> **Screen:** /dashboard/individual/learning-paths?tab=planner
-> **Show:** The Study Planner with the stat cards (Study Blocks, Weekly Hours, Active Goals, Sessions Logged), a week of study blocks filled in, an active learning goal with milestones, and the Pomodoro timer
-> **Highlight:** The Add Study Block button and the weekly blocks
-> **Data:** demo data only
+![[individual-19-03-study-planner.webp]]
+*The Study Planner. 1: Add Study Block. 2: the Weekly Schedule with your blocks.*
 
 4. Treat the slots as appointments, not suggestions. Use the Pomodoro timer during each block so your sessions are logged.
 
@@ -116,13 +101,8 @@ The platform has multiple learning surfaces. Pick by what fits the skill, not by
 
 **How to use it.** Open **Learning** → **Course Catalog** tab (or click **Browse catalog**): [https://www.sebenzahub.co.za/dashboard/individual/learning-paths?tab=catalogue](https://www.sebenzahub.co.za/dashboard/individual/learning-paths?tab=catalogue). Type the exact skill name from your gap list into **Search courses…**, not a broad topic area.
 
-![[i-ch19-learning-hub-catalogue.png]]
-
-> [!screenshot] Screenshot needed: Course Catalog (i-ch19-learning-hub-catalogue.png)
-> **Screen:** /dashboard/individual/learning-paths?tab=catalogue
-> **Show:** The Course Catalog tab with a search term typed into "Search courses…" and a grid of matching course cards
-> **Highlight:** The search box
-> **Data:** demo data only
+![[individual-19-04-course-catalog.webp]]
+*The Course Catalog tab. 1: the search box.*
 
 ### Taking a course — _Tier: see Pricing_
 
@@ -142,13 +122,8 @@ The platform has multiple learning surfaces. Pick by what fits the skill, not by
 
 **How to use it.** Open **Learning** → **Micro Learning** tab: [https://www.sebenzahub.co.za/dashboard/individual/learning-paths?tab=micro](https://www.sebenzahub.co.za/dashboard/individual/learning-paths?tab=micro). Use it for skills you've touched but want to deepen — and on days you only have ten minutes. Click **Author lesson** to write a short lesson, or add a **New card** to your **Spaced Repetition** deck.
 
-![[i-ch19-micro-learning-card.png]]
-
-> [!screenshot] Screenshot needed: Micro Learning (i-ch19-micro-learning-card.png)
-> **Screen:** /dashboard/individual/learning-paths?tab=micro
-> **Show:** The Daily Micro-Learning header with the Author lesson button, the stat row (XP earned, Level, Day streak, Lessons completed), the Lessons list and the Spaced Repetition card with a flashcard and the Again / Hard / Good / Easy buttons
-> **Highlight:** The Spaced Repetition card
-> **Data:** demo data only
+![[individual-19-05-micro-learning.webp]]
+*The Micro Learning tab. 1: Spaced Repetition, the cards due for review.*
 
 ### Job-Linked Learning — _Tier: see Pricing_
 
@@ -178,13 +153,8 @@ Reading is not learning. Retrieval is. Practice is where knowledge becomes durab
 
 **How to use it.** Open **Assessments** → **Skill Battle** tab: [https://www.sebenzahub.co.za/dashboard/individual/tests?tab=battle](https://www.sebenzahub.co.za/dashboard/individual/tests?tab=battle). Enter a topic, choose a difficulty and battle mode, and launch the battle. Use it on the days motivation is low.
 
-![[i-ch19-skill-battle-leaderboard.png]]
-
-> [!screenshot] Screenshot needed: Skill Battle record (i-ch19-skill-battle-leaderboard.png)
-> **Screen:** /dashboard/individual/tests?tab=battle
-> **Show:** The Skill Battle stat cards (Battles, Accuracy, Best Score, Streak), the Launch Skill Battle card with the four battle modes, and Your Battle Record by Topic
-> **Highlight:** The battle mode choices and Your Battle Record by Topic
-> **Data:** demo data only
+![[individual-19-06-skill-battle.webp]]
+*Skill Battles. 1: the four battle modes. 2: Your Battle Record by Topic.*
 
 ### Weakness Drills — _Tier: see Pricing_
 
@@ -194,13 +164,8 @@ Reading is not learning. Retrieval is. Practice is where knowledge becomes durab
 
 **How to use it.** After you've completed some tests (Stage 5), open **Assessments** → **Weakness Drills** tab: [https://www.sebenzahub.co.za/dashboard/individual/tests?tab=weakness](https://www.sebenzahub.co.za/dashboard/individual/tests?tab=weakness) and click **Analyse My Weaknesses**. Work through the targeted drills, one weak topic per week, and click **Re-analyse Weaknesses** after more tests.
 
-![[i-ch19-weakness-drill-session.png]]
-
-> [!screenshot] Screenshot needed: Weakness Drills results (i-ch19-weakness-drill-session.png)
-> **Screen:** /dashboard/individual/tests?tab=weakness
-> **Show:** The AI Weakness Drill Mode results: Overall Diagnosis, Your Strengths, Weakness Patterns and Targeted Drill Questions
-> **Highlight:** The Targeted Drill Questions
-> **Data:** demo data only
+![[individual-19-07-weakness-drills.webp]]
+*Weakness Drills results. 1: the Targeted Drill Questions.*
 
 ### Adaptive Practice — _Tier: see Pricing_
 
@@ -208,15 +173,10 @@ Reading is not learning. Retrieval is. Practice is where knowledge becomes durab
 
 **Why it matters.** Fixed-difficulty drills either bore you or crush you. Adaptive keeps sessions productive for longer and drives better outcomes — worth the Premium slot if you're studying daily.
 
-**How to use it.** Open **Assessments** → **Adaptive Practice** tab: [https://www.sebenzahub.co.za/dashboard/individual/tests?tab=adaptive](https://www.sebenzahub.co.za/dashboard/individual/tests?tab=adaptive). Enter a topic and click **Start**. Use **Hint** when you're stuck, and let the engine set the difficulty.
+**How to use it.** Open **Assessments** → **Adaptive Practice** tab: [https://www.sebenzahub.co.za/dashboard/individual/tests?tab=adaptive](https://www.sebenzahub.co.za/dashboard/individual/tests?tab=adaptive). Enter a topic and click **Start**. Read the hint printed under the question when you're stuck, and let the engine set the difficulty.
 
-![[i-ch19-adaptive-difficulty-meter.png]]
-
-> [!screenshot] Screenshot needed: Adaptive Practice session (i-ch19-adaptive-difficulty-meter.png)
-> **Screen:** /dashboard/individual/tests?tab=adaptive
-> **Show:** The Adaptive Practice Engine with a question on screen, the Hint button, and the Mastered and Needs Work cards
-> **Highlight:** The Mastered and Needs Work cards
-> **Data:** demo data only
+![[individual-19-08-adaptive-practice.webp]]
+*An Adaptive Practice session. 1: Mastered. 2: Needs Work.*
 
 ### Test Coach Chat — _Tier: see Pricing_
 
@@ -254,13 +214,8 @@ A skill you can't prove is a skill recruiters can't trust. Test what you've lear
 
 **How to use it.** Open **Assessments** → **My Attempts** tab, click **Review Answers** on a finished attempt, then click **AI Deep Analysis**. Write down the two weakest sub-topics and send them to Weakness Drills.
 
-![[i-ch19-test-feedback-breakdown.png]]
-
-> [!screenshot] Screenshot needed: Test feedback breakdown (i-ch19-test-feedback-breakdown.png)
-> **Screen:** /dashboard/individual/tests?tab=attempts → Review Answers
-> **Show:** The review dialog for a finished attempt with the AI Deep Analysis and Learning Resources buttons, and the AI analysis results (overall assessment, strengths, weaknesses)
-> **Highlight:** The AI Deep Analysis button
-> **Data:** demo data only
+![[individual-19-09-test-feedback.webp]]
+*Feedback on a finished test. 1: AI Deep Analysis.*
 
 ### Test-Learning Bridge — _Tier: see Pricing_
 
@@ -278,13 +233,8 @@ A skill you can't prove is a skill recruiters can't trust. Test what you've lear
 
 **How to use it.** Open **Assessments** → **Portfolio** tab: [https://www.sebenzahub.co.za/dashboard/individual/tests?tab=portfolio](https://www.sebenzahub.co.za/dashboard/individual/tests?tab=portfolio). Enter your current role, industry and skills and click **Generate Your Verified Skill Portfolio**. To share a result, open the **Credentials** tab, click **Share** on the credential to generate its link, and put the link in your LinkedIn featured section and CV.
 
-![[i-ch19-test-portfolio-public-page.png]]
-
-> [!screenshot] Screenshot needed: Verified skill portfolio (i-ch19-test-portfolio-public-page.png)
-> **Screen:** /dashboard/individual/tests?tab=portfolio
-> **Show:** A generated verified skill portfolio: Personal Brand, Strength Profile, Verified Competencies, Verified Badges and Recruiter Appeal
-> **Highlight:** The Verified Competencies section
-> **Data:** demo data only
+![[individual-19-10-skill-portfolio.webp]]
+*Your verified skill portfolio. 1: Verified Competencies.*
 
 ## Stage 6 — Track and stay engaged
 
@@ -296,15 +246,16 @@ The system only works if you keep showing up. These features close the motivatio
 
 **Why it matters.** Skill-building is abstract without visualisation — a tree makes progression tangible and addictive. You'll chase the next node the way gamers chase achievements.
 
-**How to use it.** Open **Learning** → **Skill Tree** tab: [https://www.sebenzahub.co.za/dashboard/individual/learning-paths?tab=skill-tree](https://www.sebenzahub.co.za/dashboard/individual/learning-paths?tab=skill-tree) — once a week. Pick the next unlocked node (see **Recommended Next**), check its prerequisites, and route that into your study plan.
+**How to use it.** Open **Learning** → **Skill Tree** tab: [https://www.sebenzahub.co.za/dashboard/individual/learning-paths?tab=skill-tree](https://www.sebenzahub.co.za/dashboard/individual/learning-paths?tab=skill-tree) — once a week. Pick the next unlocked node (see **Recommended Next** on the right, which you only see fully on a wide window), check its prerequisites, and route that into your study plan.
 
-![[i-ch19-skill-tree-visualisation.png]]
+![[individual-19-11-skill-tree.webp]]
+*The Skill Tree on a wide screen. 1: Recommended Next, in the panel on the right.*
 
-> [!screenshot] Screenshot needed: Skill Tree (i-ch19-skill-tree-visualisation.png)
-> **Screen:** /dashboard/individual/learning-paths?tab=skill-tree
-> **Show:** The Skill Tree with unlocked, in-progress and locked nodes, the Recommended Next panel and a selected node's Prerequisites
-> **Highlight:** The Recommended Next panel
-> **Data:** demo data only
+![[individual-19-12-recommended-next.webp]]
+*The panel on the right, close up. 1: Recommended Next.*
+
+![[individual-19-13-skill-details.webp]]
+*One skill opened from the tree. 1: its Prerequisites. A green tick means you have that one.*
 
 ### Learning Analytics — _Tier: see Pricing_
 
@@ -314,13 +265,11 @@ The system only works if you keep showing up. These features close the motivatio
 
 **How to use it.** Open **Learning** → **Learning Analytics** tab: [https://www.sebenzahub.co.za/dashboard/individual/learning-paths?tab=analytics](https://www.sebenzahub.co.za/dashboard/individual/learning-paths?tab=analytics) weekly. The number to watch isn't hours studied — it's courses completed and verified skills added to your profile.
 
-![[i-ch19-learning-analytics-dashboard.png]]
+![[individual-19-14-learning-analytics.webp]]
+*The Learning Analytics tab. 1: Courses Completed. 2: Log Activity.*
 
-> [!screenshot] Screenshot needed: Learning Analytics (i-ch19-learning-analytics-dashboard.png)
-> **Screen:** /dashboard/individual/learning-paths?tab=analytics
-> **Show:** The Learning Analytics stat cards (Total Learning Hours, Courses Completed, Active Enrollments, Active Days), the recent activity list and the Log a study session form
-> **Highlight:** The Courses Completed card
-> **Data:** demo data only
+![[individual-19-15-log-activity.webp]]
+*The pop-up that opens when you click Log Activity.*
 
 ### Streaks, leaderboard and badges — _Tier: see Pricing_
 
@@ -330,13 +279,8 @@ The system only works if you keep showing up. These features close the motivatio
 
 **How to use it.** Glance at your streak each time you open **Learning**. Tie your daily practice to one Critical-bucket skill so the streak is building something that matters.
 
-![[i-ch19-challenge-streak-state.png]]
-
-> [!screenshot] Screenshot needed: Learning streak and badges (i-ch19-challenge-streak-state.png)
-> **Screen:** /dashboard/individual/learning-paths → Streaks & Community section
-> **Show:** The learning streak tracker with Best Streak and Weekly Goal, next to the Learning Leaderboard and Achievement Badges cards
-> **Highlight:** The streak tracker
-> **Data:** demo data only
+![[individual-19-16-learning-streak.webp]]
+*Your learning streak. 1: the streak tracker.*
 
 ## Make the learning visible on your profile
 

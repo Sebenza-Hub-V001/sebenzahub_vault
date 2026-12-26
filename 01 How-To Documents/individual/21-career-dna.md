@@ -2,7 +2,7 @@
 title: "Chapter 21 — Career DNA and Opportunity Weights"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, individual, career-dna, opportunity-weights, matching, settings, elevator-pitch, billing, support]
 status: active
 user-types: [individual]
@@ -14,13 +14,8 @@ By the time you reach this chapter, the platform already knows what you can do (
 
 These two settings don't show up in the basic onboarding flow. Both live in **Settings** (in the **Account** group of the sidebar): Career DNA on the **Career DNA** tab — [https://www.sebenzahub.co.za/dashboard/individual/settings?tab=career-dna](https://www.sebenzahub.co.za/dashboard/individual/settings?tab=career-dna) — and Opportunity Weights on the **Preferences** tab, in the **Opportunity Match Algorithm** card. These settings change how Auto Match (Chapter 9) ranks jobs for you. Configured well, they make the difference between matches that are *technically* fits and matches that are *actually* what you want.
 
-![[i-ch21-career-dna-settings.png]]
-
-> [!screenshot] Screenshot needed: Career DNA tab (i-ch21-career-dna-settings.png)
-> **Screen:** /dashboard/individual/settings?tab=career-dna
-> **Show:** The "Your Career DNA" card (Unique to You badge): the Work Values radar chart with its eight 0–10 sliders on the left, the Work Style Profile chip choices on the right, and the Save Career DNA button
-> **Highlight:** The radar chart and the Save Career DNA button
-> **Data:** demo data only
+![[individual-21-01-career-dna.webp]]
+*The Career DNA tab. 1: Work Values, drawn as a radar chart. 2: Save Career DNA.*
 
 ## Career DNA — what kind of professional you are
 
@@ -91,11 +86,8 @@ You'll find them on the **Preferences** tab of Settings ([https://www.sebenzahub
 
 Each slider runs from 0% to 50% in steps of 5. A coloured bar at the top, **Your Match Algorithm**, shows your running total out of 100. It reads "balanced" at exactly 100; otherwise it asks you to adjust to reach 100, and a **Reset to Equal Weights** button appears. The weights are *relative*: 20% on salary and 20% on growth potential means you value them equally; 20% on salary and 5% on growth means salary matters four times as much. Click **Save Algorithm** to keep your changes.
 
-> [!screenshot] Screenshot needed: Opportunity Match Algorithm card
-> **Screen:** /dashboard/individual/settings?tab=preferences → Opportunity Match Algorithm card
-> **Show:** The "Your Match Algorithm" stacked bar reading 100/100 balanced, the eight weight sliders with their percentages, and the Save Algorithm button
-> **Highlight:** The total "100/100 balanced" and the Save Algorithm button
-> **Data:** demo data only
+![[individual-21-02-match-algorithm.webp]]
+*The Opportunity Match Algorithm card. 1: the total, which must be 100/100. 2: Save Algorithm.*
 
 ### How to set them honestly
 
@@ -171,13 +163,8 @@ Career DNA tunes how the platform sees you. The next step is tuning how *people*
 3. Pick a **Pitch Duration**: 30 sec (quick intro), 60 sec (standard) or 90 sec (detailed). Then click **Build My Elevator Pitch**.
 4. Read the results: a **Pitch Effectiveness** score out of 100, **Your Elevator Pitch**, **Context Variations** for different settings, **Power Phrases**, **Phrases to Avoid**, and **Delivery & Practice Tips**.
 
-![[i-ch21-elevator-pitch-variants.png]]
-
-> [!screenshot] Screenshot needed: Elevator Pitch results (i-ch21-elevator-pitch-variants.png)
-> **Screen:** /dashboard/individual/coaching → Elevator Pitch
-> **Show:** A built pitch: the Pitch Effectiveness score, the Your Elevator Pitch card with its Copy button, and the Context Variations chips with one selected
-> **Highlight:** The Context Variations chips and the Copy button
-> **Data:** demo data only
+![[individual-21-03-elevator-pitch.webp]]
+*A finished elevator pitch. 1: Context Variations. 2: Copy.*
 
 5. Edit the draft until it actually sounds like you say it out loud — read it aloud twice.
 6. Use **Copy** to keep the version you'll use somewhere safe; rebuild it after every Career DNA tune-up.
@@ -194,13 +181,8 @@ The dashboard, billing, and support features sit alongside the advanced tooling 
 
 **How to use it.** Start on Home after every login. Read the AI Recommendations before doing anything else; they point at whichever action will move your hunt forward today.
 
-![[i-ch21-basic-dashboard.png]]
-
-> [!screenshot] Screenshot needed: Home / Candidate Hub (i-ch21-basic-dashboard.png)
-> **Screen:** /dashboard/individual/candidate-hub → Overview tab
-> **Show:** The Candidate Hub header, the four stat tiles (Active Applications, Interviews, Response Rate, Offers), the tab bar, and the AI Recommendations card
-> **Highlight:** The AI Recommendations card
-> **Data:** demo data only
+![[individual-21-04-home-page.webp]]
+*The top of your Home page. 1: AI Recommendations.*
 
 ### Billing & Subscription Management — _Tier: see Pricing_
 
@@ -210,13 +192,8 @@ The dashboard, billing, and support features sit alongside the advanced tooling 
 
 **How to use it.** Open **Billing** (in the **Account** group of the sidebar): [https://www.sebenzahub.co.za/dashboard/individual/billing](https://www.sebenzahub.co.za/dashboard/individual/billing) — when changing plan (the **Plans** tab, or **Upgrade Plan** at the top), updating a card, or pulling an invoice for tax (the **Invoices** tab). If you're on a paid plan, you can cancel from the Overview tab directly — no phone calls required. You keep access until the end of your billing period.
 
-![[i-ch21-billing-subscription.png]]
-
-> [!screenshot] Screenshot needed: Billing overview (i-ch21-billing-subscription.png)
-> **Screen:** /dashboard/individual/billing → Overview tab
-> **Show:** The Billing header with the Upgrade Plan button, the seven tabs (Overview, Value & ROI, Credits, Budget, Invoices, Plans, Settings) and the current-plan card on a paid demo plan
-> **Highlight:** The Plans and Invoices tabs
-> **Data:** demo data only
+![[individual-21-05-billing-overview.webp]]
+*The Billing page on the Overview tab. 1: Plans. 2: Invoices.*
 
 ### Email Support — _Tier: see Pricing_
 
@@ -224,15 +201,10 @@ The dashboard, billing, and support features sit alongside the advanced tooling 
 
 **Why it matters.** It's the baseline. If a feature behaves unexpectedly or your data looks wrong, this is the channel to use.
 
-**How to use it.** Open the Contact page — [https://www.sebenzahub.co.za/contact](https://www.sebenzahub.co.za/contact) — (it's also linked from the site footer, and as **Help centre** in the mobile app's Profile menu). Fill in **Name**, **Email**, **Subject** and **Message**, then click **Send Message**. Include the URL of the page you were on.
+**How to use it.** Open the Contact page — [https://www.sebenzahub.co.za/contact](https://www.sebenzahub.co.za/contact) — (it's also linked from the site footer, and as **Help centre** in the mobile app's Profile menu). Fill in **Name**, **Email**, **Subject** and **Message**, then click **Send message**. Include the URL of the page you were on.
 
-![[i-ch21-support-contact-form.png]]
-
-> [!screenshot] Screenshot needed: Contact form (i-ch21-support-contact-form.png)
-> **Screen:** /contact
-> **Show:** The "Send us a message" form (Name, Email, Subject, Message, Send Message) and the Business Hours panel
-> **Highlight:** The Send Message button
-> **Data:** demo data only
+![[individual-21-06-contact-form.webp]]
+*The form on the Contact page. 1: Send message.*
 
 ### Priority Support — _Tier: see Pricing_
 

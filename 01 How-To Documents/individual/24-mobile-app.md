@@ -2,7 +2,7 @@
 title: "Chapter 24 — Using the mobile app"
 type: concept
 created: 2026-04-26
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, individual, mobile, mobile-app, notifications]
 status: active
 user-types: [individual]
@@ -23,11 +23,8 @@ The mobile app installs through the standard channels:
 
 The first time you open the app it takes you to sign in. If you've already created an account on the web (Chapter 2), you sign in with the same email and the same magic link — the platform identifies you across devices. Type your email, tap **Send magic link**, and tap the link in the email (it expires in 15 minutes). If your employer has set up company sign-in, you can tap **Sign in with company SSO** instead. New to Sebenza Hub? Tap **Get started free** at the bottom of the sign-in screen.
 
-> [!screenshot] Screenshot needed: Mobile sign-in
-> **Screen:** Mobile app → sign-in screen (/mobile/login)
-> **Show:** The "Welcome back" screen with the email box, the Send magic link button, Sign in with company SSO, and the "Get started free" link
-> **Highlight:** The Send magic link button
-> **Data:** demo data only
+![[individual-24-01-phone-sign-in.webp]]
+*The sign-in screen on a phone. 1: Send magic link.*
 
 The app uses Capacitor under the hood, which means the web dashboard and the mobile shell share a lot of code but the mobile shell is its own native binary. You don't have to think about that — it's relevant only if a future support article tells you to "reinstall the app" rather than "refresh the page."
 
@@ -43,29 +40,20 @@ The mobile app has five tabs along the bottom:
 | **Inbox** | Your messages with recruiters, with All and Unread views. |
 | **You** | Your account: Profile details, Verifications, CV & documents, Billing & plans, Notifications, Language, App settings, Help centre, Privacy Policy, Terms of Use and **Sign out**. |
 
-> [!screenshot] Screenshot needed: Mobile Home and bottom tabs
-> **Screen:** Mobile app → Home (/mobile/ind/home)
-> **Show:** The Home screen with the greeting, readiness card, stat tiles and Jobs for you row, plus the bottom tab bar (Home, Jobs, Dashboard, Inbox, You)
-> **Highlight:** The bottom tab bar
-> **Data:** demo data only
+![[individual-24-02-phone-home.webp]]
+*The Home screen on a phone. 1: the bottom tabs, starting with Home.*
 
 The Dashboard tab follows the web menu as it used to be laid out, so a few names differ from the web sidebar you met in Chapter 4 (for example **Interview Vault** and **Mentor Connect** are their own rows on the phone, where the web puts them as tabs on the Community page).
 
-> [!screenshot] Screenshot needed: Mobile Dashboard tab
-> **Screen:** Mobile app → Dashboard (/mobile/ind/dashboard)
-> **Show:** The feature groups (Build Profile, Search & Apply, Track Applications, Interview & Offer, and so on) with their rows
-> **Highlight:** nothing
-> **Data:** demo data only
+![[individual-24-03-phone-dashboard.webp]]
+*The Dashboard tab on a phone. Tap a row to open its pages.*
 
 ## Settings on your phone
 
 You can change your settings in the app too. Open **Dashboard → Settings**, or tap **Notifications**, **Language** or **App settings** on the **You** tab. The Settings screen has tabs for Privacy, Notifications, Preferences, **Career DNA**, **Matching** (match weights, quick automation, smart rules, Job Market Radar and the Interview AI War Room), **Autopilot**, Appearance, Language and Account. These are the same settings as on the web (Chapters 20 to 22).
 
-> [!screenshot] Screenshot needed: Mobile Settings
-> **Screen:** Mobile app → Settings (/mobile/ind/settings)
-> **Show:** The Settings tab row (Privacy, Notifications, Preferences, Career DNA, Matching, Autopilot, Appearance, Language, Account) with the Autopilot tab open
-> **Highlight:** The Career DNA, Matching and Autopilot tabs
-> **Data:** demo data only
+![[individual-24-04-phone-settings.webp]]
+*Settings on a phone, with the Autopilot tab open. Career DNA and Matching are the tabs to its left.*
 
 ## When you're offline
 
