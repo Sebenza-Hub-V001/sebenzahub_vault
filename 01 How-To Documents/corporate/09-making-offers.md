@@ -2,7 +2,7 @@
 title: "Chapter 9 — Making offers"
 type: concept
 created: 2026-04-26
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, offers, offer-letters, offer-templates, approvals, offer-compliance, predictive-hiring, salary-calculator, paye, ai]
 status: active
 user-types: [business]
@@ -36,25 +36,15 @@ The pages you'll use, in the order you'll reach for them:
 
 1. Click **New offer**. Start **From an application** (candidates at the Offer stage are listed first), **From a template**, or **Duplicate an offer**. Fill in the pay, start date, notice period, work arrangement, bonus and conditions, set the **Respond by** date, and click **Save the draft**. A draft with pay below the national minimum wage can be saved but not sent.
 
-![[c-ch09-offers-list-overview.png]]
-
-> [!screenshot] Screenshot needed: Offers list (c-ch09-offers-list-overview.png)
-> **Screen:** /dashboard/business/offers
-> **Show:** The Offers page with the eyebrow "Business · Offers", the tab strip, and a list of demo offers at different stages (draft, awaiting approval, sent, countered), with the **New offer** button
-> **Highlight:** The **New offer** button
-> **Data:** demo data only
+![[corporate-09-01-offers.webp]]
+*The Offers page. 1: New offer.*
 
 2. Click **Send for approval**. Once the approvals are complete, **Approve & send** emails the offer to the candidate.
 3. Track all in-flight offers from the Offers list. Act on what it surfaces: **Chase an approver** when an approval is late, **Answer a counter** when the candidate pushes back, or **Let it lapse** when the respond-by date has passed.
 4. Use the per-offer detail to manage the negotiation and confirm acceptance.
 
-![[c-ch09-offer-detail-page.png]]
-
-> [!screenshot] Screenshot needed: Offer detail (c-ch09-offer-detail-page.png)
-> **Screen:** /dashboard/business/offers → a demo offer
-> **Show:** The offer pane for a demo candidate with the package, the respond-by date, the approvals and the next action
-> **Highlight:** The next action button
-> **Data:** demo data only
+![[corporate-09-02-offer-detail.webp]]
+*One offer opened. 1: the next action, here a counter-offer to answer.*
 
 ## Maintain the templates
 
@@ -71,13 +61,11 @@ The pages you'll use, in the order you'll reach for them:
 1. Get your legal counsel to draft the canonical templates for your contract types — permanent, fixed-term, independent contractor, executive.
 2. Click **Create Template** (or **AI Generate** for a first draft) and load each template with the merge fields it needs. Keep reusable clauses (IP, confidentiality, restraint) in the **Clause Library** with **Add Clause**.
 
-![[c-ch09-offer-template-editor.png]]
+![[corporate-09-03-offer-templates.webp]]
+*The Offer Templates page. 1: Create Template.*
 
-> [!screenshot] Screenshot needed: Offer template editor (c-ch09-offer-template-editor.png)
-> **Screen:** /dashboard/business/offer-templates → Create Template
-> **Show:** The template editor with a demo permanent-employment template, its body showing merge fields such as {{candidate_name}} and {{salary}}, and the tab strip (All Templates, Favorites, Clause Library, Analytics) behind it
-> **Highlight:** The merge fields in the body
-> **Data:** demo data only
+![[corporate-09-04-template-editor.webp]]
+*A new template. 1: the letter text, with merge fields in double curly brackets.*
 
 3. Review the template library annually with legal counsel. SA labour law shifts; the templates need to reflect it.
 
@@ -97,23 +85,22 @@ The pages you'll use, in the order you'll reach for them:
 2. Review the letter. Hand-edit specific clauses where needed but keep the core legal language untouched — that's why the template exists.
 3. Click **Send to Candidate**. The candidate is emailed that their offer letter is ready and asked to log in to Sebenza Hub to view and respond. Use **Send Reminder** if they go quiet.
 
-![[c-ch09-offer-letter-generator.png]]
+![[corporate-09-05-offer-letter-candidate.webp]]
+*A new offer letter, first step: the candidate and the role.*
 
-> [!screenshot] Screenshot needed: Create Offer Letter dialog (c-ch09-offer-letter-generator.png)
-> **Screen:** /dashboard/business/offer-letters → New Offer Letter
-> **Show:** The Create Offer Letter dialog with demo candidate details, salary, start date and expiry date filled in, a template chosen, and the letter content below
-> **Highlight:** The **Choose Template** field
-> **Data:** demo data only
+![[corporate-09-06-offer-letter-pay.webp]]
+*The second step: the pay and benefits.*
+
+![[corporate-09-07-offer-letter-terms.webp]]
+*The third step: the start date, the expiry date and the terms.*
+
+![[corporate-09-08-offer-letter-content.webp]]
+*The letter itself. 1: Choose Template, which fills in the text.*
 
 4. When the candidate signs, the letter moves to **Signed**. You can also record their signature yourself with **Digital Signature**.
 
-![[c-ch09-offer-letter-signed.png]]
-
-> [!screenshot] Screenshot needed: Signed offer letter (c-ch09-offer-letter-signed.png)
-> **Screen:** /dashboard/business/offer-letters → Signed
-> **Show:** The Signed tab with a demo letter open, showing its signed status and the recorded signature
-> **Highlight:** The signed status
-> **Data:** demo data only
+![[corporate-09-09-signed-letter.webp]]
+*A signed offer letter. 1: the digital signature.*
 
 ## Use the AI prior on acceptance
 
@@ -127,13 +114,8 @@ The pages you'll use, in the order you'll reach for them:
 
 **A note on judgement.** The AI here works from what you tell it. It is not the final word on a specific offer. Make the call yourself — the model's score is a prior, not a verdict.
 
-![[c-ch09-predictive-hiring-acceptance-score.png]]
-
-> [!screenshot] Screenshot needed: Offer Acceptance Predictor (c-ch09-predictive-hiring-acceptance-score.png)
-> **Screen:** /dashboard/business/predictive-hiring → Offer
-> **Show:** The Offer tab after a run for a demo candidate, with the acceptance probability, Key Drivers, Deal Breakers and Sweeteners
-> **Highlight:** The acceptance probability
-> **Data:** demo data only
+![[corporate-09-10-acceptance-predictor.webp]]
+*The Offer Acceptance Predictor with its answer. 1: the chance that the candidate says yes.*
 
 ## Route the approvals
 
@@ -150,13 +132,8 @@ The pages you'll use, in the order you'll reach for them:
 1. Click **Create Approval Chain** and add the approvers in order, each with their role.
 2. Send each offer for approval from Offers (**Send for approval**). Approvers see it on **My Pending** and approve or reject from there. If an approver is away, use **Delegate Approval** to hand it to someone else.
 
-![[c-ch09-offer-approvals-routing.png]]
-
-> [!screenshot] Screenshot needed: Offer Approval Chains (c-ch09-offer-approvals-routing.png)
-> **Screen:** /dashboard/business/offer-approvals
-> **Show:** The Offer Approval Chains page on My Pending with demo offers waiting, the stats row (Pending Approvals and the others), and the **Create Approval Chain** button
-> **Highlight:** A pending approval
-> **Data:** demo data only
+![[corporate-09-11-approval-chains.webp]]
+*An approval chain. 1: an approver who still has to answer.*
 
 3. An offer goes to the candidate with **Approve & send** only once its approvals are complete. The **Audit Trail** tab keeps who approved what and when.
 
@@ -170,11 +147,8 @@ The pages you'll use, in the order you'll reach for them:
 
 **When to use it.** Before an offer goes for approval, and as a regular check across all offers. Fix or resolve each failed check (**Resolve Compliance Finding** asks for a note on what you did).
 
-> [!screenshot] Screenshot needed: Offer Compliance audit
-> **Screen:** /dashboard/business/offer-compliance
-> **Show:** The Offer Compliance & Pay Equity page after **Run Audit** on demo offers, with the Compliance Score, the Passed, Warnings and Failed counts, and the Score Breakdown by Category
-> **Highlight:** The **Run Audit** button
-> **Data:** demo data only
+![[corporate-09-12-offer-compliance.webp]]
+*A finished audit. 1: Run Audit.*
 
 ## Model the package before you generate the letter
 
@@ -196,33 +170,18 @@ It models age-based PAYE rebates, medical aid scheme tax credits (members + depe
 
 1. Use **Gross → Net** to validate what the candidate will actually bank. Enter the monthly basic, the candidate's age (drives the secondary / tertiary rebate at 65 and 75), medical aid members and dependants (drives the medical scheme credit), and any retirement contributions, travel allowance, fringe benefits, or 13th cheque that form part of the package.
 
-![[c-ch09-salary-calculator-gross-to-net.png]]
-
-> [!screenshot] Screenshot needed: Salary Calculator Gross to Net (c-ch09-salary-calculator-gross-to-net.png)
-> **Screen:** /dashboard/business/salary-calculator → Gross → Net
-> **Show:** The Salary Calculator (ZA) on the Gross → Net tab with a demo monthly basic, age and medical aid members entered, and the PAYE, UIF and monthly take-home results
-> **Highlight:** The monthly take-home
-> **Data:** demo data only
+![[corporate-09-13-gross-to-net.webp]]
+*The Gross to Net mode. 1: the take-home pay.*
 
 2. Switch to **Cost-to-Company** before the offer goes for Finance approval (Offer Approvals, above). The CTC view exposes employer UIF (1%, capped at the UIF ceiling), employer SDL (1% of payroll if SDL-liable), employer medical and pension contributions, bonus accrual, and the indicative employer cost of fringe benefits. The cost multiplier (e.g., **1.18×**) is the number Finance plans against — not the basic.
 
-![[c-ch09-salary-calculator-cost-to-company.png]]
-
-> [!screenshot] Screenshot needed: Salary Calculator Cost-to-Company (c-ch09-salary-calculator-cost-to-company.png)
-> **Screen:** /dashboard/business/salary-calculator → Cost-to-Company
-> **Show:** The Cost-to-Company tab for a demo package, with employer UIF, SDL, medical and pension contributions, bonus accrual and the cost multiplier
-> **Highlight:** The cost multiplier
-> **Data:** demo data only
+![[corporate-09-14-cost-to-company.webp]]
+*The Cost-to-Company mode. 1: the cost multiplier.*
 
 3. Use **Net → Gross** when a candidate is anchored on a take-home target ("I can't move for less than R30,000 net"). The reverse calculation iterates to find the basic that delivers the chosen net under the candidate's tax profile. Use the resulting basic as the pay on the offer rather than guessing and reworking the package after the candidate runs the maths themselves.
 
-![[c-ch09-salary-calculator-net-to-gross.png]]
-
-> [!screenshot] Screenshot needed: Salary Calculator Net to Gross (c-ch09-salary-calculator-net-to-gross.png)
-> **Screen:** /dashboard/business/salary-calculator → Net → Gross
-> **Show:** The Net → Gross tab with a demo target take-home of R30,000 and the basic it solves to
-> **Highlight:** The solved basic
-> **Data:** demo data only
+![[corporate-09-15-net-to-gross.webp]]
+*The Net to Gross mode. 1: the basic pay that gives the take-home you typed.*
 
 4. For candidates with retirement contributions, look at the **two-pot split** panel. From September 2024, every new contribution splits 2/3 to the retirement component (locked until retirement) and 1/3 to the savings component (one withdrawal per tax year). Surface this on the offer summary — it changes how candidates compare offers from employers who haven't aligned their retirement defaults.
 

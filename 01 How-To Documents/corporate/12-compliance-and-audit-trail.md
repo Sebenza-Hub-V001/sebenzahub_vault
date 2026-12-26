@@ -2,7 +2,7 @@
 title: "Chapter 12 — Compliance and audit trail"
 type: concept
 created: 2026-04-26
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, compliance, popia, bbbee, employment-equity, audit-trail, wsp, s12h]
 status: active
 user-types: [business]
@@ -14,11 +14,8 @@ SA hiring is a regulated activity. POPIA governs what you can do with candidate 
 
 The **Compliance & Governance** sidebar group gives you four pages dedicated to that evidence: **POPIA**, **B-BBEE**, **Employment Equity** and **Audit Trail**. Two skills-compliance pages, **WSP / ATR** and **s12H Allowance**, sit in the **Learning & Development** group and are covered at the end of this chapter. None of these pages replaces your legal counsel or your B-BBEE verification agency — they capture and surface the data those parties need.
 
-> [!screenshot] Screenshot needed: Compliance & Governance sidebar group
-> **Screen:** /dashboard/business/popia-compliance (sidebar open)
-> **Show:** The Compliance & Governance group expanded, listing POPIA, B-BBEE, Employment Equity and Audit Trail
-> **Highlight:** The group heading
-> **Data:** demo data only
+![[corporate-12-01-compliance-sidebar.webp]]
+*The sidebar. 1: the Compliance & Governance group, open.*
 
 ## POPIA Compliance
 
@@ -43,13 +40,8 @@ It's the page you open when the Information Regulator asks "show me your POPIA c
 - **On every DSAR.** Candidates have the right to ask what data you hold and request deletion. Log the request on **DSARs** and work it through to completion; the record is your evidence that you did.
 - **Quarterly.** Review **DPAs** against your live integrations. Any new vendor that receives candidate data needs an agreement on file before they start processing.
 
-![[c-ch12-popia-compliance-console.png]]
-
-> [!screenshot] Screenshot needed: POPIA Compliance Centre dashboard (c-ch12-popia-compliance-console.png)
-> **Screen:** /dashboard/business/popia-compliance → Dashboard tab
-> **Show:** The POPIA Compliance Centre header, the tab row (Dashboard, Consents, DSARs, Retention, Data Map, Breaches, PIAs, Training, Complaints, DPAs, Officers, Filings), the Overall POPIA Compliance Score and the summary cards
-> **Highlight:** The DSARs and DPAs tabs
-> **Data:** demo data only
+![[corporate-12-02-popia-dashboard.webp]]
+*The POPIA Compliance Centre. 1: the DSARs tab. 2: the DPAs tab.*
 
 ## B-BBEE
 
@@ -62,13 +54,8 @@ It's the page you open when the Information Regulator asks "show me your POPIA c
 - **Annually, ahead of verification.** Keep the certificate, scorecard and supporting documents current in the hub so you can hand your verification agency what they ask for.
 - **Quarterly.** Use **Simulator** and **Forecast** to see whether your plans keep you on the level you're targeting. If you're slipping, that's the trigger to adjust while there's still time.
 
-![[c-ch12-bbbee-management-control-projection.png]]
-
-> [!screenshot] Screenshot needed: B-BBEE Compliance Hub (c-ch12-bbbee-management-control-projection.png)
-> **Screen:** /dashboard/business/bbbee → Overview tab
-> **Show:** The B-BBEE Compliance Hub header with Edit Scorecard, the tab row, the health score, total score and certificate expiry cards, and the compliance checklist
-> **Highlight:** The Simulator and Forecast tabs
-> **Data:** demo data only
+![[corporate-12-03-bbbee-overview.webp]]
+*The B-BBEE Overview tab. 1: the Simulator tab. 2: the Forecast tab.*
 
 ## Employment Equity
 
@@ -82,13 +69,8 @@ It's the page you open when the Information Regulator asks "show me your POPIA c
 - **Monthly.** Review actuals against plan on **Gap Analysis** and **Pipeline**. The Diversity view in [[01 How-To Documents/corporate/14-analytics-and-reporting|Chapter 14]] is the operational lens; this page is the regulatory lens. They should agree.
 - **At report submission time.** Complete **Workforce Profile** (EEA2) and **Income (EEA4)**, check the **Compliance** tab's checklist, and compare the figures to what you'd report manually before you submit.
 
-![[c-ch12-employment-equity-plan-actuals.png]]
-
-> [!screenshot] Screenshot needed: Employment Equity workforce profile (c-ch12-employment-equity-plan-actuals.png)
-> **Screen:** /dashboard/business/employment-equity → Workforce Profile tab
-> **Show:** The Employment Equity header, the tab row, and the workforce profile grid by occupational level and demographic group, with the export buttons
-> **Highlight:** The Income (EEA4) tab
-> **Data:** demo data only
+![[corporate-12-04-workforce-profile.webp]]
+*The Workforce Profile tab. 1: the Income (EEA4) tab.*
 
 ## Audit Trail
 
@@ -109,13 +91,8 @@ It's the page you open when the Information Regulator asks "show me your POPIA c
 - **Quarterly.** Sample-test entries against expected user behaviour. Outliers (someone exporting thousands of candidate records on a weekend) deserve a conversation. A **Watch Rule** can flag them for you.
 - **At access reviews.** Cross-reference the audit trail against your current team list to find dormant accounts that should be deactivated.
 
-![[c-ch12-audit-trail-filtered-view.png]]
-
-> [!screenshot] Screenshot needed: Audit Trail activity feed (c-ch12-audit-trail-filtered-view.png)
-> **Screen:** /dashboard/business/audit-trail → Activity Feed tab
-> **Show:** The Audit Trail header, the eight tabs, the search box with Severity, Category and Entity filters applied, the CSV and JSON export buttons, and a filtered list of entries
-> **Highlight:** The Entity filter and the CSV export button
-> **Data:** demo data only
+![[corporate-12-05-activity-feed.webp]]
+*The Activity Feed, showing applications only. 1: the Entity filter. 2: the CSV export.*
 
 ## Skills compliance: WSP / ATR and s12H
 
@@ -133,11 +110,8 @@ Two pages in the **Learning & Development** sidebar group handle the skills side
 - **Scorecard** — scores the selected return.
 - **Export** — prints the **Annexure 2 pack** or a CSV for the selected return.
 
-> [!screenshot] Screenshot needed: WSP / ATR training records
-> **Screen:** /dashboard/business/compliance/wsp → Training tab
-> **Show:** The WSP / ATR header, the Setup, Training, Return, Scorecard and Export tabs, and a list of training records with learner, programme, type, status and NQF level
-> **Highlight:** The Export tab
-> **Data:** demo data only
+![[corporate-12-06-training-records.webp]]
+*The Training tab. 1: the Export tab.*
 
 ### s12H Allowance
 
@@ -145,11 +119,8 @@ Two pages in the **Learning & Development** sidebar group handle the skills side
 
 **What it does.** Works out the SARS deduction for registered learnerships, and tracks what happened to each learner afterwards. Pick the **Year of assessment**. The **Schedule** tab lists each learner with registration, qualification, disability, months in the year, the annual and completion allowances, and whether it's claimable, with totals and a CSV export. The **Absorption tracker** tab records the outcome for each completed learnership (absorbed, absorption date and type); learners who still need an outcome block the absorption bonus.
 
-> [!screenshot] Screenshot needed: s12H learnership allowance schedule
-> **Screen:** /dashboard/business/compliance/s12h → Schedule tab
-> **Show:** The s12H learnership allowance header, the Year of assessment picker, the Schedule and Absorption tracker tabs, the summary (learners in the year, annual allowance, deduction for the year) and the per-learner table
-> **Highlight:** The Absorption tracker tab
-> **Data:** demo data only
+![[corporate-12-07-s12h-schedule.webp]]
+*The s12H schedule for one tax year. 1: the Absorption tracker tab.*
 
 ## Honest limits
 

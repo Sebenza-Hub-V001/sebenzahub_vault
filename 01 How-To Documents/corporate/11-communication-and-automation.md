@@ -2,7 +2,7 @@
 title: "Chapter 11 — Communication and automation"
 type: concept
 created: 2026-04-26
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, communication, unified-inbox, email-templates, brand-voice, content-repurpose, approvals, automation-rules, whatsapp]
 status: active
 user-types: [business]
@@ -22,11 +22,8 @@ The pages you'll use:
 - **Content Repurpose** ([https://www.sebenzahub.co.za/dashboard/business/content-repurpose](https://www.sebenzahub.co.za/dashboard/business/content-repurpose)) — turns one of your job posts into channel-shaped text for WhatsApp, LinkedIn, email and SMS.
 - **Approvals** ([https://www.sebenzahub.co.za/dashboard/business/approvals](https://www.sebenzahub.co.za/dashboard/business/approvals)) — in-platform approval workflows.
 
-> [!screenshot] Screenshot needed: Communication & Automation sidebar group
-> **Screen:** /dashboard/business/unified-inbox (sidebar open)
-> **Show:** The Communication & Automation group expanded, listing Unified Inbox, Email Templates, Brand Voice, Public Brand Page, Career Site, Content Repurpose and Approvals
-> **Highlight:** The group heading
-> **Data:** demo data only
+![[corporate-11-01-communication-sidebar.webp]]
+*The sidebar. 1: the Communication & Automation group, open.*
 
 ## Bring multi-channel candidate conversations together
 
@@ -43,23 +40,13 @@ The pages you'll use:
 1. Connect WhatsApp in **Settings → Integrations** ([https://www.sebenzahub.co.za/dashboard/business/settings](https://www.sebenzahub.co.za/dashboard/business/settings)). The **WhatsApp Business** card connects your own WhatsApp number for candidate conversations: enter the **Phone Number ID** and **Access Token** from Meta (the **WABA ID** is optional), click **Connect**, then **Verify**. Pick a **Bot mode**: "Human inbox" (your team replies) or "Linda bot answers on your number".
 2. Once connected, candidate WhatsApp messages land in the Unified Inbox alongside email. Open a thread to read it, reply, add notes, assign it, star, snooze or archive it.
 
-![[c-ch11-unified-inbox-multichannel.png]]
-
-> [!screenshot] Screenshot needed: Unified Inbox with threads (c-ch11-unified-inbox-multichannel.png)
-> **Screen:** /dashboard/business/unified-inbox
-> **Show:** The Unified Inbox with the view list (Inbox, Needs Attention, SLA Tracker and the rest), the channel/status/priority filters, a thread list mixing email and WhatsApp threads, and one open thread with the "Reply via" box
-> **Highlight:** The channel filter
-> **Data:** demo data only
+![[corporate-11-02-unified-inbox.webp]]
+*The Unified Inbox with a WhatsApp chat open. 1: the channel filter. Click the funnel beside the search box to show the filters.*
 
 3. In **Settings → Notifications**, choose how your own team is told about events. Each event (new application, stage changed, interview scheduled, offer accepted, and so on) has **Email**, **Push** and **Slack** switches, and there are **Daily digest**, **Weekly report** and **Quiet hours** settings.
 
-![[c-ch08-notification-channels-matrix.png]]
-
-> [!screenshot] Screenshot needed: Notification settings (c-ch08-notification-channels-matrix.png)
-> **Screen:** /dashboard/business/settings → Notifications tab
-> **Show:** The Application, Interview and Offer notification sections with the Email, Push and Slack columns, plus the Digest & Quiet Hours section
-> **Highlight:** The Email / Push / Slack columns
-> **Data:** demo data only
+![[corporate-11-03-notification-settings.webp]]
+*The Notifications tab. 1: the Email, Push and Slack switches.*
 
 4. Train recruiters and hiring managers on the channel rules so the noise level is predictable. Multi-channel done badly is just more spam; done well, it's the signal that gets through when it matters.
 
@@ -115,13 +102,8 @@ These cover most of your TA team's daily messaging. The rest is genuinely person
    - `{{recruiter_name}}`, `{{recruiter_title}}`, `{{recruiter_phone}}`
    - `{{calendar_link}}`, `{{application_link}}`
 
-![[c-ch11-template-merge-fields-editor.png]]
-
-> [!screenshot] Screenshot needed: Create New Template dialog (c-ch11-template-merge-fields-editor.png)
-> **Screen:** /dashboard/business/email-templates → Create Template
-> **Show:** The Create New Template dialog with Template Name, Category, Applies to, Subject Line (with AI Subject Ideas), Email Body and the variable list beside it
-> **Highlight:** The variable list
-> **Data:** demo data only
+![[corporate-11-04-create-template.webp]]
+*A new email template. 1: the variables you can add.*
 
 8. Before saving, click **Compliance** to get a compliance and inclusivity report, and preview the template on **Desktop** and **Mobile**. Then save.
 
@@ -157,13 +139,8 @@ A switch at the top turns voice enforcement on or off. Click **Save Profile** to
 
 **When to use it.** Set it up once, in the first month. The first round produces output that feels close-but-off; tune it over a few rounds. Revisit it quarterly as your tone evolves.
 
-![[c-ch11-brand-voice-profile-editor.png]]
-
-> [!screenshot] Screenshot needed: Brand Voice Enforcer (c-ch11-brand-voice-profile-editor.png)
-> **Screen:** /dashboard/business/brand-voice → Voice Identity tab
-> **Show:** The Brand Voice Enforcer header with the enforcement switch and Save Profile button, the five tabs, Profile Name, and the six Tone Dimensions sliders
-> **Highlight:** The Tone Dimensions sliders
-> **Data:** demo data only
+![[corporate-11-05-brand-voice.webp]]
+*The Voice Identity tab. 1: the Tone Dimensions sliders.*
 
 ## Reshape the job post for distribution
 
@@ -181,13 +158,8 @@ A switch at the top turns voice enforcement on or off. Click **Save Profile** to
 2. Click **Generate All**.
 3. Review the result on the **WhatsApp**, **LinkedIn**, **Email** and **SMS** tabs. Each tab shows a character count.
 
-![[c-ch11-content-repurpose-channel-variants.png]]
-
-> [!screenshot] Screenshot needed: Content Repurpose results (c-ch11-content-repurpose-channel-variants.png)
-> **Screen:** /dashboard/business/content-repurpose
-> **Show:** A job selected in Select a job posting, the Generate All button, and the generated content with the WhatsApp, LinkedIn, Email and SMS tabs, the character-count badge and the Copy button
-> **Highlight:** The Copy button
-> **Data:** demo data only
+![[corporate-11-06-content-repurpose.webp]]
+*The posts made from one job. 1: Copy.*
 
 4. Click **Copy** on each tab and paste the text into the channel where you'll post it.
 
@@ -207,13 +179,8 @@ A switch at the top turns voice enforcement on or off. Click **Save Profile** to
 2. For other decisions, click **New Workflow** (or **From Template** once you have templates) and add the approval steps. Use **Policy Rules** to add rules based on things like salary amount, job level, department, headcount or budget.
 3. Approvers work from **My Queue**: approve, reject, comment or escalate. Use **Delegations** to hand your approvals to a colleague while you're away.
 
-![[c-ch11-approvals-routing-config.png]]
-
-> [!screenshot] Screenshot needed: Approval Governance Center (c-ch11-approvals-routing-config.png)
-> **Screen:** /dashboard/business/approvals → My Queue tab
-> **Show:** The Approval Governance Center header with From Template and New Workflow, the tab row (Job posts, My Queue, All, Intelligence, Templates, Policy Rules, Analytics, Compliance, Audit, Delegations), and a queue of workflows with Approve and Reject actions
-> **Highlight:** The New Workflow button
-> **Data:** demo data only
+![[corporate-11-07-approvals-queue.webp]]
+*The My Queue tab with two items to decide. 1: New Workflow.*
 
 4. Each workflow keeps its history (created, approved, rejected, escalated, delegated, commented) on the **Audit** tab.
 
@@ -229,13 +196,11 @@ Automation Rules connect the pages in this chapter, and the rest of the dashboar
 4. Pick **Then do (Action)**: Send Email, Send Slack, Move Stage, Assign Reviewer, Create Task, Trigger AI Screening, Send NPS Survey, Notify Team or Fire Webhook.
 5. Click **Create Rule**. You can switch a rule on or off, or delete it, from the list.
 
-![[c-ch11-workflow-automation-rule-builder.png]]
+![[corporate-11-08-automation-rules.webp]]
+*The Automation Rules list on the Automations tab.*
 
-> [!screenshot] Screenshot needed: Create Automation Rule (c-ch11-workflow-automation-rule-builder.png)
-> **Screen:** /dashboard/business/settings → Automations tab → Create Rule
-> **Show:** The Automation Rules list and the Create Automation Rule dialog with Rule Name, When (Trigger) and Then do (Action) filled in
-> **Highlight:** The trigger and action dropdowns
-> **Data:** demo data only
+![[corporate-11-09-create-automation-rule.webp]]
+*A new rule. 1: the trigger. 2: the action.*
 
 ### Example rules
 

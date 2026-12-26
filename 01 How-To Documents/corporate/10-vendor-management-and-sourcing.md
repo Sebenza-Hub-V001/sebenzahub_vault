@@ -2,7 +2,7 @@
 title: "Chapter 10 — Vendor management and sourcing"
 type: concept
 created: 2026-04-20
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, vendor-management, agencies, placements, sourcing, talent-crm, candidate-import, candidate-comparison]
 status: active
 user-types: [business]
@@ -17,11 +17,8 @@ The pages you'll use:
 - **Vendor Management** ([https://www.sebenzahub.co.za/dashboard/business/vendors](https://www.sebenzahub.co.za/dashboard/business/vendors)) — your agency list, their SLA and fee terms, the placements each one made, and a performance score.
 - **Talent CRM** ([https://www.sebenzahub.co.za/dashboard/business/talent-crm](https://www.sebenzahub.co.za/dashboard/business/talent-crm)) — the durable database of contacts worth engaging with over time.
 
-> [!screenshot] Screenshot needed: Vendor & Sourcing sidebar group
-> **Screen:** /dashboard/business/vendors (sidebar open)
-> **Show:** The business sidebar with the Parallel Tracks section expanded and the Vendor & Sourcing group open, showing Vendor Management and Talent CRM
-> **Highlight:** The two items in the Vendor & Sourcing group
-> **Data:** demo data only
+![[corporate-10-01-vendor-sidebar.webp]]
+*The sidebar. 1: the Vendor & Sourcing group, open.*
 
 ## Manage your external agencies
 
@@ -45,22 +42,14 @@ The pages you'll use:
 
    Click **Add vendor** to save. The terms you set here are used to price every placement for this vendor.
 
-> [!screenshot] Screenshot needed: Add Vendor dialog
-> **Screen:** /dashboard/business/vendors → Add Vendor
-> **Show:** The Add Vendor dialog with Vendor name, Contact email, Contract type, SLA — Time to fill (days), Guarantee period (days), Fee % of annual salary and OR flat fee (ZAR) filled in, and the Add vendor button
-> **Highlight:** The fee fields (percentage or flat fee)
-> **Data:** demo data only
+![[corporate-10-02-add-vendor.webp]]
+*The Add Vendor form. 1: the fee.*
 
 2. When an agency places someone, click **Record placement** on that vendor's card. The **Record Placement** dialog asks for **Candidate name** (required), **Job title**, **Sourced on** (required), **Placed on**, and **Annual salary (ZAR)**. The fee is computed automatically from the vendor's contract terms.
 3. Click **Show history** on a vendor card to see its placements. Each row shows the candidate, job title, placement status, invoice status, the sourced and placed dates, and the fee. Where a fee was computed, a download icon gives you the placement's invoice as a PDF.
 
-![[c-ch07-agency-performance-comparison.png]]
-
-> [!screenshot] Screenshot needed: Vendor cards with performance summary (c-ch07-agency-performance-comparison.png)
-> **Screen:** /dashboard/business/vendors
-> **Show:** Two or three vendor cards, each with name, status and contract-type badges, the SLA / fee / guarantee line, and the four-column summary (Score, Placements, Avg TTF, Total fees); one card expanded with Show history so its placement rows are visible
-> **Highlight:** The Score column and the Record placement button
-> **Data:** demo data only
+![[corporate-10-03-vendor-cards.webp]]
+*A vendor card with its placements. 1: the Score. 2: Record placement.*
 
 4. Use the four numbers on each card for your quarterly vendor review.
 
@@ -84,11 +73,8 @@ The pages you'll use:
 
 The buttons along the top of the page are **Smart Match**, **Enrich All**, **Import**, **Export** and **Add Contact**.
 
-> [!screenshot] Screenshot needed: Talent CRM overview
-> **Screen:** /dashboard/business/talent-crm → Overview tab
-> **Show:** The page header with Smart Match, Enrich All, Import, Export and Add Contact buttons, the five tabs, and the four stat cards (Total Contacts, Contacted (30d), Recently Contacted, Needs Attention)
-> **Highlight:** The Needs Attention card
-> **Data:** demo data only
+![[corporate-10-04-talent-crm.webp]]
+*The Overview tab of the Talent CRM. 1: Needs Attention.*
 
 A contact record holds:
 
@@ -110,13 +96,8 @@ From a contact record you can also click **Edit**, **AI Insights**, **Enrich** a
 4. When a relevant job opens, click **Smart Match**, pick the job under **Select a Job to Match Against**, and click **Find Matches**. Each match shows a percentage match, so the warm pool comes first.
 5. POPIA still applies to everyone in the CRM. See [[01 How-To Documents/corporate/12-compliance-and-audit-trail|Chapter 12]] for consent and retention controls.
 
-![[c-ch10-talent-crm-record-view.png]]
-
-> [!screenshot] Screenshot needed: Talent CRM contact record (c-ch10-talent-crm-record-view.png)
-> **Screen:** /dashboard/business/talent-crm → open a contact from the Contacts tab
-> **Show:** The contact header with status and engagement badges and tags, the Edit, AI Insights, Enrich and Autopilot buttons, the Total Activities / Last Contact / Added cards, Pipeline Stage, Notes, and the Activity Timeline with the Log Activity button
-> **Highlight:** The Log Activity button
-> **Data:** demo data only
+![[corporate-10-05-crm-contact.webp]]
+*A contact record. 1: Log Activity.*
 
 ### Auto-tag a candidate — _Tier: Starter_
 
@@ -126,13 +107,11 @@ From a contact record you can also click **Edit**, **AI Insights**, **Enrich** a
 
 **How to use it.** Open the Candidates page, click **Auto-tag…** on a candidate's row, confirm, and review what it found. Add or fix tags yourself afterwards if needed.
 
-![[c-ch10-auto-tag-candidate.png]]
+![[corporate-10-06-auto-tag-button.webp]]
+*A row on the Candidates page. 1: Auto-tag.*
 
-> [!screenshot] Screenshot needed: Auto-tag sheet (c-ch10-auto-tag-candidate.png)
-> **Screen:** /dashboard/business/candidates → Database tab → Auto-tag… on a row
-> **Show:** The Auto-tag sheet for one candidate, after it has run, showing "What auto-tag found" and the tags added
-> **Highlight:** The Auto-tag… quick action on the row
-> **Data:** demo data only
+![[corporate-10-07-auto-tag-result.webp]]
+*The Auto-tag sheet after it has run. 1: the tags it added.*
 
 ### Side-by-side comparison — _Tier: Starter_
 
@@ -142,13 +121,11 @@ From a contact record you can also click **Edit**, **AI Insights**, **Enrich** a
 
 **How to use it.** Open Compare and click **New Comparison**. The panel walks through **Candidates**, **Scoring weights**, **Purpose & notes**, **Decision setup**, **Share** and **Analysis on save**. Pick two to six candidates on one job, then review them side by side. See [[01 How-To Documents/corporate/07-screening-and-evaluating|Chapter 7]] for the full screening toolkit.
 
-![[c-ch10-side-by-side-comparison.png]]
+![[corporate-10-08-candidate-comparison.webp]]
+*The Candidate Comparison page. 1: New Comparison.*
 
-> [!screenshot] Screenshot needed: Candidate Comparison (c-ch10-side-by-side-comparison.png)
-> **Screen:** /dashboard/business/comparison
-> **Show:** The Candidate Comparison page with its header, the New Comparison button, and a list of saved comparison cards; one comparison open showing candidates on one job side by side
-> **Highlight:** The New Comparison button
-> **Data:** demo data only
+![[corporate-10-09-side-by-side.webp]]
+*A comparison opened on the Side-by-Side tab.*
 
 ### A "candidate health" rhythm
 
@@ -173,13 +150,8 @@ The business sidebar has no search page of its own. The old AI Search link ([htt
 
 For day-to-day work inside the business dashboard, use the search and filters on the **Candidates** page and the **Contacts** tab of the Talent CRM.
 
-![[c-ch10-ai-search-natural-language-results.png]]
-
-> [!screenshot] Screenshot needed: Find Talent search (c-ch10-ai-search-natural-language-results.png)
-> **Screen:** /dashboard/business/ai-search (opens Find Talent → Search)
-> **Show:** The Search tab with a query typed, the "Word match · free" and "Search with AI" options, and a list of results
-> **Highlight:** The Search with AI button
-> **Data:** demo data only
+![[corporate-10-10-find-talent.webp]]
+*Find Talent with a search in plain words. 1: Search with AI.*
 
 ## Migrating data in and out
 
@@ -197,13 +169,8 @@ The platform has to handle both arrival (you've just signed up with thousands of
 2. Drop your CSV or Excel file on the upload area, or click to browse.
 3. Map each **Source column** to a Sebenza Hub field under **Maps to** (or **Ignore** it), then click **Next: Preview**.
 
-![[c-ch10-csv-bulk-import-mapping.png]]
-
-> [!screenshot] Screenshot needed: Import column mapping (c-ch10-csv-bulk-import-mapping.png)
-> **Screen:** /dashboard/business/candidates → Import… → From spreadsheet
-> **Show:** The Import Candidates dialog on the mapping step, with the Source column, Sample value and Maps to columns, and the Next: Preview button
-> **Highlight:** The Maps to dropdowns
-> **Data:** demo data only
+![[corporate-10-11-import-mapping.webp]]
+*The mapping step of the import. 1: Maps to, where you pick the Sebenza Hub field for each column.*
 
 4. On the preview, check the duplicates and errors counts and choose what happens to duplicates: **Skip** (keep the existing record untouched, the safest), **Update** (merge the new values into the existing record) or **Create anyway**. Answer "Why may you hold these people's details?" so the reason for holding the data is on record.
 5. Confirm and import. The result step shows how many rows were created, updated and skipped.

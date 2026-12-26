@@ -2,7 +2,7 @@
 title: "Chapter 13 — Workforce and HR"
 type: concept
 created: 2026-04-26
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, workforce-planning, hris, internal-mobility, performance, succession, contract-workers, team-dna]
 status: active
 user-types: [business]
@@ -22,11 +22,8 @@ The pages you'll use:
 - **Contract Workers** ([https://www.sebenzahub.co.za/dashboard/business/contract-workers](https://www.sebenzahub.co.za/dashboard/business/contract-workers)) — contractors, freelancers and temporary staff.
 - **Team DNA** ([https://www.sebenzahub.co.za/dashboard/business/team-dna](https://www.sebenzahub.co.za/dashboard/business/team-dna)) — AI tools that profile a team and what makes hires succeed in it.
 
-> [!screenshot] Screenshot needed: Workforce & HR sidebar group
-> **Screen:** /dashboard/business/workforce-planning (sidebar open)
-> **Show:** The Workforce & HR group expanded, listing HRIS, Workforce Planning, Internal Job Board, Performance, Succession, Contract Workers and Team DNA
-> **Highlight:** The group heading
-> **Data:** demo data only
+![[corporate-13-01-workforce-sidebar.webp]]
+*The sidebar. 1: the Workforce & HR group, open.*
 
 ## Wire to your HRIS
 
@@ -43,13 +40,8 @@ The pages you'll use:
 1. Open HRIS and click **Add Connection**.
 2. In the **Add HRIS Connection** dialog, choose the **Provider**. For BambooHR, enter your **BambooHR API key** (from BambooHR → API Keys) and **Company subdomain** (for example "acme" from acme.bamboohr.com), then save.
 
-![[c-ch08-hris-integration-config.png]]
-
-> [!screenshot] Screenshot needed: Add HRIS Connection dialog (c-ch08-hris-integration-config.png)
-> **Screen:** /dashboard/business/hris-integration → Add Connection
-> **Show:** The Add HRIS Connection dialog with the Provider dropdown open (BambooHR, plus Workday, SAP SuccessFactors and Sage People marked "coming soon"), and the BambooHR API key and Company subdomain fields
-> **Highlight:** The Provider dropdown
-> **Data:** demo data only
+![[corporate-13-02-add-hris-connection.webp]]
+*The Add HRIS Connection form with the list open. 1: Provider.*
 
 3. On the connection card, click **Test** to check the credentials, then **Sync now** to pull your employees.
 4. Click the people icon on the card to see **Synced employees**, each marked Active or Terminated. Run **Sync now** again whenever you need a fresh copy.
@@ -68,23 +60,13 @@ The pages you'll use:
 
 1. Click **Create Plan**. In **Create Workforce Plan**, give it a **Plan Name** (for example "Q3 2026 Expansion") and **Notes** describing the scenario and its objectives, then click **Create Plan**. New plans start as drafts for the current fiscal year.
 
-![[c-ch09-workforce-planning-dashboard.png]]
-
-> [!screenshot] Screenshot needed: Workforce Planning plans (c-ch09-workforce-planning-dashboard.png)
-> **Screen:** /dashboard/business/workforce-planning
-> **Show:** The Workforce Planning header with the Create Plan button, two plan cards (one draft with an Activate button, one active) showing headcount and budget, and the AI Scenario Modeling card below
-> **Highlight:** The Activate button on the draft plan
-> **Data:** demo data only
+![[corporate-13-03-workforce-plans.webp]]
+*An active plan and a draft plan. 1: Activate.*
 
 2. Click **View** on a plan to see its headcount, budget and roles.
 
-![[c-ch09-headcount-forecast-chart.png]]
-
-> [!screenshot] Screenshot needed: Workforce plan detail (c-ch09-headcount-forecast-chart.png)
-> **Screen:** /dashboard/business/workforce-planning → View on a plan
-> **Show:** The plan detail with the Headcount and budget section (Department, Period, Current headcount, Planned headcount, Approved headcount, Net new hires, Total budget, Spent) and the Roles list
-> **Highlight:** Planned headcount versus current headcount
-> **Data:** demo data only
+![[corporate-13-04-workforce-plan-detail.webp]]
+*One plan opened. 1: current headcount. 2: planned headcount.*
 
 3. When the plan is agreed, click **Activate**.
 4. Click **Run AI Model** under **AI Scenario Modeling**. The results show **Projections**, **Scenarios**, **Risks** and an **Analysis**. Use them as a starting point for planning conversations with Finance, not as a forecast you commit to.
@@ -110,13 +92,8 @@ The pages you'll use:
 4. Set **Min tenure (months)** (employees must have been with you at least this long) and **Eligibility window (days)** (the posting closes itself after this many days).
 5. Switch on **Require manager approval** if an applicant's manager must approve before the application goes ahead. Click **Create posting**.
 
-![[c-ch06-internal-job-board-list.png]]
-
-> [!screenshot] Screenshot needed: Internal Job Board postings (c-ch06-internal-job-board-list.png)
-> **Screen:** /dashboard/business/internal-job-board → Postings tab
-> **Show:** The Internal Job Board header with New Internal Posting, the Postings and Applications tabs, and a list of internal postings with their visibility, tenure and window details (one marked "Window expired")
-> **Highlight:** The New Internal Posting button
-> **Data:** demo data only
+![[corporate-13-05-internal-job-board.webp]]
+*The Postings tab. 1: New Internal Posting.*
 
 6. On the **Applications** tab, applications waiting for manager approval show **Approve** and **Reject**. Rejecting needs a **Reason** for the audit trail; you can add optional notes either way.
 7. Run a quarterly review of internal versus external hires. If very few hires are internal, the programme has a discoverability problem (employees don't know what's posted) or a credibility problem (employees who applied before felt punished for it). Both are fixable.
@@ -145,6 +122,7 @@ The pages you'll use:
 > **Show:** The Performance Management header with Add Record, the records table (Employee, Period, Rating, Source of Hire, Actions), and the AI insights card with Team Health Score, Trends and At-Risk Employees after Get AI Insights has run
 > **Highlight:** The Source of Hire column
 > **Data:** demo data only
+> **Not taken yet:** This page stays empty in the current app, even when records have been saved.
 
 3. Click **Get AI Insights** once you have a few records. Read the **Team Health Score**, **Trends** and **At-Risk Employees** as prompts for a conversation, not as verdicts.
 
@@ -166,13 +144,8 @@ The pages you'll use:
 2. For each one, click **New Plan**. In **New Succession Plan**, enter the **Position title** (required), **Current holder**, **Risk level** (Low, Medium or High) and **Review cadence (months)**.
 3. On the plan, click **Run review**. In **Run Talent Review**, enter the **Candidate name** (required) and **Candidate email**, rate their **Performance** and **Potential**, set **Readiness** (**Ready now**, **1–2 years**, **3+ years** or **Not a fit**), add **Development notes**, and click **Record review**. Repeat for each potential successor.
 
-![[c-ch06-succession-planning-chart.png]]
-
-> [!screenshot] Screenshot needed: 9-Box Talent Grid (c-ch06-succession-planning-chart.png)
-> **Screen:** /dashboard/business/succession-planning → 9-Box Grid tab
-> **Show:** The 9-Box Talent Grid with successor candidates plotted in boxes such as Stars, High Potentials and Core Players, each with a readiness badge
-> **Highlight:** The Stars box
-> **Data:** demo data only
+![[corporate-13-06-nine-box-grid.webp]]
+*The 9-Box Grid, with the number of people in each box. 1: Stars, for high performance and high potential.*
 
 4. Keep to the review cadence. A plan past its cadence shows **Review overdue**. Use **Show history** on a plan to see past reviews.
 5. When a critical role opens, run the succession plan first. The successor either gets the role, gets a development plan toward it, or you learn nobody is actually ready and go external.
@@ -194,13 +167,8 @@ The pages you'll use:
 1. If you're hiring for a contract role, set the job's employment type when you post it ([[01 How-To Documents/corporate/05-posting-jobs|Chapter 5]]): the options include Contract, Temporary, Freelance and Fixed-term.
 2. To add someone to the register, click **Add Worker**. In **Add Contract Worker**, enter the **Full Name**, **Worker Type** (Contractor, Freelancer, Temporary Staff or Consultant), **Start Date**, **End Date (optional)**, **Hourly Rate (ZAR, optional)** and **Department (optional)**. Click **Add Worker**.
 
-![[c-ch05-contract-worker-form.png]]
-
-> [!screenshot] Screenshot needed: Add Contract Worker dialog (c-ch05-contract-worker-form.png)
-> **Screen:** /dashboard/business/contract-workers → Add Worker
-> **Show:** The Add Contract Worker dialog with Full Name, Worker Type, Start Date, End Date (optional), Hourly Rate (ZAR, optional) and Department (optional)
-> **Highlight:** The Worker Type dropdown
-> **Data:** demo data only
+![[corporate-13-07-add-contract-worker.webp]]
+*The Add Contract Worker form. 1: Worker Type.*
 
 3. Use the table to see every worker with their type, dates, rate and status. Sort out renewals before end dates arrive.
 
@@ -211,6 +179,7 @@ The pages you'll use:
 > **Show:** The Contract Workers table (Name, Type, Start Date, End Date, Rate (ZAR/hr), Status) with a mix of worker types, one marked Ongoing, and the AI Contract Insights card with Renewal Predictions and Cost Analysis
 > **Highlight:** The End Date column
 > **Data:** demo data only
+> **Not taken yet:** This table stays empty in the current app, even when workers have been saved.
 
 4. Click **AI Contract Insights** for **Renewal Predictions** and a **Cost Analysis**. Treat them as prompts; the renewal decision still needs the budget conversation in Workforce Planning above.
 
@@ -235,11 +204,11 @@ The pages you'll use:
 - When briefing a senior or critical hire: it turns "we need a strong engineer" into "we need a strong engineer who deepens our payments expertise because the rest of the team is platform-leaning".
 - Alongside Succession Planning.
 
-> [!screenshot] Screenshot needed: Team DNA Profiler
-> **Screen:** /dashboard/business/team-dna → DNA Profiler
-> **Show:** The Team DNA Intelligence Suite header, the tool list, and the Build Team DNA Profile form (Role to Fill, Team Description, Successful Past Hires, Team Culture, Current Challenges) with a generated profile below it
-> **Highlight:** The Build Team DNA Profile button
-> **Data:** demo data only
+![[corporate-13-08-team-dna-form.webp]]
+*The DNA Profiler form, filled in. 1: Build Team DNA Profile.*
+
+![[corporate-13-09-team-dna-result.webp]]
+*The profile it makes, with traits, skills, red flags and interview topics.*
 
 ## Checklist
 
