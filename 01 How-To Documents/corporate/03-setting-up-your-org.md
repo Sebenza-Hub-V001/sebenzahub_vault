@@ -2,7 +2,7 @@
 title: "Chapter 3 — Setting up your organisation"
 type: concept
 created: 2026-04-20
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, team, rbac, sso, branding, white-label, notifications, settings]
 status: active
 user-types: [business]
@@ -43,13 +43,8 @@ Each feature in this chapter assumes the previous one is done:
 4. Click **Send Invite**. They receive an email invite. Until they accept, they show under **Pending invitations** with the date the invite expires, and you can **Resend** or **Revoke** it from there.
 5. Repeat for every recruiter, hiring manager, and HRBP who needs access. Don't invite occasional interviewers as full team members if you can avoid it, to keep your seat count clean.
 
-![[c-ch03-team-members-invite-dialog.png]]
-
-> [!screenshot] Screenshot needed: Invite Team Member dialog (c-ch03-team-members-invite-dialog.png)
-> **Screen:** /dashboard/business/team → Invite Member
-> **Show:** The Team page with the "x of y seats used" chip next to Team Members, and the open **Invite Team Member** dialog: Email address, the Role dropdown (Member, Recruiter, Hiring Manager, Admin), Cancel and **Send Invite**
-> **Highlight:** The Role dropdown
-> **Data:** demo data only
+![[corporate-03-01-invite-member.webp]]
+*The Invite Team Member pop-up on the Team page. 1: Role.*
 
 **People who ask to join.** If a colleague signs up on their own and types your company name, they can ask to join your team instead of creating a second organisation. Their request shows at the top of the Team page under **Requests to join your team**, with a note saying whether their email domain matches yours. They have no access until you click **Approve**. Click **Decline** if you don't know them.
 
@@ -74,13 +69,8 @@ When you reach your plan's seat limit, the **Invite Member** button changes to *
 4. To change someone's access later, click the **Edit role** icon on their row. The **Edit Role & Permissions** dialog lets you change their **Role** and tick **Granular Permissions** grouped under Jobs, Candidates, Pipeline, Interviews, Offers, Reports and Settings (for example create, edit, publish, export, approve).
 5. To take someone off the team, click the **Remove member** icon on their row and confirm. The organisation owner's row has no edit or remove buttons.
 
-![[c-ch03-rbac-permissions-matrix.png]]
-
-> [!screenshot] Screenshot needed: Edit Role & Permissions (c-ch03-rbac-permissions-matrix.png)
-> **Screen:** /dashboard/business/settings?tab=team → Edit role
-> **Show:** The **Edit Role & Permissions** dialog with the Role dropdown and the Granular Permissions checkboxes grouped as Jobs, Candidates, Pipeline, Interviews, Offers, Reports, Settings
-> **Highlight:** The Granular Permissions groups
-> **Data:** demo data only
+![[corporate-03-02-edit-role.webp]]
+*Edit Role & Permissions. 1: Granular Permissions, one group for each part of the app. Scroll down for the rest.*
 
 Document the resulting permission model and share it with Risk/Audit before go-live. RBAC is only as good as the discipline you bring to assigning permissions.
 
@@ -102,13 +92,8 @@ Document the resulting permission model and share it with Risk/Audit before go-l
 6. Click **Save Configuration**. Then click **Test Connection**. The status card shows the test result next to **Active** or **Inactive**.
 7. Optional: under **SCIM 2.0 Provisioning**, copy the **SCIM endpoint**, type a **New token name**, and issue a token. Copy the token straight away — it can't be shown again. Give the endpoint and token to IT so your identity provider can create and remove users automatically. You can revoke a token from the same list.
 
-![[c-ch03-sso-configuration-form.png]]
-
-> [!screenshot] Screenshot needed: SSO Configuration page (c-ch03-sso-configuration-form.png)
-> **Screen:** /dashboard/business/sso-config
-> **Show:** The SSO Status card, the SSO Provider Settings form (Identity Provider, Client ID, Domain, Save Configuration, Test Connection) and the SCIM 2.0 Provisioning card with the SCIM endpoint and Copy button
-> **Highlight:** The Identity Provider dropdown
-> **Data:** demo data only
+![[corporate-03-03-sso-page.webp]]
+*The SSO page. 1: Identity Provider. The SCIM card is at the bottom.*
 
 Only the organisation owner or an Admin can save SSO settings or issue SCIM tokens. Keep one **break-glass owner account** that can still sign in by magic link. If your identity provider goes down, you'll need a way back in.
 
@@ -132,13 +117,8 @@ Only the organisation owner or an Admin can save SSO settings or issue SCIM toke
 
 > **If the save is refused,** look for the marked fields. Links must start with `https://`, colours must be hex codes like `#6366f1`, the tagline can be up to 255 characters and About Us up to 5 000. Fix the marked fields, then save again.
 
-![[c-ch03-company-branding-upload-preview.png]]
-
-> [!screenshot] Screenshot needed: Branding tab (c-ch03-company-branding-upload-preview.png)
-> **Screen:** /dashboard/business/settings?tab=branding
-> **Show:** The Brand Identity card: Tagline, About Us, the three Brand Colors pickers, Font Family and the Preview box with the Apply Now button
-> **Highlight:** The Preview box
-> **Data:** demo data only
+![[corporate-03-04-branding-tab.webp]]
+*The Branding tab. 1: Preview, which changes as you type.*
 
 Your public career pages have their own builders: **Public Brand Page** and **Career Site** in the **Communication & Automation** sidebar group. Re-do your branding if your brand refreshes. Outdated branding on a job listing is more damaging than no branding at all.
 
@@ -162,13 +142,8 @@ Your public career pages have their own builders: **Public Brand Page** and **Ca
 8. Click **Save White Label Settings**.
 9. Test by applying to a draft job from outside the network — check the domain in the URL bar, the lack of Sebenza branding, and the sender address on the confirmation email.
 
-![[c-ch03-white-label-custom-domain.png]]
-
-> [!screenshot] Screenshot needed: White Label tab (c-ch03-white-label-custom-domain.png)
-> **Screen:** /dashboard/business/settings?tab=white-label
-> **Show:** The Enable White Labelling switch, the Brand Identity fields (Brand Name, Logo URL, colours) and the Custom Domain card showing the CNAME record (Type CNAME, Name, Value cname.sebenzahub.co.za)
-> **Highlight:** The CNAME record box
-> **Data:** demo data only
+![[corporate-03-05-white-label-tab.webp]]
+*The White Label tab. 1: the CNAME record to add at your domain provider.*
 
 Keep the original Sebenza-domain URLs working as fallbacks during the transition. Once everyone is on your own domain, the originals can be retired quietly.
 
@@ -188,13 +163,8 @@ Keep the original Sebenza-domain URLs working as fallbacks during the transition
 4. To send hiring notifications to a Slack channel, connect Slack on the **Integrations** tab.
 5. The **Unified Inbox** ([https://www.sebenzahub.co.za/dashboard/business/unified-inbox](https://www.sebenzahub.co.za/dashboard/business/unified-inbox), covered in [[01 How-To Documents/corporate/11-communication-and-automation|Chapter 11]]) is where candidate conversations land. Train recruiters to leave hiring rationale as comments on the candidate record rather than in side-channel chat.
 
-![[c-ch03-team-collaboration-feed.png]]
-
-> [!screenshot] Screenshot needed: Notifications tab (c-ch03-team-collaboration-feed.png)
-> **Screen:** /dashboard/business/settings?tab=notifications
-> **Show:** The Email / Push / Slack legend at the top, the Application and Team & Collaboration notification cards, and the Digest & Quiet Hours card
-> **Highlight:** The Mentions & tags row
-> **Data:** demo data only
+![[corporate-03-06-notifications-tab.webp]]
+*Two cards on the Notifications tab. 1: Mentions & tags.*
 
 Notifications and @-mentions become useful once there's a few weeks of decisions in the system. Don't expect day-one signal — the discipline takes a sprint to form, then it compounds.
 

@@ -29,6 +29,7 @@ One entry per vault sync against the Sebenza Hub app code (`Sebenza_Hub_Claude_V
 - **Individual chapters 3 to 11:** 44 placeholders replaced by 47 pictures, all with made-up demo people. Chapter 5 now says **Download** and **Print** (the app has no Export menu). Chapter 7 now describes the credential gap screen as it is today: Role Coverage, You and This Role, and How to Close the Gap.
 - **Individual chapters 12 to 18:** 43 placeholders replaced by 46 pictures, all with made-up demo people. The AI and salary results in them are made up. One placeholder stays: the AI Interview Prep Kit in chapter 14, because the page shows an error in the app.
 - **Individual chapters 19 to 24:** 38 placeholders replaced with 42 real pictures. The individual manual is finished, with 1 placeholder kept in chapter 14. Small wording fixes: click Explore to see Skills to Acquire, the hint is printed under the question (there is no Hint button), Share Experience, Send message.
+- **Corporate chapters 1 to 8:** 54 placeholders replaced with 60 real pictures, from a demo company called Demo Mining Group. Small wording fixes: the upgrade pop-up says Upgrade to continue, the Pipeline questions open from Ask, Find a time reads only your own calendar for now, and the buttons are Generate Questions and Save as Set.
 
 ## 2026-12-21 (third sync, full chapter review) — branch `claude/build-sebenza-hub-website-559Nz`, app commit `442af88ec`
 

@@ -2,7 +2,7 @@
 title: "Chapter 7 — Screening and evaluating"
 type: concept
 created: 2026-04-26
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, screening, screening-roles, screening-bot, video-interviews, scorecards, background-checks, ai-matching, batch-screening]
 status: active
 user-types: [business]
@@ -41,13 +41,8 @@ None of these features has its own sidebar item. You work with them from the app
 
 **How to use it.** Open an application and go to the **Match** tab. Read **Why this score**, and click **Run the check** to run the verdict check if it hasn't run yet. The Applications inbox's **Verdicts** tab shows which jobs have applications not yet judged, or verdicts that are out of date. Run the check again after you change a job's requirements.
 
-![[c-ch07-resume-vs-jd-scoring-card.png]]
-
-> [!screenshot] Screenshot needed: Application Match tab with verdict (c-ch07-resume-vs-jd-scoring-card.png)
-> **Screen:** /dashboard/business/applications → open an application → Match
-> **Show:** The application pane on the Match tab with the AI match card, "Why this score", and the Verdict check card showing requirements met and must-haves met
-> **Highlight:** The Verdict check card
-> **Data:** demo data only
+![[corporate-07-01-match-tab.webp]]
+*The Match tab of an application. 1: Verdict check, one line for each requirement.*
 
 ### AI screening against a screening role
 
@@ -57,13 +52,8 @@ None of these features has its own sidebar item. You work with them from the app
 
 **How to use it.** Open a screening role (see section 2), add candidates, and click **AI Screen** for one candidate, **Bulk AI Screen** for many, or **Multi-Agent Screen**, where four AI agents each look at a different side of the candidate. The **Rankings** tab shows the ranked list. Override the rank where the reasoning misses context (e.g. an internal candidate the AI doesn't know is a strong fit because of context outside the CV).
 
-![[c-ch07-ai-candidate-screening-shortlist.png]]
-
-> [!screenshot] Screenshot needed: Screening role Rankings (c-ch07-ai-candidate-screening-shortlist.png)
-> **Screen:** /dashboard/business/screening-roles → a role → Rankings
-> **Show:** The Rankings tab for a demo screening role, with candidates in score order, their Overall Score and score band (Excellent, Good, Average, Below)
-> **Highlight:** The top-ranked candidate's score
-> **Data:** demo data only
+![[corporate-07-02-rankings.webp]]
+*The Rankings tab. 1: the score of the top candidate.*
 
 ### Batch screening
 
@@ -73,13 +63,8 @@ None of these features has its own sidebar item. You work with them from the app
 
 **How to use it.** In a screening role, click **Batch Screen**. One run takes up to 50 candidates who haven't been screened yet; the message says how many went in and how many are still waiting. Press **Batch Screen** again once the run has finished to screen the rest. You land on the batch job's page ([https://www.sebenzahub.co.za/dashboard/business/batch-jobs](https://www.sebenzahub.co.za/dashboard/business/batch-jobs)) while it runs.
 
-![[c-ch07-batch-screening-report.png]]
-
-> [!screenshot] Screenshot needed: Batch screening job (c-ch07-batch-screening-report.png)
-> **Screen:** /dashboard/business/batch-jobs/<id>
-> **Show:** A demo batch screening job ("Screen: <job title>") with its progress and the candidates it has screened
-> **Highlight:** The progress line
-> **Data:** demo data only
+![[corporate-07-03-batch-screening.webp]]
+*A finished batch screening job. 1: how many people have been screened.*
 
 ## 2. Configure the screening criteria
 
@@ -97,13 +82,8 @@ None of these features has its own sidebar item. You work with them from the app
 2. Add candidates to the role — by hand, from your candidate pool, or by dropping CVs — and screen them (section 1). The role's tabs are **Candidates**, **Rankings**, **AI Insights** (recurring concerns across candidates) and **Activity**. From a candidate you can **Shortlist**, reject, **Add to talent pool** or add a note.
 3. Revisit the criteria quarterly. Markets shift; what was a must-have a year ago may now be a nice-to-have, and the **AI bias check** on the job (Chapter 6) will tell you when a requirement is doing more harm than good.
 
-![[c-ch07-screening-roles-editor.png]]
-
-> [!screenshot] Screenshot needed: Screening role with candidates (c-ch07-screening-roles-editor.png)
-> **Screen:** /dashboard/business/screening-roles → a role → Candidates
-> **Show:** The Screening Roles page with a demo role open on the Candidates tab, its criteria visible, and the **AI Screen**, **Bulk AI Screen**, **Batch Screen** and **Multi-Agent Screen** buttons
-> **Highlight:** The screening buttons
-> **Data:** demo data only
+![[corporate-07-04-screening-role.webp]]
+*A screening role on the Candidates tab. 1: the screening buttons.*
 
 ### Screening Bot
 
@@ -120,13 +100,11 @@ None of these features has its own sidebar item. You work with them from the app
 
 The Pricing page lists the Screening Bot as basic on Starter and with custom flows on Growth and above.
 
-![[c-ch07-screening-bot-conversation.png]]
+![[corporate-07-05-screening-bot.webp]]
+*The Sessions tab of the AI Screening Bot. 1: New Screening.*
 
-> [!screenshot] Screenshot needed: AI Screening Bot sessions (c-ch07-screening-bot-conversation.png)
-> **Screen:** /dashboard/business/screening-bot?tab=sessions
-> **Show:** The AI Screening Bot page with its tab strip, the Sessions tab open on a completed demo screening conversation with its score breakdown (Technical Fit, Experience, Communication, Cultural Fit, Motivation), and the **New Screening** button
-> **Highlight:** The **New Screening** button
-> **Data:** demo data only
+![[corporate-07-06-screening-session.webp]]
+*One finished screening, opened with the eye icon. 1: Score Breakdown.*
 
 ### AI insights on a candidate
 
@@ -138,13 +116,11 @@ The Pricing page lists the Screening Bot as basic on Starter and with custom flo
 
 **A note on judgement.** AI insights, the Screening Bot and AI screening are good at narrowing 200 candidates to a shortlist of 20. They are not good at picking the one you should hire. Use them for the first kind of work; make the second yourself.
 
-![[c-ch07-ai-candidate-summary.png]]
+![[corporate-07-07-generate-insights.webp]]
+*The AI tab of a candidate record. 1: Generate insights.*
 
-> [!screenshot] Screenshot needed: Candidate AI insights (c-ch07-ai-candidate-summary.png)
-> **Screen:** /dashboard/business/candidates → a candidate → AI
-> **Show:** A demo candidate record on the AI tab after **Generate insights**, showing the Fit read, Skill gaps and Career gaps sections
-> **Highlight:** The **Generate insights** button
-> **Data:** demo data only
+![[corporate-07-08-ai-insights.webp]]
+*The same tab after the AI has answered, with the fit read, skill gaps and career gaps.*
 
 ## 3. Interviews and scorecards
 
@@ -163,13 +139,8 @@ The Pricing page lists the Screening Bot as basic on Starter and with custom flo
 3. For live interviews, use the scheduled time and **Live Rooms**.
 4. Pair video with a scorecard (next section). The recording is evidence; the scorecard is the structured judgement.
 
-![[c-ch07-video-interview-async-recording.png]]
-
-> [!screenshot] Screenshot needed: Create Video Interview dialog (c-ch07-video-interview-async-recording.png)
-> **Screen:** /dashboard/business/video-interviews → New Interview
-> **Show:** The Create Video Interview dialog with a demo candidate name and email, Interview Type set to On-Demand (Async), and the duration, Max Retakes, time limit and Complete by fields
-> **Highlight:** The Interview Type field
-> **Data:** demo data only
+![[corporate-07-09-create-video-interview.webp]]
+*A new video interview. 1: Interview Type.*
 
 ### Scorecards
 
@@ -185,13 +156,8 @@ The Pricing page lists the Screening Bot as basic on Starter and with custom flo
 2. Interviewers file their scorecard after the interview. A scorecard filed from Scheduling or from the candidate's card counts either way.
 3. Read the panel's results on **Responses** (filter by scorecard, recommendation, evaluator or score range). **Calibration** shows where interviewers score the same candidate differently. Disagreement (e.g., one Strong No on a panel of three Strong Yeses) is the conversation worth having before offering.
 
-![[c-ch07-scorecard-panel-aggregate.png]]
-
-> [!screenshot] Screenshot needed: Scorecards Responses (c-ch07-scorecard-panel-aggregate.png)
-> **Screen:** /dashboard/business/scorecards?tab=responses
-> **Show:** The Scorecards page on the Responses tab with demo evaluations from three interviewers for one candidate, their recommendations (Strong Yes, Yes, No) and scores, and the filters (All Scorecards, All Recommendations, All Evaluators, All Scores)
-> **Highlight:** The differing recommendations
-> **Data:** demo data only
+![[corporate-07-10-scorecard-responses.webp]]
+*The Responses tab. 1: the score and the recommendation on each scorecard.*
 
 **Standardise scorecards across the function.** Different scorecards for different recruiters or hiring managers means no useful comparison across hires. One scorecard per role family, used by everyone — TA-leader responsibility to enforce.
 
@@ -210,24 +176,14 @@ The Pricing page lists the Screening Bot as basic on Starter and with custom flo
 1. Click **New check** on the Background Checks page, or open an application, go to its **Background checks** tab and click **Request a check**. Pick the package. Each check shows its cost before you order.
 2. Every check starts at **awaiting consent**. It is held until the candidate's POPIA consent is recorded against it, and the provider is only called after that. The platform does not message the candidate for you: get their consent, then record it.
 
-![[c-ch07-background-check-consent-flow.png]]
-
-> [!screenshot] Screenshot needed: Background check awaiting consent (c-ch07-background-check-consent-flow.png)
-> **Screen:** /dashboard/business/background-checks → Checks
-> **Show:** The Checks tab with a demo check at awaiting consent, its candidate pane open showing the consent step, and the **New check** button in the page head
-> **Highlight:** The awaiting-consent status
-> **Data:** demo data only
+![[corporate-07-11-check-awaiting-consent.webp]]
+*A check that waits for the candidate. 1: the status, Awaiting consent.*
 
 3. The provider runs the check. Turnaround varies: criminal record checks are typically 24–48 hours, qualification verification can take a week.
 4. Each finding comes back as **Clear**, **Consider** or **Not verified**. A finding marked Consider needs a human decision before you proceed (the **Decisions** tab); the system does not auto-reject. If the candidate disputes a result, it goes to **Disputes**.
 
-![[c-ch07-background-check-result.png]]
-
-> [!screenshot] Screenshot needed: Background check result (c-ch07-background-check-result.png)
-> **Screen:** /dashboard/business/background-checks → a completed check
-> **Show:** A completed demo check in its pane with findings marked Clear, Consider and Not verified
-> **Highlight:** The Consider finding
-> **Data:** demo data only
+![[corporate-07-12-check-result.webp]]
+*A check result. 1: a Consider finding. A person must decide what it means.*
 
 5. The Audit Trail (covered in [[01 How-To Documents/corporate/12-compliance-and-audit-trail|Chapter 12]]) records who ordered the check, when consent was captured, and when the result returned.
 

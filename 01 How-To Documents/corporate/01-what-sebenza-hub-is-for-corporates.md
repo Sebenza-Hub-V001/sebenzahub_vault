@@ -2,7 +2,7 @@
 title: "Chapter 1 — What Sebenza Hub is for corporates"
 type: concept
 created: 2026-04-20
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, introduction, ats, hris, workforce-planning]
 status: active
 user-types: [business]
@@ -10,13 +10,8 @@ user-types: [business]
 
 # Chapter 1 — What Sebenza Hub is for corporates
 
-![[c-ch01-corporate-dashboard-hero.png]]
-
-> [!screenshot] Screenshot needed: Corporate dashboard overview (c-ch01-corporate-dashboard-hero.png)
-> **Screen:** /dashboard/business/home
-> **Show:** The full Business dashboard: left sidebar with the "Hiring Path" and "Parallel Tracks" headers, the "Welcome, <first name>" header, the Getting Started checklist, the three Key Metrics tiles (Active Jobs, Total Applications, Avg Applications/Job) and the Quick Actions card
-> **Highlight:** nothing
-> **Data:** demo data only
+![[corporate-01-01-dashboard.webp]]
+*The Business dashboard: the sidebar on the left and the Overview page on the right.*
 
 Sebenza Hub is a South African recruitment platform built for three audiences: job seekers, recruitment agencies, and **corporate hiring teams**. As a **Corporate** customer — typically an enterprise of around 500+ employees with an in-house Talent Acquisition or HR function — you use it as your applicant tracking system, your internal mobility board, your vendor management layer for the agencies you contract, and your workforce-planning tool. It's where requisitions, candidates, hires, and headcount strategy all live in one place.
 
@@ -46,13 +41,8 @@ Specifically:
 - **Workforce planning aligned to budget.** Headcount forecasting, capacity modelling, and budget alignment integrated with the requisition system — so the plan and the execution share one source of truth. See [[01 How-To Documents/corporate/13-workforce-and-hr|Chapter 13]].
 - **SA compliance built in.** POPIA-compliant candidate data handling, B-BBEE and EE reporting, and an immutable audit trail. See [[01 How-To Documents/corporate/12-compliance-and-audit-trail|Chapter 12]].
 
-![[c-ch01-three-user-types-diagram.png]]
-
-> [!screenshot] Screenshot needed: The three account types (c-ch01-three-user-types-diagram.png)
-> **Screen:** /onboarding (role picker)
-> **Show:** The three role cards side by side: Job Seeker, Recruiter / Agency, and Business / Corporate, each with its subtitle and four feature lines
-> **Highlight:** The Business / Corporate card
-> **Data:** demo data only
+![[corporate-01-02-account-types.webp]]
+*The three account types. 1: Business / Corporate, the one for your company.*
 
 ## How Corporate differs from the Recruiter product
 

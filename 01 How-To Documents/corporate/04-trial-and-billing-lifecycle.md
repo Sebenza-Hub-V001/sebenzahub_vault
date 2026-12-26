@@ -2,7 +2,7 @@
 title: "Chapter 4 — Trial and billing lifecycle"
 type: concept
 created: 2026-04-26
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, billing, trial, plans, upgrade]
 status: active
 user-types: [business]
@@ -27,23 +27,16 @@ Sebenza Hub can switch on a trial of the **Growth** plan for your account — fo
 - **The trial banner.** A banner across the top of the dashboard says "You're on a free trial — N days left of full access", with an **Upgrade** button. It's there so the trial end is never a surprise.
 - **In the last 7 days**, the banner turns amber: "Only N days left in your free trial", then "ends tomorrow" and "ends today", with a **Choose a plan** button.
 
-![[c-ch04-trial-banner.png]]
+![[corporate-04-01-trial-banner.webp]]
+*The trial banner. 1: how many days you have left.*
 
-> [!screenshot] Screenshot needed: Trial banner (c-ch04-trial-banner.png)
-> **Screen:** /dashboard/business/home with an active trial
-> **Show:** The trial banner across the top of the dashboard reading "You're on a free trial — N days left of full access" with the Upgrade button. If possible, a second crop of the amber last-week version ("Only N days left in your free trial" with Choose a plan)
-> **Highlight:** The days-left count
-> **Data:** demo data only
+![[corporate-04-02-trial-banner-last-week.webp]]
+*The same banner in the last week. 1: the days left. 2: Choose a plan.*
 
-- **Caps on some features.** Sebenza Hub can cap how often a trial account uses features that cost real money per use. When you hit a cap, or try a feature your plan doesn't include, an upgrade dialog opens saying the feature "isn't on your plan", with the way to upgrade.
+- **Caps on some features.** Sebenza Hub can cap how often a trial account uses features that cost real money per use. When you hit a cap, or try a feature your plan doesn't include, an **Upgrade to continue** dialog opens. It names the feature and has the button to upgrade or view plans.
 
-![[c-ch04-upgrade-dialog.png]]
-
-> [!screenshot] Screenshot needed: Upgrade dialog (c-ch04-upgrade-dialog.png)
-> **Screen:** Any dashboard page, after opening a feature that isn't on the current plan
-> **Show:** The upgrade dialog with its "<feature> isn't on your plan" title and the upgrade option
-> **Highlight:** The dialog title
-> **Data:** demo data only
+![[corporate-04-03-upgrade-dialog.webp]]
+*The upgrade pop-up. It names the feature that your plan does not include.*
 
 Use the trial for a real evaluation. Stand up your team, post real requisitions, run a real pipeline, run the integrations you actually plan to use. Buyers who treat the trial as a real pilot get a real signal; buyers who poke at the dashboard for an hour on the last day don't.
 
@@ -74,33 +67,18 @@ Upgrading is done from the **Billing** page ([https://www.sebenzahub.co.za/dashb
 
 1. Open the page. The **Current Plan** card at the top shows your plan, its status, and (on a paid plan) the next billing date.
 
-![[c-ch04-billing-page-trial.png]]
-
-> [!screenshot] Screenshot needed: Billing & Plans page (c-ch04-billing-page-trial.png)
-> **Screen:** /dashboard/business/billing
-> **Show:** The Billing & Plans header ("Manage your corporate subscription and billing"), the Current Plan card, and the Plans and Invoices tabs
-> **Highlight:** The Current Plan card
-> **Data:** demo data only
+![[corporate-04-04-billing-page.webp]]
+*The top of the Billing & Plans page. 1: your Current Plan.*
 
 2. On the **Plans** tab, pick **Monthly** or **Annual** with the switch (annual shows a **Save 20%** badge). Each plan card shows its price and what it includes; your own plan is marked **Current Plan**, and Starter is marked **Most Popular**. Click **Upgrade** on the plan you want.
 
-![[c-ch04-plan-comparison-checkout.png]]
-
-> [!screenshot] Screenshot needed: Plan cards on the Plans tab (c-ch04-plan-comparison-checkout.png)
-> **Screen:** /dashboard/business/billing?tab=plans
-> **Show:** The Monthly / Annual switch with the Save 20% badge and the corporate plan cards (Free, Starter, Growth, Pro, Enterprise) with their Current Plan, Most Popular and Upgrade buttons
-> **Highlight:** The Upgrade button on the Growth card
-> **Data:** demo data only
+![[corporate-04-05-plan-cards.webp]]
+*The first three plan cards. 1: Upgrade on the Growth card. Pro and Enterprise are further down.*
 
 3. You're taken to a secure payment page to enter card details and pay. When you're done, you come back to Sebenza Hub. There's no separate "activate" step.
 
-![[c-ch04-billing-page-active-paid.png]]
-
-> [!screenshot] Screenshot needed: Billing page on a paid plan (c-ch04-billing-page-active-paid.png)
-> **Screen:** /dashboard/business/billing
-> **Show:** The Current Plan card on a paid plan with the active status badge, the Next billing date and the Cancel button, and the Invoices tab listing a paid invoice
-> **Highlight:** The Next billing date
-> **Data:** demo data only
+![[corporate-04-06-billing-paid-plan.webp]]
+*The billing page on a paid plan. 1: Next billing, the date of your next payment.*
 
 After payment, the platform:
 

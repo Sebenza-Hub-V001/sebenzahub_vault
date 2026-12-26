@@ -2,7 +2,7 @@
 title: "Chapter 2 — Creating your account"
 type: concept
 created: 2026-04-20
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, signup, authentication, onboarding]
 status: active
 user-types: [business]
@@ -75,11 +75,8 @@ These are not the same account, and they cannot share a login.
 
 After you select Business / Corporate, the next screen asks: **"What is the name of your corporate organisation?"** This is the account everything hangs off: your team members sit under it, and it is what gets billed, not you personally.
 
-> [!screenshot] Screenshot needed: Name your organisation
-> **Screen:** /onboarding → organisation step
-> **Show:** The "What is the name of your corporate organisation?" question, the **Back to choose your path** link above it, the name box (placeholder "e.g. Ubuntu Holdings") and the **Continue** button
-> **Highlight:** The Back to choose your path link
-> **Data:** demo data only
+![[corporate-02-01-name-organisation.webp]]
+*Name your organisation. 1: Back to choose your path, if you picked the wrong account type.*
 
 1. Type your company name and click **Continue**.
 2. If someone at your company already invited your email, a card says **You have been invited to join** your company. Click the **Join** button on that card instead of setting up a second organisation.

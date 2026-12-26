@@ -2,7 +2,7 @@
 title: "Chapter 8 — Interviewing"
 type: concept
 created: 2026-04-26
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, interviews, scheduling, booking-links, interview-kits, ai-questions]
 status: active
 user-types: [business]
@@ -34,16 +34,11 @@ The Pricing page lists interview scheduling with calendar sync, self-scheduling 
 **How to use it.**
 
 1. On **Setup**, connect your calendar and set your interview hours (**Set my hours**). Each interviewer sets their own hours.
-2. Click **Book an interview** (from Scheduling, or from an application's **Interviews** tab). Pick the candidate, the time, the format and the panel. **Find a time** shows when the whole panel can meet, in SAST with public holidays left out.
+2. Click **Book an interview** (from Scheduling, or from an application's **Interviews** tab). Pick the candidate, the time, the format and the panel. **Find a time** shows when you are free, in SAST with public holidays left out. It cannot read the rest of the panel's calendars yet, so check with them before you book.
 3. Book it. The candidate is told and the panel gets the interview in their calendar. Use **Send the panel the brief** to send each interviewer the time and place, their questions and what they score.
 
-![[c-ch08-scheduling-panel-availability.png]]
-
-> [!screenshot] Screenshot needed: Find a time for the panel (c-ch08-scheduling-panel-availability.png)
-> **Screen:** /dashboard/business/scheduling → Book an interview → Find a time
-> **Show:** The Find a time sheet for a demo panel of three interviewers, with their hours and existing interviews laid out and the free times marked
-> **Highlight:** A free time everyone can make
-> **Data:** demo data only
+![[corporate-08-01-find-a-time.webp]]
+*Find a time. 1: a free time, picked. For now it reads only your own calendar and hours, not the rest of the panel.*
 
 4. Reschedules are first-class — **Reschedule** moves the interview and the calendar event moves with it, so the candidate and the panel see the same updated time.
 5. After the interview, record what happened (held, no-show or cancelled on the day) and chase any scorecard still owed from **Feedback** (**Chase every scorecard owed**).
@@ -63,13 +58,11 @@ The Pricing page lists interview scheduling with calendar sync, self-scheduling 
 - Always for first-round screens and high-volume roles.
 - Cautiously for senior or executive interviews where the candidate experience expects a white-glove scheduling touch from a recruiter.
 
-![[c-ch08-self-scheduling-candidate-view.png]]
+![[corporate-08-02-booking-links.webp]]
+*The Booking links tab, with the links that are still waiting for an answer.*
 
-> [!screenshot] Screenshot needed: Booking links tab (c-ch08-self-scheduling-candidate-view.png)
-> **Screen:** /dashboard/business/scheduling?tab=links
-> **Show:** The Booking links tab with a few demo links (sent, booked, not answered yet) and the Send a booking link sheet open for a demo candidate showing the offered times
-> **Highlight:** The **Send the link** button
-> **Data:** demo data only
+![[corporate-08-03-send-booking-link.webp]]
+*A new booking link. 1: Send the link.*
 
 ## Hand interviewers a kit
 
@@ -87,13 +80,11 @@ The Pricing page lists interview scheduling with calendar sync, self-scheduling 
 2. Add questions, each with an optional follow-up prompt and the competency it tests. Reuse the competency framework from the Scorecards in [[01 How-To Documents/corporate/07-screening-and-evaluating|Chapter 7]] — interview, scorecard, and (eventually) performance review should share the same competency vocabulary.
 3. Add the scoring criteria (three anchored criteria is the floor for a fair debrief) and any red flags.
 
-![[c-ch08-interview-kit-question-bank.png]]
+![[corporate-08-04-interview-kit.webp]]
+*An interview kit. 1: Ready, which shows how many of the five checks pass.*
 
-> [!screenshot] Screenshot needed: Interview kit detail (c-ch08-interview-kit-question-bank.png)
-> **Screen:** /dashboard/business/interview-kits → a kit
-> **Show:** A demo kit open in its pane with the Questions, Minutes and Ready tiles, its stage, and a list of questions with follow-up prompts and mapped competencies
-> **Highlight:** The Ready tile
-> **Data:** demo data only
+![[corporate-08-05-interview-kit-questions.webp]]
+*The Questions tab of the same kit, with follow-up questions and the skill each one tests.*
 
 4. Use **Scan** (or the **Bias** tab) to check the wording. Questions that touch a listed ground under the Employment Equity Act or special personal information under POPIA are flagged as a legal risk.
 5. Review the kit quarterly. The **Health** tab runs seven checks over the questions. Questions that nobody is using and competencies where the interview signal disagrees with first-year performance are the candidates for replacement.
@@ -104,7 +95,7 @@ The Pricing page lists interview scheduling with calendar sync, self-scheduling 
 
 **Where it lives.** [https://www.sebenzahub.co.za/dashboard/business/ai-questions](https://www.sebenzahub.co.za/dashboard/business/ai-questions), in the **Interview** sidebar group. The page is called **AI Interview Questions**.
 
-**What it does.** Generates interview questions from the role's details. On the **Generate** tab you fill in the **Job Title**, **Seniority Level** and **Key Skills** (plus optional industry, interview stage, difficulty, tone, focus areas, interview length and number of questions) and click **Generate Interview Questions**. Click **Save Question Set** to keep the result. Other tabs include **Library**, **Bank**, **Interview Guide**, **Scorecard**, **Practice**, **Bias Scanner**, **Mock Candidate** and **Adaptive Flow**.
+**What it does.** Generates interview questions from the role's details. On the **Generate** tab you fill in the **Job Title**, **Seniority Level** and **Key Skills** (plus optional industry, interview stage, difficulty, tone, focus areas, interview length and number of questions) and click **Generate Questions**. Click **Save as Set** to keep the result. Other tabs include **Library**, **Bank**, **Interview Guide**, **Scorecard**, **Practice**, **Bias Scanner**, **Mock Candidate** and **Adaptive Flow**.
 
 **When to use it.**
 
@@ -112,13 +103,8 @@ The Pricing page lists interview scheduling with calendar sync, self-scheduling 
 - When a role needs questions on a skill your standard kit doesn't cover.
 - Pair it with the **Interview Kits** library for the standard backbone — copy the questions you keep into a kit with **Paste questions**, rather than letting each interviewer work from a different generated list.
 
-![[c-ch08-ai-questions-output.png]]
-
-> [!screenshot] Screenshot needed: AI Interview Questions results (c-ch08-ai-questions-output.png)
-> **Screen:** /dashboard/business/ai-questions → Generate
-> **Show:** The Generate tab with a demo job title, seniority and key skills filled in, and the generated questions listed below with the **Save Question Set** button
-> **Highlight:** The **Generate Interview Questions** button
-> **Data:** demo data only
+![[corporate-08-06-ai-interview-questions.webp]]
+*The Generate tab with the questions below it. 1: Generate Questions.*
 
 ## Checklist
 

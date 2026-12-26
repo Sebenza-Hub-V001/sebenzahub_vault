@@ -2,7 +2,7 @@
 title: "Chapter 6 — Receiving applications"
 type: concept
 created: 2026-04-26
-updated: 2026-12-21
+updated: 2026-12-26
 tags: [how-to, corporate, applications, pipeline, candidates, ats, kanban]
 status: active
 user-types: [business]
@@ -31,24 +31,14 @@ The pages you'll use:
 1. Open **Applications**. On the **Inbox** tab, use **Search applications**, pick a job (or leave **All jobs**), and set the window to **Any time**, **Last 24h** or **Last 7 days** (typically the last 24 hours, or the last 7 days for a Monday catch-up). You can also sort (**Newest**, **Oldest**, **Highest match**) and set a minimum match score. Save a filter set you use often with **Save this view**.
 2. Click an application to open it. The application pane has the tabs **Overview**, **Match**, **CV & documents**, **Profile**, **Screening**, **Messages**, **Activity**, **Interviews** and **Background checks**. From there you can move the candidate to another stage, shortlist, reject, email them, book an interview or add a note.
 
-![[c-ch06-applications-triage-view.png]]
-
-> [!screenshot] Screenshot needed: Applications inbox (c-ch06-applications-triage-view.png)
-> **Screen:** /dashboard/business/applications
-> **Show:** The page with the eyebrow "Business · Applications", the tab strip (Inbox, Stalled, Verdicts, By job, Sources, Notifications, Duplicates, Consents), the search box, the All jobs filter, the window and sort controls, and a list of demo applications
-> **Highlight:** The search box and the job filter
-> **Data:** demo data only
+![[corporate-06-01-applications-inbox.webp]]
+*The Applications inbox. 1: the search box. 2: the job filter.*
 
 3. To act on many at once, click **Select**, tick the applications, and use **Move to** with a reason. You can choose to tell the candidates (**Tell them**) as part of the move.
 4. Open the **Sources** tab weekly to see where applications come from. If applications from a specific source are uniformly poor quality, that's the trigger to pause that channel rather than train recruiters to ignore it.
 
-![[c-ch06-source-effectiveness-breakdown.png]]
-
-> [!screenshot] Screenshot needed: Applications Sources tab (c-ch06-source-effectiveness-breakdown.png)
-> **Screen:** /dashboard/business/applications?tab=sources
-> **Show:** The Sources tab with the "Where applications come from" card and its bars per source, using demo counts
-> **Highlight:** The source bars
-> **Data:** demo data only
+![[corporate-06-02-sources-tab.webp]]
+*The Sources tab. 1: one source, with how many applied and how many got to an interview.*
 
 ## Run the pipeline
 
@@ -62,13 +52,8 @@ The pages you'll use:
 
 1. Open **Pipeline** and pick the requisition in the switcher at the top. To look at several jobs side by side, use **Compare roles** to show them in lanes.
 
-![[c-ch04-basic-ats-pipeline-view.png]]
-
-> [!screenshot] Screenshot needed: Pipeline board (c-ch04-basic-ats-pipeline-view.png)
-> **Screen:** /dashboard/business/pipeline
-> **Show:** The Pipeline page on the Board tab for one demo requisition, with the columns New, Screening, Interview, Offer, Hired, Rejected and Withdrawn holding demo cards, and the tab strip (Board, Stages, Compare, Team votes, Auto-Pilot, Equity)
-> **Highlight:** The job switcher and the tab strip
-> **Data:** demo data only
+![[corporate-06-03-pipeline-board.webp]]
+*The Pipeline board for one job. 1: the job switcher. 2: the tab row.*
 
 2. Drag a card to another column to move the candidate, or click the card to open the full record.
 3. Leave notes on the application, and use scorecards (covered in [[01 How-To Documents/corporate/07-screening-and-evaluating|Chapter 7]]) for interview feedback so the decision rationale is preserved. Use **Team votes** to see where the hiring team agrees.
@@ -86,17 +71,12 @@ The Pipeline tells you four things in 30 seconds:
 1. **How healthy is each requisition?** A requisition with 50 candidates in New, 5 in Screening, and 0 in Interview is in trouble — the screening stage is the bottleneck.
 2. **Where are people stuck?** The **Stages** tab shows how many sit in each stage, how long they've been there, and who is past the stage's day target.
 3. **Where's your next hire coming from?** Strong cards in Offer are your imminent fills. If that column is empty, your forecast is empty.
-4. **What's waiting on you?** Order the board by **Waiting on**, or use the quick filter **Who waits on me here?**.
+4. **What's waiting on you?** Order the board by **Waiting on**, or click **Ask** and pick **Who waits on me here?**.
 
 Each card shows the candidate (or a reference instead of a name if blind hiring is on), their AI match score, and what's waiting. The coloured rail on the left says whose move it is.
 
-![[c-ch06-pipeline-card-anatomy.png]]
-
-> [!screenshot] Screenshot needed: Pipeline card close-up (c-ch06-pipeline-card-anatomy.png)
-> **Screen:** /dashboard/business/pipeline → Board
-> **Show:** A single demo card zoomed in, showing the candidate name, the AI match score, what's waiting, and the coloured left rail
-> **Highlight:** The match score and the left rail
-> **Data:** demo data only
+![[corporate-06-04-pipeline-card.webp]]
+*One card, close up. 1: the row with the AI match score. 2: the coloured rail, which shows whose move it is.*
 
 ### Find requirements that shrink the pool
 
@@ -106,17 +86,12 @@ Each card shows the candidate (or a reference instead of a name if blind hiring 
 
 **How to use it.** Go to **Jobs**, find the requisition that's short of applicants, open its row's **More** menu and choose **AI bias check**. It asks for your AI consent the first time. Take the result into your next hiring-manager check-in when you need them to soften a requirement.
 
-![[c-ch06-requirement-restriction-flags.png]]
-
-> [!screenshot] Screenshot needed: AI bias check result (c-ch06-requirement-restriction-flags.png)
-> **Screen:** /dashboard/business/jobs → a job row → More → AI bias check
-> **Show:** The AI bias check sheet for a demo job with the Restrictiveness score, the Talent pool line, the Flagged requirements with a "Try" suggestion each, and the Suggested requirements list
-> **Highlight:** The Flagged requirements
-> **Data:** demo data only
+![[corporate-06-05-ai-bias-check.webp]]
+*The AI bias check on a job. 1: Flagged requirements, each with a suggestion to try.*
 
 ## Filters that matter
 
-The Pipeline board has quick filters for the questions you ask most:
+The Pipeline board answers the questions you ask most. Click **Ask** at the end of the tab row for the first three. The search box and the score list are above the columns:
 
 | Filter | What it does |
 |---|---|
@@ -124,17 +99,12 @@ The Pipeline board has quick filters for the questions you ask most:
 | **Which cards are over the SLA?** | Cards past the stage's day target |
 | **Whose scorecard is owed?** | Interviews still missing a scorecard |
 | **Match** | Filter by score: **Excellent (80%+)**, **Good (60 to 79%)**, **Fair (40 to 59%)**, **Low (under 40%)** or **Not scored** |
-| **Search this board** | Find a candidate by name, email or skills |
+| **Search** box | Find a candidate by name, email or skills |
 
 You can also change the **View** (**Board**, **List** or **Compact**) and the **Order** (for example **Waiting on**, **Highest match**, **Newest** or **Board order**).
 
-![[c-ch06-pipeline-filters-bar.png]]
-
-> [!screenshot] Screenshot needed: Pipeline quick filters (c-ch06-pipeline-filters-bar.png)
-> **Screen:** /dashboard/business/pipeline → Board
-> **Show:** The row of quick filters (Who waits on me here?, Which cards are over the SLA?, Whose scorecard is owed?) with the Match, View and Order controls and the "Search this board" box
-> **Highlight:** The quick filters
-> **Data:** demo data only
+![[corporate-06-06-pipeline-ask.webp]]
+*The Desk Agent questions, which open when you click Ask at the end of the tab row. 1: the ready-made questions.*
 
 ## Bulk actions
 
@@ -148,13 +118,8 @@ The two bulk moves that save the most time:
 1. **Clear the New column after your first review pass.** Move the obvious "no"s to **Rejected** in one go, and tell them. Don't leave them ghosted — that hurts your employer brand.
 2. **Keep strong near-misses findable.** Strong candidates who didn't fit *this* requisition often fit a future one. Make sure their record in **Candidates** carries a note or tag so you can find them when the next similar req opens.
 
-![[c-ch06-bulk-actions-menu.png]]
-
-> [!screenshot] Screenshot needed: Pipeline Selected rail (c-ch06-bulk-actions-menu.png)
-> **Screen:** /dashboard/business/pipeline → Board → Select
-> **Show:** Three demo cards selected and the Selected rail showing "3 selected", **Move to**, **Message 3**, **Select all visible** and **Done**
-> **Highlight:** The **Move to** control
-> **Data:** demo data only
+![[corporate-06-07-pipeline-selected.webp]]
+*Three cards selected. 1: Move to, with the stages next to it.*
 
 ## The daily Pipeline routine
 
@@ -188,13 +153,8 @@ You can customise the stages in Settings ([https://www.sebenzahub.co.za/dashboar
 
 Don't go overboard with stages. Five to seven is the sweet spot; more than ten and the Kanban becomes unreadable. Resist the urge to encode every approval gate as its own stage.
 
-![[c-ch06-stage-config-settings.png]]
-
-> [!screenshot] Screenshot needed: Add Pipeline Stage dialog (c-ch06-stage-config-settings.png)
-> **Screen:** /dashboard/business/settings?tab=pipeline → Add Stage
-> **Show:** The Add Pipeline Stage dialog with Stage Name "HM Review", the Slug filled in and a Color chosen, over the Pipeline Stages list
-> **Highlight:** The Stage Name field
-> **Data:** demo data only
+![[corporate-06-08-add-stage.webp]]
+*Add a pipeline stage. 1: Stage Name.*
 
 ## Pipeline as the source of truth
 
@@ -225,11 +185,8 @@ If a stage move doesn't reflect reality, fix it. If your team is moving cards in
 3. Use **Notes** for context that should outlive any one requisition: "spoke with on Senior PM role in June, passed on us for offer competition reasons, would consider us for VP role in 2027". That context is what makes re-engagement work.
 4. Check the **Consent** tab before you contact someone about a new role. The database-level **Consent** and **Retention** tabs show who agreed to what and what is due for removal. See [[01 How-To Documents/corporate/12-compliance-and-audit-trail|Chapter 12]] for the POPIA mechanics.
 
-> [!screenshot] Screenshot needed: Candidates database
-> **Screen:** /dashboard/business/candidates
-> **Show:** The Candidates page on the Database tab with the tab strip (Database, Board, Consent, Duplicates, Coverage, Imports, Retention) and a demo candidate record open showing its tabs
-> **Highlight:** The candidate record's tab strip
-> **Data:** demo data only
+![[corporate-06-09-candidate-record.webp]]
+*A candidate record, opened from the Candidates page. 1: the tab row.*
 
 For active sourcing beyond the database, see [[01 How-To Documents/corporate/10-vendor-management-and-sourcing|Chapter 10]].
 
