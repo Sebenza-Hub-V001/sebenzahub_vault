@@ -1,0 +1,16 @@
+/* Sebenza Hub Manual: styles for the published Obsidian site.
+   Accent colour #f4a300 in light and dark mode. Light mode as the default
+   is a Publish site option, not CSS. */
+.theme-light,
+.theme-dark {
+  --accent-h: 40;
+  --accent-s: 100%;
+  --accent-l: 47.8%;
+  --color-accent: #f4a300;
+  --color-accent-1: #f4a300;
+  --color-accent-2: #d98f00;
+  --interactive-accent: #f4a300;
+  --interactive-accent-hover: #d98f00;
+  --text-accent: #f4a300;
+  --text-accent-hover: #d98f00;
+}

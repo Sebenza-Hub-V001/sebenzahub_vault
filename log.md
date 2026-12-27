@@ -854,3 +854,8 @@ status: active
 - Pages touched: recruiter chapters 1 to 26, 28 to 30, 32 to 34, 36 to 46, 48, 50 to 58, 67, 68, 85, 86, [[03-workflows/recruiter-journey]], [[03-workflows/business-journey]], [[02-concepts/rbac]], [[02-concepts/multi-tenancy]], [[index]], [[Sync log]]
 - New pages: none
 - Checks: no broken note links; no new cross-site leaks (`02-concepts/ai-features` and `02-concepts/compliance` still link to `04-standards/sa-national-ai-policy`, as before); no real client data; `updated: 2026-12-27` on every changed note. Chapter 68 keeps its 3 screenshot placeholders.
+
+## [2026-12-27] docs | Public manual site set to light mode with an amber accent
+- Site: `sebenzahub-manual`. Site options → Theme changed from Dark to Light. Visitors can still switch with the toggle.
+- New file `publish.css` in the vault root sets the accent colour to `#f4a300`. It was the only file published; no notes were published.
+- New pages: none
