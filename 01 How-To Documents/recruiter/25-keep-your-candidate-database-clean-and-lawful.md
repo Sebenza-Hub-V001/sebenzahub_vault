@@ -2,7 +2,7 @@
 title: "Chapter 25 — Keep your candidate database clean and lawful"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, candidates, popia, consent, duplicates, data-quality, retention]
 status: active
 user-types: [recruiter]
@@ -48,7 +48,7 @@ The first card shows a bar for each reason: **Consent**, **Asked us for work** a
 
 The pill on the card says **All confirmed**, or how many are still **to confirm**. Click a no-reason bar to see those people on the Database tab.
 
-Nothing can be sent to a person with no confirmed reason.
+Nothing can be sent from the record to a person with no confirmed reason.
 
 ### Confirm the reason
 
@@ -100,8 +100,8 @@ Below that, each kind of use shows whether it's **Confirmed**, **Not confirmed**
 
 - **Process and contact** — the reason to hold the person and email them about work.
 - **Share with a client** — sending their details to a client. This needs its own yes.
-- **WhatsApp channel** — WhatsApp needs its own opt-in.
-- **Background check** — recorded separately, with its own wording.
+- **WhatsApp channel** — WhatsApp needs its own opt-in. Even with a yes, a WhatsApp message can't be sent from the record yet.
+- **Background check** — always shows **Unknown**, because the request doesn't ask about it and the record can't store it. Get this consent separately, before you order a check.
 
 ### Ask for consent
 
@@ -111,7 +111,7 @@ You can't record consent on someone's behalf. The person answers for themselves.
 2. Read the note: it sends one email in your organisation's name, asking about **WhatsApp messages**, **emails about new jobs** and **being sent to a client**.
 3. Click **Send the request**.
 
-The person answers yes or no to each question on a page that shows the exact wording. Their answers, and the words they saw, are kept on the record. **You can ask only once.** If they say no or don't answer, your organisation can't ask again. Until they answer, the tab shows when the link expires.
+The person answers yes or no to each question on a page that shows the exact wording. Their answers, and the words they saw, are kept on the record. **You can ask only once.** If they say no to any question, or don't answer within 30 days, your organisation can't ask again. A no to any question also stops emails to them from a talent pool. Until they answer, the tab shows when the link expires.
 
 ![[recruiter-25-04-ask-for-consent.webp]]
 *The Ask for consent panel on a record. 1: Send the request. 2: the reminder that you can ask only once.*
@@ -127,10 +127,24 @@ The **Duplicates** tab doesn't list every duplicate in the database at once. It'
 3. Click **Find duplicates** in the **Selected** rail.
 4. The **Duplicates of [name]** sheet lists up to 10 matching records from your whole database, each with its source, when it was added, and its email and phone.
 5. If they're the same person, click **Merge**.
-6. Check the **Merge** sheet. It names the record that's **Kept**. Each duplicate's applications, notes and tags fold into it, and the duplicate is deleted. The kept record's reason and consents stand.
-7. Click **Merge**.
+6. Check the **Merge** sheet. **Keep (Primary)** is the record you ticked. **Merge & Delete** is the one that will be deleted.
+7. Click **Merge Candidates**.
 
-**A merge can't be undone.** Make sure you ticked the record you want to keep, because Merge keeps exactly that one.
+What happens to the duplicate's details:
+
+| On the duplicate | What happens |
+|---|---|
+| **Email, phone, city, province, source, availability and summary** | Copied only where the kept record is blank |
+| **Tags and links** | Added to the kept record |
+| **Applications, client submissions and placements** | Moved to the kept record. If both applied for the same job, the kept record's application stays |
+| **Work history, education, certificates, skills, projects and awards** | Moved to the kept record. An entry on both shows twice, except for skills |
+| **Reason and consent answers** | The kept record's reason stays. It takes the duplicate's reason only if it has none. Consent requests and answers move across |
+| **Notes** | Moved to the kept record |
+| **Ratings** | Moved. If you rated both records on the same point, the later rating stays |
+| **Talent pool places** | Moved. If both are in the same pool, one place stays, with the notes and tags of both |
+| **CV file** | Moved only if the kept record has no CV. If both have one, the duplicate's file is lost |
+
+**A merge can't be undone.** Make sure you ticked the record you want to keep. If both records have a CV, download the duplicate's CV first. A match on the name alone can be two different people, so click **Open** and check before you merge.
 
 If nothing matches, the sheet says **No duplicates found**.
 
@@ -179,7 +193,7 @@ To remove records:
 The **Remove from your database?** box explains what happens:
 
 - Their profile, work history, education, notes and ratings are deleted.
-- Their CV file is kept in storage for now, and some linked records keep a copy of their details.
+- Their CV file is deleted too, unless another record uses the same file. The box still says the CV is kept in storage, but that line is out of date. Download the CV first if you still need it.
 - Consent records are kept on purpose. They're your evidence that you had a lawful reason to hold the data.
 - It doesn't remove them from Sebenza Hub or from any other agency's database.
 
@@ -205,6 +219,7 @@ Once a quarter, remove records your retention rule says you no longer need.
 - **The tiles are your to-do list.** **No confirmed reason** and **Unreachable** on the Database tab show who you can't contact yet.
 - **Fix the source, not just the record.** If many records arrive with no email, look at how they're being added.
 - **Merge before you message.** A duplicate can mean one person gets two messages in a week.
+- **Choose the right record to keep.** Notes, ratings and pool places all move across now, but only one CV survives.
 - **Never delete to dodge an erasure request.** Point the person to a proper POPIA request.
 
 ## Checklist

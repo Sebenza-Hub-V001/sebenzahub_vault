@@ -2,7 +2,7 @@
 title: "Chapter 17 — Write a job description with AI Writer"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, jobs, ai-jd-writer, job-descriptions, bias-detection]
 status: active
 user-types: [recruiter]
@@ -58,7 +58,7 @@ The **Actions** row in the pane gives you extra help while you write the brief:
 
 Only have a job title? **Quick generate** writes from the title alone. No skills are sent, so the requirements come back generic. Add skills and generate again for a better result.
 
-Not ready to spend a run? **Save the brief only** keeps the brief as a draft without calling the AI.
+Not ready to spend a run? **Save brief, generate later** keeps the brief as a draft without calling the AI.
 
 ## Step 2 — Improve the draft
 
@@ -70,7 +70,7 @@ Once the description is written, the draft opens with its tabs:
 | **Description** | The text itself. Edit any line, add a line, or rewrite a section |
 | **Scores & bias** | The scores the AI measured, plus any bias flags and suggested fixes |
 | **Readability** | How easy the text is to read |
-| **Forecast** | An estimate of the response the job could get |
+| **Forecast** | Response forecasts are not available yet. They need a record of how many people apply to each advert in its first 7 days |
 | **Personas & objections** | Who the advert speaks to, and what might put good people off |
 | **Competitors & tone** | How the advert compares, and how it sounds |
 | **Channels** | Shorter cuts of the advert for other channels, such as WhatsApp |
@@ -89,7 +89,14 @@ The **Actions** row on the draft has one-click rewrites. Each one costs one run:
 - **Fix requirements** separates must-haves from nice-to-haves.
 - **Boost appeal** makes the benefits land.
 
-After you edit the text, click **Re-score** so the scores match what's written now. The side panel shows the draft's **Readiness** and a **Next best action**, such as "Add the EE statement" or "Add the POPIA line". Click **Save changes** to keep your edits.
+Each one rewrites a whole section, including lines you changed by hand. Read the result before you go on. If you prefer the old text, open **Versions & compare** and restore it.
+
+The side panel shows the draft's **Readiness** and a **Next best action**. **Add the EE statement** and **Add the POPIA line** each put the standard wording in the advert under Benefits, for free. **Add the reasonable-accommodation line** opens an empty line, because you write that one yourself. You can also add or remove the two standard texts on the **Description** tab, under **Locked legal blocks**. Click **Save changes** to keep your edits.
+
+**Be careful with Re-score.** It gives new scores, but it also writes a new text from the brief. A window asks first. Choose **Replace and re-score** to go ahead (one run), or **Keep my text** to change nothing and pay nothing. If you're happy with your own words, keep your text.
+
+![[recruiter-17-09-re-score-asks-first.webp]]
+*Re-score asks before it replaces your text.*
 
 Click **See it as a candidate** to read the draft the way an applicant would. Click **Back to my view** to return.
 
@@ -125,13 +132,24 @@ Not sure which angle works best? Click **Three variations**, fill in the brief, 
 Every draft you write is kept. Open the **Drafts** tab to find one again. Search by name, or use the chips: **All**, **Ready to post**, **Mine**, **Favourites**, **Templates**, **Needs work**, **Bias flags** and **Used in a job**.
 
 - **Favourites** are drafts you starred so you can find them fast.
-- **Templates** are drafts your team saved for everyone to start from. Only the person who saved a template can change it. To use one, make a draft from it, then create the job from that draft.
+- **Templates** are drafts your team saved for everyone to start from.
 - **Used in a job** shows the drafts that already became jobs.
 
 A draft is private. Only you can see it until you create a job from it.
 
+Three free buttons on an open draft or template help you reuse your work:
+
+- **Rename** gives the draft a name you can find again. The job title in the text stays the same.
+- **Save as a template** saves a separate copy for your whole team. Your own draft stays as it is.
+- **Use template** shows on an open template. It makes a draft of your own, with "(copy)" after the name, and opens it. The template doesn't change. Then click **Edit the brief** to change what's different, such as the place and the pay.
+
+Only the person who saved a template can rename it. If you have no drafts of your own yet, your team's templates don't show. Save a first brief with **Save brief, generate later**, then open the **Drafts** tab again.
+
+![[recruiter-17-10-open-template.webp]]
+*An open template, with the Use template button.*
+
 ![[recruiter-17-06-drafts-tab.webp]]
-*The Drafts tab, with the filter chips, the search box and one starred draft.*
+*The Drafts tab, with the filter chips, the search box, two starred drafts and a template.*
 
 ## Step 6 — Use the description in a job
 
@@ -152,13 +170,13 @@ The job gets a copy. If you change the draft afterwards, the job doesn't change.
 - **Fill in the skills.** A brief with real must-have skills gives a much better description than a title alone.
 - **Show a salary range.** "Market related" puts good candidates off.
 - **Fix the bias flags before you post.** One click on **Boost inclusivity** or the suggested fix is usually enough.
-- **Save your best adverts.** A strong draft for a role you fill often saves time next month.
+- **Save your best adverts as templates.** A strong draft for a role you fill often saves your whole team time next month.
 
 ## Checklist
 
 - [ ] You've written a brief with the industry, title, seniority and at least one must-have skill
 - [ ] You've generated a draft and edited it in your own words
-- [ ] You've cleared the bias flags and re-scored after editing
+- [ ] You've cleared the bias flags, and you know that Re-score replaces your text
 - [ ] You've added the EE statement and POPIA line if the side panel asks for them
 - [ ] You know how to improve an existing advert with Import & enhance
 - [ ] You can find your drafts and team templates on the Drafts tab
@@ -174,7 +192,8 @@ The job gets a copy. If you change the draft afterwards, the job doesn't change.
 | 4 | Import & enhance | Jobs → AI Writer → Import & enhance |
 | 5 | Three variations | Jobs → AI Writer → Three variations |
 | 6 | Drafts, favourites and templates | Jobs → AI Writer → Drafts |
-| 7 | Use in a job | Jobs → AI Writer → a draft → Brief |
+| 7 | Rename, Save as a template, Use template | Jobs → AI Writer → a draft or template |
+| 8 | Use in a job | Jobs → AI Writer → a draft → Brief |
 
 ## Next chapter
 

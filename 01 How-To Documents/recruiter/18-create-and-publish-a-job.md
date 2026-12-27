@@ -2,7 +2,7 @@
 title: "Chapter 18 — Create and publish a job"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, jobs, posting, create-job, compliance, seo, publishing]
 status: active
 user-types: [recruiter]
@@ -83,6 +83,21 @@ The create pane has these tabs. Fill in what's relevant and skip what isn't:
 - **Save draft** (or Ctrl/⌘ S) saves the job only when there are no **blockers** left. A blocker is something required that is still missing. Unless your firm has changed the minimums, you need at least 5 key responsibilities, 5 required skills, 1 qualification and 1 experience requirement, plus the POPIA and background check consents on **Compliance**. If anything is missing, Save shows you the list.
 - **Until you save, your work is kept as you type.** It comes back when you open the pane again. Only you can see it, and it is deleted if you leave it untouched for 24 hours.
 
+### Settings that are only recorded for now
+
+The job saves these settings, but the app doesn't act on them yet. Do these tasks by hand:
+
+| Setting | Tab | What to do instead |
+|---|---|---|
+| **Close early when applications reach** | Apply | Close the job yourself when you have enough applications |
+| **Screening questions** | Apply | Applicants aren't asked them. Set up screening another way ([[01 How-To Documents/recruiter/20-set-up-screening-for-a-job\|Chapter 20]]) |
+| **Competency test required before screening** | Apply | Send the test yourself |
+| **Who should be notified** | Apply | Tell the hiring team and the client yourself |
+| **Acknowledgement** | Apply | This message isn't sent when someone applies |
+| **Application Form** | Apply | Only the Sebenza CV is collected. Ask for anything else yourself |
+| **Re-apply Rules** | Apply | Look for repeat applicants yourself |
+| **Pipeline stages** | Publishing | The applications board keeps its own stages |
+
 ### External application
 
 If the client wants applications on their own careers site, choose **External site** as the application method and paste the **External URL**. Candidates who click Apply go to the client's site.
@@ -111,7 +126,7 @@ Click **Publish…**. The **Publish** sheet checks, line by line:
 - **Approval** — if your team needs approval for job posts, the job is **Held for your team's approval** until a manager signs it off. To set this up and approve jobs, see [[01 How-To Documents/recruiter/21-set-up-and-run-approvals|Chapter 21 — Set up and run approvals]].
 - **Plan limit** — whether you have room on your plan.
 - **Reference number** — a live job needs one, so save the draft first.
-- **Client sign-off** — if you asked the client to sign off, the job waits for it.
+- **Client sign-off** — if you asked the client to sign off, the job waits for it. To ask, save the job with a client on it, then click **Send to client…** under **Actions**. The client gets a private link by email and answers **Approve** or **Request changes**. The link stops after the closing date, or after 30 days if the job has no closing date. It never works for more than 90 days.
 
 Some jobs may be held at **Pending review** for a Sebenza Hub check before going live. A held job is reported as **Submitted for review**, never as live. It goes live once it is approved.
 
@@ -136,7 +151,7 @@ Once the job is live, follow it from the Jobs page. Statuses, closing dates and 
 
 - **One job per role.** Don't combine "Senior Dev OR Tech Lead" into one post. Make two.
 - **Show the salary.** Visible ranges filter out people whose expectations don't fit. If you must hide it, record why.
-- **Use screening questions.** One well-chosen question, such as "Do you have the right to work in South Africa?", saves hours. [[01 How-To Documents/recruiter/20-set-up-screening-for-a-job|Chapter 20]] covers screening.
+- **Note your screening questions.** For now they're a checklist for your team, because applicants aren't asked them yet. [[01 How-To Documents/recruiter/20-set-up-screening-for-a-job|Chapter 20]] covers the ways to screen that work today.
 - **Fill in Getting there.** For shift and entry-level roles, transport and taxi times decide whether people can take the job.
 - **Edit the AI draft.** Experienced candidates spot generic AI text instantly.
 
@@ -145,7 +160,7 @@ Once the job is live, follow it from the Jobs page. Statuses, closing dates and 
 - [ ] You've linked the job to the right client
 - [ ] You've written the description (with the AI Writer or Paste text) and edited it
 - [ ] You've set the salary range and decided whether to show it
-- [ ] You've added at least one screening question
+- [ ] You know which settings are only recorded for now
 - [ ] You've cleared the Wording, Legality and Structure checks
 - [ ] You've saved the draft with no blockers left
 - [ ] You've previewed the job before publishing

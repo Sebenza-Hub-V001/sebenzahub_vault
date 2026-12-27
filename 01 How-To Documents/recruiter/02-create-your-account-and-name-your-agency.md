@@ -2,7 +2,7 @@
 title: "Chapter 2 — Create your account and name your agency"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, signup, login, magic-link, onboarding, firm-name]
 status: active
 user-types: [recruiter]
@@ -16,7 +16,7 @@ This chapter walks you through creating a Recruiter account: you sign up, choose
 
 ## Where it lives
 
-- **Sign up:** [https://www.sebenzahub.co.za/get-started](https://www.sebenzahub.co.za/get-started) (it opens the live sign-up page at `/get-started-live`). You can also click **Get Started** on the home page.
+- **Sign up:** [https://www.sebenzahub.co.za/get-started](https://www.sebenzahub.co.za/get-started) (it opens the live sign-up page at `/get-started-live`). You can also click **Start free** at the top right of the home page.
 - **Log in:** [https://www.sebenzahub.co.za/login](https://www.sebenzahub.co.za/login)
 - **Choose your role and name your firm:** `/onboarding`, which opens the first time you sign in.
 
@@ -32,16 +32,18 @@ You need:
 
 Open the sign-up page: [https://www.sebenzahub.co.za/get-started](https://www.sebenzahub.co.za/get-started)
 
+Above the form, the page lists **Three ways in**, for Individuals, Recruiters and Businesses. You don't choose there. You choose your role in Step 3.
+
 Fill in the short form:
 
-1. **First Name**
+1. **First name**
 2. **Surname**
 3. **Email address**
-4. Tick the **POPIA consent box**. It says you agree that Sebenza Hub may process your personal information, including AI-assisted matching, scoring and hiring recommendations, under the Protection of Personal Information Act. You can withdraw this consent later in your settings. The button stays greyed out until you tick it.
+4. Tick the **POPIA consent box**. It says you agree that Sebenza Hub may process your personal information, including AI-assisted matching, scoring and hiring recommendations, under the Protection of Personal Information Act. You can withdraw this consent later in your settings. Without the tick, the page says "Tick the consent box to create your account."
 
-Click **Get Started Free**. There is no password and no credit card. Sebenza Hub uses a **magic link**: you click a link in your email instead of typing a password. There is no password to leak or forget.
+Click **Create my free account**. There is no password and no credit card. Sebenza Hub uses a **magic link**: you click a link in your email instead of typing a password. There is no password to leak or forget.
 
-> **Already have an account?** Use **Log In** at [https://www.sebenzahub.co.za/login](https://www.sebenzahub.co.za/login) instead. Enter your email and click **Send Magic Link**. If the email is not registered yet, the login page sends you to the sign-up form with your email already filled in. If your company uses single sign-on, click **Sign in with company SSO** instead.
+> **Already have an account?** Use **Log In** at [https://www.sebenzahub.co.za/login](https://www.sebenzahub.co.za/login) instead. Enter your email and click **Send my sign-in link**. If the email is not registered yet, the login page sends you to the sign-up form with your email already filled in. If your company uses single sign-on, enter your email and click **Sign in with company SSO** instead.
 
 ![[ch02-signup-landing-page.png]]
 
@@ -59,7 +61,7 @@ Click **Get Started Free**. There is no password and no credit card. Sebenza Hub
 
 ## Step 2 — Click the magic link
 
-A green note confirms the link was sent. Check your inbox. The email from Sebenza Hub should arrive within a minute or two. If it doesn't, check your spam folder. Agency mail systems sometimes hold automated mail in quarantine.
+A green note says **Magic link sent to**, followed by your email address. Check your inbox. The email from Sebenza Hub should arrive within a minute or two. If it doesn't, check your spam folder. Agency mail systems sometimes hold automated mail in quarantine.
 
 The email is titled **Sign in to Sebenza Hub**. Click the **Sign in** button in the email (or paste the link under it into your browser). It opens in your browser and signs you in.
 
@@ -160,7 +162,7 @@ Chapter 5 walks through the agency side of the Profile page, and Chapter 6 your 
 
 ## What to do if sign-up fails
 
-- **The Get Started Free button is greyed out.** Fill in all three fields and tick the POPIA box.
+- **You see "Tick the consent box to create your account."** Tick the POPIA box, then click **Create my free account** again.
 - **You see "Please enter a valid email address, like name@example.com."** There is a typing mistake in the email address. No link was sent. Fix the address and try again.
 - **No magic link arrived after five minutes.** Check spam, then request a new link. If still nothing, your agency's mail server may be blocking it. Ask your IT person to allow mail from Sebenza Hub.
 - **The link says it has expired.** Request a new one. Links last 15 minutes and stop working shortly after you use them.

@@ -2,7 +2,7 @@
 title: "Multi-Tenancy (Organizations)"
 type: concept
 created: 2026-04-07
-updated: 2026-12-18
+updated: 2026-12-27
 tags: [architecture, multi-tenancy, organizations, teams]
 sources: [repo-audit-2026-04-07]
 status: active
@@ -40,7 +40,7 @@ Links users to organizations with a role.
 |-------|-------------|
 | `userId` | FK to users |
 | `organizationId` | FK to organizations |
-| `role` | "owner", "admin", "manager", "viewer", "recruiter" |
+| `role` | "owner", "admin", "member", "recruiter", "hiring_manager" (only owner and admin have extra rights; "viewer" is no longer offered) |
 
 **Constraint:** UNIQUE(userId, organizationId) — one membership per user per org.
 

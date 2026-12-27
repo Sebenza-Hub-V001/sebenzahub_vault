@@ -2,7 +2,7 @@
 title: "Chapter 15 — Log client calls"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, clients, call-notes, follow-ups, relationships]
 status: active
 user-types: [recruiter]
@@ -56,11 +56,13 @@ That note captures the commitment, the context, the warning and the date. In thr
 
 ## 2. Log a call fast
 
-On a busy calling day, use **Quick Log** instead. Fill in the **Contact name**, an optional phone number, the **Outcome** and a **Quick note**. Tick **Follow-up** (and pick a date) or **Share with firm** if you need to, then click **Log Call**.
+On a busy calling day, use **Quick Log** instead. Fill in the **Contact name**, an optional phone number, the **Outcome** and a **Quick note**. Pick **Client** as the contact type and a **Client record** box appears, so the call is filed on that client's timeline. Leave it empty for a prospect who isn't in your book yet. It doesn't appear for **Hiring Manager**, so choose **Client** for a client's hiring manager too.
+
+Tick **Follow-up** or **Share with firm** if you need to, then click **Log Call**. A follow-up starts on tomorrow's date and always needs one: **Log Call** stays grey while the date is empty.
 
 ## 3. Log a call from the client's record
 
-You can also log a call straight from a client: open the client and click **Log call** ([[01 How-To Documents/recruiter/11-work-with-a-client-record|Chapter 11 — Work with a client record]]). It goes on the client's timeline and shows on the **Calls** tab too.
+You can also log a call straight from a client: open the client and click **Log call** ([[01 How-To Documents/recruiter/11-work-with-a-client-record|Chapter 11 — Work with a client record]]). You pick the outcome, add the minutes if you reached the person, and type what was said. It goes on the client's timeline and shows on the **Calls** tab too. This form has no follow-up. If you promised something, open the note on the **Calls** tab, click **Follow-up** and set the date.
 
 ## 4. Follow up on what you promised
 
@@ -82,7 +84,7 @@ When the list is empty it says **All caught up!**
 
 - **Objections**: click **Log Objection** to record an objection you heard: its **Category** (such as Salary / Compensation, Timing / Notice Period or Counter Offer), the **Objection** itself, the **Contact Type** and **Your Rebuttal (optional)**. Mark how it went later: Pending, Overcame, Partial or Lost.
 - **Playbooks**: click **Create Playbook**, describe a **Scenario**, and the AI writes a step-by-step call script with branching. This needs your AI consent.
-- **Sentiment**: how a contact's mood has changed across all your calls with them.
+- **Sentiment**: how a contact's mood has changed across all your calls with them. Type a name or pick a quick contact, then read the bars from left to right. Each bar is one call: the better the mood, the taller the bar.
 - **Analytics**: **Total Calls**, **Minutes Connected**, **Unique Contacts**, **Avg Rating**, **Day Streak** and **Follow-up Rate**, plus call outcomes, top contacts and daily activity for the last 30 days.
 - **AI Coach**: click **Analyze My Calls** for coaching on your own calls: a performance score, strengths, areas to improve and patterns. You need at least 3 call notes of your own first.
 

@@ -2,7 +2,7 @@
 title: "Role-Based Access Control (RBAC)"
 type: concept
 created: 2026-04-07
-updated: 2026-04-07
+updated: 2026-12-27
 tags: [rbac, permissions, security, roles]
 sources: [repo-audit-2026-04-07]
 status: active
@@ -43,12 +43,13 @@ For Recruiters and Businesses who work in teams. Set on `memberships.role`.
 
 | Role | Level | Description |
 |------|-------|-------------|
-| Owner | Highest | Full control, cannot be removed |
-| Admin | High | Administrative access |
-| Manager | Medium | Team management |
-| Recruiter | Medium | Limited to recruitment functions |
-| Viewer | Low | Read-only access |
-| Member | Default | Standard team member |
+| Owner | Highest | Created the firm. Everything an Admin can do, and cannot be removed |
+| Admin | High | Everything a Member can do, and manages the firm's details and team |
+| Member | Default | Works on jobs, candidates, interviews and offers. Cannot invite people or change the firm's details |
+| Recruiter | Same as Member | For the people who fill jobs |
+| Hiring Manager | Same as Member | For the people you hire for |
+
+These are the roles an owner or admin can give a teammate (`shared/team-roles.ts`). Only **Admin** gives extra rights today. **Viewer**, **Read-only** and **Coordinator** are no longer offered, but an old membership can still hold one. No role on offer is read-only.
 
 ## Granular Permissions
 

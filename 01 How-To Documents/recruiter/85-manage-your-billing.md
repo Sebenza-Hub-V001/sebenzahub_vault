@@ -2,7 +2,7 @@
 title: "Chapter 85 — Manage your billing"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, billing, plans, invoices, credits, expenses, tax]
 status: active
 user-types: [recruiter]
@@ -30,7 +30,7 @@ It has these tabs:
 | **Overview** | Your plan, billing interval, next renewal date, and your usage against each monthly limit. Pause, resume or cancel your plan here. |
 | **Invoices** | Every invoice to download, with VAT for SARS |
 | **Payments** | Your cards on file (**Add Method**), your billing details and your billing email preferences |
-| **Credits** | Your credit balance, credit packs to buy, and every credit transaction |
+| **Credits** | Your own general credits, and every credit transaction |
 | **Expenses** | Other recruitment costs you want to track next to your Sebenza Hub spend |
 | **Health Score** | How healthy your account's spending and usage look |
 | **Budget** | Set a budget and see how you're tracking against it |
@@ -111,17 +111,18 @@ Invoices are issued automatically and are SARS-compliant. Below the list, **Subs
 
 ## 6. Buy credits
 
-1. Open **Credits**. You see your **Credit Balance**, **Lifetime Earned** and **Lifetime Spent**.
-2. Under **Credit Packs**, pick a pack. Each shows its credits, price and price per credit. Click **Buy Now** (or **Buy Credits** at the top).
-3. You're taken to the secure payment page. Your credits arrive once payment goes through.
-4. **Transaction History** lists every credit in and out.
+The credits you can buy are **Candidate Credits**. Each one adds 1 candidate after the month's **Candidate Uploads** are used up, and the whole team shares them.
 
-**Candidate credits** are separate. Click the **Candidate Credits** figure at the top of the page to buy more. They go into your firm's shared wallet, so the whole team can use them.
+1. Click the **Candidate Credits** figure at the top of the page. The packs open: 100 credits for R49, 500 for R199 and 2 000 for R699.
+2. Pick a pack. You're taken to the secure payment page.
+3. Your credits arrive once payment goes through.
+
+The **Credits** tab shows your own general credits: your **Credit Balance**, **Lifetime Earned** and **Lifetime Spent**, with every credit in and out under **Transaction History**. There are no packs of these for sale. They don't raise a monthly limit or add candidates.
 
 Have a promo code? Open **Intelligence**, type it under **Redeem Promo Code**, click **Validate**, then **Redeem Now**.
 
-![[recruiter-85-06-credit-packs.webp]]
-*The credit packs you can buy. 1: Buy Now.*
+![[recruiter-04-09-candidate-credit-packs.webp]]
+*The Candidate Credits packs, opened from the figure at the top of the Billing page.*
 
 ## 7. Track your other recruitment costs
 
@@ -172,7 +173,7 @@ Sebenza Hub takes payment in **ZAR** through Peach Payments, a South African pay
 - [ ] You know to **Pause** instead of cancelling in a quiet month
 - [ ] Your billing name, email and address are set on **Payments**
 - [ ] Usage alerts are on
-- [ ] You know how to buy credits and candidate credits
+- [ ] You know how to buy Candidate Credits
 - [ ] You log your other recruitment costs on **Expenses**
 - [ ] You've looked at the **Tax Hub** for this tax year
 
@@ -185,7 +186,7 @@ Sebenza Hub takes payment in **ZAR** through Peach Payments, a South African pay
 | 3 | Pause, resume and cancel | Billing → Overview |
 | 4 | Invoices | Billing → Invoices |
 | 5 | Cards and billing preferences | Billing → Payments |
-| 6 | Credit packs, candidate credits and promo codes | Billing → Credits, Intelligence |
+| 6 | Candidate Credits, your credit balance and promo codes | Billing → Credits, Intelligence |
 | 7 | Expenses | Billing → Expenses |
 | 8 | Tax summary | Billing → Tax Hub |
 

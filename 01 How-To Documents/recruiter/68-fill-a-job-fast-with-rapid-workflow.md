@@ -2,7 +2,7 @@
 title: "Chapter 68 — Fill a job fast with Rapid Workflow"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, rapid-workflow, automation, shortlisting, high-volume]
 status: active
 user-types: [recruiter]
@@ -129,7 +129,7 @@ Many agencies charge a **rapid placement premium** for urgent roles. The client 
 
 - For rules that run by themselves, see [[01 How-To Documents/recruiter/67-automate-your-daily-tasks|Chapter 67 — Automate your daily tasks]].
 - To predict a candidate's likely success and acceptance, see [[01 How-To Documents/recruiter/71-use-predictions-and-candidate-feedback|Chapter 71 — Use predictions and candidate feedback]].
-- To have a client's hiring manager review candidates by link, see [[01 How-To Documents/recruiter/16-work-with-clients-in-the-manager-portal|Chapter 16 — Work with clients in the Manager Portal]].
+- To have a client's hiring manager review candidates (they need a Sebenza Hub login), see [[01 How-To Documents/recruiter/16-work-with-clients-in-the-manager-portal|Chapter 16 — Work with clients in the Manager Portal]].
 - To earn trust badges and move up to Platinum, see [[01 How-To Documents/recruiter/06-complete-your-own-profile-and-get-verified|Chapter 6 — Complete your own profile and get verified]].
 
 ## Checklist

@@ -2,7 +2,7 @@
 title: "Chapter 53 — Get the pay right"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, offers, salary-benchmarking, salary-calculator, paye, acceptance-predictor, compare-offers]
 status: active
 user-types: [recruiter]
@@ -35,6 +35,8 @@ Open the **Pay** tab. It answers one question: is every live offer lawful and in
 - **The book's pay** sums it up: the typical place up the band, how many offers are **Below the minimum wage**, how many are **Outside the band**, and how many have **No template, so no band**.
 - **Where each live offer sits** lists every live offer with its package, its band and its place in the band, from 0% (the band's lowest) to 100% (its highest). Offers under the floor come first, then those outside the band.
 
+Each offer is checked against R30.23 an hour, or R5 241 a month, the national minimum wage from 1 March 2026.
+
 Each problem row carries its fix: **Change the pay**, or **Edit the band** when the band itself is wrong (Chapter 51).
 
 ![[recruiter-53-01-offers-pay-tab.webp]]
@@ -53,6 +55,8 @@ To add one, click **Add Benchmark** and fill in:
 - **Salary Percentiles (ZAR Annual)** — the minimum, the 25th percentile, the **Median** (required), the 75th percentile and the maximum.
 - **Sample Size** — how many salaries the numbers come from.
 
+Type the job title exactly as it is on your offers, because the page matches on the title. Type yearly amounts. The bin next to a benchmark deletes it at once, without asking.
+
 ![[recruiter-53-02-add-benchmark.webp]]
 *The Add New Benchmark form. 1: Median, the one salary figure you must fill in.*
 
@@ -64,18 +68,16 @@ Then use the page's tabs:
 | **Benchmarks** | Your benchmarks as a list, filtered by region and level |
 | **Compare** | One offer against one benchmark: where the offer falls on the market range and its distance from the median |
 | **Regional** | Median salaries across South African provinces |
-| **Trends** | The average market median over time, once you have history |
+| **Trends** | The average median for each industry you've added. **Salary Trend Over Time** stays empty for benchmarks you type in |
 | **Calculator** | A total compensation calculator: base, bonuses, equity and benefits |
 | **Insights** | General suggestions on offer competitiveness |
 
 The **Overall Competitiveness Score** at the top shows the share of your offers at or above the market median, against a target of 75%. Offers below the 25th percentile sit in the risk zone.
 
-> [!screenshot] Screenshot needed: Benchmarking Compare
-> **Screen:** /dashboard/recruiter/offers?tab=pay-tools&pay=benchmarking&bm=compare
-> **Show:** The Benchmarking **Compare** tab with a demo offer and a benchmark picked, showing the **Market Position Analysis**: the offer's place on the range and its distance from the median.
-> **Highlight:** The **Market Position Analysis**.
-> **Data:** demo data only
-> **Not taken yet:** this page does not open in the current app once a benchmark is saved.
+Two things on this page aren't your own numbers, so don't quote them to a client: the line **3.2% vs last quarter**, and the percentages on **Insights**.
+
+![[recruiter-53-06-benchmarking-compare.webp]]
+*One offer against one benchmark on the Compare tab. 1: the offer. 2: the benchmark. 3: Market Position Analysis.*
 
 ## Step 3 — Work out take-home and cost to company
 
@@ -92,7 +94,7 @@ The **Salary Calculator (ZA)** uses the 2026/2027 tax year rates (1 March 2026 t
 
 ## Step 4 — Sense-check with the Predictor
 
-The **Predictor** (**Offer Acceptance Predictor**) is an AI estimate of whether an offer will land. Because it sends offer details to an AI model, it sits behind a consent card. Read it and click **I Consent** to use it, or **Decline**. It never scores a person on a list.
+The **Predictor** (**Offer Acceptance Predictor**) is an AI estimate of whether an offer will land. Because it sends offer details to an AI model, it sits behind a consent card. Read it and click **I Consent** to use it, or **Decline**. It needs the Growth plan or higher. Leave out ID numbers, health details and other private facts.
 
 To run a prediction, open **Predict**:
 
@@ -100,12 +102,14 @@ To run a prediction, open **Predict**:
 2. Describe the candidate under **Candidate Profile** and the package under **Offer Details**. Add **Market Context** and any **Competing Offers** if you know them.
 3. Click **Predict Acceptance**.
 
-The result, **Will They Accept?**, shows a probability with its **Positive factors**, **Risk factors** and **Suggestions**.
+The result shows a percentage with **In Your Favour**, **Risk Factors** and **How to Improve Your Odds**. Each prediction uses one run of your plan.
 
 ![[recruiter-53-04-offer-predictor.webp]]
 *A prediction for one offer. 1: the chance that the candidate accepts.*
 
-The Predictor has more tabs for deeper work: **Overview**, **Batch** (up to 10 offers at once), **What-If** (change salary, benefits or work arrangement and see the effect), **Negotiate**, **X-Ray**, **CTC Calc**, **Counter Intel** (what the candidate's current employer may counter with), **Insights**, **Analytics** and **History**.
+The Predictor has more tabs for deeper work: **Overview**, **Batch** (up to 10 offers at once), **What-If** (change salary, benefits or work arrangement and see the effect), **Negotiate**, **X-Ray**, **CTC Calc**, **Counter Intel** (what the candidate's current employer may counter with), **Insights**, **Analytics** and **History**. **CTC Calc** still uses the 2024/25 tax rates, so use the Salary Calculator for any amount you tell a candidate.
+
+Each offer also has its own **AI estimate** tab. It reads the terms of that offer only, and sends nothing about the candidate.
 
 Use it as a sense check, not a gate. You and the client make the decision.
 

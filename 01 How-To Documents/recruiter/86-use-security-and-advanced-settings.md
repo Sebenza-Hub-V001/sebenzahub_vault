@@ -2,7 +2,7 @@
 title: "Chapter 86 — Use security and advanced settings"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, settings, security, popia, api-keys, webhooks, ai-autopilot, candidate-experience, white-label]
 status: active
 user-types: [recruiter]
@@ -137,6 +137,8 @@ The **Candidate Scoring Engine** has eight sliders, from 0 to 50 each: **Skills 
 - **Auto-Shortlist** — move high-scoring candidates to the shortlist. Set the **Min score** (85% to start with).
 - **Auto-Screen** — run AI screening on candidates above the threshold. Set the **Min score** (70% to start with).
 - **Auto-Reject** — reject candidates below the threshold. Set the **Max score** (30% to start with).
+
+> **Saved, but not used yet.** Sebenza Hub keeps what you choose on this tab, but nothing acts on it today. No candidate is shortlisted, screened or rejected because of these scores. The rules that do work today are the ones in Chapters 20 and 33, and those never reject anyone without a person's decision.
 
 A coloured bar underneath shows the bands: **Reject**, **Review**, **Screen** and **Shortlist**.
 

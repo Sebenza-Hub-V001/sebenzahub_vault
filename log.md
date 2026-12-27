@@ -2,7 +2,7 @@
 title: "Activity Log"
 type: overview
 created: 2026-04-07
-updated: 2026-12-21
+updated: 2026-12-27
 tags: [log, maintenance]
 status: active
 ---
@@ -846,3 +846,11 @@ status: active
 - Pages touched: all chapters under `01 How-To Documents/`, the three manual indexes, [[01 How-To Documents/index]], [[index]], [[Sync log]], [[02-concepts/public-help-pages]], [[03-workflows/recruiter-journey]], [[08-questions/subscription-plans]], [[08-questions/trust-tier-calculation]], [[17. Features/In-App Activation Checklist]]
 - New pages: 56 recruiter chapters (43 split out, 13 new)
 - Checks: cross-site lint clean on both layers; no broken note links in the manuals; no real client data in note text; `updated: 2026-12-21` on every changed note.
+
+## [2026-12-27] docs | Recruiter notes synced to the new How-To guides
+- Source of truth: `Sebenza_Hub_Claude_V2` `origin/claude/build-sebenza-hub-website-559Nz` at `93beebaa7` (previous sync `442af88ec`), the recruiter guides for chapters 1 to 57. Read only; the local app checkout was not touched.
+- What changed: 52 recruiter chapters corrected against their guides; 5 later chapters (58, 67, 68, 85, 86) and 4 concept and workflow notes that repeated an old fact. Full list in [[Sync log]].
+- Pictures: 79 replaced and 48 new, demo data only.
+- Pages touched: recruiter chapters 1 to 26, 28 to 30, 32 to 34, 36 to 46, 48, 50 to 58, 67, 68, 85, 86, [[03-workflows/recruiter-journey]], [[03-workflows/business-journey]], [[02-concepts/rbac]], [[02-concepts/multi-tenancy]], [[index]], [[Sync log]]
+- New pages: none
+- Checks: no broken note links; no new cross-site leaks (`02-concepts/ai-features` and `02-concepts/compliance` still link to `04-standards/sa-national-ai-policy`, as before); no real client data; `updated: 2026-12-27` on every changed note. Chapter 68 keeps its 3 screenshot placeholders.

@@ -2,7 +2,7 @@
 title: "Recruiter Journey: The Complete Agency Experience"
 type: concept
 created: 2026-04-07
-updated: 2026-12-21
+updated: 2026-12-27
 tags: [workflow, recruiter, journey, placement, revenue, analytics, compliance, brand]
 sources: [repo-audit-2026-04-07, recruitment-features-2026-04-07, recruiter-journey-gap-analysis, code-review-2026-12-17]
 status: active
@@ -88,7 +88,8 @@ Profile (`profile`)
 Trust tier from 7 badges (records, not claims):
   Identity Verified · LinkedIn Verified · B-BBEE Certified · Client Endorsed ·
   Placement Proven (10 recorded placements) · Retention Star (85%+ past 90 days) ·
-  Response Champion (no earning rule yet)
+  Response Champion (80% of candidate messages in the app answered
+  within 1 working day, 10 or more messages in 90 days)
   Bronze 0–2 · Silver 3–4 · Gold 5 · Platinum 6–7
 ```
 
@@ -98,10 +99,11 @@ The DNA Card, Reputation Score, Profile Coach and recruiter benchmark from the A
 
 ```
 Clients (`clients`) → add a client, contacts, engagement terms
-  (fee %, payment terms, guarantee type and days)
+  (fee %, payment terms, exclusivity)
   Tabs include Board (old client-pipeline) and Calls (old call-notes)
     ↓
-Fee %, terms and guarantee defaults: Profile → Agency → Fees
+Fee %, terms and standard guarantee for the agency page: Profile → Agency → Fees
+  (not copied to a placement, which starts at free replacement and 90 days)
 ```
 
 ## Step 4: Post jobs
@@ -152,7 +154,8 @@ Scheduling (`scheduling`) → Today, Interviews, Booking links, Feedback, Result
 Interview Kits (`interview-kits`) → kits linked to postings, AI Questions
 Video Interviews (`video-interviews`) → async and live; Video Analysis
 Scorecards (`scorecards`) → calibration, bias
-Client feedback → Manager Portal → "Ask a client to review" (by link, consented candidates only)
+Client feedback → Manager Portal → "Ask a client to review"
+  (the reviewer needs a Sebenza Hub login; consented candidates only)
 ```
 
 ## Step 8: Make an offer
@@ -175,10 +178,11 @@ Accepted → "Create the placement" (opens Placements with the record slip fille
 Placements (`placements`) → Today, Placements, Money, Guarantees, Billings, Submissions
   ├─ Record a placement (fee, guarantee, start date)
   ├─ Recorded in error → Void placement (reason kept; leaves every count; only with no invoice or payment)
-  ├─ Confirm the start → invoice is raised
+  ├─ Started ticks by itself on the start date; you raise the invoice yourself
+  │    (Sebenza Hub records it but doesn't send it)
   ├─ Guarantee: free replacement, full refund, pro-rata credit or refund
   ├─ Check-ins at day 7, 30 and 60; Mark the guarantee passed / Record a fall-off
-  └─ Sage or Xero sync from agency settings
+  └─ No accounting sync yet: compare Money with your own books each month
     ↓
 Analytics → KPIs (placements, revenue, time to fill, funnel, team)
 ```
@@ -245,7 +249,7 @@ See [[02-concepts/compliance]].
 ## Supporting infrastructure
 
 - **Billing** (`billing`) — plan, payment, invoices and usage. See [[02-concepts/billing-system]].
-- **Settings** (`settings`) — team and roles, integrations, notifications (email, push and Slack).
+- **Settings** (`settings`) — team and roles, integrations (calendar, Slack, WhatsApp), notifications (email and push).
 - **Team** (`team`) — members and invitations.
 
 ## Key touchpoints with other user types
@@ -254,7 +258,7 @@ See [[02-concepts/compliance]].
 |---|---|
 | Candidate sourced | Individual job seekers |
 | Job posted for a client | Business hiring teams |
-| Candidate shared with a client | Client reviewer (by link, consented candidates only) |
+| Candidate shared with a client | Client reviewer (with a login, consented candidates only) |
 | Offer extended | Individual (candidate) and client (approval) |
 | Placement recorded | Client (invoice) |
 | Platform moderated | Sebenza Hub admin team |

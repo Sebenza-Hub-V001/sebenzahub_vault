@@ -2,7 +2,7 @@
 title: "Sync log"
 type: overview
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [sync, maintenance]
 status: active
 ---
@@ -12,6 +12,18 @@ status: active
 One entry per vault sync against the Sebenza Hub app code (`Sebenza_Hub_Claude_V2`). The newest entry is at the top. The **app commit** is the last commit read; the next sync starts from it. Full details of each sync are in the activity log (`log.md`).
 
 > **Branch tracked:** from 2026-12-21 syncs read the app's **GitHub default branch**, `claude/build-sebenza-hub-website-559Nz` (Wes's choice). Earlier entries read `main`.
+
+## 2026-12-27 (new How-To guides): app commit `93beebaa7`
+
+- **Branch read:** `origin/claude/build-sebenza-hub-website-559Nz` at `93beebaa7` (2026-12-27 16:13). Previous sync: `442af88ec`. This sync covers the **recruiter How-To guides** in the app (chapters 1 to 57, updated on 27 December). It is not a check of every app change since the last sync.
+- **How it was done:** the notes keep their names, headings and links. Wrong or missing facts were corrected against the guides, and pictures were swapped only where the screen changed. The guides were compared by their changes, their limits lists and the doubtful facts, not read word for word.
+- **Recruiter chapters changed (52):** 1 to 26, 28 to 30, 32 to 34, 36 to 46, 48 and 50 to 57. Chapters 27, 31, 35, 47 and 49 did not change.
+- **Later chapters that repeated an old fact (5):** 58 and 67 (Slack is set under **Settings → Integrations**), 68 (a client's reviewer needs a login), 85 (only Candidate Credits are for sale) and 86 (the AI Autopilot settings are saved but nothing uses them yet). Chapters 58 to 90 have no guide in the app yet.
+- **Also changed:** [[03-workflows/recruiter-journey]], [[03-workflows/business-journey]], [[02-concepts/rbac]], [[02-concepts/multi-tenancy]] (team roles as they are today), [[index]].
+- **Biggest corrections:** what the app records but does not send (invoices, offer letters, onboarding messages, client reminders), which settings only an owner or admin can change, import limits, and which AI and automation features act by themselves.
+- **Pictures:** 127 in all, 79 replaced and 48 new, all with demo data. No longer used but kept in the folder: `recruiter-22-06-templates-and-rules.webp`, `recruiter-22-07-create-auto-posting-rule.webp`, `recruiter-85-06-credit-packs.webp`.
+- **Screenshot placeholders:** none added. The one in chapter 53 is now a real picture.
+- **Updated dates:** every note named here carries `updated: 2026-12-27`.
 
 ## 2026-12-25 (real screenshots, started): app commit `87e716a85`
 

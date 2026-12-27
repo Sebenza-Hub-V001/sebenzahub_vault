@@ -2,7 +2,7 @@
 title: "Chapter 55 — Manage guarantee periods"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, placements, guarantees, fall-offs, check-ins, retention]
 status: active
 user-types: [recruiter]
@@ -19,20 +19,20 @@ Your fee isn't safe the day the candidate starts. Most placements carry a **guar
 
 Open **Placements** in the side menu (Offer & Place) and click the **Guarantees** tab: [https://www.sebenzahub.co.za/dashboard/recruiter/placements?tab=guarantees](https://www.sebenzahub.co.za/dashboard/recruiter/placements?tab=guarantees).
 
-Your default guarantee period sits on your agency profile under **Profile → Agency → Fees** (Chapter 5).
+The guarantee period on your agency profile (**Profile → Agency → Fees**, Chapter 5) only shows on your profile. It isn't copied to new placements.
 
 ## Step 1 — Set the guarantee
 
-Your **guarantee period** isn't on the client. It's on your agency profile, and it's the same for every client unless your contract says otherwise. The options are **30 Days**, **60 Days**, **90 Days**, **6 Months**, **12 Months** or **No Guarantee**. Three months is common in South Africa.
-
-Each placement then carries its own guarantee, set when you record it (Chapter 54). The types are:
+Each placement carries its own guarantee, set when you record it (Chapter 54). The form always starts on a free replacement and 90 days, so set it to what the client signed. Three months is common in South Africa. The types are:
 
 - **Free replacement** — you run a new search for free. The fee stands; no money goes back.
 - **Full refund** — what was paid goes back.
 - **Pro-rata credit** and **Pro-rata refund** — the fee times the unused days, divided by the window. Never more than was paid.
 - **No guarantee**
 
-A guarantee runs from 1 to 365 days. Windows count calendar days from the start date, as the client's terms state.
+A guarantee runs from 1 to 365 days. Windows count calendar days from the start date, so weekends and public holidays count too.
+
+You can correct the guarantee with **Change the terms**, but only until the first invoice is raised. If a Member recorded the placement, the type is empty until an owner or admin sets it. Do that **before** you raise the invoice. Afterwards the type can't be added, and you can't mark that guarantee passed or record a fall-off on it.
 
 The longer your guarantee, the more carefully you must screen. A replacement during the guarantee costs you a whole search for no fee.
 
@@ -57,7 +57,9 @@ Click **Check in with [name]**. In the **Check in** slip:
 2. Write what they said under **In their words**.
 3. Click **Record the check-in**.
 
-A check-in records the conversation. It reaches nobody and changes nothing else.
+A check-in records the conversation. It reaches nobody and changes nothing else. You can't change or delete it, and everyone who can open the placement can read it, so leave out health and other private details.
+
+Sebenza Hub doesn't remind you when a check-in is due. Look at this card every week, and put the calls in your own calendar.
 
 ![[recruiter-55-02-check-in-slip.webp]]
 *The Check in slip. 1: How they are.*
@@ -66,16 +68,25 @@ A check-in records the conversation. It reaches nobody and changes nothing else.
 
 When the window ends, click **Mark it passed** on the row. The **Mark the guarantee passed** slip confirms that the window is over and the fee reads safe from today. Click **Mark passed**.
 
+Phone the client first and make sure the person is still in the job. A guarantee you've marked passed can't be opened again. Only an owner or admin can do this, and Sebenza Hub never does it by itself.
+
 ## Step 5 — Record a fall-off
 
-If the person leaves inside the window, click **Record a fall-off**. Nothing ends a placement automatically; you record it from the client's notice.
+If the person leaves inside the window, click **Record a fall-off**. Nothing ends a placement automatically; an owner or admin records it from the client's notice.
 
-1. Enter the date under **Left on**.
+1. Enter the last day the person was in the job under **Left on**. The amount you owe is worked out from this date.
 2. Under **Ended by**, pick **Resigned** or **Dismissed by the client**.
 3. Pick the **Reason**: Took another job, Relocating, The role or the fit, Conduct, Health, or Another reason. A health reason is special personal information: its note is sealed, and only an owner or admin can open it, with every opening logged.
-4. Click **Record fall-off**.
+4. Read the date, the reason and the amount again, then click **Record fall-off**. **It can't be undone or changed.** Nobody outside your firm is told, so phone the client yourself.
 
-The slip tells you what the client's terms now owe: a replacement by a set date, or an amount back. The guarantee's remedy starts from there. **Fall-offs and what the terms owe** lists each one, with **Record the replacement** when you've filled the role again.
+The slip tells you what the client's terms now owe: a replacement by a set date, or an amount back. **Fall-offs and what the terms owe** lists each one until you settle it:
+
+- **A free replacement** is due within 30 calendar days. When the client has accepted the new person, click **Record the replacement** and type the name and start date. This doesn't make a new placement, and the new person gets no guarantee on this page.
+- **A refund:** pay the client from your bank first, then click **Settle** and record it. Sebenza Hub doesn't move money. The amount is never more than the payments you recorded, so record every payment before you record the fall-off.
+- **A credit note** is refused on a fee that's paid in full. Choose **Refund** and write in **Reference** that you gave a credit.
+- **The client paid nothing?** Then you owe nothing back, but the row can't be settled and stays on **Remedy owed**. Keep your own note.
+
+After a refund, the **Money** tab shows that amount as owed again. The client doesn't owe it, so don't chase it.
 
 ![[recruiter-55-03-record-a-fall-off.webp]]
 *The Record a fall-off slip. 1: what the client's terms say you owe back.*
@@ -92,12 +103,11 @@ Two more cards on the tab show how your placements hold up:
 - **Do the check-ins.** They're the best 30 minutes you'll spend on a placement.
 - **Act on "Some concerns" the same day.** Call the client and the candidate before it becomes a resignation.
 - **Mark windows passed on time.** Your fee only reads safe once you do.
-- **Record a replacement as a new placement.** Don't edit the original. Your retention numbers depend on it.
+- **Watch the replacement yourself.** If your agreement gives the new person a guarantee too, put its end date in your own calendar.
 
 ## Checklist
 
-- [ ] Your default guarantee is set on **Profile → Agency → Fees**
-- [ ] Every placement has the guarantee type and days the client agreed to
+- [ ] Every placement has the guarantee type and days the client agreed to, set before the first invoice
 - [ ] Your check-ins at day 7, 30 and 60 are done
 - [ ] You marked each guarantee passed when its window ended
 - [ ] Every fall-off is recorded with its reason
@@ -106,11 +116,11 @@ Two more cards on the tab show how your placements hold up:
 
 | # | Feature | Where |
 |---|---------|-------|
-| 1 | Default guarantee period | Profile → Agency → Fees |
+| 1 | Guarantee type and days | Placements → Record a placement, or Change the terms |
 | 2 | Open windows and what could come back | Placements → Guarantees |
 | 3 | Check-ins at day 7, 30 and 60 | Placements → Guarantees → Check in with [name] |
 | 4 | Mark the guarantee passed | Placements → Guarantees → Mark it passed |
-| 5 | Record a fall-off, Record the replacement | Placements → Guarantees |
+| 5 | Record a fall-off, Record the replacement, Settle | Placements → Guarantees |
 | 6 | Retention and the cost of your terms | Placements → Guarantees |
 
 ## Next chapter

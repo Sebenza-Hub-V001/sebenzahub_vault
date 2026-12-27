@@ -2,7 +2,7 @@
 title: "Business Journey: The Complete Employer Experience"
 type: concept
 created: 2026-04-07
-updated: 2026-12-18
+updated: 2026-12-27
 tags: [workflow, business, journey, hiring, employer, hr, vendor, compliance]
 sources: [repo-audit-2026-04-07, business-journey-gap-analysis]
 status: active
@@ -77,7 +77,7 @@ Company settings:
 Build team:
   /dashboard/business/team
   ├─ Invite HR managers, hiring managers
-  ├─ Assign roles (owner, admin, manager, viewer, recruiter)
+  ├─ Assign roles (admin, member, recruiter, hiring manager)
   ├─ Set granular permissions per role
   └─ Custom role definitions per organization
 ```

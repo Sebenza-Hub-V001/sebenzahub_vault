@@ -2,7 +2,7 @@
 title: "Chapter 1 — What Sebenza Hub does for recruiters"
 type: concept
 created: 2026-04-09
-updated: 2026-12-21
+updated: 2026-12-27
 tags: [how-to, recruiter, introduction, recruitment-path, user-types]
 status: active
 user-types: [recruiter]
@@ -48,7 +48,7 @@ There are four kinds of account on the platform. This manual covers only the Rec
 | Account | Who it is | How you meet them |
 |---|---|---|
 | **Recruiter** | You and your colleagues at the agency | Everything in this manual |
-| **Business** | Corporate hiring teams that buy your placement services | Mostly through the **Manager Portal**, where their hiring managers review the candidates you put forward. That's the only part of the Business side you'll touch. |
+| **Business** | Corporate hiring teams that buy your placement services | Mostly through the **Manager Portal**. A client's hiring manager who has a Sebenza Hub login can answer a review request that you send them, and sees only the candidates on that request. That's the only part of the Business side you'll touch. |
 | **Individual** | Job seekers and candidates | They apply to your jobs, answer your messages and give consent for their data. They have their own accounts. |
 | **Admin** | The team running Sebenza Hub itself | They switch on trials, connect platform services and help with support |
 
@@ -56,8 +56,10 @@ Inside your firm, people have different roles:
 
 - **The owner** set the firm up. The firm's plan and bill sit under the owner's account until someone else is chosen to pay.
 - **Admins** have full access to every feature, billing and settings, and can manage the team.
-- **Members** do the desk work: jobs, candidates, interviews and offers. They can't open billing or team settings.
-- **Viewers** can read jobs, candidates and reports, but can't change anything. They suit an accountant or a B-BBEE consultant.
+- **Members** do the desk work: jobs, candidates, interviews and offers. They can't manage the team, the firm's details or the firm's plan.
+- **Recruiters** and **Hiring Managers** can do the same as a Member. The name tells your team what the person is there for.
+
+Some money tasks are for the owner and admins only: changing a fee, sending an invoice, recording a payment, and setting or settling guarantee terms. Only the owner can write off a fee that will never be paid.
 
 Chapter 7 shows you how to invite people and choose their role.
 
@@ -112,7 +114,7 @@ Parts 9 to 12 cover the parallel tracks (communication, analytics, compliance, b
 - [ ] You understand that Sebenza Hub is an end-to-end agency platform, not just a sourcing tool
 - [ ] You can name the seven steps on the path from client to placement
 - [ ] You know who uses which account, and that clients meet you through the Manager Portal
-- [ ] You know the roles inside a firm: owner, admin, member and viewer
+- [ ] You know the roles inside a firm: Owner, Admin, Member, Recruiter and Hiring Manager
 - [ ] You're aware that your role locks once your firm is set up
 
 ## Features covered in this chapter

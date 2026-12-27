@@ -2,7 +2,7 @@
 title: "Chapter 23 — Add and import candidates"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, candidates, bulk-import, cv-parsing, popia]
 status: active
 user-types: [recruiter]
@@ -80,9 +80,11 @@ While you type, Sebenza Hub checks your database for the same phone number, emai
 ## 2. Add one person from a CV
 
 1. Click **Add candidate** and choose **Upload a CV**.
-2. Drop a CV on the box, or click it and choose a file. PDF or DOCX.
+2. Drop a CV on the box, or click it and choose a file. PDF, DOCX or DOC, up to 10 MB.
 3. Answer the POPIA question and tick the box.
 4. Click **Parse the CV and add**.
+
+This start doesn't check for duplicates. Search the **Database** tab for the person first.
 
 The AI reads the CV and creates the record: name, contact details, roles, education and skills. One CV makes one record. The first time you use it, Sebenza Hub asks for your AI consent, because an AI model reads the CV.
 
@@ -93,11 +95,11 @@ The AI reads the CV and creates the record: name, contact details, roles, educat
 
 Use this for a list you already keep. Click **Add candidate → From spreadsheet → Open the import wizard**, or **Import…** on the page. The **Import Candidates** wizard has four steps.
 
-1. **Upload.** Drop a CSV or Excel file (.csv, .xlsx or .xls, up to 10 MB or 10,000 rows). Not sure how to lay it out? Click **Download CSV template**. It has the columns Full Name, Email, Phone, City, Province, Source, Tags, Summary and Availability.
+1. **Upload.** Drop a CSV or Excel file (.csv, .xlsx or .xls, up to 10 MB). One import takes up to 1 000 people. The wizard lets you preview a longer list, but it doesn't import it, so split it first. Not sure how to lay it out? Click **Download CSV template**. It has the columns Full Name, Email, Phone, City, Province, Source, Tags, Summary and Availability.
 2. **Map columns.** For each column in your file, pick the field it fills, or **Ignore** it. You must map **Full Name**, or map both **First Name** and **Last Name** and Sebenza Hub joins them. Click **Next: Preview**.
 3. **Preview.** You see **Total**, **Valid**, **Duplicates** and **Errors**, and the first valid rows. Open **Show rows with errors** to see what's wrong with a row. Then choose what happens when a person is already in your candidate database:
    - **Skip** keeps the existing record untouched (safest).
-   - **Update** merges the new values into the existing record.
+   - **Update** merges the new values into the existing record. This can't be undone, and the tags in your file replace the tags on the record. Set the Tags column to **Ignore** to keep them.
    - **Create anyway** makes a new record even if a match exists.
 
    A line under the choice tells you exactly what the import will do, for example "This import will: 40 created · 5 updated". Answer the POPIA question for the whole file, then click the import button.
@@ -117,7 +119,7 @@ Use this when you have a pile of CV files. Click **Add candidate → Bulk CV imp
    - **Create anyway** makes a new candidate even if a match exists.
 
    Answer the POPIA question for the whole batch, then click **Import N CVs**.
-3. **Import.** The AI reads each CV in turn and shows how many are done. You can close the wizard. The import carries on, and you can reopen it to check.
+3. **Import.** The AI reads each CV in turn and shows how many are done. You can close the wizard and the import carries on. Follow it on the **Imports** tab, because the wizard starts a new batch if you open it again. Keep it open if you want to see which file failed.
 4. **Done.** The heading says **Import complete**, **Imported with errors** or **Import failed**, with how many were **Created**, **Updated** and **Skipped**, and any **Errors**. Open **Per-file details** to see what happened to each file.
 
 Each CV is read for contact details, summary, skills, languages, work history, education, certifications, projects and awards.

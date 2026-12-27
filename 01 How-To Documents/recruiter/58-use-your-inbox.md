@@ -2,7 +2,7 @@
 title: "Chapter 58 — Use your inbox"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, inbox, communication, sla, labels, scheduled-messages]
 status: active
 user-types: [recruiter]
@@ -156,7 +156,7 @@ Archive conversations that are clearly finished, such as rejected candidates and
 - **Mark conversations resolved.** Open conversations clutter your view.
 - **Call, don't type, when someone sounds unhappy.** Unhappy candidates ghost when they're ignored.
 - **Don't auto-reply to personal messages.** Use sequences for nurture ([[01 How-To Documents/recruiter/60-set-up-email-sequences|Chapter 60 — Set up email sequences]]), but personal replies should come from you.
-- **Get Slack alerts.** In **Settings**, notifications can go to Slack as well as email and push ([[01 How-To Documents/recruiter/08-set-your-firms-defaults|Chapter 8 — Set your firm's defaults]]).
+- **Get Slack alerts.** An owner or an admin can connect a Slack channel under **Settings → Integrations**. It gets new applications, stage changes, booked interviews and offer answers for the whole firm ([[01 How-To Documents/recruiter/09-connect-your-calendar-and-tools|Chapter 9 — Connect your calendar and tools]]).
 
 ## Checklist
 

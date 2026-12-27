@@ -2,7 +2,7 @@
 title: "Chapter 12 — Record agreements, fees and documents"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, clients, engagements, fees, contracts, compliance]
 status: active
 user-types: [recruiter]
@@ -31,6 +31,8 @@ Open **Clients** ([https://www.sebenzahub.co.za/dashboard/recruiter/clients](htt
 
 ![[recruiter-12-01-commercial-terms.webp]]
 *The Edit window, scrolled to the commercial terms. 1: Payment terms. 2: Billing. 3: Fee terms, with Basis, Rate and Exclusivity.*
+
+> **Each place records its own thing.** Adding an agreement on **Engagements** or a document on **Documents** doesn't mark the paper as signed. The **No agreement signed yet** note and the **Compliance** tab follow what you choose under **Edit**, so set **Master services agreement** to **Signed — on file** there as well.
 
 ## 1. Commercial terms
 
@@ -99,7 +101,7 @@ Common patterns:
 - Different agreements for different **business units** of a large client.
 - An **Expired** agreement kept for history, plus an **Active** renewal with new terms.
 
-Don't delete old agreements when you sign new ones. Set them to **Expired** or **Completed** so the history stays. Your records ([[01 How-To Documents/recruiter/76-keep-your-popia-records|Chapter 76 — Keep your POPIA records]]) and your numbers ([[01 How-To Documents/recruiter/69-read-your-analytics|Chapter 69 — Read your analytics]]) depend on it.
+Don't delete old agreements when you sign new ones. Set them to **Expired** or **Completed** so the history stays. The status doesn't change by itself when the end date passes. Your records ([[01 How-To Documents/recruiter/76-keep-your-popia-records|Chapter 76 — Keep your POPIA records]]) and your numbers ([[01 How-To Documents/recruiter/69-read-your-analytics|Chapter 69 — Read your analytics]]) depend on it.
 
 ## 3. Documents
 
@@ -110,6 +112,8 @@ The client's **Documents** tab keeps a list of contracts and paperwork. Click **
 - **Title**, **Description** and **File name**.
 - **Expires**: the date the document runs out.
 - **Link**: where the document lives, such as your shared drive. You paste a web address; you don't upload the file itself.
+
+You can't change a document after you add it. To fix a mistake, remove the row and add it again. Removing it can't be undone.
 
 Add your **signed engagement contract** as soon as you have it. It's your record if a fee is ever disputed.
 
@@ -146,7 +150,7 @@ A **Partial** row is not a pass. The signed documents themselves are the record;
 
 ## The guarantee period
 
-Your guarantee period isn't set on the client. It's on your agency profile and applies to every client unless your contract says otherwise. To set it and track it after a placement, see [[01 How-To Documents/recruiter/55-manage-guarantee-periods|Chapter 55 — Manage guarantee periods]].
+Your guarantee period isn't set on the client. Your standard guarantee is on your agency profile ([[01 How-To Documents/recruiter/05-build-your-agency-profile|Chapter 5 — Build your agency profile]]). It isn't copied to a placement, so you set the terms on each one. To do that and track it after a placement, see [[01 How-To Documents/recruiter/55-manage-guarantee-periods|Chapter 55 — Manage guarantee periods]].
 
 ## Pro tips
 

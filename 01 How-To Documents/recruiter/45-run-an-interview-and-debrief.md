@@ -2,7 +2,7 @@
 title: "Chapter 45 — Run an interview and debrief"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, interviews, interview-kits, debrief, scorecards, interview-notes]
 status: active
 user-types: [recruiter]
@@ -18,7 +18,7 @@ There are two places you work:
 
 | Page | Use it for | Is it saved? |
 |---|---|---|
-| **Scheduling** → an interview | Prep, live notes, each interviewer's scorecard and the AI debrief | Yes, on the interview |
+| **Scheduling** → an interview | Prep, live notes, each interviewer's scorecard, the AI debrief and the next round | Yes, on the interview |
 | **Interview Kits** → **Run** and **Debrief** | Asking a kit's questions one at a time with a clock, ratings and red flags, and comparing scores | Kept on the page until you reload. Copy it before you leave |
 
 ## Where it lives
@@ -33,7 +33,7 @@ Open the interview in **Scheduling** and click its **Prep** tab:
 
 - **What they score** — Technical, Communication, Culture fit and Overall, each from 1 to 5.
 - **A plan for N minutes** — worked from the length: about 10% welcome, 65% questions, 15% the candidate's questions, the rest to close.
-- **Prep with AI** — click **Generate prep with AI · 1 credit** for a draft opening, what to listen for and a close. It sends the role, the job's skills and the length, never the candidate's name or CV. The draft is for you and is never sent.
+- **Prep with AI** — click **Generate prep with AI · 1 credit** for a draft opening, what to listen for and a close. It sends the role, the job's skills and the length, never the candidate's name or CV. The draft is for you and is never sent or saved, so copy it before you close the window. The interview must have a job.
 
 Read the CV too. Five minutes of prep is the best thing you can do before an interview.
 
@@ -69,7 +69,7 @@ The run shows one question at a time with:
 - **Prompts** — follow-ups built from the question, the clock, your notes and your rating. No AI is used, and the same question always shows the same follow-ups.
 - **Red flags** — tap any you observe.
 
-Click **Next question**, or **Previous** to go back. **Exit without saving** leaves the run.
+Click **Next question**, or **Previous** to go back. **Exit without saving** leaves the run and throws your notes and ratings away at once.
 
 ![[recruiter-45-03-ask-a-question.webp]]
 *One question during a run. 1: Rate this answer. 2: the red flags to tap.*
@@ -88,11 +88,11 @@ After the last question, click **Score the candidate**.
 
 ### Live notes in Scheduling
 
-If you're running the interview from Scheduling instead, open the interview's **Run** tab. It shows whether the interview is on now and, for a video call, how to join. Click **Write notes** to save **Live notes** on the interview. The panel and whoever booked can see them. Never note health, religion, family or other special personal information (POPIA section 26).
+If you're running the interview from Scheduling instead, open the interview's **Run** tab. It shows whether the interview is on now and, for a video call, how to join. Click **Write notes** to save **Live notes** on the interview. Everyone in your firm who opens the interview can read them, and your scorecard too. Never note health, religion, family or other special personal information (POPIA section 26).
 
 ## After: write your scorecard
 
-Mark the interview held, then open its **Feedback** tab in Scheduling and click **Write my scorecard**. This is the saved record of what you thought. Each interviewer writes their own. For the full steps, see [[01 How-To Documents/recruiter/43-schedule-interviews|Chapter 43 — Schedule interviews]].
+Mark the interview held, then open its **Feedback** tab in Scheduling and click **Write my scorecard**. This is the saved record of what you thought. Each interviewer writes their own. A saved scorecard can't be changed, so read it once more before you save. For the full steps, see [[01 How-To Documents/recruiter/43-schedule-interviews|Chapter 43 — Schedule interviews]].
 
 ## After: debrief with the panel
 
@@ -112,12 +112,29 @@ Open **Interview Kits → Debrief** and pick the candidate. It shows:
 - **Start here:** the criteria where scores are two or more points apart. That's where the conversation should begin.
 - **Each evaluator** — their recommendation, weighted score, strengths, concerns and the red flags they tapped.
 
-Click **Add an evaluator** to add a second interviewer's scores. Click **Copy the report** to keep the debrief.
+Your colleagues can't see your evaluation on their own computer. Ask them for their scores, then click **Add an evaluator** and type them in. Click **Copy the report** to keep the debrief.
 
 **Tell the candidate the outcome** writes a WhatsApp message with the decision and what the panel assessed, never a score, a note or a name. It can't be sent from the page yet: copy it and send it from your own WhatsApp.
 
 ![[recruiter-45-05-debrief-tab.webp]]
 *Two evaluators on the Debrief tab. 1: a Divergent score. 2: Start here.*
+
+## Next: book another round
+
+The first interview you book for a candidate and a job is round 1 of 3. The line under the candidate's name shows the round, as long as the interview has a job and the candidate's email address.
+
+If the candidate must have another interview:
+
+1. Open the interview you just held in **Scheduling** and click its **Loop** tab. It shows each round and whether it was held or is booked.
+2. Under **Every interview with** the candidate's name, click **Open** next to an earlier interview to read its notes and feedback.
+3. Click **Book round 2** (the number changes). The candidate and the job are filled in. Choose a day and a time.
+
+You can also start on the **Today** tab, under **Next round to book**.
+
+Every loop is set to three rounds, and you can't change that yet. If one or two interviews are enough, leave the other rounds and decide in the Pipeline.
+
+![[recruiter-45-06-loop-tab.webp]]
+*The Loop tab after round 1. 1: Loop. 2: Book round 2.*
 
 ## Pro tips
 
@@ -135,6 +152,7 @@ Click **Add an evaluator** to add a second interviewer's scores. Click **Copy th
 - [ ] You copied the Run-tab evaluation
 - [ ] You wrote your scorecard in Scheduling
 - [ ] The panel debriefed, starting with divergent criteria
+- [ ] You booked the next round, or decided in the Pipeline
 
 ## Features covered in this chapter
 
@@ -146,6 +164,7 @@ Click **Add an evaluator** to add a second interviewer's scores. Click **Copy th
 | 4 | Scorecard per interviewer | Scheduling → an interview → Feedback |
 | 5 | AI debrief | Scheduling → an interview → Feedback → The debrief |
 | 6 | Debrief consensus | Interview Kits → Debrief |
+| 7 | Book the next round | Scheduling → an interview → Loop |
 
 ## Next chapter
 

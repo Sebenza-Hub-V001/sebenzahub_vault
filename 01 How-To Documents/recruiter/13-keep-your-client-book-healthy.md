@@ -2,7 +2,7 @@
 title: "Chapter 13 — Keep your client book healthy"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, clients, client-health, renewals, receivables, relationships]
 status: active
 user-types: [recruiter]
@@ -49,7 +49,9 @@ Before you open a tab, the top of the page already tells you a lot.
 - **Going quiet**: clients you haven't contacted in 30 days or more, and anyone never contacted.
 - **Open jobs**: live jobs across your book, and how many clients are hiring.
 
-**Who needs you.** Above the client list, a short line says how many clients need you, and why: an invoice overdue, a next action overdue, a prospect with nobody to call, or quiet for 60 days or more. Its button opens the client who needs you most. When all is well it says **No client needs you**. Click **How this was counted** to see the reasons one by one.
+**Who needs you.** Above the client list, a short line says how many clients need you, and why: an invoice overdue, a next action overdue, a prospect with nobody to call, or quiet for 60 days or more. Its button opens the client who needs you most. When all is well it says **No client needs you**. Click **How this was counted** to see the reasons one by one. A client with two reasons is counted once, under the first one in that order.
+
+A next action is overdue once its day has passed. In the client list, the **If it waits** line under the client says when it was promised for and that it's still not done. If the client also has an overdue invoice, the line speaks about the invoice first. Open the client to see the action on the **Diarised** card, then do it and clear it, or give it a new date. The **Attention** tab doesn't list next actions.
 
 Down the right-hand side, **Needs attention** shows the top three flags and **Gone quiet** shows who you haven't spoken to for longest, each with an **Open** button.
 
@@ -76,7 +78,7 @@ On each flag you can:
 
 - **Open** the client and deal with it.
 - **Snooze 7d**: hide the flag for 7 days.
-- **Resolve**: hide it until something changes. A client that goes quiet again flags again.
+- **Resolve**: take it off the list for the whole firm. It doesn't change the client's record. Don't use it to hide a **No contact** flag: a call you log later doesn't bring that flag back when the client goes quiet again. Use **Snooze 7d**, or call the client and log it, which clears the flag by itself.
 
 Snoozed and resolved flags move to the **Snoozed and resolved** card at the bottom, with a **Wake** button to bring one back. Both are saved, so reloading the page doesn't bring them back.
 
@@ -187,7 +189,7 @@ A review that doesn't produce at least one new opportunity is a wasted review.
 Keep it to 30 minutes a week:
 
 1. **Monday (15 min):** Open **Board → Tasks**. For every deal in Qualified or Proposal, what's the next action? Update it ([[01 How-To Documents/recruiter/14-win-new-clients-with-the-board|Chapter 14]]).
-2. **Monday (5 min):** Open **Calls → Follow-ups**. Anything overdue? Do it today ([[01 How-To Documents/recruiter/15-log-client-calls|Chapter 15]]).
+2. **Monday (5 min):** Read the **Who needs you** line. Do every next action that's overdue, or give it a new date. Then open **Calls → Follow-ups**. Anything overdue? Do it today ([[01 How-To Documents/recruiter/15-log-client-calls|Chapter 15]]).
 3. **Friday (5 min):** Open **Quiet**. Any top clients you haven't spoken to in three weeks? Book a call.
 4. **Friday (5 min):** Check **Attention**, **Renewals** and **Receivables**, and clear what you can.
 
@@ -195,7 +197,7 @@ Half an hour a week keeps relationships healthy. Skipping it for a month can cos
 
 ## Pro tips
 
-- **Resolve only what's really fixed.** Snooze a flag you'll deal with next week. Resolve it only when the cause is gone.
+- **Resolve only what's really fixed.** Snooze a flag you'll deal with next week. Resolve it only when the cause is gone, and never for a **No contact** flag.
 - **Chase money early.** A fee in **1–30 days** is a reminder. A fee in **90+ days** is a dispute.
 - **Keep end dates on every agreement.** The Renewals tab can only warn you about dates it knows.
 - **Log contact, not just notes.** Only calls, emails and meetings reset the Quiet clock.

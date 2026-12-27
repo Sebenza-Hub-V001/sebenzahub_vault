@@ -2,14 +2,14 @@
 title: "Wiki Index"
 type: overview
 created: 2026-04-06
-updated: 2026-12-21
+updated: 2026-12-27
 tags: [index, navigation]
 status: active
 ---
 
 # Wiki Index
 
-> Last updated: 2026-12-21 (synced to app commit `9df6bcf0f` on the default branch `claude/build-sebenza-hub-website-559Nz`; see [[Sync log]]) | Pages: 94 | Sources: 16 (+11 raw docs) | Presentations: 0 | How-To's: 3 manuals + 3 quick-starts | AI Features: 152 | Endpoints: 3,741 | Tables: 820+ (delta pending re-count) | Migrations: 87 (was 37, +50 in 2026-04-21 → 2026-05-06 window)
+> Last updated: 2026-12-27 (recruiter How-To notes synced to app commit `93beebaa7` on the default branch `claude/build-sebenza-hub-website-559Nz`; see [[Sync log]]) | Pages: 94 | Sources: 16 (+11 raw docs) | Presentations: 0 | How-To's: 3 manuals + 3 quick-starts | AI Features: 152 | Endpoints: 3,741 | Tables: 820+ (delta pending re-count) | Migrations: 87 (was 37, +50 in 2026-04-21 → 2026-05-06 window)
 
 ## Entities
 - [[01-entities/sebenza-hub]] — Multi-sided recruitment & career SaaS platform (South Africa)
@@ -39,7 +39,7 @@ status: active
 
 ## Workflows
 - [[03-workflows/individual-journey]] — Complete 57-feature journey: hiring + AI tools + learning + career dev + community
-- [[03-workflows/recruiter-journey]] — Agency journey on the current side menu: recruitment path (Steps 1–10) + communication, analytics, compliance and brand tracks (updated 2026-12-18)
+- [[03-workflows/recruiter-journey]] — Agency journey on the current side menu: recruitment path (Steps 1–10) + communication, analytics, compliance and brand tracks (updated 2026-12-27)
 - [[03-workflows/business-journey]] — Complete employer journey: hiring + vendor management + workforce & HR + compliance
 - [[03-workflows/admin-journey]] — Platform operator: 4 operations steps + 3 parallel tracks (AI governance, trust/safety, config)
 

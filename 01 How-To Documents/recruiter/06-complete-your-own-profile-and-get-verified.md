@@ -2,7 +2,7 @@
 title: "Chapter 6 — Complete your own profile and get verified"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, profile, card, trust, badges, identity-check, capacity]
 status: active
 user-types: [recruiter]
@@ -30,10 +30,10 @@ The **Trust** tile at the top of the Profile page shows how many badges you have
 ## Step 1 — About
 
 - **Name** and **Email** — read-only here. Your name is your account name (change it in Settings), and the email is the one you sign in with.
-- **Phone**, **Preferred contact**, **Timezone** and **Availability** (the same value as the Availability row at the top of the page).
+- **Phone**, **Preferred contact**, **Timezone** and **Availability** (the same value as the Availability row at the top of the page). Availability is your own status. Your public card doesn't show it.
 - **Professional bio** — click **Write it with AI** for a first draft, then make it sound like you.
 - **Specialisations** and **Years of experience**.
-- **WhatsApp Business** — your own **WhatsApp number**, checked with a 6-digit code (**Verify the number**). It's yours, not the agency's, and WhatsApp sends are counted against it. Switch on **Use this number for candidate conversations** to use it in WhatsApp Apply links and bot handoffs.
+- **WhatsApp Business** — your own **WhatsApp number**, checked with a 6-digit code (**Verify the number**). It's yours, not the agency's, and WhatsApp sends are counted against it. Your card can show the number once you switch on **Show my email and WhatsApp** in Step 3.
 - **Video introduction** — paste a **Video URL**. It is kept on your profile, but your card does not play it. You can add a **Transcript** and run **Analyse the transcript** for AI feedback.
 
 ### Capacity
@@ -43,7 +43,7 @@ The **Capacity & availability** card records whether you can take a new search:
 - **Capacity signal** — Available, Limited Capacity or At Capacity.
 - **Most mandates at once** — your own limit.
 - **Scheduling link** — your booking link, used by the contact buttons on your card.
-- **Capacity by sector** — room per sector. Click **Forecast with AI** to fill it from your open mandates.
+- **Capacity by sector** — room per sector. Click **Forecast with AI** to fill it from your open mandates. It also sets the capacity signal, saves at once, and needs the Starter plan or higher.
 
 Capacity is kept on your profile. The public card does not print it. Be honest anyway. Clients respect a recruiter who says "full" when they are full, and it stops work landing that you can't serve well. A good habit is to check it at the start of every week.
 
@@ -61,10 +61,10 @@ Capacity is kept on your profile. The public card does not print it. Be honest a
 - **Certifications** — your card prints each one with its issuer and year, for example "Recruitment Practice · Issuing body · 2022".
 - **Awards & recognition** — kept on file. Your card does not print awards.
 - **Languages** — candidates look for theirs among South Africa's 12 official languages. Click **Add a language** and pick one from the list, or choose **Other** and type it in. Add a **Proficiency** if you like. Your card prints them.
-- **Client testimonials** — use **Ask a client** to send a request, or **Add one you have**. A testimonial the client answers is marked **From the client**. One you type yourself is marked **You entered**. Your card prints neither; they count toward the **Client Endorsed** badge (Step 4).
-- **Success stories** — click **Add a success story**. They show on the agency page under **Success stories** when that section is on.
+- **Client testimonials** — click **Add one you have** and type in a testimonial the client agreed you may use. It is marked **You entered**. Your card doesn't print testimonials, but three of them earn the **Client Endorsed** badge (Step 4). Leave **Ask a client** for now: the email it sends opens a page that doesn't exist yet, so your client can't answer.
+- **Success stories** — click **Add a success story** and type the facts. The AI writes a short case study and saves it at once. It needs the Growth plan or higher. Read every story before you use it, because the AI can add details that didn't happen, and you can't edit it. The story stays in this list: the agency page doesn't show it yet, although the card says it does.
 - **Tools & methods** (Tools, Recruitment methods, ATS integrations). These are not shown on your card, but the AI writers use them.
-- **Social proof summary** — click **Write it with AI** to turn your record into a short summary.
+- **Social proof summary** — click **Write it with AI** to turn your testimonials into one paragraph. It needs at least one saved testimonial and the Starter plan or higher.
 
 ![[recruiter-06-04-credentials-what-clients-see.webp]]
 *Credentials, from the top. 1: the summary. 2: What clients see, with each certification as name, issuer and year. 3: To fix here, with one certificate that has expired.*
@@ -76,7 +76,7 @@ Capacity is kept on your profile. The public card does not print it. Be honest a
 *6: Awards & recognition, kept on file and not printed on your card. 7: Tools & methods.*
 
 ![[recruiter-06-07-testimonials-and-stories.webp]]
-*8: Client testimonials, which your card does not print. 9: Success stories, shown on the agency page.*
+*8: Client testimonials, which your card does not print. 9: Success stories, kept in this list for now.*
 
 ## Step 3 — Your card
 
@@ -120,13 +120,13 @@ Badges come from **records**, not from figures you type in. The **Badges** card 
 
 | # | Badge | How to earn it |
 |---|---|---|
-| 1 | **Identity Verified** | Today, an email address on your account earns it. The stronger version is the ID check: click **Verify your identity** (your SA ID number, a selfie and a photo of the ID). |
+| 1 | **Identity Verified** | Today, an email address on your account earns it. The stronger version is the ID check: click **Verify your identity** (your SA ID number, a selfie and a photo of the ID). While the check reads **Paused by the platform**, there is no button and nothing to submit. |
 | 2 | **LinkedIn Verified** | Connect LinkedIn in **Settings → Integrations** (Chapter 9). LinkedIn must also confirm your identity. Connecting alone does not earn it. |
 | 3 | **B-BBEE Certified** | A B-BBEE level under **Agency → Fees** and a certificate uploaded under **Agency → Transformation**. This is the firm's badge. |
-| 4 | **Client Endorsed** | Three or more client testimonials. Today typed ones count too, but they show as a claim. Use **Ask a client** so the client answers it themselves. |
+| 4 | **Client Endorsed** | Three or more client testimonials. The ones you type in count today, and show as a claim. Use **Add one you have**. |
 | 5 | **Placement Proven** | 10 or more placements **recorded on Sebenza Hub**. Typed figures don't count. Use **Record placements**. |
 | 6 | **Retention Star** | 5 or more recorded placements past 90 days, with at least 85% still in the job. |
-| 7 | **Response Champion** | No rule earns this yet. |
+| 7 | **Response Champion** | Answer the messages candidates send you in the app within 1 working day. You need at least 10 of those messages in the last 90 days, with 80% answered on time. Weekends and public holidays don't count. Replies by email or WhatsApp don't count either. Sebenza Hub works it out by itself, so you can also lose it again. |
 
 ### Checked or claimed
 
@@ -136,9 +136,9 @@ Sebenza Hub is honest about where each badge comes from. The **Checked or claime
 - **Claimed** — something you typed or declared yourself.
 - **Not yet** — nothing on file.
 
-Under it, **Turn claims into checks** lists each claim and the button that would make it a check, such as **Ask a client** or **Verify your identity**.
+Under it, **Turn claims into checks** lists each claim and the button that would make it a check, such as **Verify your identity**. Skip **Ask a client** for now, because the client can't answer yet.
 
-Testimonials, badges and your POPIA declaration are not on your card. Still, turn claims into checks: ask clients for testimonials rather than typing them, and record placements on the platform. Checked records earn the badges, and recorded placements feed the real numbers clients do see on the agency page.
+Testimonials, badges and your POPIA declaration are not on your card. Still, turn claims into checks where you can, and record your placements on the platform. Checked records earn the badges, and recorded placements feed the real numbers clients do see on the agency page.
 
 ![[recruiter-06-10-checked-or-claimed.webp]]
 *7: Checked or claimed, which shows what Sebenza Hub has checked and what is your own word. 8: Turn claims into checks, with a button for each claim.*
@@ -152,9 +152,9 @@ Testimonials, badges and your POPIA declaration are not on your card. Still, tur
 ### The path to Platinum
 
 1. **Day 1 → Bronze.** Your email already counts for Identity Verified.
-2. **Week 1 → Silver.** Upload your B-BBEE certificate and connect LinkedIn. That's 3 badges.
-3. **Month 1 → Gold.** Ask your three best clients for testimonials. When they answer, you earn Client Endorsed (4 badges). Complete the ID check, and keep building toward placements.
-4. **First year → Platinum.** Record 10 placements on Sebenza Hub (Placement Proven), and keep 85% of them in the job past 90 days (Retention Star). With six badges you reach Platinum. No rule earns Response Champion yet, so Platinum needs the other six.
+2. **First weeks → Silver.** Upload the firm's B-BBEE certificate, and add testimonials from your three best clients. That's 3 badges.
+3. **First months → Gold.** Answer candidates in the app within 1 working day (Response Champion), and record 10 placements on Sebenza Hub (Placement Proven). That's 5 badges.
+4. **First year → Platinum.** Connect LinkedIn, and keep at least 85% of your placements in the job past 90 days (Retention Star). Six or seven badges is Platinum.
 
 There are no shortcuts. You can't buy Platinum or type it in. You earn it by filling in your profile completely, using the platform every day, treating candidates well, recording real placements and looking after them through the guarantee (Chapters 54 and 55), and building client relationships that lead to testimonials.
 
@@ -173,8 +173,8 @@ For a full employer brand page and a career site, see [[01 How-To Documents/recr
 
 ## Pro tips
 
-- **Ask three real clients for testimonials in week one.** Answered testimonials count for more than typed ones.
-- **Verify your WhatsApp number early.** It powers WhatsApp Apply links, the Morning summary and the email-and-WhatsApp button on your card.
+- **Ask three real clients for testimonials in week one.** Ask them yourself, by phone or email, and check that you may use their words. Then type them in with **Add one you have**.
+- **Verify your WhatsApp number early.** It powers the Morning summary and the email-and-WhatsApp button on your card, and it ticks a Launch path step.
 - **Keep capacity honest every Monday.** It's two clicks, and it stops work landing that you can't serve.
 
 ## Checklist
@@ -184,8 +184,8 @@ For a full employer brand page and a career site, see [[01 How-To Documents/recr
 - [ ] Your certifications and languages are on your card
 - [ ] You chose how clients reach you, and whether to show your email and WhatsApp
 - [ ] You know your trust tier and which badges you're missing
-- [ ] You asked at least three clients for testimonials with **Ask a client**
-- [ ] You connected LinkedIn and started the ID check
+- [ ] You added testimonials from at least three clients with **Add one you have**
+- [ ] You connected LinkedIn, and did the ID check if it is open
 - [ ] You opened your public card to see what clients see
 
 ## Features covered in this chapter

@@ -2,7 +2,7 @@
 title: "Chapter 10 — Add and import clients"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, clients, client-import, crm]
 status: active
 user-types: [recruiter]
@@ -82,7 +82,7 @@ Tick **Open a role on save** to create the client's first job at the same time: 
 
 ### Save
 
-Click **Save client**. The top of the panel shows the client's **Account health** score as you fill in more, so you can see what's still missing.
+Click **Save client**. The dark side of the panel shows the client's **Account health** score as you fill in more, so you can see what's still missing. The score is out of 84. A brand-new client can reach 34 at most, because the rest is earned by working with them.
 
 ![[recruiter-10-02-add-client-panel.webp]]
 *The new client panel. 1: Status. 2: Company. 3: Contacts. 4: Agreement & terms. 5: Compliance. 6: Billing. 7: First requisition. 8: Source & notes. 9: Save client.*
@@ -91,7 +91,7 @@ Click **Save client**. The top of the panel shows the client's **Account health*
 
 Have your clients in a spreadsheet? Click **Import** next to **Add client**. The **Import Clients** dialog has four steps:
 
-1. **Upload**: drop a CSV or Excel file (.csv, .xlsx or .xls, up to 10 MB or 10,000 rows), or click **Choose file**. **Download CSV template** gives you a file with the right columns. Status accepts Prospect, Qualified, Active, Key account, Dormant or Lost; leave it blank for Active.
+1. **Upload**: drop a CSV or Excel file (.csv, .xlsx or .xls, up to 10 MB and 1 000 rows), or click **Choose file**. **Download CSV template** gives you a file with the right columns. Status accepts Prospect, Qualified, Active, Key account, Dormant or Lost; leave it blank for Active. Tier accepts Standard, Premium or Enterprise; leave it blank for Standard. Any other word in the Tier column is an error.
 2. **Map columns**: match each column in your file to a client field. **Company Name** is the only one you must map. Click **Next: Preview**.
 3. **Preview**: see how many rows are **Valid**, **Duplicates** or **Errors**. Choose what happens when a client already exists: **Skip** duplicates (safest), **Update** existing, or **Create anyway**. Then click the import button.
 4. **Done**: how many clients were **Created**, **Updated** or **Skipped**, and any **Errors**.
@@ -100,6 +100,12 @@ The import checks website and LinkedIn links the same way the form does, and put
 
 ![[recruiter-10-03-import-preview.webp]]
 *The Preview step, with the four counts and the three choices for a client you already have: Skip, Update or Create anyway.*
+
+Import doesn't take contact people, the city, VAT or registration numbers, agreements, billing details, tags or the account manager. Add those on each client's record. To give several clients an owner at once, click **Select** on the Clients page, tick them and choose **Assign owner…**. For a list that names contact people, use **Bring your book** on Home ([[01 How-To Documents/recruiter/03-find-your-way-around|Chapter 3 — Find your way around]]).
+
+> **An import can't be undone.** **Update** writes over clients you already have, and **Create anyway** makes second records. Choose **Skip** if you're not sure.
+
+If your file has more than 1 000 rows, the import stops and asks you to split it. Save the list as files of 1 000 rows or fewer, and import them one at a time.
 
 ## What comes next
 

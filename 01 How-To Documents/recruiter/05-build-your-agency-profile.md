@@ -2,7 +2,7 @@
 title: "Chapter 5 — Build your agency profile"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, profile, agency-page, readiness, fees, bbbee, sectors]
 status: active
 user-types: [recruiter]
@@ -27,7 +27,7 @@ At the top you choose one of three views:
 | **Agency** | The firm's public page | Details · Sectors · Fees · Transformation · Settings |
 | **You** | Your own card | About · Credentials · Your card (Chapter 6) |
 
-Every section shows a **"What clients see"** preview above its fields, so you can see the result as you type. Changes are marked **Unsaved** until you save them. A bar at the bottom counts your unsaved changes, with **Discard**, **Save agency details** and **Save my profile**.
+Every section shows a **"What clients see"** preview above its fields, so you can see the result as you type, before you save. Changes are marked **Unsaved** until you save them. A bar at the bottom counts your unsaved changes, with **Discard**, **Save agency details** and **Save my profile**.
 
 The top of the page shows three tiles — **Agency**, **You** and **Trust** — each with a count such as "6 of 9". Click a tile to jump to its section. The top also has an **Availability** row (Available, Selective, Busy or Unavailable; one tap saves it), quick buttons to **Verify WhatsApp** and **Ask for a testimonial**, and **As clients see it**, which opens a full preview of the agency page and your card.
 
@@ -40,7 +40,7 @@ The top of the page shows three tiles — **Agency**, **You** and **Trust** — 
 
 The Readiness view answers two questions: **"Is the agency page ready?"** and **"Is your card ready?"**. It lists the checks still open, in the order to do them, with a button that takes you straight to the right field. **Waiting on others** shows things you've asked for but not had back yet, such as a client testimonial.
 
-Work down this list. It's the fastest way to a complete profile. The agency page counts **nine** details; the **Complete company profile** step in the side menu's Getting Started card ticks only when all nine are filled in.
+Work down this list. It's the fastest way to a complete profile. The agency page counts **nine** details; the row names the ones you have already filled in.
 
 ![[recruiter-05-02-agency-page-ready.webp]]
 *The "Is the agency page ready?" card. 1: the button that takes you to the first fix. 2: Open, which goes to that section.*
@@ -82,7 +82,7 @@ Two AI reads for the firm also live here:
 - **Market intelligence** — where your sectors are hiring and where the firm could grow.
 - **Competitive benchmark** — how the agency's profile compares with agencies in its sectors.
 
-Click **Run it** (or **Run again**). Each one uses one AI run and needs your AI consent, and each shows when it was last run. Run them again every few months so they stay current.
+Click **Run it**, then **Run it** again in the window that opens. Each one uses one AI run, needs your AI consent, and needs the Growth plan or higher. Afterwards the card shows the date of the last run and the button reads **Run again**. The page doesn't show the text of the result yet, and nothing on your profile changes.
 
 ## Step 4 — Fees
 
@@ -129,7 +129,7 @@ The agency page at `sebenzahub.co.za/agency/<your-firm>` has a header with the f
 
 **Real numbers, not typed ones.** The **Statistics** section shows numbers that come from placements **recorded on Sebenza Hub**: **Placements recorded**, **Still in the job at 90 days** and **Working days to fill (median)**. Until you record placements, these stay empty. That's deliberate: clients can trust numbers they know you didn't type in.
 
-To check the page without leaving your profile, click **As clients see it** at the top of the Profile page.
+To check the page without leaving your profile, click **As clients see it** at the top of the Profile page. This preview also shows changes you have not saved yet, so finish with **Save agency details** and then open the page itself.
 
 ![[recruiter-05-12-agency-page-top.webp]]
 *The agency page, opened by someone who is not signed in. 1: the header with the contact links. 2: Agency Info. 3: Statistics, filled from recorded placements.*
@@ -150,7 +150,7 @@ To check the page without leaving your profile, click **As clients see it** at t
 ## Pro tips
 
 - **Write the description for a client, not for yourself.** Say who you place, where, and how fast.
-- **Check the preview before you leave a section.** It's exactly what clients see.
+- **Check the preview before you leave a section, then save.** The preview shows your unsaved changes too. Clients see only what you saved.
 - **Set "Who can open it" on purpose.** Public is best for being found.
 - **Keep the firm's details in one place.** Many of the same details also sit in **Settings → Organization** (Chapter 8). Agency size is shared between the two.
 

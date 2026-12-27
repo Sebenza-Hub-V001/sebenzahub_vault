@@ -2,7 +2,7 @@
 title: "Chapter 20 — Set up screening for a job"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, screening, knockouts, screening-roles, screening-criteria, auto-screening-rules]
 status: active
 user-types: [recruiter]
@@ -57,19 +57,33 @@ Saving a role scores nobody and tells nobody. Nothing happens until you add cand
 
 ### Screening candidates against the role
 
-1. Open the role and add candidates: **Add Candidate** (by hand), **From Candidate Pool**, or drop up to 50 PDF or DOCX CVs on the drop zone.
-2. Click **AI Screen** for one candidate, **Bulk AI Screen** for many, or **Multi-Agent Screen**, where four AI agents each look at a different side of the candidate.
+1. Open the role and add candidates: **Add Candidate** (by hand), **From Candidate Pool**, or drop up to 50 PDF or DOCX CVs on the drop zone. Agree to the use of AI before you drop your first CVs, because the drop zone doesn't ask.
+2. Click **AI Screen** for one candidate, **Bulk AI Screen** for many, or **Multi-Agent Screen**, where four AI agents each look at a different side of the candidate. The first time, the **AI Processing Consent Required** window opens. Click **I Consent** and the screening starts by itself.
 3. Each candidate gets an **Overall Score**, with **AI Reasoning**, any **Flags**, and whether they were **Knocked Out**.
 
 Scores fall into bands: **Excellent** (80 and up), **Good** (60 to 79), **Average** (40 to 59) and **Below** (under 40).
 
-The role's tabs are **Candidates**, **Rankings**, **AI Insights** (recurring concerns across candidates) and **Activity** (a log of every screening action). From a candidate you can **Shortlist**, **Reject**, **Add to talent pool** or add a note.
+The role's tabs are **Candidates**, **Rankings**, **AI Insights** (recurring concerns across candidates) and **Activity** (a log of every screening action). 
+To decide on one person, click the thumbs up (**Shortlist**) or thumbs down (**Reject**) on their row. They show once the person has a score, until you decide. To decide on several people, tick them and use the bar above the list: **Shortlist**, **To Talent Pool** or **Reject**. **To Talent Pool** asks which pool to use. Nobody is told about your decision.
+
+The bin on a row opens the **Remove candidate** window. Removing can't be undone. It also deletes the person's score and your team's notes about them on this role.
 
 ![[recruiter-20-03-ai-generated-criteria.webp]]
 *What AI generate criteria fills in (sample AI result). 1: must-have skills. 2: nice-to-have skills. 3: knockouts. 4: scoring weights.*
 
 ![[recruiter-20-04-candidate-list.webp]]
-*The Candidates tab (sample AI scores). 1: actions for the people you ticked. 2: the score. 3: a flag. 4: a candidate who was knocked out. 5: not screened yet. 6: view. 7: AI Screen. 8: Multi-Agent Screen. 9: remove.*
+*The Candidates tab (sample AI scores). 1: actions for the people you ticked. 2: the score. 3: a flag. 4: a candidate who was knocked out. 5: not screened yet. 6: view. 7: AI Screen. 8: Multi-Agent Screen. 9: shortlist. 10: reject. 11: remove.*
+
+### Share the results with a link
+
+Click **Share** at the top of a role to copy a link to its results. The person who opens it doesn't need a Sebenza Hub account. Paste the link in an email or message yourself, because nothing is sent for you.
+
+The page shows the job title, the skills, and each person's first name, score and strengths. It doesn't show surnames, contact details, CVs or the AI's reasons. The link stops working after 48 hours. Click **Share** again for a new one.
+
+> ⚠️ **Everyone on the role shows on the page**, including people you rejected and people who were knocked out. Anyone with the link can open it until it expires, so send it only to the person who needs it.
+
+![[recruiter-20-07-shared-results-page.webp]]
+*The page that opens from a shared link, with first names, scores and strengths only.*
 
 > ⚠️ **The AI ranks. You decide.** AI scores are a sorting tool, not a hiring decision. They can be unfair to unusual career paths, career gaps and under-represented groups. Under POPIA (section 71), a decision about a person must not rest on an automated score alone. Read the reasoning, and look at the candidates the AI ranked low.
 
@@ -80,17 +94,21 @@ Screening Roles rank people with AI. **Auto-screening rules** are different: the
 1. Open **Jobs**, find the job on the **Postings** tab and click **More** on its row.
 2. Click **Screening rules**. The **Auto-Screening Rules** window opens.
 3. Click **Add Rule**. Build the rule as **IF** a field, a test and a value, **THEN** an action. The fields are **Years of Experience**, **Education Level (NQF)**, **Has Skill**, **Location**, **Salary Expectation**, **Notice Period**, **Driver's License** and **Language**.
-4. Choose the action: **Auto-Shortlist**, **Auto-Reject** or **Flag for Review**.
-5. Add more rules if you need them, then click **Save Rules**.
+4. Choose the action:
+   - **Auto-Shortlist** moves the application to the Screening stage.
+   - **Hold for Review** suggests a rejection and waits for you. Nothing is rejected.
+   - **Flag for Review** adds a note to the application. The stage stays the same.
+5. Add more rules if you need them. Use the arrows on the left of a rule to move it up or down.
+6. Click **Save Rules**. They count for new applications from now on. People who applied earlier aren't checked.
 
-Rules are checked from top to bottom, and the first one that matches wins. A rule about a field the candidate hasn't filled in is skipped. It is never counted as a fail.
+Rules are checked from top to bottom, and the first one that matches wins. Put the most important rule first. The person is never told. A rule about a field the candidate hasn't filled in is skipped. It is never counted as a fail.
 
-To see what a rule did for one person, open their application and its **Screening** tab. It shows whether a rule fired, no rule fired, or the rules never ran (for example, for applications that came in by WhatsApp). [[01 How-To Documents/recruiter/31-work-your-applications-inbox|Chapter 31]] covers applications.
+To see what a rule did for one person, open their application and its **Screening** tab. It shows whether a rule fired, no rule matched, or the rules never ran (for example, for someone who applied without a Sebenza Hub account). The note says which rule matched, such as "Years of Experience <= 1". [[01 How-To Documents/recruiter/31-work-your-applications-inbox|Chapter 31]] covers applications.
 
 ![[recruiter-20-05-auto-screening-rules.webp]]
-*The Auto-Screening Rules window, with three IF and THEN rules, Add Rule and Save Rules.*
+*The Auto-Screening Rules window, with three IF and THEN rules. The arrows and the number on the left show and change the order.*
 
-> ⚠️ **Use Auto-Reject with care.** A rule that turns people away is an automated decision. Under POPIA (section 71), a decision about a person must not rest on an automated process alone. Prefer **Flag for Review**, and check the people a rule rejected.
+> ⚠️ **A rule never rejects anyone by itself.** Under POPIA (section 71), a decision about a person must not rest on an automated process alone. Open the people a rule held, read their CVs and decide yourself.
 
 ## Screening questions on the job
 
@@ -163,7 +181,7 @@ The general rule: **the more senior the role, the lighter the automation.** Juni
 - [ ] You've created a screening role for each role family you fill often
 - [ ] You've tried **AI generate criteria** instead of writing criteria from scratch
 - [ ] Your scoring weights reflect what matters for the role
-- [ ] Any auto-screening rules prefer Flag for Review over Auto-Reject
+- [ ] Your auto-screening rules are in the right order, and you check the people they hold for review
 - [ ] Your job has 2 to 4 clear knock-out questions
 - [ ] You know screening questions are recorded only, for now
 - [ ] You treat AI scores as a ranking, never a decision
@@ -176,10 +194,11 @@ The general rule: **the more senior the role, the lighter the automation.** Juni
 | 1 | Screening Roles | Jobs → Screening |
 | 2 | AI generate criteria | Jobs → Screening → Create Screening Role |
 | 3 | AI Screen, Bulk AI Screen, Multi-Agent Screen | Jobs → Screening → a role |
-| 4 | Auto-screening rules | Jobs → Postings → a job → More → Screening rules |
-| 5 | Screening questions | Create pane → Apply |
-| 6 | Knock-out question for WhatsApp screening | A job → Screening tab |
-| 7 | Requirement Check | AI Workbench |
+| 4 | Share the results with a link | Jobs → Screening → a role → Share |
+| 5 | Auto-screening rules | Jobs → Postings → a job → More → Screening rules |
+| 6 | Screening questions | Create pane → Apply |
+| 7 | Knock-out question for WhatsApp screening | A job → Screening tab |
+| 8 | Requirement Check | AI Workbench |
 
 ## Next chapter
 

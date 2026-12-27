@@ -2,7 +2,7 @@
 title: "Chapter 44 — Build an interview kit"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, interview-kits, interview-questions, bias-check, ai-questions, employment-equity]
 status: active
 user-types: [recruiter]
@@ -33,7 +33,6 @@ In the side menu, open **Interview → Interview Kits**: [https://www.sebenzahub
 | **Templates** | The kit library and your own kits as templates |
 | **AI Questions** | Generate interview questions with AI |
 
-The old AI Questions page is now **Interview Kits → AI Questions**.
 
 Everyone at your agency sees every kit. Candidates never see a kit.
 
@@ -51,6 +50,8 @@ Click **Create a kit**. Choose how to start:
 | **From a posting** | Drafts questions from a job's requirements |
 | **Duplicate a kit** | Copies one of your kits |
 | **Paste questions** | Turns a list you paste into questions, one per line |
+
+**From a posting** turns each requirement into "Tell me about your experience with:" plus the requirement, with no follow-ups or scoring. Read every question and finish them yourself.
 
 Then fill in the **Name** (required), the **Stage** (required), the **Slot** (the minutes you book) and the **Posting** (optional). For pasted questions, set each one's category, difficulty and minutes. Click **Create the kit**.
 
@@ -88,10 +89,11 @@ The **Questions** tab lists every distinct question across your kits, most used 
 
 Open the **AI Questions** tab. It needs your AI consent.
 
-1. On **Generate**, fill in the **Job Title**, **Seniority Level** and **Key Skills** (all required). You can also set the industry, interview stage, difficulty, tone, duration and number of questions.
+1. On **Generate**, fill in the **Job Title**, **Seniority Level** and **Key Skills** (all required). You can also choose the industry and the number of questions. The stage, difficulty, tone and duration don't change the questions yet. If one of them matters, type it in **Focus Areas**, which the AI does read.
 2. Click **Generate Questions**.
-3. Click **Save Set** to keep the set in your **Library**, or **Copy All** to copy every question.
-4. To use them in a kit, click **Create a kit**, choose **Paste questions**, and paste them in.
+3. Read every question, because AI can make mistakes.
+4. Click **Save as Set** to keep the set in your **Library**, or **Copy All** to copy every question. Questions you don't save are lost when you leave the page.
+5. To use them in a kit, click **Create a kit**, choose **Paste questions**, and paste them in.
 
 The AI Questions tab also has a **Bank**, an **Interview Guide**, a **Scorecard**, **Practice**, **Analytics** and a **Bias Scanner**.
 
@@ -102,7 +104,7 @@ The AI Questions tab also has a **Bank**, an **Interview Guide**, a **Scorecard*
 
 Open the **Bias** tab. It reads every question and follow-up against thirteen word patterns:
 
-- A question about a listed ground under the Employment Equity Act (section 6), or special personal information under POPIA (section 26), is marked **Legal risk**. It must be rewritten before the kit is run. The Run tab warns you if you try.
+- A question about a listed ground under the Employment Equity Act (section 6), or special personal information under POPIA (section 26), is marked **Legal risk**. It must be rewritten before the kit is run. The Run tab warns you, but it doesn't stop you.
 - Pronouns that assume a gender, and age-coded wording, are flagged.
 - The tab suggests a rewrite for each flag.
 
@@ -119,7 +121,9 @@ Each kit in the list has a **ready ring**: five checks (fits the slot, has a rub
 
 ## Step 6 — Link the kit to a posting
 
-A kit with no posting can't be booked against an interview. Open the **Postings** tab to see which jobs have a kit. Click a kit with no posting to link it, or use **Link** (or **Re-link**) on the kit's row.
+A kit with no posting can't be booked against an interview. Open the **Postings** tab to see which jobs have a kit. Click a kit with no posting to link it, or use **Link** (or **Re-link**) on the kit's row. You can move a kit to another job later, but you can't leave it with no job again.
+
+**Book an interview** on this tab only copies the details as text. Make the booking in Scheduling ([[01 How-To Documents/recruiter/43-schedule-interviews|Chapter 43]]).
 
 Every evaluation records the version of the kit it was scored on, so editing a kit mid-process never quietly puts one candidate on a different rubric from another.
 
@@ -130,6 +134,7 @@ Every evaluation records the version of the kit it was scored on, so editing a k
 - **Fix every Legal risk flag before the interview.** Not after.
 - **Keep to the slot.** If the questions run over, move one to another stage.
 - **One kit per interview stage.** Screening and final rounds ask different things.
+- **Export a kit before big changes.** Anyone at your firm can change or delete a kit, and a deleted kit can't be brought back.
 
 ## Checklist
 

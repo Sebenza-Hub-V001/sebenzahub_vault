@@ -2,7 +2,7 @@
 title: "Chapter 34 — Compare candidates and vote as a team"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, pipeline, comparison, team-votes, equity, employment-equity]
 status: active
 user-types: [recruiter]
@@ -29,16 +29,21 @@ Compare and Team votes both work on the cards you select on the **Board**. Selec
    - each candidate's **AI Score**,
    - their **Matched Skills** and **Missing Skills**,
    - a **Radar Comparison** across AI Match, Skills and Recency.
-4. If one candidate has the single highest AI score, they're marked **Winner**. A tie has no winner.
+4. If one candidate has the single highest AI score of everyone you selected, they're marked **Winner**. There's no winner in a tie, when nobody is scored, or when the top scorer isn't shown.
 5. Act straight from the comparison: **Advance** moves a candidate to the next stage, and **Reject** moves them to Rejected. Both go through the same move as a drag, so **Ask before notifying** still asks.
 
 If fewer than two cards are selected, the tab tells you to go back to the board and select them.
+
+**More than four selected?** You see the first four in the order of the Board. A note above the columns names everyone who isn't shown, with their AI score. To see one of them, unselect someone else on the Board. To see five or six together, make a saved comparison (section 4).
 
 ![[recruiter-34-01-compare-candidates.webp]]
 *Three candidates side by side on the Compare tab. 1: Advance and Reject. 2: the Saved comparisons tab.*
 
 ![[recruiter-34-02-radar-comparison.webp]]
 *The Radar Comparison, further down the same card.*
+
+![[recruiter-34-08-more-than-four.webp]]
+*Five candidates selected. 1: how many are shown. 2: the note that names the rest.*
 
 ## 2. Vote as a team
 
@@ -48,7 +53,9 @@ If fewer than two cards are selected, the tab tells you to go back to the board 
 2. For each candidate, the **Rate** card asks you to **Submit your independent assessment before seeing others' votes**.
 3. Pick your vote: **Strong Yes**, **Yes**, **Neutral**, **No** or **Strong No**, and set how confident you are.
 4. Add **Reasoning (optional)**, and if you like, score the **Criteria Scoring (optional)**: Technical Skills, Culture Fit, Experience and Communication.
-5. Click **Submit Vote**. You can change it later with **Update Your Vote**.
+5. Click **Submit Vote**. You can change it later with **Update Your Vote**. The form opens with the vote, confidence, reasoning and stars you saved. What's in the form when you submit replaces your earlier vote. You can't take a first vote back.
+
+The app doesn't tell your colleagues to vote. Ask them to open the same job, select the same candidates and vote. Their votes show under the form, so choose yours before you scroll down.
 
 ### Reading the team's view
 
@@ -60,7 +67,7 @@ The **Team Consensus** card shows:
 - **Individual Votes**, with each person's vote and reasoning.
 - **Recommendation**, once there are enough votes to form one.
 
-When you vote, **Blind mode on** is the default: your name is hidden on your vote, so people judge the candidate, not each other. Click it to switch to **Identity visible** before you submit. Under **Individual Votes**, click **Reveal Identities** to see who cast the blind votes, and **Hide Identities** to hide them again.
+**The app doesn't show names on votes today.** Every vote shows as Voter #1, Voter #2 and so on, whether you leave **Blind mode on** or switch to **Identity visible**. **Reveal Identities** doesn't show names either. If you need to know who voted, ask your colleagues to put their name in the reasoning.
 
 ![[recruiter-34-03-rate-a-candidate.webp]]
 *The Rate card on Team votes. 1: Reasoning (optional). 2: Submit Vote.*
@@ -76,7 +83,7 @@ Use votes to see where the team agrees and where it needs to talk. A split vote 
 
 - Each stage shows the share as "N% designated" and how many have declared ("N of M declared").
 - Only totals per stage are shown. No card shows how anyone declared, and nobody's group is guessed.
-- A stage with too few declarations is **withheld**, so a share can't point at one person.
+- A stage where fewer than five people declared is **withheld**, so a share can't point at one person.
 - End stages, such as Rejected, sit outside this report.
 
 Use it to spot a stage where one group drops off sharply. That stage needs a closer look: the requirements, the questions asked, or who's doing the screening.
@@ -95,13 +102,19 @@ When a decision matters, save a fuller comparison so the team can come back to i
 3. Work through the sections:
    - **Candidates** — pick the job, then the candidates.
    - **Scoring weights** — decide what matters most for this role.
-   - **Purpose & notes** — say why you're comparing.
-   - **Decision setup** — how the decision will be made.
-   - **Share** — who can see it.
+   - **Purpose & notes** — write your notes. The purpose itself isn't saved yet.
+   - **Decision setup** and **Share** — nothing on these two is saved yet, so skip them.
    - **Analysis on save** — tick it to run an AI analysis when you save.
 4. Click **Compare N candidates**.
 
+You can only save a comparison on a job you own. You can read a colleague's comparison, but not change it.
+
 Open a saved comparison to see its tabs: **Overview**, **Rankings**, **Side-by-Side**, **Skills**, **Experience**, **Assessment**, **AI & flags**, **Cost & ROI**, **Team Fit** and **Decisions**. The old Comparison page now opens here.
+
+- **Decisions are only a record.** The candidate stays in the same stage and hears nothing, so move them on the Board too.
+- **Votes on Team Fit aren't saved.** Use **Team votes** for real votes.
+
+**To share a comparison with a client,** open it, click **Share**, then **Generate link**. Copy the link and send it yourself. The page shows the name of the comparison, the job, the AI analysis if you ran it, **your notes**, and each person's name, skills, last two jobs and education. It doesn't show scores, decisions, phone numbers or email addresses. The link has no end date, so click **Stop sharing** when the client is done.
 
 ![[recruiter-34-06-saved-comparisons.webp]]
 *The Saved comparisons tab. 1: New Comparison.*
@@ -131,7 +144,7 @@ Open a saved comparison to see its tabs: **Overview**, **Rankings**, **Side-by-S
 | 1 | Side-by-side comparison | Pipeline → Compare |
 | 2 | Team votes and consensus | Pipeline → Team votes |
 | 3 | Equity by stage | Pipeline → Equity |
-| 4 | Saved comparisons | Pipeline → Saved comparisons |
+| 4 | Saved comparisons and a client link | Pipeline → Saved comparisons |
 
 ## Next chapter
 

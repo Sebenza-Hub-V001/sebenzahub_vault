@@ -2,7 +2,7 @@
 title: "Chapter 26 — Rediscover past candidates"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, rediscovery, silver-medalists, sourcing, candidates]
 status: active
 user-types: [recruiter]
@@ -34,6 +34,8 @@ Start on **Home**. The desk card **"Who do I already know for this role?"** list
 ![[recruiter-26-01-who-do-i-know.webp]]
 *The Who do I already know card on Home. 1: the jobs you can switch between. Each person shows how many requirements they meet, with an Invite button.*
 
+Don't rely on **Invite** yet. The window opens and shows a message, but its send button isn't built. Phone the person or write to them yourself.
+
 ## 2. Talent Rediscovery
 
 The Rediscover tab has its own tabs: **Overview**, **Search**, **Silver Medalists**, **Campaigns**, **Watchlist**, **Segments**, **Templates**, **Analytics** and **Intelligence**.
@@ -42,10 +44,12 @@ Search, Silver Medalists and adding people to a pipeline are on the Starter plan
 
 It surfaces people already in your database who:
 
-- Got far in an earlier application (reviewed, shortlisted or interviewed) but weren't hired (**Silver Medalists**).
+- Got as far as an interview, an assessment or an offer on an earlier job, and weren't hired, rejected or withdrawn (**Silver Medalists**).
 - Are coming up to two, three or five years in their current role, a common time to move (**Intelligence → Attrition Radar**).
 - Haven't updated their profile in a long time. The **Overview** shows how warm or cold your past candidates are.
 - Fit an open role now. **Search** finds past candidates and sorts them by match.
+
+Rediscover leaves out people you typed in, uploaded or imported, because they didn't apply themselves. **Smart Match** and **Recommend**, in the **Actions** row of the Candidates page, search those people too. Each run uses 1 AI run.
 
 ### The Overview
 
@@ -56,11 +60,19 @@ It surfaces people already in your database who:
 1. Open **Search**.
 2. Under **Select a Job**, choose one of your open jobs.
 3. Narrow the results if you need to: **Skills**, **Location**, **Min Match Score**, **Previous Stages**, **Applied Between**, **Availability** and **Engagement Status**.
-4. Sort by **Match Score**, **Most Recent** or **Profile Updated**.
+4. Click **Find Matches**.
+5. Sort by **Match Score**, **Most Recent** or **Profile Updated**.
 
-People are scored on how well their skills overlap with the job, how recently they applied and how far they got, then ranked by that score. Click **Save** to keep the search, and load it again later from **Saved Searches**.
+Leave **Availability** on **Any**. It doesn't change the results yet.
+
+People are scored on how well their skills overlap with the job, how recently they applied and how far they got, then ranked by that score. Click **Save** to keep the search, and load it again later from **Saved Searches**. A saved search can't be deleted yet.
 
 For each person you can **View Details**, **Add to Watchlist**, **Add Note** or **Add to Pipeline**. Tick several people to **Draft outreach**, add them to the job's **Pipeline**, or **Export** them.
+
+- **Add to Pipeline** puts the person on the job at stage **New**. Sebenza Hub doesn't tell the person, so do that yourself.
+- If **Already in this job's pipeline** shows, the person was on that job already. They stay at the stage they're at and nothing changes. When you add several people, the message counts these too.
+- **Draft outreach** only marks the people as drafted. It writes no text and sends nothing.
+- The search doesn't leave out people you already placed, so check **Previously** before you phone.
 
 If nobody fits, try loosening a filter or choosing a different job.
 
@@ -72,24 +84,28 @@ If nobody fits, try loosening a filter or choosing a different job.
 
 ### Silver Medalists
 
-**Silver Medalists** are your warmest past candidates: people who reached the later stages of an earlier application with you but weren't hired. Each shows the role they applied for. Click **Watch** to add them to your Watchlist, or **Pipeline** to add them to a job.
+**Silver Medalists** are your warmest past candidates: people who reached an interview, an assessment or an offer on an earlier job, and weren't hired, rejected or withdrawn. The list shows up to 50 people, with the stage each one reached, the job, how long ago they applied and up to 6 skills.
+
+- Click **Watch** to add someone to your Watchlist.
+- **Pipeline** uses the job on the card, which the person is on already. It shows **Already in this job's pipeline** and changes nothing.
+- To use someone for a **new** job, go to **Search**, select the new job, open **Advanced Filters**, tick **Interview** and **Offer** under **Previous Stages**, and click **Find Matches**.
 
 ![[recruiter-26-04-silver-medalists.webp]]
-*The Silver Medalists tab. 1: the tab. 2: add the person to a pipeline.*
+*The Silver Medalists tab. 1: the stage the person reached. 2: Watch. 3: Pipeline.*
 
 ### Watchlist, Segments and Templates
 
-- **Watchlist** tracks people you want to keep an eye on, such as someone likely to move soon. Add them from your search results.
-- **Segments** organise past candidates into your own groups. Click **New Segment**.
-- **Templates** hold reusable re-engagement messages. Click **New Template**.
+- **Watchlist** tracks people you want to keep an eye on, such as someone likely to move soon. Add them from your search results. Only you see your list, and you get no alert when something changes.
+- **Segments** organise past candidates into your own groups. Tick people on **Search** first, then click **New Segment**. You can't open the list or add people later, so use a talent pool for a group you want to work with (Chapter 27).
+- **Templates** hold reusable re-engagement messages. Click **New Template**. You can't edit a template, and markers such as {{name}} aren't filled in for you.
 
 ### Campaigns and Analytics
 
-**Campaigns** saves a plan for re-engaging past candidates. Nothing is sent from here: you send the messages yourself. Click **New Campaign Plan** to start one.
+**Campaigns** saves a plan for re-engaging past candidates. Nothing is sent from here: you send the messages yourself. Click **New Campaign Plan** to start one. You can't change a plan later. Delete it and make a new one.
 
 **Analytics** shows what you did here, such as outreach you drafted and people you added to a pipeline. Messages aren't sent from Rediscover and replies aren't recorded, so neither is counted.
 
-To run actual re-engagement campaigns that send, see [[01 How-To Documents/recruiter/28-contact-and-re-engage-your-pools|Chapter 28 — Contact and re-engage your pools]].
+To email a group of people, message a talent pool. See [[01 How-To Documents/recruiter/28-contact-and-re-engage-your-pools|Chapter 28 — Contact and re-engage your pools]].
 
 ### Why it works
 

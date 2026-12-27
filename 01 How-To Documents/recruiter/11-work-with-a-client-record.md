@@ -2,7 +2,7 @@
 title: "Chapter 11 — Work with a client record"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, clients, crm, client-management, activity-log]
 status: active
 user-types: [recruiter]
@@ -29,14 +29,14 @@ At the top are the **Status** row and the buttons **Log call**, **Log email**, *
 
 The **Overview** tab is the client at a glance:
 
-- **Account health**: a score for the whole relationship. Click it to see how it's worked out.
+- **Account health**: a score out of 84 for the whole relationship. Click the small calculator next to it to see how it's worked out.
 - **Status**, **Roles**, **Outstanding** and **Last contact** (or **Never contacted** if nothing has been logged yet).
 - **Next best action**: one suggested step, such as chasing an unpaid balance, getting the data processing agreement signed, or reaching someone this week if it's been more than 30 days.
 - **Diarised**: the next action you've committed to, marked **Scheduled** or **Overdue**.
 - **Record**: industry, how long they've been on your books, account manager and payment terms.
 
 ![[recruiter-11-01-client-record.webp]]
-*A client record. 1: the name and main contact. 2: account health, live roles and billings. 3: Status. 4: Actions, such as Log call, Log email and Log meeting. 5: the nine tabs. 6: the buttons at the bottom, with Edit.*
+*A client record. 1: the name and main contact. 2: account health, live roles and **Billed, all years** (the placement fees for every year on the record). 3: Status. 4: Actions, such as Log call, Log email and Log meeting. 5: the nine tabs. 6: the buttons at the bottom, with Edit.*
 
 ![[recruiter-11-02-client-overview.webp]]
 *The Overview tab. 1: Account health. 2: Next best action, with Set as next action and Dismiss. 3: Record.*
@@ -53,7 +53,7 @@ Every client should have one next thing you'll do, with a date.
 3. Pick **When**: the day you'll do it.
 4. Click **Diarise it**.
 
-The action now shows in the **Diarised** card. Once the day has passed it shows as **Overdue**. To change or clear it, click the pencil on the **Diarised** card, then save the new action or click **Clear**. Nothing is sent to the client.
+The action now shows in the **Diarised** card. Once the day has passed it shows as **Overdue**, and the client is counted at the top of the Clients page under "a next action overdue". To change or clear it, click the pencil on the **Diarised** card, then save the new action or click **Clear**. Nothing is sent to the client. Sebenza Hub doesn't send you a reminder either, so put important dates in your own calendar too.
 
 ## 3. Set the status
 
@@ -66,7 +66,9 @@ The action now shows in the **Diarised** card. Once the day has passed it shows 
 | **Dormant** | Work has stopped for a while. Worth re-engaging. |
 | **Lost** | They've gone elsewhere. Keep the record for history. |
 
-To move a client, click the new status on the **Status** row at the top of the record, then confirm. Nothing changes until you confirm.
+To move a client, click the new status on the **Status** row at the top of the record, pick a reason if you want to, then confirm. Nothing changes until you confirm. The change goes on the client's timeline by itself. If you picked a reason, it's saved there as a note too.
+
+Moving a client to Dormant or Lost doesn't close its live jobs. Close or pause those yourself on the job.
 
 Be honest about moving clients to Dormant when work stops. A real active list of 30 is more useful than a padded list of 200.
 
@@ -88,7 +90,7 @@ A client is a company with several people in it. Open the **Contacts** tab and c
 - **Direct line**
 - **Preferred channel**: Email, WhatsApp or Phone
 
-Click **Make primary** on the person you deal with day to day. Every call, email and meeting you log addresses the primary contact. Use the pencil to edit a contact, or the bin to remove one.
+Click **Make primary** on the person you deal with day to day. Every call, email and meeting you log addresses the primary contact. That person needs a direct line before you can log a call or a meeting, and an email address before you can log an email. Use the pencil to edit a contact, or the bin to remove one. Removing a contact can't be undone.
 
 Aim for at least:
 
@@ -110,7 +112,7 @@ The **Jobs & roles** tab lists every role for this client, with how many are bei
 
 Use the buttons at the top of the record:
 
-- **Log call**: records a call on this client's timeline. It also appears on the **Calls** tab of the Clients page.
+- **Log call**: records a call on this client's timeline. Pick the **Outcome** (Connected, Voicemail, No Answer, Busy, Callback Scheduled or Wrong Number) and type what was said. For a call that connected, or a callback, you can add the minutes too. It also appears on the **Calls** tab of the Clients page.
 - **Log email**: records an email you sent. It doesn't send one.
 - **Log meeting**: records a meeting.
 - **Add note**: records a note to yourself and your team.
@@ -122,7 +124,7 @@ Open the **Activity** tab to see everything logged, newest first. Pin a note to 
 ![[recruiter-11-05-client-activity.webp]]
 *The Activity tab. The pinned note stays at the top, and the count beside the title is the number of entries logged.*
 
-To log calls in more detail (outcome, duration, follow-up), see [[01 How-To Documents/recruiter/15-log-client-calls|Chapter 15 — Log client calls]].
+To log a call with a follow-up, a rating or a voice note, see [[01 How-To Documents/recruiter/15-log-client-calls|Chapter 15 — Log client calls]].
 
 ## 8. Check what the client is worth
 

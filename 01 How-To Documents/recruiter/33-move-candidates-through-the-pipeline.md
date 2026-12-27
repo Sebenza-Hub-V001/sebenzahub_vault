@@ -2,7 +2,7 @@
 title: "Chapter 33 — Move candidates through the pipeline"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, pipeline, kanban, daily-workflow, auto-pilot, stages]
 status: active
 user-types: [recruiter]
@@ -61,13 +61,16 @@ You can show the board as **Board**, **List** or **Compact**, and order it by **
 1. Drag a card to another column, or select it and use **Move to**.
 2. To move many at once, select several cards (Ctrl or Cmd and click, or tick the boxes in the list) and move them together. Any card that can't move is named, never skipped silently.
 3. Decide on **Ask before notifying**. On, every move asks if the candidate should be told. Off, moves are quiet. Leave it on until you know your process well.
+4. A move to **Hired**, **Rejected** or **Withdrawn** always asks for a reason. The candidate never sees it.
+
+Select **UNDO** right after a move if you made a mistake. A card in **Withdrawn** is locked and can't move again.
 
 ![[recruiter-33-02-selected-cards.webp]]
 *Two cards selected. 1: Move to. 2: Ask before notifying.*
 
 ### Quick filters
 
-The quick filters answer the questions you ask most:
+Click the **Waiting on me**, **Over SLA** or **Unscored** tile to show only those cards. You can also click **Ask** on the right of the tabs to open the **Desk Agent**, which answers the questions you ask most:
 
 - **Who waits on me here?**
 - **Which cards are over the SLA?** (past the stage's day target)
@@ -80,7 +83,7 @@ You can also filter by score: **Excellent** (80% and up), **Good** (60 to 79%), 
 
 - **Add candidates** — pick people from your database. They join the **New** stage.
 - **Read by AI** — the AI gives an opinion on the board. It uses your AI quota.
-- **Client update** — the shortlist as text you can paste to the client.
+- **Client update** — the shortlist as text you can paste to the client. Sebenza Hub doesn't send it for you.
 - **Export CVs** — opens CV Exports with your selection already picked (Chapter 41).
 - **Open in WhatsApp** — message a candidate on WhatsApp.
 
@@ -97,7 +100,9 @@ The board tells you four things in 30 seconds:
 
 ### Your firm's stages
 
-Your firm sets the stages for every board in **Settings → Pipeline → Pipeline Stages** (**Add Stage**). See Chapter 8 for your firm's settings. The **Pipeline stages** field on a job's **Publishing** tab is only recorded on the posting for now. The board keeps your firm's stages.
+Your firm sets the stages for every board in **Settings → Pipeline → Pipeline Stages** (**Add Stage**). Only an owner or an admin can change them. Keep a stage name to 50 characters or fewer, or cards can't move to it.
+
+Set the day targets in **Settings → Candidate XP → Stage SLA Timers**. Without them, nothing can be over the SLA. The two switches there, for warnings and escalation, are saved but don't send anything yet. See Chapter 8 for your firm's settings. The **Pipeline stages** field on a job's **Publishing** tab is only recorded on the posting for now. The board keeps your firm's stages.
 
 ### The Stages tab
 
@@ -112,17 +117,27 @@ Open the **Stages** tab to see how many candidates sit in each stage, how long t
 
 1. Open the **Auto-Pilot** tab and click **New Rule**. To start from a ready-made rule, click **Templates** and **Use Template**.
 2. Give the rule a name (for example "Fast-Track Top Talent") and say what it does.
-3. Choose the trigger: **Time in Stage**, **Score Threshold**, **Stage Entry** or **Manual** (runs only when a team member starts it).
-4. Click **Next**, then **Add Action** and pick what happens, such as **Move to Stage**, **Send Email**, **Send WhatsApp**, **Add Tag**, **Notify Team**, **Add to Talent Pool** or **Reject**.
+3. Choose the trigger: **Time in Stage**, **Score Threshold**, **Stage Entry** or **Manual** (runs only when a team member starts it). Always pick a stage from the list. If you leave it empty, the rule runs on every stage.
+4. Click **Next**, then **Add Action** and pick what happens, such as **Move to Stage**, **Send Email**, **Send WhatsApp**, **Add Tag**, **Notify Team**, **Add to Talent Pool** or **Hold for review (propose reject)**.
 5. Click **Create Rule**. Each rule shows **Active** or **Inactive**, and you can switch it off at any time.
 
-**Why care matters:** a rule acts without asking you each time. A rule that rejects or messages candidates does it to everyone who meets the trigger. Start with reminders and team notifications. Add rules that reject or message candidates only once you trust the trigger. For a reject rule, the reason is chosen once, when you set it up, because there's nobody to ask when it fires.
+Good to know:
+
+- **Time in Stage** is checked once a day, at about 07:30. It counts only candidates who enter the stage after the rule was switched on.
+- **Notify Team** sends a notification in Sebenza Hub to the people you pick. If you pick nobody, the owner of the job gets it. It shows only your own words and doesn't name the candidate, so type the job title in the message.
+- **A rule never rejects anyone.** **Hold for review** keeps the candidate in the same stage for you to decide. The board doesn't show the hold yet, so add a talent pool action and open the pool to see who was held.
+- The bin deletes a rule at once, with no question and no undo.
+
+**Why care matters:** a rule acts without asking you each time. A rule that messages candidates does it to everyone who meets the trigger. Start with reminders and team notifications. Add rules that message candidates only once you trust the trigger.
 
 ![[recruiter-33-04-auto-pilot-rules.webp]]
 *The Auto-Pilot tab, with one rule on and one off. 1: New Rule.*
 
 ![[recruiter-33-05-rule-trigger.webp]]
 *Step 2 of a new rule. 1: the trigger choices, here Time in Stage.*
+
+![[recruiter-33-06-notify-team.webp]]
+*Step 3 of the Stale Candidate Alert template. 1: the message. 2: who to notify. 3: Create Rule.*
 
 Chapter 67 covers automation across the whole firm.
 

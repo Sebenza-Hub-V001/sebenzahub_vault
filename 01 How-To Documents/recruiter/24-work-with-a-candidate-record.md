@@ -2,7 +2,7 @@
 title: "Chapter 24 — Work with a candidate record"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, candidates, candidate-record, notes, bulk-export]
 status: active
 user-types: [recruiter]
@@ -49,7 +49,7 @@ The top of the record shows the person's name, email and phone, and three facts:
 Below that are two rails:
 
 - **Stage** — click a stage to move the person: New, Screening, Interview, Assessment, Offer, Hired, Rejected or Withdrawn. Hired, Rejected and Withdrawn ask for a reason. Chapter 33 covers stages in the pipeline.
-- **Actions** — **Email**, **WhatsApp**, **Book interview**, **Request documents**, **Send assessment** and **Add to pool**. Sends need a confirmed reason and an email address on record. WhatsApp also needs the person's own opt-in.
+- **Actions** — **Email**, **WhatsApp**, **Book interview**, **Request documents**, **Send assessment** and **Add to pool**. Sends need a confirmed reason and an email address on record. The **WhatsApp** button on the record can't send yet, even with the person's own opt-in. Use **Open in WhatsApp** on the list instead. Moving a stage here changes **all** of the person's applications to your jobs, not only one. To change one, open it from the **Applications** tab.
 
 At the bottom are **Add note**, **Edit** and **Delete**. Use **J** and **K** to move to the next or previous person, and the arrow keys to move between tabs. Press **?** for the full list of shortcuts.
 
@@ -91,7 +91,9 @@ The **Messages** tab doesn't build a conversation thread for a candidate. If you
 
 ### Documents
 
-**Documents** lists the CV on the record and anything the person uploaded to their own Sebenza account, with each file's size. If the record has no CV yet, use **Add a CV**. To send a newer one, use **Replace the CV**. Files aren't marked as checked or approved, so open them and read them yourself.
+**Documents** lists the CV on the record and anything the person uploaded to their own Sebenza account, with each file's size. If the record has no CV yet, use **Add a CV**. To send a newer one, use **Replace the CV**. Files aren't marked as checked or approved, so open them and read them yourself. A CV must be a PDF, DOC or DOCX file of up to 10 MB.
+
+**Did the person send a CV on WhatsApp?** Open the chat on the **WhatsApp** page and click the **Person** tab. Under **CVs sent on WhatsApp**, click **Add to a candidate's record** next to a PDF or Word file. Choose the person, check it's the right one, and click the button with their name. It then works like a CV you upload here, and uses 1 CV read from your plan.
 
 ![[recruiter-24-03-documents-tab.webp]]
 *The Documents tab. 1: the CV on file.*
@@ -100,7 +102,7 @@ The **Messages** tab doesn't build a conversation thread for a candidate. If you
 
 **Skills** has two sections, kept apart on purpose:
 
-- **On the record** — skills from the CV or typed in by your team. These are claims.
+- **On the record** — skills and languages from the person's CV. These are claims. Tags you type in **Edit** don't show here. They show under the person's name and on the list.
 - **Verified by the candidate** — skills the person proved on their own account, with a category, the date verified, years of experience and a link to the evidence. Only a status of **verified** is a pass.
 
 A skill can appear in both sections. That's expected.
@@ -110,7 +112,7 @@ A skill can appear in both sections. That's expected.
 
 ### Notes
 
-**Notes** shows every note your team has written, pinned notes first and then newest first, with who wrote it. To add one, click **Add note**. The **Add a note** box asks: *"What should the next person to open this record know?"* Type it and click **Save note**.
+**Notes** shows every note your team has written, pinned notes first and then newest first, with who wrote it. To add one, click **Add note**. The **Add a note** box asks: *"What should the next person to open this record know?"* Type it and click **Save note**. A note can't be changed or removed on this screen, and everyone in your firm can read it. The person may also ask for a copy of what you hold about them, so write only facts that help with the work.
 
 ![[recruiter-24-05-notes-tab.webp]]
 *The Notes tab. 1: Add note.*
@@ -124,7 +126,7 @@ Click **Generate insights** for an AI read of the person: a fit score, skill mat
 
 ### Availability
 
-**Availability** shows **Notice period**, **Salary expectation**, **Work arrangement**, **Willing to relocate**, **Languages** and **Your team's note**. A blank field says why it's blank, usually because nobody has asked yet. **No** is a real answer, so it's shown as No.
+**Availability** shows **Notice period**, **Salary expectation**, **Work arrangement**, **Willing to relocate**, **Languages** and **Your team's note**. Everything except **Your team's note** comes from the person's own account, so you can't change it. A dash means the person never answered. **No** is a real answer, so it's shown as No. If your team typed in or imported the person, the tab says **Not linked to a Sebenza account**.
 
 ![[recruiter-24-07-availability-tab.webp]]
 *The Availability tab, with what the candidate said and your team's own note.*
@@ -148,7 +150,7 @@ Clients and POPIA access requests both sometimes need data back. Export makes th
 ## Pro tips
 
 - **Notes should capture the why.** "Said no" is useless. "Said no, wants to stay another year for share vesting, open after April" is gold.
-- **Ask about availability early.** A blank Availability tab means nobody asked, not that the person isn't available.
+- **Ask about availability early.** A blank Availability tab means nobody answered, not that the person isn't available. Fill in **Availability** with **Edit**.
 - **Don't treat claimed skills as proof.** Look for the verified section, or test the skill (Chapter 35).
 
 ## Checklist

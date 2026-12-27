@@ -2,7 +2,7 @@
 title: "Chapter 3 — Find your way around"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, home, navigation, side-menu, search, notifications, launch-path, desk-agent, quick-start]
 status: active
 user-types: [recruiter]
@@ -100,16 +100,12 @@ You can ignore Wikis on day one. Billing and Settings you'll touch within your f
 
 ### The Getting Started card
 
-On every page except Home, a small **Getting Started** card sits near the top of the side menu, under the How-To Guide button, with a count such as "1 of 3 steps complete":
+On every page except Home, a small **Getting Started** card sits near the top of the side menu, under the How-To Guide button. It lists the same launch steps as Home (section 5), with a count such as "2 of 5 steps complete", so you can go on from where you are. Click a step to open its page.
 
-- **Complete company profile** ticks only when all nine agency details on your Profile are filled in.
-- **Post your first job** ticks only once a job has gone live. A draft doesn't count.
-- **Explore AI tools** opens the AI Writer on the Jobs page. It never ticks itself.
-
-Click the cross on the card to hide it. It comes back the next time you open Sebenza Hub.
+The card goes away once every step is done. Click the cross to hide it sooner. It then stays hidden in that browser.
 
 ![[recruiter-03-04-getting-started-card.webp]]
-*The Getting Started card. 1: the step count. 2: the cross that hides the card.*
+*The Getting Started card. 1: how many steps are done. 2: the next step to click. 3: the cross that hides the card.*
 
 ## 3. Search
 
@@ -130,10 +126,24 @@ The **bell** in the top bar shows how many notifications you haven't read (up to
 
 The bell checks for new notifications every two minutes. The first time you open it, your browser may ask whether Sebenza Hub can show notifications on your desktop, so you hear about new ones even when the tab is in the background.
 
-To choose which events reach you, and by email, push or Slack, open **Settings → Notifications**. Chapter 8 covers it.
+To choose what reaches you, open **Settings → Notifications**. Today you can set:
+
+- **New application received**, by **Email** and **Push**.
+- **Daily digest**, a summary of the day's activity. It is on for 08:00 unless you change it.
+- **Weekly summary day**, used when you choose the weekly summary on the Applications page.
+- **Quiet hours**, from 22:00 to 07:00 unless you change them. Non-urgent notifications wait.
+- **High-match candidate alerts**, by email, with a minimum match score from 50% to 100%.
+
+The other events read **Setting not available yet**, so there is no switch to set. Chapter 8 covers the whole tab.
 
 ![[recruiter-03-06-notification-bell.webp]]
 *The Notifications list. 1: the bell with its unread count. 2: Mark all read.*
+
+![[recruiter-03-18-notification-settings.webp]]
+*Settings → Notifications. 1: New application received, with its Email and Push switches. 2: an event that has no switch yet.*
+
+![[recruiter-03-19-digest-and-quiet-hours.webp]]
+*Lower on the same tab. 3: Daily digest. 4: Weekly summary day. 5: Quiet hours.*
 
 ## 5. Home on your first day: the launch steps
 
@@ -170,7 +180,7 @@ Under the steps, **Recommended** shows two more:
 ![[recruiter-03-09-bring-your-book.webp]]
 *Bring your book. 1: Which list is this? Choose A client list or A candidate list.*
 
-- **Connect calendar and email** — opens **Connect your calendar**, so Home can draw today's line of interviews and calls. Chapter 9 walks through it.
+- **Connect calendar and email** — opens **Connect your calendar**, so the interviews you book land in your own calendar. Your mail is not connected from here. Chapter 9 walks through it.
 
 > **Joining a firm that already exists?** Your Launch path is different: accept the invitation, take over any roles a colleague handed you, set up your card, and connect your calendar and email.
 
@@ -183,7 +193,7 @@ When your first role is live, Home changes. If you still owe a Launch path step,
 - **Three tiles:** **Yours to move** (work waiting on you, late items first), **Waiting on others** (who owes you an answer) and **On today's line** (interviews, calls and debriefs).
 - **Desk cards**, each answering one question:
   - *Who is waiting on me?* — offers, applications, checks, interviews, jobs and clients that need your next move.
-  - *Where must I be today?* — today's interviews and calls. Connect your calendar to see the rest of your day.
+  - *Where must I be today?* — today's interviews booked in Sebenza Hub, and your calls. Other meetings in your own calendar don't show here yet.
   - *Where is each role stuck?* — where each live role's candidates sit, and which stage has stopped moving.
   - *Who do I already know for this role?* — people in your book who fit a live role and agreed to be matched.
   - *Where is my next client?* — clients who have gone quiet for 20 working days, with a button to draft a check-in.

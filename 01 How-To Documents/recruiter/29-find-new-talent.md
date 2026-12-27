@@ -2,7 +2,7 @@
 title: "Chapter 29 — Find new talent"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, sourcing, find-talent, ai-search, linkedin, market]
 status: active
 user-types: [recruiter]
@@ -51,11 +51,17 @@ Every tool answers the same question: "where is the next candidate for this job?
 
 **People** holds everyone you've found or sourced. Filter by **Source** (for example CV inbox, job-board applicants, career site, a manual feed, typed in, from a CV, LinkedIn or referral), by **Reason**, by **Outreach**, or by what's **Missing**.
 
-- **Connect a source** brings people in automatically: your **CV inbox**, **Job-board applicants**, your **Career site**, or a **Manual feed** (a file you supply). Nothing is scraped. People land here and **wait for the reason you may hold them** before anyone can reach them.
-- **Add people** lets you add someone yourself: **Type them in** or **From a CV**.
+- **Sources** is where you connect a source. The one that adds people today is the **Manual feed**: a CSV file you supply, with the columns name, email, phone, title, company, town and skills. You can also connect your **CV inbox**, **Job-board applicants** and **Career site**, but they bring in nobody yet. Nothing is scraped. People land here and **wait for the reason you may hold them** before anyone can reach them.
+- **Add people** lets you add someone yourself: **Type them in** or **From a CV** (paste the text of the CV).
 - **Missing** shows gaps: possible duplicates, no email on file and no channel open.
 
-Select people to **Add to outreach**, **Add to a pool**, **Record the reason**, **Change owner**, **Tag** or **Export CSV**.
+Include an email address for everyone. Without one you can't record a reason, the address can't be added later, and a found person can't be deleted from this screen.
+
+Select people to **Add to a pool**, **Record the reason** or **Export CSV**. **Add to outreach**, **Change owner**, **Tag** and **Save this view** are on the screen but not switched on yet.
+
+**Recording a reason emails the person at once and can't be undone.** The two reasons you can use here are **They gave us permission to keep their details** and **They asked us to help them find work**. **Legitimate interest** can't be chosen for someone you found yourself. Once it's recorded, the person also gets a record in Candidates.
+
+If someone says no, open them and click **Record the opt-out**. Your firm can't undo it, and it doesn't reach their Candidates record, so record the no there too.
 
 ![[recruiter-29-02-people-tab.webp]]
 *The People tab. 1: Add people. 2: the filters.*
@@ -66,7 +72,9 @@ LinkedIn leads no longer have their own page. Sourced people live on **Find Tale
 
 Nothing is fetched from LinkedIn. To add someone you found there, click **Add people** on People and choose **Type them in** or **From a CV**.
 
-On People you can filter by source, select people and then **Add to outreach**, **Add to a pool** or **Export CSV**. (**Compare** is on **Find Talent → Search**.) Possible duplicates (the same email or phone on two records) show under **Missing**, so you can check each pair.
+On People you can filter by source, select people and then **Add to a pool** or **Export CSV**. (**Compare** is on **Find Talent → Search**.) Possible duplicates (the same email or phone on two records) show under **Missing**, so you can check each pair. You can't merge them here yet, so carry on with the record that isn't held back.
+
+If you haven't spoken to someone you found on LinkedIn yet, ask for their permission before you record a reason.
 
 > **No AI lead score.** The old AI lead score has been retired. A model may help you look, but it never ranks a person out. That's a POPIA rule (section 71).
 
@@ -79,7 +87,7 @@ On People you can filter by source, select people and then **Add to outreach**, 
 LinkedIn outreach falls under LinkedIn's own rules and POPIA. **You** are responsible for what your messages say and for honouring every opt-out. Chapter 74 covers POPIA. To nurture leads with a sequence, see Chapter 30.
 
 ![[recruiter-29-03-people-from-linkedin.webp]]
-*People you supplied from LinkedIn, with two ticked. 1: the Source filter. 2: Add to outreach.*
+*People you supplied from LinkedIn, with two ticked. 1: the Source filter. 2: Add to outreach, which isn't switched on yet.*
 
 ## 2. Search
 
@@ -103,7 +111,9 @@ Search has these views:
 - **Plans** — click **Plan for a role** for an AI plan: channels, weeks and wording. Its figures are estimates, and are marked as estimates.
 - **Copilot** — your old Copilot chats, to read. Copilot no longer takes new questions.
 
-Select people in the results to **Compare** them, **Add to outreach** or **Add to a pool**.
+Select people in the results to **Compare** them or **Add to a pool**. **Search with AI** finds only people with a reason on record.
+
+> **Where the screen shows not connected, not stored yet or not shown here yet, that part isn't ready.** You can carry on without it.
 
 ![[recruiter-29-04-search-tab.webp]]
 *The Search tab on Describe them. 1: the line that says it only searches people you already hold.*
@@ -120,9 +130,9 @@ Select people in the results to **Compare** them, **Add to outreach** or **Add t
 **Market** helps you pitch and price. Its views are **Competitors**, **Pay**, **Talent** and **Client brief**.
 
 - **Competitors** — click **Add a competitor** for a company you lose candidates to. Adding is free. Click **Analyse** to get an AI estimate of their open roles, recent hires, time to fill and pay range. AI estimates are always labelled. Click **Stop tracking** to remove one.
-- **Pay** — compares pay once you've analysed a competitor.
+- **Pay** — compares pay once you've analysed a competitor. Your own pay, minimum wages and tax tables aren't connected yet.
 - **Talent** — where the people you hold work, and an estimate of talent flowing in and out of each competitor.
-- **Client brief** — what you can tell a client: your own numbers (people you hold, reached and replied) beside competitor estimates, clearly labelled.
+- **Client brief** — what you can tell a client: your own numbers (people you hold, reached and replied) beside competitor estimates, clearly labelled. Every competitor figure is an AI estimate made from the company's name and industry, so don't give it to a client as a fact.
 
 ![[recruiter-29-06-market-tab.webp]]
 *The Market tab, with one company tracked. Every figure is an AI estimate. 1: Analyse again.*
@@ -132,8 +142,8 @@ Select people in the results to **Compare** them, **Add to outreach** or **Add t
 1. **5 minutes — Talent Pools** (Chapter 27). Is there a pool you can pull from?
 2. **5 minutes — Home → "Who do I already know for this role?"** and **Candidates → Rediscover** (Chapter 26).
 3. **10 minutes — Find Talent → Search → From a job.** Select the strongest matches.
-4. **20 minutes — Search → Describe them** for anyone the job search missed. If People is thin, **Connect a source** so new people keep arriving.
-5. **20 minutes — Outreach.** **Add to outreach** for the people you picked, and start a sequence (Chapter 30).
+4. **20 minutes — Search → Describe them** for anyone the job search missed. If People is thin, add people with a **Manual feed** or **Add people**.
+5. **20 minutes — Outreach.** Record the reason for the people you picked, then write to them one by one (Chapter 30).
 
 By the end, you've checked every inside source and started reaching the people who haven't applied.
 
@@ -146,12 +156,12 @@ AI features (**Search with AI**, **Rank with AI**, **Plans**, competitor analysi
 - **Inside before outside.** Your own book is free, quick and already warm.
 - **Don't use AI for simple lookups.** "People I spoke to last Tuesday" is a filter, not an AI search.
 - **Record the reason.** Nobody can be contacted until you record why you may hold their data.
-- **Connect your CV inbox early.** People who email you CVs then arrive on People by themselves.
+- **Check details before you add someone.** The email address and other details can't be corrected on People yet.
 
 ## Checklist
 
 - [ ] You know where Find Talent is and what its seven tabs do
-- [ ] You've connected a source, such as your CV inbox
+- [ ] You've added people with a **Manual feed** or **Add people**
 - [ ] You've added someone you found on LinkedIn with **Add people**
 - [ ] You've run a search **From a job** and one with **Describe them**
 - [ ] You've added a competitor on **Market**

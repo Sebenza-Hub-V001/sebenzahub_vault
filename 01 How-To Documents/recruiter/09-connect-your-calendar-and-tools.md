@@ -2,7 +2,7 @@
 title: "Chapter 9 — Connect your calendar and tools"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, settings, integrations, calendar, scheduling, linkedin, slack, whatsapp]
 status: active
 user-types: [recruiter]
@@ -13,7 +13,7 @@ dashboard-path: /dashboard/recruiter/settings
 
 # Chapter 9 — Connect your calendar and tools
 
-Sebenza Hub works best when it talks to the tools you already use. Connect your calendar and interviews land in it by themselves. Choose where interviews can take place and Scheduling offers only those places. Add a Slack channel and your team hears about new applications without opening Sebenza Hub. This chapter walks through the **Integrations** tab in Settings, from top to bottom.
+Sebenza Hub works best when it talks to the tools you already use. Connect your calendar and interviews land in it by themselves. Choose where interviews can take place and Scheduling offers only those places. Add a Slack channel and your team hears about new applications and offers without opening Sebenza Hub. This chapter walks through the **Integrations** tab in Settings, from top to bottom.
 
 ## Where it lives
 
@@ -33,6 +33,8 @@ The tab is a column of cards. From top to bottom:
 | **Job Boards** | A link to the Job Boards page | The whole firm |
 | **HRIS / Payroll** | Your HR or payroll system | The whole firm |
 
+> **Who can change what.** Anyone can connect their own calendar and LinkedIn. Only an owner or an admin can change the interview places and the Slack, ATS, Video Conferencing and HRIS cards. Other team members can read those cards, but the fields and **Save Integrations** are grey. The WhatsApp Business card can still be changed by anyone, so agree who looks after it.
+
 ![[recruiter-09-01-integrations-tab.webp]]
 *Where to find it. 1: Settings in the side menu. 2: the Integrations tab. 3: the first block on the tab, Where an interview takes place.*
 
@@ -41,23 +43,22 @@ The tab is a column of cards. From top to bottom:
 
 ## Step 1 — Connect your calendar
 
-Start here. A connected calendar puts every interview you book into your own calendar, and lets Sebenza Hub see when you are busy so it doesn't book over a meeting.
+Start here. A connected calendar puts every interview you book into your own calendar. Sebenza Hub doesn't check your busy times for clashes yet, so look at your own calendar before you book.
 
-Scroll down to **Calendar** ("Connect your calendar so interviews sync automatically and we can detect scheduling conflicts."). There are two cards:
+Scroll down to **Calendar**. There are two cards:
 
-- **Google Calendar** — syncs interviews to your Google Calendar and reads your busy times.
-- **Microsoft 365 / Outlook** — syncs interviews to your Outlook calendar and reads your busy times.
+- **Google Calendar** — adds the interviews you book to your Google Calendar.
+- **Microsoft 365 / Outlook** — adds the interviews you book to your Outlook calendar.
 
 1. Click **Connect Google Calendar** or **Connect Microsoft 365 / Outlook**.
 2. Sign in to your Google or Microsoft account and allow access.
-3. You come back to Settings. The card now shows the **Account** you connected and when it **Last sync**ed.
+3. You come back to the Integrations tab, with a message that your calendar is now linked. The card reads **Connected** and shows the **Account** and when it **Last sync**ed. If the message says the calendar was not connected, read the reason and click the **Connect** button again. Finish the sign-in within 10 minutes.
 
-Once it's connected, the card has two switches:
+Once it's connected, the card has one switch, **Auto-create events for new interviews**. It is on from the start: each interview you book becomes an event in your calendar. If you cancel an interview, or several at once, the events are removed too.
 
-- **Auto-create events for new interviews** — each interview you book becomes an event in your calendar.
-- **Use calendar for conflict detection** — Sebenza Hub reads your busy times so it doesn't offer a time you're already booked.
+Click **Sync now** to bring your calendar up to date straight away. A note confirms how many events were updated and removed, or gives the reason if it didn't work. **Reconnect** signs you in again if the connection stops working. **Disconnect** removes the link.
 
-Click **Sync now** to bring your calendar up to date straight away. A note confirms how many events were updated and removed. **Reconnect** signs you in again if the connection stops working. **Disconnect** removes the link.
+If you connect both calendars with the switch on, a new interview goes to Google Calendar only.
 
 If a card says **Not available yet**, Sebenza Hub has not switched that calendar on yet. There is nothing for you to set up.
 
@@ -67,11 +68,11 @@ If a card says **Not available yet**, Sebenza Hub has not switched that calendar
 *The two Calendar cards before you connect. 1: Connect Google Calendar. 2: Connect Microsoft 365 / Outlook.*
 
 ![[recruiter-09-04-calendar-connected.webp]]
-*Google Calendar when it is connected. 1: the account and the last sync. 2: Auto-create events for new interviews. 3: Use calendar for conflict detection. 4: Sync now. 5: Reconnect. 6: Disconnect.*
+*Google Calendar when it is connected. 1: the account and the last sync. 2: Auto-create events for new interviews. 3: Sync now. 4: Reconnect. 5: Disconnect.*
 
 ### Or connect from Home
 
-Home offers the same thing. Under **Recommended**, **Connect calendar and email** opens **Connect your calendar**. Choose **Microsoft 365** or **Google Workspace** and click **Connect**. Home then reads the times and titles of your calendar events to draw **On today's line**. You can disconnect any time from Settings.
+Home offers the same thing. Under **Recommended**, **Connect calendar and email** opens **Connect your calendar**. Choose **Microsoft 365** or **Google Workspace** and click **Connect**. Sebenza Hub reads only the times and titles of your events, and your mail is not connected. **On today's line** on Home shows the interviews booked in Sebenza Hub; other meetings in your calendar don't show there yet. After you sign in, you come back to the Integrations tab in Settings, and the step on Home gets its tick. You can disconnect any time from Settings.
 
 ## Step 2 — Choose where interviews can take place
 
@@ -96,7 +97,7 @@ To change it, click **Turn on** or **Switch off** on a card. A small window conf
 
 Only an owner or an admin of the firm can turn a place on or off. Everyone else sees the cards with the note "Only an owner or an admin of this firm turns a place on or off — ask whoever runs it."
 
-Chapters 43 and 46 show how the places appear when you book an interview.
+When anyone in the firm books a video or phone interview, the **Place** list in the booking window offers these places. Video interviews show the video places, and phone interviews show **WhatsApp call** and **Conference line**. If you have a calendar connected, its own place is picked for you on a video interview, as long as that place is on offer. Chapters 43 and 46 cover booking.
 
 ![[recruiter-09-05-interview-places.webp]]
 *The seven places. 1: whether the place is connected. 2: whether it is on for your firm. 3: Switch off. 4: the reason a place cannot be used yet.*
@@ -107,22 +108,22 @@ The **LinkedIn** card connects your own LinkedIn account: "Connect your LinkedIn
 
 1. Click **Connect LinkedIn**.
 2. Sign in to LinkedIn and allow access.
-3. Back in Settings, the card shows **Connected**, with **Reconnect** and **Disconnect** buttons.
+3. You come back to the Integrations tab. The card shows **Connected**, with **Reconnect** and **Disconnect** buttons.
 
 If the connection runs out, the card says the token has expired and either refreshes it by itself on your next action, or asks you to reconnect.
 
-Connecting LinkedIn is one of the steps toward the **LinkedIn Verified** badge on your profile; LinkedIn must also confirm your identity (Chapter 6). LinkedIn leads appear in **Find Talent → People** (Chapter 29).
+Connecting LinkedIn is one of the steps toward the **LinkedIn Verified** badge on your profile; LinkedIn must also confirm your identity (Chapter 6). The card also mentions leads, but connecting doesn't bring leads in by itself. Chapter 29 covers finding new talent.
 
 ## Step 4 — Send notifications to Slack
 
-The **Slack** card sends hiring notifications, such as new applications, stage changes, interviews scheduled and offers accepted or declined, to a Slack channel your team already watches.
+The **Slack** card sends five kinds of message to a Slack channel your team already watches: new applications, stage changes, interviews scheduled, offers accepted and offers declined. An owner or an admin sets it up.
 
 1. In Slack, create an **Incoming Webhook**: **Apps → Incoming Webhooks → Add to Slack**, then pick a channel. Slack gives you a link.
 2. Paste it into **Webhook URL**. It looks like `https://hooks.slack.com/services/...`.
 3. Click **Save Integrations** at the bottom of the tab.
 4. Back on the Slack card, click **Send test message** and check your Slack channel. The button wakes up only once the webhook is saved.
 
-Each person then chooses which events also go to Slack in **Settings → Notifications** (Chapter 8).
+The channel gets all five for the whole firm. There is no Slack switch on the Notifications tab, because the channel belongs to the firm and not to one person.
 
 ![[recruiter-09-06-slack-card.webp]]
 *The Slack card with a made-up link. 1: Webhook URL. 2: Send test message. 3: the Connected label.*
@@ -131,24 +132,24 @@ Each person then chooses which events also go to Slack in **Settings → Notific
 
 - **WhatsApp Business** — connects your agency's own WhatsApp number for candidate conversations. Setting it up is a job of its own: see [[01 How-To Documents/recruiter/61-set-up-whatsapp|Chapter 61 — Set up WhatsApp]].
 - **Job Boards** — click **Manage Job Boards** to open the Job Boards page, where you connect boards such as LinkedIn Jobs, Indeed, PNet, Careers24 and CareerJunction. See [[01 How-To Documents/recruiter/22-publish-to-job-boards|Chapter 22 — Publish to job boards]].
-- **ATS Integration** — pick your **ATS Provider** (for example Bullhorn, Greenhouse, Workday or Zoho Recruit) and enter its **API Key**.
+- **ATS Integration** — pick your **ATS Provider** (for example Bullhorn, Greenhouse, Workday or Zoho Recruit). This keeps your choice on record. Sebenza Hub doesn't sync with that system yet.
 - **Video Conferencing** — pick your usual **Video Provider**: Zoom, Microsoft Teams, Google Meet or Cisco Webex. The places Scheduling actually offers are the ones in Step 2.
 - **HRIS / Payroll** — pick your **HRIS Provider**, for example Sage HR, PaySpace, SimplePay or BambooHR.
 
 The ATS, Video Conferencing and HRIS cards save your choice for the firm.
 
-Click **Save Integrations** at the bottom of the tab to save the Slack, ATS, Video Conferencing and HRIS cards. The place cards, LinkedIn, WhatsApp Business and your calendar save as you go.
+Click **Save Integrations** at the bottom of the tab to save the Slack, ATS, Video Conferencing and HRIS cards before you leave Settings. Your changes stay while you move between the Settings tabs, but they are lost if you open another page first. The place cards, LinkedIn, WhatsApp Business and your calendar save as you go.
 
 ## Pro tips
 
-- **Connect your calendar on day one.** It's the one connection that changes your day: interviews appear in your calendar and Home shows today's line.
+- **Connect your calendar on day one.** It's the one connection that changes your day: every interview you book appears in your own calendar.
 - **Switch off the places your firm never uses.** Fewer choices when booking means fewer mistakes.
 - **Point Slack at a shared channel**, not a personal one, so the whole desk sees new applications.
-- **Ask every colleague to connect their own calendar.** Conflict checks only work for people whose calendars are connected.
+- **Ask every colleague to connect their own calendar.** Their interviews then land in their own calendar too.
 
 ## Checklist
 
-- [ ] Your calendar is connected, and both switches are set the way you want
+- [ ] Your calendar is connected, and **Auto-create events for new interviews** is set the way you want
 - [ ] Your firm's interview places are on or off as you want them
 - [ ] LinkedIn is connected
 - [ ] Slack is connected and the test message arrived (if your team uses Slack)
@@ -158,7 +159,7 @@ Click **Save Integrations** at the bottom of the tab to save the Slack, ATS, Vid
 
 | # | Feature | Where |
 |---|---------|-------|
-| 1 | Calendar sync and conflict detection | Settings → Integrations → Calendar |
+| 1 | Calendar sync | Settings → Integrations → Calendar |
 | 2 | Connect your calendar from Home | Home → Recommended → Connect calendar and email |
 | 3 | Where an interview takes place | Settings → Integrations → Scheduling |
 | 4 | LinkedIn connection | Settings → Integrations → LinkedIn |

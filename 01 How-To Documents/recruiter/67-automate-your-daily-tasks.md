@@ -2,7 +2,7 @@
 title: "Chapter 67 — Automate your daily tasks"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, automation, workflow-automation, automation-templates, schedules, chains, history]
 status: active
 user-types: [recruiter]
@@ -139,7 +139,7 @@ Workflow automation is on Starter (5 workflows). Growth and above are unlimited.
 - **Templates first.** Automations that send email build on your email templates (Chapter 59).
 - **Test before you switch on.** **Test** costs nothing and shows what would happen.
 - **Name rules by what they do.** "Thank applicants" beats "Automation 4".
-- **Get Slack alerts.** In **Settings**, notifications can go to Slack as well as email and push.
+- **Get Slack alerts.** An owner or an admin can connect a Slack channel under **Settings → Integrations** ([[01 How-To Documents/recruiter/09-connect-your-calendar-and-tools|Chapter 9 — Connect your calendar and tools]]).
 
 ## Checklist
 

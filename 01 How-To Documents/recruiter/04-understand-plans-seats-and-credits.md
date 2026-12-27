@@ -2,7 +2,7 @@
 title: "Chapter 4 — Understand plans, seats and credits"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, billing, plans, seats, credits, usage, support]
 status: active
 user-types: [recruiter]
@@ -31,7 +31,7 @@ Your plan belongs to your **firm**, not to you. Everyone in your firm works unde
 ## The two layers
 
 1. **Your plan** decides which features you can use at all, and how much of each limited feature is included every month.
-2. **Monthly allowances** cap some features, such as job posts, AI screenings, tests, AI credits and WhatsApp conversations. If you go over, you either move up a plan or buy a top-up.
+2. **Monthly allowances** cap some features, such as job posts, AI screenings, tests, AI credits and WhatsApp conversations. When you reach a limit, the app stops the next action and tells you why. You are never charged automatically. You move up a plan, wait for the 1st of the month, or, for extra candidates only, buy **Candidate Credits**.
 
 Your plan is a flat monthly or annual fee. Paying annually costs about 20% less.
 
@@ -63,21 +63,26 @@ Your plan sets how many people can be in your firm. Each person in the firm uses
 
 | Plan | Team seats |
 |---|---|
-| Free | 3 |
-| Starter | 5 |
-| Growth and above | No limit |
+| Free | 1 (you work alone) |
+| Starter | 3 |
+| Growth | 10 |
+| Pro | 10 |
+| Enterprise | No limit |
 
-Your exact count shows on the **Team** page, in the **Team Members** card, as a chip such as **"2 of 5 seats used"** (or just **"4 seats used"** when your plan has no limit). When you're at your limit, the invite button changes to **Upgrade to invite** and takes you to Billing. Chapter 7 covers inviting people.
+Your exact count shows on the **Team** page, in the **Team Members** card, as a chip such as **"3 of 10 seats used"** (or just **"14 seats used"** when your plan has no limit). When you're at your limit, the chip turns red, the invite button changes to **Upgrade to invite** and takes you to Billing. Only the owner and admins see that button. Chapter 7 covers inviting people.
+
+If you move to a smaller plan, you can end up with more people than seats. Nobody loses access, but you can't invite or approve anyone until a seat is free.
 
 ## What has a monthly limit
 
 These are the features where you'll feel the limits first as you grow:
 
 - **Job posts** — Free counts live jobs at once (5). Starter allows 30 a month. Growth and above are unlimited.
-- **AI screenings** — automated CV scoring, ranking and knockout questions.
+- **AI screenings** — each AI screening counts as 1. Free has 3 a month and Starter has 15. Growth and above have no limit.
+- **Candidate uploads** — each new candidate counts as 1, whether you type them in, upload a CV or import a spreadsheet. Free has 50 a month, Starter 250, Growth 1 000 and Pro 3 000. Enterprise has no limit.
 - **Tests** — skills and assessment tests sent to candidates.
 - **AI credits** — the general pool most AI features draw on. Buttons that use credits say so, for example "Rewrite with AI · 1 credit". A Desk Agent answer phrased by the AI uses 1 credit too (Chapter 3).
-- **WhatsApp conversations** — WhatsApp Business charges per conversation window, so this is a real cost passed through.
+- **WhatsApp conversations** — each 24-hour conversation with one person counts as 1, however many messages you send. Starter has 250 a month, Growth 1 500 and Pro 5 000. Enterprise has no limit.
 - **Talent pools** — Starter allows up to 5. Growth and above are unlimited.
 
 Sebenza Hub sets the exact limits and may change them.
@@ -108,7 +113,7 @@ Check **Overview** weekly in your first month, so you learn which limits you act
 
 ### The usage meter
 
-The usage meter in the top bar (the gauge beside the notification bell, with your plan's badge) shows the same rows on every page. Each bar turns amber as you near a limit and red when you are almost out. On Free, it spells out the job-post limit: **Up to 5 at a time**, counting paused jobs and jobs in review.
+The usage meter in the top bar (the gauge beside the notification bell, with your plan's badge) shows the same rows on every page. Each bar turns amber at 80% and red at 95%. On Free, it spells out the job-post limit: **Up to 5 at a time**, counting paused jobs and jobs in review.
 
 ![[recruiter-04-05-usage-meter.webp]]
 *The usage meter. 1: the gauge in the top bar. 2: your current plan. 3: this month's usage, with Up to 5 at a time under Job Postings. 4: Upgrade. 5: Details.*
@@ -117,14 +122,21 @@ The usage meter in the top bar (the gauge beside the notification bell, with you
 
 On Free, a strip under the top bar reads **You're on the Free plan**, with a short reminder of the limits and **View plans**. If your firm's plan is Free and only the owner can change it, the strip names the firm and asks you to ask its owner instead.
 
-## Credits — the safety valve
+## Credits — two kinds
 
-When you hit a monthly limit, you have two choices:
+Sebenza Hub has two kinds of credits. They have separate balances and do different things.
 
-1. **Move up a plan.** Do this if you keep hitting the limit. It costs less than buying top-ups every month.
-2. **Buy a credit pack** as a once-off top-up. Do this if you've had an unusual month (a big new client, a sourcing push, an audit) and don't want a bigger plan permanently.
+| Kind | Who owns it | What it does |
+|---|---|---|
+| **Candidate Credits** | The firm. The whole team shares them. | Each one adds 1 candidate, after the month's **Candidate Uploads** are used up. The app uses them by itself. |
+| **General credits** (your **Credit Balance**) | You. A colleague has a separate balance. | They show on **Billing → Credits**, with what you earned and used. They don't raise a monthly limit, add seats, add job posts or add candidates. There are no packs of them for sale. |
 
-Credit packs live on **Billing → Credits**, with your balance and every credit transaction. **Candidate credits** are separate, and go into your **firm's** shared wallet, so the whole team can use them. Chapter 85 shows you how to buy both.
+To add more candidates in a busy month, click the **Candidate Credits** tile at the top of the Billing page. The packs are 100 credits for R49, 500 for R199 and 2 000 for R699. For any other limit, move up a plan. Chapter 85 covers buying.
+
+![[recruiter-04-09-candidate-credit-packs.webp]]
+*The Candidate Credits packs, opened from the tile on the Billing page.*
+
+If your firm reaches the same limit two months in a row, compare the price of a bigger plan with what you spend on credits.
 
 ## What you DON'T pay extra for
 
@@ -146,8 +158,8 @@ Background checks run through South African check providers. Each check type sho
 
 - **Solo recruiter, trying the platform:** Start on **Free**. Post a few jobs and see how candidates respond. Don't commit until you've made at least one real submission.
 - **Solo recruiter, working real mandates:** Start on **Starter (R999 a month)**. Take the annual price only after 2 or 3 months on monthly.
-- **Small team (2 to 5 recruiters):** Start on **Starter**, watch **Billing → Overview** closely, and move to **Growth** the moment you hit limits twice in one month. Starter has 5 seats, so a team of 6 or more needs Growth.
-- **Agency with 5 or more recruiters:** Start on **Growth (R2 499 a month)**, paid annually. Paying annually saves R500 a month.
+- **Small team (2 to 5 recruiters):** Start on **Starter**, watch **Billing → Overview** closely, and move to **Growth** the moment you hit limits twice in one month. Starter has 3 seats, so a team of 4 or more needs Growth.
+- **Agency with 4 to 10 people:** Start on **Growth (R2 499 a month)**, paid annually. Paying annually saves R500 a month. Growth and Pro both have 10 seats. For more people, talk to Sebenza Hub about Enterprise.
 - **High-volume agency using a lot of AI and WhatsApp:** Look at **Pro**. Its 8 000 AI credits and 5 000 WhatsApp conversations a month are the difference.
 - **Need custom limits, SSO or an uptime promise:** Talk to Sebenza Hub about **Enterprise**.
 
@@ -161,7 +173,7 @@ Support improves with the plan, and that matters when something breaks at month-
 
 **What it is.** Email support for every account, including Free.
 
-**How to use it.** Open the Contact page at [https://www.sebenzahub.co.za/contact](https://www.sebenzahub.co.za/contact). Fill in **Name**, **Email**, **Subject** and **Message** under **Send us a message**, then click **Send Message**. The same page shows the support email address, WhatsApp and phone number. Include your account email and what you were doing when it went wrong. It halves the back-and-forth.
+**How to use it.** Open the Contact page at [https://www.sebenzahub.co.za/contact](https://www.sebenzahub.co.za/contact). Fill in **Name**, **Email** and **Message** (the **Subject** is optional) under **Send us a message**, then click **Send message**. The form then shows **Message sent**. The team aims to reply within 24 hours on business days. The same page shows the support email address, WhatsApp and phone number. Include your account email and what you were doing when it went wrong. It halves the back-and-forth.
 
 ### Priority email and chat support — _Plan: Starter and above_
 
@@ -190,7 +202,7 @@ Support improves with the plan, and that matters when something breaks at month-
 - [ ] You know the five plans: Free, Starter, Growth, Pro and Enterprise
 - [ ] You know how many seats your plan has, and where the Team page shows your count
 - [ ] You know which features have monthly limits, and where to watch them (**Billing → Overview** and the usage meter)
-- [ ] You know the two ways past a limit: move up a plan, or buy a credit pack
+- [ ] You know that Candidate Credits add candidates, and that general credits don't raise any limit
 - [ ] You know which support comes with your plan
 
 ## Features covered in this chapter

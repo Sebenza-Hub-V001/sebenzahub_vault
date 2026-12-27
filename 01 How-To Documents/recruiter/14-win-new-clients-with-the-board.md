@@ -2,7 +2,7 @@
 title: "Chapter 14 — Win new clients with the Board"
 type: concept
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, clients, client-pipeline, business-development, forecast]
 status: active
 user-types: [recruiter]
@@ -63,23 +63,29 @@ A brand-new Board shows **No deals in your pipeline yet** with an **Add your fir
 
 ## 2. Move the deal along
 
-When a deal moves forward, move its card. There are three ways:
+When a deal moves forward, move its card. There are four ways:
 
 - **Drag** the card to the next column on the board.
 - In **List view**, pick the new stage from the stage menu on the deal's row.
 - **Open the deal** and click the new stage on its **Stage** row. A **Move to** panel opens. Say **Why is it moving?**, add a **Note (optional)** about what changed, and confirm.
+- **Move several at once**: tick the deals and pick the new stage on the bar that appears.
 
-A move from the deal's **Stage** row is logged, restarts the deal's days in stage, and updates its health score. After a drag or a menu move, a message with **Undo** appears.
+Every move starts the count of days in the stage again. After a drag, a menu move or a bulk move, a message with **Undo** appears for 6 seconds. A move from the deal's **Stage** row has no Undo: to reverse it, move the deal back.
 
-If you move a deal to **Churned**, record why. In the **Move to** panel, your reason is saved as the deal's lost reason. You can also edit the deal and fill in **Lost Reason**. The **Analytics** tab then shows your **Top Lost Reasons**, so you can see the patterns.
+If you move a deal to **Churned**, you're asked why, whichever of the four ways you use. Pick **Lost to a competitor**, **Went quiet** or **No budget**, then confirm. If you move several deals at once, they all get the same reason. The reason is optional and none is chosen for you, so pick the true one. To change it later, open **List view**, click the pencil on the deal and fill in **Lost Reason**. The **Forecast** tab then shows your **Top Lost Reasons**, so you can see the patterns.
 
-A deal that comes back can move from Churned to Lead again.
+![[recruiter-14-06-why-was-it-lost.webp]]
+*The window that asks why a deal was lost, before it moves to Churned.*
+
+A deal that comes back can move from Churned to any other stage.
+
+The Board doesn't change the client's record. When a deal is signed, record the agreement and the fee on the client ([[01 How-To Documents/recruiter/12-record-agreements-fees-and-documents|Chapter 12 — Record agreements, fees and documents]]) and update the client's status yourself.
 
 ## 3. Work the deal
 
 Click a deal to open it. The deal shows its **Revenue**, **Probability**, **Weighted value** and health, and has five tabs: **Overview**, **Tasks**, **Activity**, **Comms** and **History**.
 
-Use the quick-log buttons (**Phone call**, **Email**, **Note** and **Meeting**) to record each touch. To change the numbers or the next action, use the pencil on the deal's card to open **Edit Pipeline Entry**.
+Use the quick-log buttons (**Phone call**, **Email**, **Note** and **Meeting**) to record each touch. To change the numbers or the next action, use the pencil on the deal's card to open **Edit Pipeline Entry**. If you don't know the probability or the revenue yet, leave it blank. Type 0 only if you mean 0.
 
 ![[recruiter-14-04-deal-panel.webp]]
 *An open deal. 1: the client. 2: revenue, probability and weighted value. 3: Stage. 4: the quick-log buttons. 5: the tabs. 6: deal health. 7: Next best action. 8: the next action. 9: Edit deal and Remove. 10: the arrows to the next deal.*
@@ -92,13 +98,13 @@ Above the deals you can search clients, industries and actions, filter to one st
 - **Compact board**: the same board with one-line cards.
 - **List view**: one row per deal (Client, Stage, Waiting on, Revenue, Prob, Next Action), sorted by who owes the next action.
 
-The metrics bar at the top shows **Pipeline Value**, **Weighted Value**, **Win Rate**, **Avg Days to Close**, **Overdue** and **Stale Deals**.
+The metrics bar at the top shows **Pipeline Value**, **Weighted Value**, **Win Rate**, **Avg Days to Close**, **Overdue** and **Stale Deals**. Pipeline Value adds up every deal except Churned ones. Weighted Value counts only the deals you can still win: Lead, Qualified and Proposal.
 
 ## 5. Read the other tabs
 
 - **Insights**: risks and opportunities it has spotted, and deals going stale.
-- **Forecast**: **Committed**, **Expected** and **Best Case** revenue, by month.
-- **Analytics**: deals, revenue and time per stage, how won deals differ from lost ones, and your top lost reasons.
+- **Forecast**: **Committed**, **Expected** and **Best Case** revenue, by month, how won deals differ from lost ones, and your **Top Lost Reasons**.
+- **Analytics**: deals, revenue and time per stage.
 - **Tasks**: next actions across all your deals, with overdue ones first.
 
 Watch the forecast weekly. If it's flat or falling for a month, you have a business development problem before you have a recruitment problem.
@@ -129,7 +135,7 @@ You can also see a client's open deals on its record: the **Engagements** tab ha
 |---|---------|-------|
 | 1 | Client Pipeline board, compact board and list | Clients → **Board** → **Pipeline** |
 | 2 | Add a deal | Clients → **Board** → **Add to Pipeline**; Clients list → **Add to pipeline** |
-| 3 | Move a deal between stages | Board (drag, stage menu, or the deal's Stage row) |
+| 3 | Move a deal between stages | Board (drag, stage menu, the deal's Stage row, or the bar for several deals) |
 | 4 | Deal panel and quick log | Board → click a deal |
 | 5 | Insights, Forecast, Analytics, Tasks | Clients → **Board** tabs |
 | 6 | Open deals on a client | Client → **Engagements** → **Open deals** |

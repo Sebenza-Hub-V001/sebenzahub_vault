@@ -2,7 +2,7 @@
 title: "Chapter 37 — Run a background check"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, background-checks, vetting, popia, consent, packages]
 status: active
 user-types: [recruiter]
@@ -25,7 +25,7 @@ Background checks are paid checks run through suppliers. **MIE** (Managed Integr
 - **At placement.** If the client needs background checks, order them when you place the candidate, not earlier (Chapter 54).
 - **Privacy.** Results are sensitive. Don't export them, email them or keep them outside the platform.
 
-Background checks are on Starter and above. A trial includes a small number of checks. When they're used up, the page asks you to upgrade (Chapter 4).
+Background checks are on Starter and above. A trial includes 2 checks. When they're used up, the page asks you to upgrade (Chapter 4). The page shows an estimate of the cost, but doesn't take a payment.
 
 ## Where it lives
 
@@ -53,7 +53,7 @@ The **Suppliers** card lists each supplier, such as Managed Integrity Evaluation
 - **State:** **Configured**, **Unconfirmed**, **Not configured** or **Manual only** (a supplier without a direct link, whose checks are worked by hand).
 - **Health:** **OK**, **Degraded**, **Down** or **Unknown**, with turnaround and how many checks ran late. Click **Health check** to refresh it.
 
-If a supplier is down or not configured, the checks it runs show that on the New check slip before you order. The **Settings** tab also has a read-only table, **Set by the platform**, showing which supplier runs each check type and its price.
+If a supplier is **Unconfirmed** or **Not configured**, its checks fail after you record consent. The New check slip shows this before you order, so read the line under each check. If it says **blocked**, **not configured**, **manual** or **no supplier**, untick the check or plan to do it by hand. The **Settings** tab also has a read-only table, **Set by the platform**, showing which supplier runs each check type and its price.
 
 ![[recruiter-37-02-providers.webp]]
 *The Suppliers card on the Providers tab. 1: the supplier's state. 2: its health.*
@@ -65,6 +65,8 @@ A **package** is a bundle of checks you can pick in one tap, for example everyth
 ### Use a platform package
 
 The **From the platform** card has ready packages: **Standard hire**, **Driver**, **Finance role** and **Security officer**. Each shows its selling price. Click **Use in a new check** to start a check with it.
+
+**Not orderable yet** on a card lists checks that are left out of the order, such as the driver's licence check, the fraud check and the PSIRA check. Confirm those another way if the job needs them.
 
 ### Create your own
 
@@ -87,6 +89,8 @@ The check types are grouped like this:
 | **SA-Specific** | MIE Full Screening, SAPS Criminal Record, TransUnion Credit Report, CIPC Company Verification, SAQA Qualification Check, DHA Identity Verification, Professional Body Verification |
 | **Extended** | Social Media Screening |
 
+No supplier runs **Reference Check**, **Professional Body Verification** or **Social Media Screening** today, so those three fail. Do reference checks as Chapter 39 shows.
+
 **Credit checks need a reason per role.** The National Credit Act only allows a credit check when the role justifies it. Don't put a credit check in your default package. The page warns you if you do.
 
 ![[recruiter-37-03-create-a-package.webp]]
@@ -96,10 +100,12 @@ The check types are grouped like this:
 
 Open the **Settings** tab to save time on every check:
 
-- **Defaults:** the **Default package** and **Default priority** (Low, Normal, High or Urgent).
+- **Defaults:** the **Default priority** (Low, Normal, High or Urgent). The **Default package** here isn't used by the New check slip. Tick the default on the package itself instead (section 2).
 - **SLA and validity:** the **SLA warning** (how many working days before the deadline a row turns amber) and the **Validity period** (how long a result stays valid, 30 to 730 days).
 
 Click **Save settings**.
+
+**Auto-initiate on pipeline stage** and the two **Notify** switches are saved but do nothing yet. Start each check yourself, and open the page to see what came back.
 
 ## 4. Start a check
 
@@ -131,11 +137,11 @@ Sebenza Hub doesn't contact the candidate for you. Collect their consent yoursel
 
 1. On the **Checks** tab, click **Record consent** on the candidate's row (or in their pane).
 2. Choose the **Method**: **Email confirmation**, **Candidate portal**, **Digital signature** or **Manual (paper form)**.
-3. Check the **Expires** date (365 days by default) and the **Consent text**, as shown to the candidate.
+3. Check the **Consent text**. The **Expires** date is 365 days from today and can't be changed.
 4. Tick the **POPIA s18 attestation**: the candidate was told what is processed, by which supplier and why, and gave this consent freely.
 5. Click **Record consent**. The checks are released to the suppliers.
 
-Recording consent means you're confirming that the candidate really gave it. Keep the signed form or email.
+Recording consent means you're confirming that the candidate really gave it. The checks go to the suppliers at once and can't be called back. Keep the signed form or email.
 
 ![[recruiter-37-06-record-consent.webp]]
 *The Record consent slip. 1: the POPIA s18 attestation.*
@@ -147,7 +153,7 @@ On the **Checks** tab:
 - **Search** by candidate, email or check (press **/**).
 - **Views** narrow the list, for example **Held for consent**, **Overdue**, **Failed at the supplier**, **Needs a decision** or **Expiring or expired**.
 - **Status** filters: **All**, **Awaiting consent**, **Pending**, **In progress**, **Review**, **Completed**, **Failed** and **Cancelled**.
-- Each row shows the candidate, when the check started, how many checks are complete, the estimate and the deadline. Row actions include **Record consent**, **Add checks**, **Decide**, **Note** and **Cancel**.
+- Each row shows the candidate, when the check started, how many checks are complete, the estimate and the deadline. Row actions include **Record consent**, **Add checks**, **Decide**, **Note** and **Cancel**. A cancelled check can't be started again, and the supplier isn't told. If it was already in progress, phone the supplier.
 
 Click a candidate to open their pane. Its tabs are **Overview**, **Consent**, **Result**, **Timeline**, **Notes** and **Documents**.
 
@@ -164,7 +170,7 @@ When results come back, they land under **Needs a decision**. Chapter 38 takes i
 
 - [ ] You've looked at the **Providers** tab
 - [ ] You've created a package, or picked a platform package
-- [ ] You've set your default package and validity period
+- [ ] You've ticked your default package and set the validity period
 - [ ] You've started a check with **New check**
 - [ ] You've recorded a candidate's consent
 - [ ] You only order checks for people you're about to offer

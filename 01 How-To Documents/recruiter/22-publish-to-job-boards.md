@@ -2,7 +2,7 @@
 title: "Chapter 22 — Publish to job boards"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, job-board, distribution, publishing, budget]
 status: active
 user-types: [recruiter]
@@ -38,7 +38,7 @@ Starter and above include the five SA distribution boards: Pnet, Adzuna, CareerJ
 1. Open the **Integrations** tab. The top line shows how many boards are connected. The free feed boards are on for you from the start.
 2. Each board has a card with its cost and a **Connected** or **Disconnected** badge. A disconnected board says why.
 3. Click **Enable** on each board you use. If the board needs details from your account with them, a window asks for them.
-4. Once a board is enabled, you can **Sync** it, **Test** the connection, or **Configure** its details. Click **Disable** to stop using it.
+4. Once a board is enabled, you can **Sync** it, **Test** it, or **Configure** its details. Sync refreshes the numbers on the card. Test checks your settings on Sebenza Hub. Neither one contacts the board. Click **Disable** to stop using it.
 
 If a card shows an amber warning that something is missing, "this board can't publish until you add it". Click the warning to fill it in.
 
@@ -70,38 +70,37 @@ You can send a job out from the Job Board Hub, or from the job itself.
 2. Under **Select Job to Publish**, choose the job.
 3. Under **Select Boards**, tick the connected boards. If none show, connect them on **Integrations** first.
 4. Set **Expires In (days)**: 7, 14, 30, 60 or 90 days.
-5. Click **Publish to … Boards**. To send it later instead, click **Schedule**, pick the **Schedule Date & Time**, and confirm.
+5. Check the number of boards, then click **Publish to … Boards**. The ad goes out now, with no second question, and each paid board uses 1 credit.
+
+You can't send a job on a later date. Publish it on the day you want it to go out.
 
 **From the job:** open the job, go to its **Reach** tab and click **Push to a board**. Tick the boards and click **Submit to … boards**. The advert goes out as it stands, and the sheet shows what each board said. You can also click **Distribute…** on the Jobs page's **Reach** tab ([[01 How-To Documents/recruiter/19-manage-your-live-jobs|Chapter 19]]).
 
 ![[recruiter-22-05-multi-board-publisher.webp]]
-*The Multi-Board Publisher. 1: pick the job. 2: pick the boards. 3: Expires In. 4: Publish. 5: Schedule.*
+*The Multi-Board Publisher. 1: pick the job. 2: pick the boards. 3: Expires In. 4: Publish.*
 
-### Post automatically
+### Old auto-posting rules and templates
 
-On the **Publish** tab, under **Auto-Posting Rules**, click **New Rule**. Give the rule a name, choose the **Trigger Event** (**When a new job is created**, **When a job is approved** or **When a job status becomes published**), pick the **Target Boards** and set **Auto-Expire After (days)**. Click **Create Rule**.
+You can no longer make auto-posting rules or posting templates. If your firm saved some before, their cards still show on the **Publish** tab:
 
-![[recruiter-22-06-templates-and-rules.webp]]
-*The Posting Templates and Auto-Posting Rules cards, each with a New button.*
+- **Auto-Posting Rules** have the label **Not posting**. They send no jobs, so publish each job yourself.
+- **Posting Templates** aren't used when you publish. Click **Show text** to read one and copy what you need into the job.
 
-![[recruiter-22-07-create-auto-posting-rule.webp]]
-*Create Auto-Posting Rule. 1: name. 2: Trigger Event. 3: Target Boards. 4: Auto-Expire After. 5: Create Rule.*
-
-### Posting templates
-
-Also on **Publish**, **Posting Templates** keep wording you reuse. Click **New**, then fill in the **Template Name**, a **Job Description Template**, a **Company Blurb** and a **Benefits Section**, and click **Create Template**.
+The red bin deletes a rule or template at once.
 
 ### Check that it went live
 
-The **All Postings** list on the **Publish** tab shows every posting. Search it, or filter by status and board. Click **Expire** to take a posting down early, or **Renew** to put an expired one back up.
+The **All Postings** list on the **Publish** tab shows every posting. Search it, or filter by status and board. Click **Expire** to take a posting down early. **Renew** only moves the end date on Sebenza Hub by 30 days. It doesn't put the ad back on the board.
+
+To put an ad up again, click **Expire** first and wait until the badge says expired. Then publish the job again. On a paid board, the new ad uses another credit.
 
 Each posting shows its real state on the board: **Queued**, **Sent**, **Live**, **Update queued**, **Dormant** or **Failed**. Don't assume a job is live until it says **Live**.
 
 ## Step 4 — Plan your posts on the calendar
 
-Open the **Calendar** tab. The **Posting Calendar** shows one month at a time. Use the arrows to move between months. Each day shows its posts, coloured as **Published**, **Scheduled** or **Expiring**.
+Open the **Calendar** tab. The **Posting Calendar** shows one month at a time. Use the arrows to move between months. Each day shows its posts. Green is **Published** and yellow is **Expiring**.
 
-Below the calendar, **All Scheduled Posts** lists each scheduled post with its board and time. The **Overview** tab also shows your **Upcoming Scheduled Posts**.
+Below the calendar, **All Scheduled Posts** says **No scheduled posts**, unless your firm still has dates it saved before. Those ads aren't sent for you. Publish the job yourself on the day, and click **Cancel post** to take the date off the list.
 
 Use the calendar to spread your posts out, and to spot jobs about to expire before they drop off the boards.
 
@@ -112,24 +111,32 @@ Use the calendar to spread your posts out, and to spot jobs about to expire befo
 
 Open the **Budget & ROI** tab.
 
-1. Click **Set Budget**. In **Set Board Budget**, pick the **Job Board** and type the **Monthly Budget**. The field is in cents, so type 500000 for R5 000.
-2. Click **Set Budget**.
+The boards don't tell Sebenza Hub what they charge, so you type in both the budget and the spend.
 
-The tab then shows **Total Budget**, **Total Spent** (with how much of the budget is used), **Avg Cost/Application** and **Avg Cost/Hire**. The **Budget vs Spend** chart compares each board, and **ROI per Board** shows each board's spend against its budget, its applications and its cost per application.
+1. Click **Set Budget**. In **Set Board Budget**, pick the **Job Board** and type the **Monthly Budget (R)** in rands, such as 5 000.
+2. Under **Spent This Month (R)**, type what the board has charged you this month so far. You can leave it empty until the invoice comes.
+3. Click **Set Budget**.
+
+Each board has one budget a month. If you set it again, the new amount replaces the old one. Budgets and spend count for this month only, so enter them again next month. A budget doesn't limit anything. Ads still go out when it's used up.
+
+![[recruiter-22-10-set-board-budget.webp]]
+*Set Board Budget. 1: the board. 2: the monthly budget. 3: what you spent. 4: Set Budget.*
+
+The tab then shows **Total Budget**, **Total Spent** (with how much of the budget is used), **Avg Cost/Application** and **Avg Cost/Hire**. The **Budget vs Spend** chart compares each board, and **ROI per Board** shows each board's spend, budget, applications and hires, with the cost of each. Costs say **N/A** until there's an amount and at least one application or hire. Click the pencil to change a board's amounts, or the red bin to delete its budget at once.
 
 ![[recruiter-22-09-budget-and-roi.webp]]
-*The Budget & ROI tab, with the four totals, Budget vs Spend and ROI per Board.*
+*The Budget & ROI tab, with the four totals, Budget vs Spend and ROI per Board. 1: change the amounts. 2: delete the budget.*
 
 ## The other tabs
 
 | Tab | What it's for |
 |---|---|
-| **Overview** | Totals for impressions, clicks, applications and active postings, board performance and your top postings |
+| **Overview** | Totals for clicks, applications and active postings, board performance and your top postings. Impressions stay at 0, because the boards don't send them |
 | **Analytics** | Performance over time and the conversion funnel by board |
-| **Optimize** | Recommends boards for a job and lists suggestions, such as a low application rate, low visibility, a posting that expires soon, or a board budget that's nearly used up |
+| **Optimize** | Ranks the six boards a job can go to, with the reasons, and lists suggestions, such as a low application rate, low visibility, a posting that expires soon, or a board budget that's nearly used up |
 | **AI Lab** | AI help with the advert, a posting health score and the best times to post |
 | **A/B Testing** | Test two versions of a job title or description to see which brings in more applications |
-| **Intelligence** | **Smart Auto-Refresh Rules** can refresh a posting when impressions or clicks drop below a level, applications stay at zero, or the click rate falls. Also a board health monitor and competitor salary information |
+| **Intelligence** | AI salary estimates, a board health check, and people who applied through more than one board |
 
 Some boards don't report impressions, so those numbers can show a dash.
 
@@ -148,18 +155,19 @@ To reach candidates on WhatsApp instead, see [[01 How-To Documents/recruiter/62-
 
 - **Start with the free boards.** They cost nothing and are on from the start.
 - **Track cost per application by board.** The cheapest board isn't always the best.
-- **Refresh old listings.** Jobs older than 30 days sink in board searches.
+- **Refresh old listings.** Jobs older than 30 days sink in board searches. Expire the ad first, then publish the job again.
+- **Enter each board's charge when the invoice arrives.** Then the cost per application and per hire is real.
 - **Check for Live.** A posting that says Failed needs fixing, not waiting.
 
 ## Checklist
 
 - [ ] You've enabled the boards you use and tested the connection
 - [ ] You tick the right boards on each job's Publishing tab
-- [ ] You know how to publish or schedule from the Publish tab, and push from a job's Reach tab
-- [ ] You've set up an auto-posting rule if you post the same way every time
+- [ ] You know how to publish from the Publish tab, and push from a job's Reach tab
+- [ ] You publish each job yourself on the day, because ads aren't sent on a later date
 - [ ] You check that board postings say **Live**
-- [ ] You use the calendar to plan posts and catch expiring ones
-- [ ] You've set a monthly budget per paid board and check ROI monthly
+- [ ] You use the calendar to catch expiring posts
+- [ ] You've entered a monthly budget and spend per paid board, and check ROI monthly
 
 ## Features covered in this chapter
 
@@ -167,13 +175,12 @@ To reach candidates on WhatsApp instead, see [[01 How-To Documents/recruiter/62-
 |---|---------|-------|
 | 1 | Connect, test and configure boards | Job Boards → Integrations |
 | 2 | Choose boards on a job | Create pane → Publishing |
-| 3 | Multi-Board Publisher and Schedule | Job Boards → Publish |
+| 3 | Multi-Board Publisher | Job Boards → Publish |
 | 4 | Push to a board | A job → Reach |
-| 5 | Auto-Posting Rules and Posting Templates | Job Boards → Publish |
-| 6 | All Postings, Expire and Renew | Job Boards → Publish |
-| 7 | Posting Calendar | Job Boards → Calendar |
-| 8 | Board budgets and ROI | Job Boards → Budget & ROI |
-| 9 | Optimize, AI Lab, A/B Testing, Intelligence | Job Boards → those tabs |
+| 5 | All Postings, Expire and Renew | Job Boards → Publish |
+| 6 | Posting Calendar | Job Boards → Calendar |
+| 7 | Board budgets, spend and ROI | Job Boards → Budget & ROI |
+| 8 | Optimize, AI Lab, A/B Testing, Intelligence | Job Boards → those tabs |
 
 ## Next chapter
 

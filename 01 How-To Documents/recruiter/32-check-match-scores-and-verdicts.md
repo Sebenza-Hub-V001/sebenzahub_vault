@@ -2,7 +2,7 @@
 title: "Chapter 32 — Check match scores and verdicts"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, screening, verdicts, match-score, ai]
 status: active
 user-types: [recruiter]
@@ -41,6 +41,8 @@ The score is a match of the candidate's CV against the job description: skills, 
 | Under 40% | **Weak Match** |
 | No score | **Not scored** (the CV hasn't been matched yet) |
 
+Applying doesn't fill in the score. It's worked out when you open the applicant in a comparison that's linked to the job (Chapter 34).
+
 ![[recruiter-32-01-match-tab.webp]]
 *The Match tab on an application. 1: the AI match score, with its label on the right. 2: How the verdict is worked out.*
 
@@ -49,7 +51,7 @@ The score is a match of the candidate's CV against the job description: skills, 
 Below the AI match sits the **Verdict check** card. It judges the application against each item on the job's requirement checklist.
 
 - **The pill on top** shows the verdict score and how many requirements were met, for example "72% · 5/7 met".
-- **"must-have not met"** appears in red when a must-have requirement isn't met. Read these first.
+- **"must-have not met"** appears in red when the CV shows the person doesn't have a must-have. Read these first. It holds the verdict at 40% or lower.
 - **"must-haves not shown on CV"** means the CV simply doesn't mention a must-have. That's a question to ask, not a no.
 
 Each requirement line has a word beside it, often with a quote from the CV as evidence:
@@ -63,7 +65,7 @@ Each requirement line has a word beside it, often with a quote from the CV as ev
 | **Could not judge** | There wasn't enough to decide |
 | **Disputed — check it** | Two readings disagreed, so the line is left out of the score. Check it yourself |
 
-Under the verdict, **Rate it** lets you mark the verdict **Agree**, **Too high** or **Too low**. Your ratings help make future verdicts more accurate.
+Under the verdict, **Rate it** lets you mark the verdict **Agree**, **Too high** or **Too low**. A rating doesn't change this score or any later score. Sebenza Hub counts the ratings to see how good the check is, and the applicant doesn't see yours.
 
 ### When there's no verdict
 
@@ -86,7 +88,7 @@ Run the verdict check again to bring it up to date. Do this every time you chang
 
 ## 3. Run a verdict check for a job
 
-The verdict check runs **one job at a time**.
+The verdict check runs **one job at a time**. You must start it yourself. It doesn't run when a person applies. The job needs at least three requirements, with at least one must-have.
 
 1. Open **Applications** and click **Verdict check…** in the band at the top. (You can also start it from the **Verdicts** tab.)
 2. The sheet asks **Run the verdict check for** the job? Pick the job in the **Job** list. Each option says how many applications need a run.
@@ -98,7 +100,9 @@ The verdict check runs **one job at a time**.
 
 The check runs in the background. You can close the sheet and keep working. Each row's pill fills in as it's judged, the button shows progress (for example "Verdict check 12/40"), and a message tells you when it's done. Current verdicts are reused at no cost.
 
-The first time you use it, you're asked for AI consent. A run may use AI credits (Chapter 4).
+The first time you use it, you're asked for AI consent. The check needs a paid plan, and one run on a job counts as one use of AI candidate matching, no matter how many applicants it judges (Chapter 4). If verdicts aren't switched on for your firm yet, the run says so and nobody is judged.
+
+The firm owner can run the check on every job. On a colleague's job, **Run the check** stays grey for everyone else.
 
 ![[recruiter-32-02-verdicts-tab.webp]]
 *The Verdicts tab. 1: Verdict check. 2: a job's counts, with Out of date on the right.*
@@ -108,7 +112,7 @@ The first time you use it, you're asked for AI consent. A run may use AI credits
 
 ### Run it for one application
 
-Open the application and click **Verdict check** in its actions, then choose **Just this application**. It judges only this candidate. A current verdict is reused, and that run is not charged.
+Open the application and click **Verdict check** in its actions, then choose **Just this application**. It judges only this candidate. A current verdict is reused, and that run is not charged. This works on a colleague's job too.
 
 ## 4. Other AI signals
 
@@ -128,7 +132,7 @@ These tools give you extra context. Treat them as supporting evidence, never as 
 - **"Not shown on CV" is a question.** Ask the candidate before you rule them out.
 - **Re-run after every requirement change.** Old verdicts judge against the old checklist.
 - **Read AI outputs, don't obey them.** AI can be unfair to unusual careers, gaps and under-represented groups. POPIA (section 71) says a decision about a person can't rest on an automated score alone.
-- **Rate the verdicts.** **Agree**, **Too high** or **Too low** takes a second and makes the check better for your firm.
+- **Rate the verdicts.** **Agree**, **Too high** or **Too low** takes a second and shows Sebenza Hub how good the check is.
 
 ## Checklist
 

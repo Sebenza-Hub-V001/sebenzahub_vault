@@ -2,7 +2,7 @@
 title: "Chapter 19 — Manage your live jobs"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, jobs, job-statuses, job-health, job-import, compliance]
 status: active
 user-types: [recruiter]
@@ -45,7 +45,7 @@ The side panel has **Needs attention**, a **Next best action** (such as postings
 
 ## Job statuses
 
-A job is **Draft**, **Live**, **Paused**, **Closed**, **Filled** or **Archived**. While it waits, it shows **Awaiting approval** (your team's approvers) or **Pending review** (a Sebenza Hub check), and it sits on the **Held** tab. A job that fails review shows **Rejected**. A live job past its closing date still counts as Live, and says **Expired** beside it. Drafts never count toward your plan.
+A job is **Draft**, **Live**, **Paused**, **Closed**, **Filled** or **Archived**. While it waits, it shows **Awaiting approval** (your team's approvers) or **Pending review** (a Sebenza Hub check), and it sits on the **Held** tab. A job that fails review shows **Rejected**. A live job past its closing date says **Expired** beside it. The app checks every hour and pauses jobs whose closing day is over. It doesn't send you a message. Drafts never count toward your plan.
 
 ## The Postings tab
 
@@ -58,7 +58,11 @@ This is the list of every posting.
 
 Each row has quick actions: **Publish**, **Pause**, **Resume** or **Repost** (whichever fits the job's status), **Share**, **Applicants**, **Edit**, **Duplicate** and **PDF**. Click **More** for **Preview**, **Copy link**, **AI bias check**, **Performance**, **Screening rules**, **Broadcast**, **Smart clone**, **Fill this role**, **Market position** and, on drafts, **Schedule publish**.
 
-Every status change opens the job's own status sheet, where you give a reason, add a note and choose whether to notify people. Nothing changes silently.
+Some of these aren't finished yet. **Broadcast** and the **Broadcast Now** button in **Fill this role** send nothing, and **Performance** under **More** has nothing to show. For a job's figures, use its **Performance** tab (see Watch how a live job is doing below).
+
+Every status change opens a window that tells you what will happen and asks for a reason. Nothing changes silently. There is no box for a note, and applicants get no message.
+
+Changed the wrong job? Under **Done today**, click **Undo** beside the change. It reverses a pause, resume, close, fill, archive or extension. Publish, repost, duplicate and delete have no undo.
 
 ### Working on many jobs at once
 
@@ -81,7 +85,7 @@ Moving from another system, or have a spreadsheet of roles? Click **Import…** 
 To import a spreadsheet:
 
 1. Choose **CSV / Excel**, then **Open the import wizard**. The **Bulk-import jobs from CSV / Excel** window opens.
-2. Drop a CSV or Excel file on the box, or click to browse.
+2. Drop a CSV or Excel file on the box, or click to browse. One file can hold up to 500 jobs and 10 MB. A longer file is refused as soon as you add it, so split it first.
 3. Match your columns to Sebenza Hub's fields. **Job title** is the only required one. Others include reference number, industry, employment type, location, responsibilities, skills, salary, closing date and client name.
 4. If your file has industries that don't match the list, pick an industry for each one under **Job Industry mapping**, or choose "let the job title decide". Import stays blocked until you decide.
 5. Click **Preview**. You see **Total**, **Valid** and **Invalid (missing title)** rows.
@@ -96,7 +100,7 @@ Every imported job is saved as a **Draft** with its own reference number. Nothin
 
 The Board shows your jobs as cards in columns by status: **Draft**, **Live**, **Paused**, **Closed** and **Filled**, plus **Awaiting approval**, **Pending review**, **Rejected** and **Archived** when you have jobs in them.
 
-Drag a card to another column, or use the move button on the card (**Publish**, **Pause**, **Resume** or **Repost**). Either way, the job's status sheet opens so you can give a reason and choose who to notify. Moving a closed job back to Live opens the repost sheet instead.
+Drag a card to another column, or use the move button on the card (**Publish**, **Pause**, **Resume** or **Repost**). Either way, the status window opens so you can give a reason. The card moves only after you confirm. Moving a closed job back to Live opens the repost sheet instead.
 
 ![[recruiter-19-06-board-first-columns.webp]]
 *The Board tab, first columns. 4: the tab. Each card has its own move button.*
@@ -106,12 +110,14 @@ Drag a card to another column, or use the move button on the card (**Publish**, 
 
 ## The Closing tab
 
-The Closing tab lists jobs that close soon or have already passed their closing date, grouped as **Expired**, **Expires today**, **Within 3 days**, **Within 7 days** and **Within 14 days**. An expired job is still counted as live and is still on the boards, so deal with it first.
+The Closing tab lists jobs that close soon or have already passed their closing date, grouped as **Expired**, **Expires today**, **Within 3 days**, **Within 7 days** and **Within 14 days**.
+
+A job stays under **Expired** for a short time only. Within about an hour the app pauses it, and it moves to the **Paused** list. To bring it back, open it there, click **Edit**, set a new closing date on the **Apply** tab and save. Then click **Resume**. Resume is refused while the old date is on the job.
 
 For each job you can:
 
-- **Extend 30 days** to move the closing date out. This is the only action with an **Undo**. Nothing is re-sent to the boards.
-- **Repost…** to put the job live again with a closing date 30 days out. You must say what changed: **Pay**, **Title or wording**, **More boards** or **Requirements**. Reposting the same advert with nothing changed is refused, because the same advert into the same silence rarely works.
+- **Extend 30 days** to move the closing date out. You can undo it under **Done today**. Nothing is re-sent to the boards.
+- **Repost…** to put the job live again with a closing date 30 days out. You must say what changed: **Pay**, **Title or wording**, **More boards** or **Requirements**. Your answer goes on the job's history, but it doesn't change the advert. Click **Edit** and make the change first, then repost.
 - **Mark filled…** or **Close…** to end the job. Both open the job's status sheet.
 
 ![[recruiter-19-08-closing-tab.webp]]
@@ -191,7 +197,7 @@ Check every new role weekly in its first month. If a job is struggling, fix the 
 
 ## Pro tips
 
-- **Start your week on the Closing tab.** Expired jobs are still on the boards and still collecting applications nobody expects.
+- **Start your week on the Closing tab.** Extend the jobs that are still open before their date passes, because the app pauses them without telling you.
 - **Repost with a real change.** New pay, a clearer title or more boards work. The same advert again rarely does.
 - **Clean up monthly.** Use Hygiene to clear duplicates and old drafts so your counts stay honest.
 - **Close, don't delete.** Closing keeps the record you may need for EE reports.

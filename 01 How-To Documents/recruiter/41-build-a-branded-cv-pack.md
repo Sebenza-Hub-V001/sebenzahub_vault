@@ -2,7 +2,7 @@
 title: "Chapter 41 — Build a branded CV pack"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, cv-exports, cv-pack, branding, privacy, client-links, popia]
 status: active
 user-types: [recruiter]
@@ -135,7 +135,9 @@ If the client has no data processing agreement on file, a warning says so. You c
 - **Export name** and **Purpose** are filled in for you. Change them if you like.
 - Under **More options**, the **Legal basis** is recorded with the export, so you can answer a POPIA request later.
 - **Delivery:** choose **Client link (recommended)** or **Download only**.
-- For a client link, pick the **Contact**, how many days the **Link works for** (30 by default, up to 90), the **Maximum opens** (50 by default), and an optional **Password** of at least 8 characters. Send the password separately, for example by phone.
+- For a client link, pick the **Contact**, how many days the **Link works for** (30 by default, up to 90), the **Maximum opens** (50 by default), and an optional **Password** of at least 8 characters. Send the password separately, for example by phone. Write it down, because the app doesn't show it again.
+
+**Sebenza Hub doesn't email the pack.** Copy the link and send it to your client yourself.
 
 Click **Export**. Small packs are ready in a few seconds. Bigger ones run in the background. Packs of more than 100 CVs are split into parts of up to 100.
 

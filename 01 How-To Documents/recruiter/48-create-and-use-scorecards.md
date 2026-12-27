@@ -2,7 +2,7 @@
 title: "Chapter 48 — Create and use scorecards"
 type: concept
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [how-to, recruiter, scorecards, evaluation, criteria, analytics]
 status: active
 user-types: [recruiter]
@@ -59,7 +59,7 @@ Click **Create Scorecard**. Fill in:
 - **Name** — for example, "Senior Developer Interview".
 - **Status**
 - **Description** — what this scorecard evaluates.
-- **Assign to Job (optional)**
+- **Assign to Job (optional)** — pick a job only when that job needs its own scorecard. Leave it empty for a scorecard you use for many jobs. The box shows once your firm has a job.
 - **Criteria** — each with a name, a weight and a description. Click **Add Criterion** for more. The weights should add up to 100%. If they don't, the form shows **Not 100%**.
 
 Stuck for criteria? Type the name, then click **AI Suggest Criteria**.
@@ -69,24 +69,33 @@ Click **Create Scorecard** (or **Save Changes** when editing).
 Use 5 to 8 criteria per scorecard. Fewer misses things. More and interviewers stop reading them.
 
 ![[recruiter-48-03-create-scorecard.webp]]
-*A scorecard with five criteria. 1: the weights, which add up to 100.*
+*A scorecard with five criteria. 1: Name. 2: Status. 4: Assign to Job. 5: Criteria. 8: the total weight, which must be 100. 9: Create Scorecard.*
 
 ### Manage your scorecards
 
-On **Overview**, each scorecard card has **Edit**, **Duplicate**, **Evaluate**, **View Responses** and **Details & Stats**. From its menu you can **Archive** it (and **Restore** it later). Filter by status or job, and sort by newest, oldest, name or most criteria.
+On **Overview**, each scorecard card has **Edit**, **Duplicate**, **Evaluate**, **View Responses** and **Details & Stats**. From its menu you can **Archive** it (and **Restore** it later). Filter by status, or use **All Jobs** to see only the scorecards assigned to one job. Sort by newest, oldest, name or most criteria.
+
+Don't rename a criterion once people have scored with it. The averages match on the name, so the old scores no longer count. Duplicate the scorecard and change the copy instead.
+
+**Deleting a scorecard also deletes its evaluations, for good.** When you tick several scorecards and click **Delete**, a message says how many scorecards and evaluations will go. Read it first. **Archive** keeps the evaluations.
+
+![[recruiter-48-08-delete-scorecards.webp]]
+*The message before several scorecards are deleted.*
 
 ## Step 3 — Collect evaluations
 
 Each interviewer scores the candidate on the scorecard.
 
 1. On the scorecard's card, click **Evaluate**.
-2. Enter the **Application** ID of the candidate you're scoring.
-3. For each criterion, pick a score from 1 to 5. Hover a number to see what it means: **Poor**, **Below Average**, **Average**, **Good** or **Excellent**. Add evidence or observations for the criterion.
+2. Enter the **Application** ID of the candidate you're scoring. A name or email address doesn't work. To find the ID, search for the candidate at the top of the page, pick the name under **Applicants**, and copy everything after the last / in the address bar.
+3. For each criterion, pick a score from 1 to 5. Hover a number to see what it means: **Poor**, **Below Average**, **Average**, **Good** or **Excellent**. Add evidence or observations for the criterion. A criterion you don't score counts as 0 and pulls the total down.
 4. Pick the **Overall Recommendation**: **Strong Yes**, **Yes**, **No** or **Strong No**.
 5. Add **Additional Notes** if you want.
-6. Check the **Weighted Score** out of 5.0, then click **Submit Evaluation**.
+6. Check the **Weighted Score** out of 5.0, then click **Submit Evaluation**. You can't change or delete it afterwards.
 
 Ask every interviewer on the panel to submit their own. Calibration and bias checks only work with more than one evaluator per candidate.
+
+You can also score from the candidate's card in the Pipeline: open the **Interviews** tab and click **Score an interview**. That saves one overall score. The app chooses the scorecard itself: the oldest active one that isn't assigned to a job. When the scorecard matters, use **Evaluate**.
 
 ![[recruiter-48-04-submit-an-evaluation.webp]]
 *An evaluation, ready to submit. 1: the Weighted Score.*
@@ -117,7 +126,7 @@ Charts of **Score Distribution**, **Recommendation Breakdown**, **Criteria Perfo
 
 ### Predictive
 
-How well each scorecard separates candidates (**Effectiveness**), evaluator scoring profiles for building a balanced panel (**Panel Optimization**), a quality-of-hire score, and a **Forecast**. It needs at least 5 evaluations.
+How well each scorecard separates candidates (**Effectiveness**), evaluator scoring profiles for building a balanced panel (**Panel Optimization**), a quality-of-hire score, and a **Forecast**. It needs at least 5 evaluations. It's a fixed formula on your own scores and doesn't know how anyone did in the job, so never let it decide for you. The **Forecast** shows past weeks only.
 
 ![[recruiter-48-07-scorecard-analytics.webp]]
 *The Analytics tab. 1: Most Differentiating.*
